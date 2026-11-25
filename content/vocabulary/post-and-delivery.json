@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "id": "post-and-delivery",
+  "topicId": "places",
+  "title": "Post & delivery",
+  "description": "Bưu chính và giao nhận",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "post-and-delivery-parcel",
+      "term": "parcel",
+      "meaningVi": "bưu kiện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to send a parcel to a friend.",
+          "translation": "Tôi muốn gửi bưu kiện cho bạn."
+        },
+        {
+          "text": "I need to collect a parcel from the post office.",
+          "translation": "Tôi cần lấy bưu kiện ở bưu điện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "send a parcel to a friend",
+          "translation": "gửi bưu kiện cho bạn"
+        },
+        {
+          "text": "collect a parcel from the post office",
+          "translation": "lấy bưu kiện ở bưu điện"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-envelope",
+      "term": "envelope",
+      "meaningVi": "phong bì",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to write an address on the envelope.",
+          "translation": "Tôi muốn viết địa chỉ lên phong bì."
+        },
+        {
+          "text": "I need to put a letter in an envelope.",
+          "translation": "Tôi cần bỏ thư vào phong bì."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write an address on the envelope",
+          "translation": "viết địa chỉ lên phong bì"
+        },
+        {
+          "text": "put a letter in an envelope",
+          "translation": "bỏ thư vào phong bì"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-stamp",
+      "term": "stamp",
+      "meaningVi": "tem",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a stamp for this letter.",
+          "translation": "Tôi muốn mua tem cho thư này."
+        },
+        {
+          "text": "I need to put a stamp on the envelope.",
+          "translation": "Tôi cần dán tem lên phong bì."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a stamp for this letter",
+          "translation": "mua tem cho thư này"
+        },
+        {
+          "text": "put a stamp on the envelope",
+          "translation": "dán tem lên phong bì"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-postcode",
+      "term": "postcode",
+      "meaningVi": "mã bưu chính",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to write the correct postcode.",
+          "translation": "Tôi muốn ghi đúng mã bưu chính."
+        },
+        {
+          "text": "I need to look up the postcode for this address.",
+          "translation": "Tôi cần tra mã bưu chính địa chỉ này."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write the correct postcode",
+          "translation": "ghi đúng mã bưu chính"
+        },
+        {
+          "text": "look up the postcode for this address",
+          "translation": "tra mã bưu chính địa chỉ này"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-sender",
+      "term": "sender",
+      "meaningVi": "người gửi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the sender on the parcel.",
+          "translation": "Tôi muốn kiểm tra người gửi trên bưu kiện."
+        },
+        {
+          "text": "I need to write the name of the sender on the form.",
+          "translation": "Tôi cần ghi tên người gửi trên đơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the sender on the parcel",
+          "translation": "kiểm tra người gửi trên bưu kiện"
+        },
+        {
+          "text": "write the name of the sender on the form",
+          "translation": "ghi tên người gửi trên đơn"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-recipient",
+      "term": "recipient",
+      "meaningVi": "người nhận",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to confirm the address of the recipient.",
+          "translation": "Tôi muốn xác nhận địa chỉ người nhận."
+        },
+        {
+          "text": "I need to ask the recipient to sign for the parcel.",
+          "translation": "Tôi cần nhờ người nhận ký nhận."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "confirm the address of the recipient",
+          "translation": "xác nhận địa chỉ người nhận"
+        },
+        {
+          "text": "ask the recipient to sign for the parcel",
+          "translation": "nhờ người nhận ký nhận"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-tracking-number",
+      "term": "tracking number",
+      "meaningVi": "mã theo dõi bưu kiện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to save the tracking number after posting.",
+          "translation": "Tôi muốn giữ mã theo dõi bưu kiện sau khi gửi."
+        },
+        {
+          "text": "I need to check delivery with the tracking number.",
+          "translation": "Tôi cần kiểm tra giao hàng bằng mã theo dõi bưu kiện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "save the tracking number after posting",
+          "translation": "giữ mã theo dõi bưu kiện sau khi gửi"
+        },
+        {
+          "text": "check delivery with the tracking number",
+          "translation": "kiểm tra giao hàng bằng mã theo dõi bưu kiện"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-delivery",
+      "term": "delivery",
+      "meaningVi": "việc giao hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to arrange a delivery for tomorrow.",
+          "translation": "Tôi muốn sắp xếp việc giao hàng ngày mai."
+        },
+        {
+          "text": "I need to check the expected delivery date.",
+          "translation": "Tôi cần kiểm tra ngày việc giao hàng dự kiến."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "arrange a delivery for tomorrow",
+          "translation": "sắp xếp việc giao hàng ngày mai"
+        },
+        {
+          "text": "check the expected delivery date",
+          "translation": "kiểm tra ngày việc giao hàng dự kiến"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-signature",
+      "term": "signature",
+      "meaningVi": "chữ ký",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to add my signature to the form.",
+          "translation": "Tôi muốn thêm chữ ký vào đơn."
+        },
+        {
+          "text": "I need to check whether a signature is required.",
+          "translation": "Tôi cần kiểm tra có cần chữ ký không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "add my signature to the form",
+          "translation": "thêm chữ ký vào đơn"
+        },
+        {
+          "text": "check whether a signature is required",
+          "translation": "kiểm tra có cần chữ ký không"
+        }
+      ]
+    },
+    {
+      "id": "post-and-delivery-postage",
+      "term": "postage",
+      "meaningVi": "cước bưu điện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to pay the postage for a parcel.",
+          "translation": "Tôi muốn trả cước bưu điện bưu kiện."
+        },
+        {
+          "text": "I need to ask about international postage.",
+          "translation": "Tôi cần hỏi cước bưu điện quốc tế."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pay the postage for a parcel",
+          "translation": "trả cước bưu điện bưu kiện"
+        },
+        {
+          "text": "ask about international postage",
+          "translation": "hỏi cước bưu điện quốc tế"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "post-and-delivery-parcel-q1",
+      "itemId": "post-and-delivery-parcel",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to send a _____ to a friend.",
+      "acceptedAnswers": [
+        "parcel"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định gửi bưu kiện cho bạn."
+    },
+    {
+      "id": "post-and-delivery-parcel-q2",
+      "itemId": "post-and-delivery-parcel",
+      "type": "cloze",
+      "prompt": "Could you help me collect a _____ from the post office?",
+      "acceptedAnswers": [
+        "parcel"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lấy bưu kiện ở bưu điện không?"
+    },
+    {
+      "id": "post-and-delivery-parcel-q3",
+      "itemId": "post-and-delivery-parcel",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to send a _____ to a friend.",
+      "acceptedAnswers": [
+        "parcel"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn gửi bưu kiện cho bạn."
+    },
+    {
+      "id": "post-and-delivery-parcel-q4",
+      "itemId": "post-and-delivery-parcel",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will collect a _____ from the post office.",
+      "acceptedAnswers": [
+        "parcel"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ lấy bưu kiện ở bưu điện."
+    },
+    {
+      "id": "post-and-delivery-envelope-q1",
+      "itemId": "post-and-delivery-envelope",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to write an address on the _____.",
+      "acceptedAnswers": [
+        "envelope"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định viết địa chỉ lên phong bì."
+    },
+    {
+      "id": "post-and-delivery-envelope-q2",
+      "itemId": "post-and-delivery-envelope",
+      "type": "cloze",
+      "prompt": "Could you help me put a letter in an _____?",
+      "acceptedAnswers": [
+        "envelope"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi bỏ thư vào phong bì không?"
+    },
+    {
+      "id": "post-and-delivery-envelope-q3",
+      "itemId": "post-and-delivery-envelope",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to write an address on the _____.",
+      "acceptedAnswers": [
+        "envelope"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn viết địa chỉ lên phong bì."
+    },
+    {
+      "id": "post-and-delivery-envelope-q4",
+      "itemId": "post-and-delivery-envelope",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will put a letter in an _____.",
+      "acceptedAnswers": [
+        "envelope"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ bỏ thư vào phong bì."
+    },
+    {
+      "id": "post-and-delivery-stamp-q1",
+      "itemId": "post-and-delivery-stamp",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to buy a _____ for this letter.",
+      "acceptedAnswers": [
+        "stamp"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mua tem cho thư này."
+    },
+    {
+      "id": "post-and-delivery-stamp-q2",
+      "itemId": "post-and-delivery-stamp",
+      "type": "cloze",
+      "prompt": "Could you help me put a _____ on the envelope?",
+      "acceptedAnswers": [
+        "stamp"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dán tem lên phong bì không?"
+    },
+    {
+      "id": "post-and-delivery-stamp-q3",
+      "itemId": "post-and-delivery-stamp",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to buy a _____ for this letter.",
+      "acceptedAnswers": [
+        "stamp"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mua tem cho thư này."
+    },
+    {
+      "id": "post-and-delivery-stamp-q4",
+      "itemId": "post-and-delivery-stamp",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will put a _____ on the envelope.",
+      "acceptedAnswers": [
+        "stamp"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ dán tem lên phong bì."
+    },
+    {
+      "id": "post-and-delivery-postcode-q1",
+      "itemId": "post-and-delivery-postcode",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to write the correct _____.",
+      "acceptedAnswers": [
+        "postcode",
+        "postal code",
+        "zip code"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định ghi đúng mã bưu chính."
+    },
+    {
+      "id": "post-and-delivery-postcode-q2",
+      "itemId": "post-and-delivery-postcode",
+      "type": "cloze",
+      "prompt": "Could you help me look up the _____ for this address?",
+      "acceptedAnswers": [
+        "postcode",
+        "postal code",
+        "zip code"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tra mã bưu chính địa chỉ này không?"
+    },
+    {
+      "id": "post-and-delivery-postcode-q3",
+      "itemId": "post-and-delivery-postcode",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to write the correct _____.",
+      "acceptedAnswers": [
+        "postcode",
+        "postal code",
+        "zip code"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn ghi đúng mã bưu chính."
+    },
+    {
+      "id": "post-and-delivery-postcode-q4",
+      "itemId": "post-and-delivery-postcode",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will look up the _____ for this address.",
+      "acceptedAnswers": [
+        "postcode",
+        "postal code",
+        "zip code"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tra mã bưu chính địa chỉ này."
+    },
+    {
+      "id": "post-and-delivery-sender-q1",
+      "itemId": "post-and-delivery-sender",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check the _____ on the parcel.",
+      "acceptedAnswers": [
+        "sender"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra người gửi trên bưu kiện."
+    },
+    {
+      "id": "post-and-delivery-sender-q2",
+      "itemId": "post-and-delivery-sender",
+      "type": "cloze",
+      "prompt": "Could you help me write the name of the _____ on the form?",
+      "acceptedAnswers": [
+        "sender"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ghi tên người gửi trên đơn không?"
+    },
+    {
+      "id": "post-and-delivery-sender-q3",
+      "itemId": "post-and-delivery-sender",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check the _____ on the parcel.",
+      "acceptedAnswers": [
+        "sender"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra người gửi trên bưu kiện."
+    },
+    {
+      "id": "post-and-delivery-sender-q4",
+      "itemId": "post-and-delivery-sender",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will write the name of the _____ on the form.",
+      "acceptedAnswers": [
+        "sender"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ ghi tên người gửi trên đơn."
+    },
+    {
+      "id": "post-and-delivery-recipient-q1",
+      "itemId": "post-and-delivery-recipient",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to confirm the address of the _____.",
+      "acceptedAnswers": [
+        "recipient"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định xác nhận địa chỉ người nhận."
+    },
+    {
+      "id": "post-and-delivery-recipient-q2",
+      "itemId": "post-and-delivery-recipient",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ to sign for the parcel?",
+      "acceptedAnswers": [
+        "recipient"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhờ người nhận ký nhận không?"
+    },
+    {
+      "id": "post-and-delivery-recipient-q3",
+      "itemId": "post-and-delivery-recipient",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to confirm the address of the _____.",
+      "acceptedAnswers": [
+        "recipient"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn xác nhận địa chỉ người nhận."
+    },
+    {
+      "id": "post-and-delivery-recipient-q4",
+      "itemId": "post-and-delivery-recipient",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask the _____ to sign for the parcel.",
+      "acceptedAnswers": [
+        "recipient"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ nhờ người nhận ký nhận."
+    },
+    {
+      "id": "post-and-delivery-tracking-number-q1",
+      "itemId": "post-and-delivery-tracking-number",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to save the _____ after posting.",
+      "acceptedAnswers": [
+        "tracking number"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định giữ mã theo dõi bưu kiện sau khi gửi."
+    },
+    {
+      "id": "post-and-delivery-tracking-number-q2",
+      "itemId": "post-and-delivery-tracking-number",
+      "type": "cloze",
+      "prompt": "Could you help me check delivery with the _____?",
+      "acceptedAnswers": [
+        "tracking number"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra giao hàng bằng mã theo dõi bưu kiện không?"
+    },
+    {
+      "id": "post-and-delivery-tracking-number-q3",
+      "itemId": "post-and-delivery-tracking-number",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to save the _____ after posting.",
+      "acceptedAnswers": [
+        "tracking number"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn giữ mã theo dõi bưu kiện sau khi gửi."
+    },
+    {
+      "id": "post-and-delivery-tracking-number-q4",
+      "itemId": "post-and-delivery-tracking-number",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check delivery with the _____.",
+      "acceptedAnswers": [
+        "tracking number"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra giao hàng bằng mã theo dõi bưu kiện."
+    },
+    {
+      "id": "post-and-delivery-delivery-q1",
+      "itemId": "post-and-delivery-delivery",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to arrange a _____ for tomorrow.",
+      "acceptedAnswers": [
+        "delivery"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định sắp xếp việc giao hàng ngày mai."
+    },
+    {
+      "id": "post-and-delivery-delivery-q2",
+      "itemId": "post-and-delivery-delivery",
+      "type": "cloze",
+      "prompt": "Could you help me check the expected _____ date?",
+      "acceptedAnswers": [
+        "delivery"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra ngày việc giao hàng dự kiến không?"
+    },
+    {
+      "id": "post-and-delivery-delivery-q3",
+      "itemId": "post-and-delivery-delivery",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to arrange a _____ for tomorrow.",
+      "acceptedAnswers": [
+        "delivery"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn sắp xếp việc giao hàng ngày mai."
+    },
+    {
+      "id": "post-and-delivery-delivery-q4",
+      "itemId": "post-and-delivery-delivery",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check the expected _____ date.",
+      "acceptedAnswers": [
+        "delivery"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra ngày việc giao hàng dự kiến."
+    },
+    {
+      "id": "post-and-delivery-signature-q1",
+      "itemId": "post-and-delivery-signature",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to add my _____ to the form.",
+      "acceptedAnswers": [
+        "signature"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thêm chữ ký vào đơn."
+    },
+    {
+      "id": "post-and-delivery-signature-q2",
+      "itemId": "post-and-delivery-signature",
+      "type": "cloze",
+      "prompt": "Could you help me check whether a _____ is required?",
+      "acceptedAnswers": [
+        "signature"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra có cần chữ ký không không?"
+    },
+    {
+      "id": "post-and-delivery-signature-q3",
+      "itemId": "post-and-delivery-signature",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to add my _____ to the form.",
+      "acceptedAnswers": [
+        "signature"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thêm chữ ký vào đơn."
+    },
+    {
+      "id": "post-and-delivery-signature-q4",
+      "itemId": "post-and-delivery-signature",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check whether a _____ is required.",
+      "acceptedAnswers": [
+        "signature"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra có cần chữ ký không."
+    },
+    {
+      "id": "post-and-delivery-postage-q1",
+      "itemId": "post-and-delivery-postage",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to pay the _____ for a parcel.",
+      "acceptedAnswers": [
+        "postage"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định trả cước bưu điện bưu kiện."
+    },
+    {
+      "id": "post-and-delivery-postage-q2",
+      "itemId": "post-and-delivery-postage",
+      "type": "cloze",
+      "prompt": "Could you help me ask about international _____?",
+      "acceptedAnswers": [
+        "postage"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi cước bưu điện quốc tế không?"
+    },
+    {
+      "id": "post-and-delivery-postage-q3",
+      "itemId": "post-and-delivery-postage",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to pay the _____ for a parcel.",
+      "acceptedAnswers": [
+        "postage"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn trả cước bưu điện bưu kiện."
+    },
+    {
+      "id": "post-and-delivery-postage-q4",
+      "itemId": "post-and-delivery-postage",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask about international _____.",
+      "acceptedAnswers": [
+        "postage"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ hỏi cước bưu điện quốc tế."
+    }
+  ]
+}

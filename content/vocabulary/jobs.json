@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "jobs",
+  "topicId": "work",
+  "title": "Jobs & roles",
+  "description": "Nghề nghiệp và vai trò",
+  "level": "A2",
+  "order": 1,
+  "items": [
+    {
+      "id": "jobs-manager",
+      "term": "manager",
+      "meaningVi": "quản lý",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask my manager for support.",
+          "translation": "Tôi cần xin quản lý hỗ trợ."
+        },
+        {
+          "text": "We plan to update my manager on progress.",
+          "translation": "Chúng ta định báo tiến độ với quản lý."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask my manager for support",
+          "translation": "xin quản lý hỗ trợ"
+        },
+        {
+          "text": "update my manager on progress",
+          "translation": "báo tiến độ với quản lý"
+        }
+      ]
+    },
+    {
+      "id": "jobs-assistant",
+      "term": "assistant",
+      "meaningVi": "trợ lý",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask the assistant to book a room.",
+          "translation": "Tôi cần nhờ trợ lý đặt phòng."
+        },
+        {
+          "text": "We plan to thank the assistant for organizing files.",
+          "translation": "Chúng ta định cảm ơn trợ lý sắp xếp hồ sơ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask the assistant to book a room",
+          "translation": "nhờ trợ lý đặt phòng"
+        },
+        {
+          "text": "thank the assistant for organizing files",
+          "translation": "cảm ơn trợ lý sắp xếp hồ sơ"
+        }
+      ]
+    },
+    {
+      "id": "jobs-engineer",
+      "term": "engineer",
+      "meaningVi": "kỹ sư",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to talk to an engineer about the design.",
+          "translation": "Tôi cần nói với kỹ sư về thiết kế."
+        },
+        {
+          "text": "We plan to ask an engineer to check the system.",
+          "translation": "Chúng ta định nhờ kỹ sư kiểm tra hệ thống."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "talk to an engineer about the design",
+          "translation": "nói với kỹ sư về thiết kế"
+        },
+        {
+          "text": "ask an engineer to check the system",
+          "translation": "nhờ kỹ sư kiểm tra hệ thống"
+        }
+      ]
+    },
+    {
+      "id": "jobs-accountant",
+      "term": "accountant",
+      "meaningVi": "kế toán viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to send receipts to the accountant.",
+          "translation": "Tôi cần gửi hóa đơn cho kế toán viên."
+        },
+        {
+          "text": "We plan to ask the accountant about expenses.",
+          "translation": "Chúng ta định hỏi kế toán viên về chi phí."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "send receipts to the accountant",
+          "translation": "gửi hóa đơn cho kế toán viên"
+        },
+        {
+          "text": "ask the accountant about expenses",
+          "translation": "hỏi kế toán viên về chi phí"
+        }
+      ]
+    },
+    {
+      "id": "jobs-receptionist",
+      "term": "receptionist",
+      "meaningVi": "lễ tân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask the receptionist for directions.",
+          "translation": "Tôi cần hỏi lễ tân đường đi."
+        },
+        {
+          "text": "We plan to leave a message with the receptionist.",
+          "translation": "Chúng ta định để lời nhắn với lễ tân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask the receptionist for directions",
+          "translation": "hỏi lễ tân đường đi"
+        },
+        {
+          "text": "leave a message with the receptionist",
+          "translation": "để lời nhắn với lễ tân"
+        }
+      ]
+    },
+    {
+      "id": "jobs-salesperson",
+      "term": "salesperson",
+      "meaningVi": "nhân viên bán hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask a salesperson about a product.",
+          "translation": "Tôi cần hỏi nhân viên bán hàng về sản phẩm."
+        },
+        {
+          "text": "We plan to thank the salesperson for advice.",
+          "translation": "Chúng ta định cảm ơn nhân viên bán hàng đã tư vấn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a salesperson about a product",
+          "translation": "hỏi nhân viên bán hàng về sản phẩm"
+        },
+        {
+          "text": "thank the salesperson for advice",
+          "translation": "cảm ơn nhân viên bán hàng đã tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "jobs-designer",
+      "term": "designer",
+      "meaningVi": "nhà thiết kế",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to discuss colours with the designer.",
+          "translation": "Tôi cần bàn màu sắc với nhà thiết kế."
+        },
+        {
+          "text": "We plan to send feedback to the designer.",
+          "translation": "Chúng ta định gửi phản hồi cho nhà thiết kế."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "discuss colours with the designer",
+          "translation": "bàn màu sắc với nhà thiết kế"
+        },
+        {
+          "text": "send feedback to the designer",
+          "translation": "gửi phản hồi cho nhà thiết kế"
+        }
+      ]
+    },
+    {
+      "id": "jobs-developer",
+      "term": "developer",
+      "meaningVi": "lập trình viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask a developer to fix a bug.",
+          "translation": "Tôi cần nhờ lập trình viên sửa lỗi."
+        },
+        {
+          "text": "We plan to discuss a feature with the developer.",
+          "translation": "Chúng ta định bàn tính năng với lập trình viên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a developer to fix a bug",
+          "translation": "nhờ lập trình viên sửa lỗi"
+        },
+        {
+          "text": "discuss a feature with the developer",
+          "translation": "bàn tính năng với lập trình viên"
+        }
+      ]
+    },
+    {
+      "id": "jobs-team-leader",
+      "term": "team leader",
+      "meaningVi": "trưởng nhóm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to report a problem to the team leader.",
+          "translation": "Tôi cần báo vấn đề với trưởng nhóm."
+        },
+        {
+          "text": "We plan to ask the team leader about priorities.",
+          "translation": "Chúng ta định hỏi trưởng nhóm về ưu tiên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "report a problem to the team leader",
+          "translation": "báo vấn đề với trưởng nhóm"
+        },
+        {
+          "text": "ask the team leader about priorities",
+          "translation": "hỏi trưởng nhóm về ưu tiên"
+        }
+      ]
+    },
+    {
+      "id": "jobs-employee",
+      "term": "employee",
+      "meaningVi": "nhân viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to welcome a new employee.",
+          "translation": "Tôi cần chào nhân viên mới."
+        },
+        {
+          "text": "We plan to train an employee to use the system.",
+          "translation": "Chúng ta định đào tạo nhân viên dùng hệ thống."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "welcome a new employee",
+          "translation": "chào nhân viên mới"
+        },
+        {
+          "text": "train an employee to use the system",
+          "translation": "đào tạo nhân viên dùng hệ thống"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "jobs-manager-q1",
+      "itemId": "jobs-manager",
+      "type": "cloze",
+      "prompt": "During the working day, I need to ask my _____ for support.",
+      "acceptedAnswers": [
+        "manager"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần xin quản lý hỗ trợ."
+    },
+    {
+      "id": "jobs-manager-q2",
+      "itemId": "jobs-manager",
+      "type": "cloze",
+      "prompt": "Could you help me update my _____ on progress?",
+      "acceptedAnswers": [
+        "manager"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi báo tiến độ với quản lý không?"
+    },
+    {
+      "id": "jobs-manager-q3",
+      "itemId": "jobs-manager",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to ask my _____ for support.",
+      "acceptedAnswers": [
+        "manager"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn xin quản lý hỗ trợ."
+    },
+    {
+      "id": "jobs-manager-q4",
+      "itemId": "jobs-manager",
+      "type": "cloze",
+      "prompt": "Our team has decided to update my _____ on progress.",
+      "acceptedAnswers": [
+        "manager"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định báo tiến độ với quản lý."
+    },
+    {
+      "id": "jobs-assistant-q1",
+      "itemId": "jobs-assistant",
+      "type": "cloze",
+      "prompt": "During the working day, I need to ask the _____ to book a room.",
+      "acceptedAnswers": [
+        "assistant"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần nhờ trợ lý đặt phòng."
+    },
+    {
+      "id": "jobs-assistant-q2",
+      "itemId": "jobs-assistant",
+      "type": "cloze",
+      "prompt": "Could you help me thank the _____ for organizing files?",
+      "acceptedAnswers": [
+        "assistant"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn trợ lý sắp xếp hồ sơ không?"
+    },
+    {
+      "id": "jobs-assistant-q3",
+      "itemId": "jobs-assistant",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to ask the _____ to book a room.",
+      "acceptedAnswers": [
+        "assistant"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn nhờ trợ lý đặt phòng."
+    },
+    {
+      "id": "jobs-assistant-q4",
+      "itemId": "jobs-assistant",
+      "type": "cloze",
+      "prompt": "Our team has decided to thank the _____ for organizing files.",
+      "acceptedAnswers": [
+        "assistant"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định cảm ơn trợ lý sắp xếp hồ sơ."
+    },
+    {
+      "id": "jobs-engineer-q1",
+      "itemId": "jobs-engineer",
+      "type": "cloze",
+      "prompt": "During the working day, I need to talk to an _____ about the design.",
+      "acceptedAnswers": [
+        "engineer"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần nói với kỹ sư về thiết kế."
+    },
+    {
+      "id": "jobs-engineer-q2",
+      "itemId": "jobs-engineer",
+      "type": "cloze",
+      "prompt": "Could you help me ask an _____ to check the system?",
+      "acceptedAnswers": [
+        "engineer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhờ kỹ sư kiểm tra hệ thống không?"
+    },
+    {
+      "id": "jobs-engineer-q3",
+      "itemId": "jobs-engineer",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to talk to an _____ about the design.",
+      "acceptedAnswers": [
+        "engineer"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn nói với kỹ sư về thiết kế."
+    },
+    {
+      "id": "jobs-engineer-q4",
+      "itemId": "jobs-engineer",
+      "type": "cloze",
+      "prompt": "Our team has decided to ask an _____ to check the system.",
+      "acceptedAnswers": [
+        "engineer"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định nhờ kỹ sư kiểm tra hệ thống."
+    },
+    {
+      "id": "jobs-accountant-q1",
+      "itemId": "jobs-accountant",
+      "type": "cloze",
+      "prompt": "During the working day, I need to send receipts to the _____.",
+      "acceptedAnswers": [
+        "accountant"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần gửi hóa đơn cho kế toán viên."
+    },
+    {
+      "id": "jobs-accountant-q2",
+      "itemId": "jobs-accountant",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ about expenses?",
+      "acceptedAnswers": [
+        "accountant"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi kế toán viên về chi phí không?"
+    },
+    {
+      "id": "jobs-accountant-q3",
+      "itemId": "jobs-accountant",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to send receipts to the _____.",
+      "acceptedAnswers": [
+        "accountant"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn gửi hóa đơn cho kế toán viên."
+    },
+    {
+      "id": "jobs-accountant-q4",
+      "itemId": "jobs-accountant",
+      "type": "cloze",
+      "prompt": "Our team has decided to ask the _____ about expenses.",
+      "acceptedAnswers": [
+        "accountant"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định hỏi kế toán viên về chi phí."
+    },
+    {
+      "id": "jobs-receptionist-q1",
+      "itemId": "jobs-receptionist",
+      "type": "cloze",
+      "prompt": "During the working day, I need to ask the _____ for directions.",
+      "acceptedAnswers": [
+        "receptionist"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần hỏi lễ tân đường đi."
+    },
+    {
+      "id": "jobs-receptionist-q2",
+      "itemId": "jobs-receptionist",
+      "type": "cloze",
+      "prompt": "Could you help me leave a message with the _____?",
+      "acceptedAnswers": [
+        "receptionist"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi để lời nhắn với lễ tân không?"
+    },
+    {
+      "id": "jobs-receptionist-q3",
+      "itemId": "jobs-receptionist",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to ask the _____ for directions.",
+      "acceptedAnswers": [
+        "receptionist"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn hỏi lễ tân đường đi."
+    },
+    {
+      "id": "jobs-receptionist-q4",
+      "itemId": "jobs-receptionist",
+      "type": "cloze",
+      "prompt": "Our team has decided to leave a message with the _____.",
+      "acceptedAnswers": [
+        "receptionist"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định để lời nhắn với lễ tân."
+    },
+    {
+      "id": "jobs-salesperson-q1",
+      "itemId": "jobs-salesperson",
+      "type": "cloze",
+      "prompt": "During the working day, I need to ask a _____ about a product.",
+      "acceptedAnswers": [
+        "salesperson"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần hỏi nhân viên bán hàng về sản phẩm."
+    },
+    {
+      "id": "jobs-salesperson-q2",
+      "itemId": "jobs-salesperson",
+      "type": "cloze",
+      "prompt": "Could you help me thank the _____ for advice?",
+      "acceptedAnswers": [
+        "salesperson"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn nhân viên bán hàng đã tư vấn không?"
+    },
+    {
+      "id": "jobs-salesperson-q3",
+      "itemId": "jobs-salesperson",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to ask a _____ about a product.",
+      "acceptedAnswers": [
+        "salesperson"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn hỏi nhân viên bán hàng về sản phẩm."
+    },
+    {
+      "id": "jobs-salesperson-q4",
+      "itemId": "jobs-salesperson",
+      "type": "cloze",
+      "prompt": "Our team has decided to thank the _____ for advice.",
+      "acceptedAnswers": [
+        "salesperson"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định cảm ơn nhân viên bán hàng đã tư vấn."
+    },
+    {
+      "id": "jobs-designer-q1",
+      "itemId": "jobs-designer",
+      "type": "cloze",
+      "prompt": "During the working day, I need to discuss colours with the _____.",
+      "acceptedAnswers": [
+        "designer"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần bàn màu sắc với nhà thiết kế."
+    },
+    {
+      "id": "jobs-designer-q2",
+      "itemId": "jobs-designer",
+      "type": "cloze",
+      "prompt": "Could you help me send feedback to the _____?",
+      "acceptedAnswers": [
+        "designer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gửi phản hồi cho nhà thiết kế không?"
+    },
+    {
+      "id": "jobs-designer-q3",
+      "itemId": "jobs-designer",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to discuss colours with the _____.",
+      "acceptedAnswers": [
+        "designer"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn bàn màu sắc với nhà thiết kế."
+    },
+    {
+      "id": "jobs-designer-q4",
+      "itemId": "jobs-designer",
+      "type": "cloze",
+      "prompt": "Our team has decided to send feedback to the _____.",
+      "acceptedAnswers": [
+        "designer"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định gửi phản hồi cho nhà thiết kế."
+    },
+    {
+      "id": "jobs-developer-q1",
+      "itemId": "jobs-developer",
+      "type": "cloze",
+      "prompt": "During the working day, I need to ask a _____ to fix a bug.",
+      "acceptedAnswers": [
+        "developer"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần nhờ lập trình viên sửa lỗi."
+    },
+    {
+      "id": "jobs-developer-q2",
+      "itemId": "jobs-developer",
+      "type": "cloze",
+      "prompt": "Could you help me discuss a feature with the _____?",
+      "acceptedAnswers": [
+        "developer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi bàn tính năng với lập trình viên không?"
+    },
+    {
+      "id": "jobs-developer-q3",
+      "itemId": "jobs-developer",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to ask a _____ to fix a bug.",
+      "acceptedAnswers": [
+        "developer"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn nhờ lập trình viên sửa lỗi."
+    },
+    {
+      "id": "jobs-developer-q4",
+      "itemId": "jobs-developer",
+      "type": "cloze",
+      "prompt": "Our team has decided to discuss a feature with the _____.",
+      "acceptedAnswers": [
+        "developer"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định bàn tính năng với lập trình viên."
+    },
+    {
+      "id": "jobs-team-leader-q1",
+      "itemId": "jobs-team-leader",
+      "type": "cloze",
+      "prompt": "During the working day, I need to report a problem to the _____.",
+      "acceptedAnswers": [
+        "team leader"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần báo vấn đề với trưởng nhóm."
+    },
+    {
+      "id": "jobs-team-leader-q2",
+      "itemId": "jobs-team-leader",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ about priorities?",
+      "acceptedAnswers": [
+        "team leader"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi trưởng nhóm về ưu tiên không?"
+    },
+    {
+      "id": "jobs-team-leader-q3",
+      "itemId": "jobs-team-leader",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to report a problem to the _____.",
+      "acceptedAnswers": [
+        "team leader"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn báo vấn đề với trưởng nhóm."
+    },
+    {
+      "id": "jobs-team-leader-q4",
+      "itemId": "jobs-team-leader",
+      "type": "cloze",
+      "prompt": "Our team has decided to ask the _____ about priorities.",
+      "acceptedAnswers": [
+        "team leader"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định hỏi trưởng nhóm về ưu tiên."
+    },
+    {
+      "id": "jobs-employee-q1",
+      "itemId": "jobs-employee",
+      "type": "cloze",
+      "prompt": "During the working day, I need to welcome a new _____.",
+      "acceptedAnswers": [
+        "employee"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần chào nhân viên mới."
+    },
+    {
+      "id": "jobs-employee-q2",
+      "itemId": "jobs-employee",
+      "type": "cloze",
+      "prompt": "Could you help me train an _____ to use the system?",
+      "acceptedAnswers": [
+        "employee"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đào tạo nhân viên dùng hệ thống không?"
+    },
+    {
+      "id": "jobs-employee-q3",
+      "itemId": "jobs-employee",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to welcome a new _____.",
+      "acceptedAnswers": [
+        "employee"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn chào nhân viên mới."
+    },
+    {
+      "id": "jobs-employee-q4",
+      "itemId": "jobs-employee",
+      "type": "cloze",
+      "prompt": "Our team has decided to train an _____ to use the system.",
+      "acceptedAnswers": [
+        "employee"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định đào tạo nhân viên dùng hệ thống."
+    }
+  ]
+}

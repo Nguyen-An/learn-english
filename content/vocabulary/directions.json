@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "directions",
+  "topicId": "transport",
+  "title": "Finding the way",
+  "description": "Hỏi và chỉ đường",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "directions-turn-left",
+      "term": "turn left",
+      "meaningVi": "rẽ trái",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to turn left at the traffic lights.",
+          "translation": "Tôi cần rẽ trái ở đèn giao thông."
+        },
+        {
+          "text": "I plan to turn left after the bank.",
+          "translation": "Tôi định rẽ trái sau ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "turn left at the traffic lights",
+          "translation": "rẽ trái ở đèn giao thông"
+        },
+        {
+          "text": "turn left after the bank",
+          "translation": "rẽ trái sau ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "directions-turn-right",
+      "term": "turn right",
+      "meaningVi": "rẽ phải",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to turn right at the next street.",
+          "translation": "Tôi cần rẽ phải ở phố tiếp theo."
+        },
+        {
+          "text": "I plan to turn right before the bridge.",
+          "translation": "Tôi định rẽ phải trước cây cầu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "turn right at the next street",
+          "translation": "rẽ phải ở phố tiếp theo"
+        },
+        {
+          "text": "turn right before the bridge",
+          "translation": "rẽ phải trước cây cầu"
+        }
+      ]
+    },
+    {
+      "id": "directions-go-straight",
+      "term": "go straight",
+      "meaningVi": "đi thẳng",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to go straight past the school.",
+          "translation": "Tôi cần đi thẳng qua trường."
+        },
+        {
+          "text": "I plan to go straight until the crossroads.",
+          "translation": "Tôi định đi thẳng đến ngã tư."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go straight past the school",
+          "translation": "đi thẳng qua trường"
+        },
+        {
+          "text": "go straight until the crossroads",
+          "translation": "đi thẳng đến ngã tư"
+        }
+      ]
+    },
+    {
+      "id": "directions-opposite",
+      "term": "opposite",
+      "meaningVi": "đối diện",
+      "partOfSpeech": "preposition",
+      "examples": [
+        {
+          "text": "I need to find the shop opposite the station.",
+          "translation": "Tôi cần tìm tiệm đối diện ga."
+        },
+        {
+          "text": "I plan to meet at the café opposite the bank.",
+          "translation": "Tôi định gặp ở quán đối diện ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the shop opposite the station",
+          "translation": "tìm tiệm đối diện ga"
+        },
+        {
+          "text": "meet at the café opposite the bank",
+          "translation": "gặp ở quán đối diện ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "directions-next-to",
+      "term": "next to",
+      "meaningVi": "bên cạnh",
+      "partOfSpeech": "preposition",
+      "examples": [
+        {
+          "text": "I need to look for the shop next to the library.",
+          "translation": "Tôi cần tìm tiệm bên cạnh thư viện."
+        },
+        {
+          "text": "I plan to wait next to the bus stop.",
+          "translation": "Tôi định đợi bên cạnh trạm xe buýt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look for the shop next to the library",
+          "translation": "tìm tiệm bên cạnh thư viện"
+        },
+        {
+          "text": "wait next to the bus stop",
+          "translation": "đợi bên cạnh trạm xe buýt"
+        }
+      ]
+    },
+    {
+      "id": "directions-between",
+      "term": "between",
+      "meaningVi": "ở giữa",
+      "partOfSpeech": "preposition",
+      "examples": [
+        {
+          "text": "I need to find the café between two shops.",
+          "translation": "Tôi cần tìm quán ở giữa hai tiệm."
+        },
+        {
+          "text": "I plan to park between the white lines.",
+          "translation": "Tôi định đỗ ở giữa hai vạch trắng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the café between two shops",
+          "translation": "tìm quán ở giữa hai tiệm"
+        },
+        {
+          "text": "park between the white lines",
+          "translation": "đỗ ở giữa hai vạch trắng"
+        }
+      ]
+    },
+    {
+      "id": "directions-behind",
+      "term": "behind",
+      "meaningVi": "phía sau",
+      "partOfSpeech": "preposition",
+      "examples": [
+        {
+          "text": "I need to park behind the hotel.",
+          "translation": "Tôi cần đỗ phía sau khách sạn."
+        },
+        {
+          "text": "I plan to find the entrance behind the building.",
+          "translation": "Tôi định tìm lối vào phía sau tòa nhà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "park behind the hotel",
+          "translation": "đỗ phía sau khách sạn"
+        },
+        {
+          "text": "find the entrance behind the building",
+          "translation": "tìm lối vào phía sau tòa nhà"
+        }
+      ]
+    },
+    {
+      "id": "directions-in-front-of",
+      "term": "in front of",
+      "meaningVi": "phía trước",
+      "partOfSpeech": "preposition",
+      "examples": [
+        {
+          "text": "I need to wait in front of the cinema.",
+          "translation": "Tôi cần đợi phía trước rạp phim."
+        },
+        {
+          "text": "I plan to meet in front of the station.",
+          "translation": "Tôi định gặp phía trước nhà ga."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wait in front of the cinema",
+          "translation": "đợi phía trước rạp phim"
+        },
+        {
+          "text": "meet in front of the station",
+          "translation": "gặp phía trước nhà ga"
+        }
+      ]
+    },
+    {
+      "id": "directions-nearby",
+      "term": "nearby",
+      "meaningVi": "gần đây",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to find a café nearby.",
+          "translation": "Tôi cần tìm quán gần đây."
+        },
+        {
+          "text": "I plan to ask whether there is a bank nearby.",
+          "translation": "Tôi định hỏi có ngân hàng gần đây không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find a café nearby",
+          "translation": "tìm quán gần đây"
+        },
+        {
+          "text": "ask whether there is a bank nearby",
+          "translation": "hỏi có ngân hàng gần đây không"
+        }
+      ]
+    },
+    {
+      "id": "directions-cross",
+      "term": "cross",
+      "meaningVi": "băng qua",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to cross the street at the lights.",
+          "translation": "Tôi cần băng qua phố tại đèn."
+        },
+        {
+          "text": "I plan to cross the bridge on foot.",
+          "translation": "Tôi định băng qua cầu bằng chân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cross the street at the lights",
+          "translation": "băng qua phố tại đèn"
+        },
+        {
+          "text": "cross the bridge on foot",
+          "translation": "băng qua cầu bằng chân"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "directions-turn-left-q1",
+      "itemId": "directions-turn-left",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ at the traffic lights.",
+      "acceptedAnswers": [
+        "turn left"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần rẽ trái ở đèn giao thông."
+    },
+    {
+      "id": "directions-turn-left-q2",
+      "itemId": "directions-turn-left",
+      "type": "cloze",
+      "prompt": "Could you help me _____ after the bank?",
+      "acceptedAnswers": [
+        "turn left"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rẽ trái sau ngân hàng không?"
+    },
+    {
+      "id": "directions-turn-left-q3",
+      "itemId": "directions-turn-left",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ at the traffic lights.",
+      "acceptedAnswers": [
+        "turn left"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn rẽ trái ở đèn giao thông."
+    },
+    {
+      "id": "directions-turn-left-q4",
+      "itemId": "directions-turn-left",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ after the bank.",
+      "acceptedAnswers": [
+        "turn left"
+      ],
+      "explanationVi": "Lần sau tôi sẽ rẽ trái sau ngân hàng."
+    },
+    {
+      "id": "directions-turn-right-q1",
+      "itemId": "directions-turn-right",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ at the next street.",
+      "acceptedAnswers": [
+        "turn right"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần rẽ phải ở phố tiếp theo."
+    },
+    {
+      "id": "directions-turn-right-q2",
+      "itemId": "directions-turn-right",
+      "type": "cloze",
+      "prompt": "Could you help me _____ before the bridge?",
+      "acceptedAnswers": [
+        "turn right"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rẽ phải trước cây cầu không?"
+    },
+    {
+      "id": "directions-turn-right-q3",
+      "itemId": "directions-turn-right",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ at the next street.",
+      "acceptedAnswers": [
+        "turn right"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn rẽ phải ở phố tiếp theo."
+    },
+    {
+      "id": "directions-turn-right-q4",
+      "itemId": "directions-turn-right",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ before the bridge.",
+      "acceptedAnswers": [
+        "turn right"
+      ],
+      "explanationVi": "Lần sau tôi sẽ rẽ phải trước cây cầu."
+    },
+    {
+      "id": "directions-go-straight-q1",
+      "itemId": "directions-go-straight",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ past the school.",
+      "acceptedAnswers": [
+        "go straight"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi thẳng qua trường."
+    },
+    {
+      "id": "directions-go-straight-q2",
+      "itemId": "directions-go-straight",
+      "type": "cloze",
+      "prompt": "Could you help me _____ until the crossroads?",
+      "acceptedAnswers": [
+        "go straight"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi thẳng đến ngã tư không?"
+    },
+    {
+      "id": "directions-go-straight-q3",
+      "itemId": "directions-go-straight",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ past the school.",
+      "acceptedAnswers": [
+        "go straight"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi thẳng qua trường."
+    },
+    {
+      "id": "directions-go-straight-q4",
+      "itemId": "directions-go-straight",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ until the crossroads.",
+      "acceptedAnswers": [
+        "go straight"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi thẳng đến ngã tư."
+    },
+    {
+      "id": "directions-opposite-q1",
+      "itemId": "directions-opposite",
+      "type": "cloze",
+      "prompt": "For this journey, I need to find the shop _____ the station.",
+      "acceptedAnswers": [
+        "opposite"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tìm tiệm đối diện ga."
+    },
+    {
+      "id": "directions-opposite-q2",
+      "itemId": "directions-opposite",
+      "type": "cloze",
+      "prompt": "Could you help me meet at the café _____ the bank?",
+      "acceptedAnswers": [
+        "opposite"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp ở quán đối diện ngân hàng không?"
+    },
+    {
+      "id": "directions-opposite-q3",
+      "itemId": "directions-opposite",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to find the shop _____ the station.",
+      "acceptedAnswers": [
+        "opposite"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tìm tiệm đối diện ga."
+    },
+    {
+      "id": "directions-opposite-q4",
+      "itemId": "directions-opposite",
+      "type": "cloze",
+      "prompt": "Next time, I will meet at the café _____ the bank.",
+      "acceptedAnswers": [
+        "opposite"
+      ],
+      "explanationVi": "Lần sau tôi sẽ gặp ở quán đối diện ngân hàng."
+    },
+    {
+      "id": "directions-next-to-q1",
+      "itemId": "directions-next-to",
+      "type": "cloze",
+      "prompt": "For this journey, I need to look for the shop _____ the library.",
+      "acceptedAnswers": [
+        "next to"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tìm tiệm bên cạnh thư viện."
+    },
+    {
+      "id": "directions-next-to-q2",
+      "itemId": "directions-next-to",
+      "type": "cloze",
+      "prompt": "Could you help me wait _____ the bus stop?",
+      "acceptedAnswers": [
+        "next to"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi bên cạnh trạm xe buýt không?"
+    },
+    {
+      "id": "directions-next-to-q3",
+      "itemId": "directions-next-to",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to look for the shop _____ the library.",
+      "acceptedAnswers": [
+        "next to"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tìm tiệm bên cạnh thư viện."
+    },
+    {
+      "id": "directions-next-to-q4",
+      "itemId": "directions-next-to",
+      "type": "cloze",
+      "prompt": "Next time, I will wait _____ the bus stop.",
+      "acceptedAnswers": [
+        "next to"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi bên cạnh trạm xe buýt."
+    },
+    {
+      "id": "directions-between-q1",
+      "itemId": "directions-between",
+      "type": "cloze",
+      "prompt": "For this journey, I need to find the café _____ two shops.",
+      "acceptedAnswers": [
+        "between"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tìm quán ở giữa hai tiệm."
+    },
+    {
+      "id": "directions-between-q2",
+      "itemId": "directions-between",
+      "type": "cloze",
+      "prompt": "Could you help me park _____ the white lines?",
+      "acceptedAnswers": [
+        "between"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đỗ ở giữa hai vạch trắng không?"
+    },
+    {
+      "id": "directions-between-q3",
+      "itemId": "directions-between",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to find the café _____ two shops.",
+      "acceptedAnswers": [
+        "between"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tìm quán ở giữa hai tiệm."
+    },
+    {
+      "id": "directions-between-q4",
+      "itemId": "directions-between",
+      "type": "cloze",
+      "prompt": "Next time, I will park _____ the white lines.",
+      "acceptedAnswers": [
+        "between"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đỗ ở giữa hai vạch trắng."
+    },
+    {
+      "id": "directions-behind-q1",
+      "itemId": "directions-behind",
+      "type": "cloze",
+      "prompt": "For this journey, I need to park _____ the hotel.",
+      "acceptedAnswers": [
+        "behind"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đỗ phía sau khách sạn."
+    },
+    {
+      "id": "directions-behind-q2",
+      "itemId": "directions-behind",
+      "type": "cloze",
+      "prompt": "Could you help me find the entrance _____ the building?",
+      "acceptedAnswers": [
+        "behind"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm lối vào phía sau tòa nhà không?"
+    },
+    {
+      "id": "directions-behind-q3",
+      "itemId": "directions-behind",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to park _____ the hotel.",
+      "acceptedAnswers": [
+        "behind"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đỗ phía sau khách sạn."
+    },
+    {
+      "id": "directions-behind-q4",
+      "itemId": "directions-behind",
+      "type": "cloze",
+      "prompt": "Next time, I will find the entrance _____ the building.",
+      "acceptedAnswers": [
+        "behind"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm lối vào phía sau tòa nhà."
+    },
+    {
+      "id": "directions-in-front-of-q1",
+      "itemId": "directions-in-front-of",
+      "type": "cloze",
+      "prompt": "For this journey, I need to wait _____ the cinema.",
+      "acceptedAnswers": [
+        "in front of"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đợi phía trước rạp phim."
+    },
+    {
+      "id": "directions-in-front-of-q2",
+      "itemId": "directions-in-front-of",
+      "type": "cloze",
+      "prompt": "Could you help me meet _____ the station?",
+      "acceptedAnswers": [
+        "in front of"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp phía trước nhà ga không?"
+    },
+    {
+      "id": "directions-in-front-of-q3",
+      "itemId": "directions-in-front-of",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to wait _____ the cinema.",
+      "acceptedAnswers": [
+        "in front of"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đợi phía trước rạp phim."
+    },
+    {
+      "id": "directions-in-front-of-q4",
+      "itemId": "directions-in-front-of",
+      "type": "cloze",
+      "prompt": "Next time, I will meet _____ the station.",
+      "acceptedAnswers": [
+        "in front of"
+      ],
+      "explanationVi": "Lần sau tôi sẽ gặp phía trước nhà ga."
+    },
+    {
+      "id": "directions-nearby-q1",
+      "itemId": "directions-nearby",
+      "type": "cloze",
+      "prompt": "For this journey, I need to find a café _____.",
+      "acceptedAnswers": [
+        "nearby"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tìm quán gần đây."
+    },
+    {
+      "id": "directions-nearby-q2",
+      "itemId": "directions-nearby",
+      "type": "cloze",
+      "prompt": "Could you help me ask whether there is a bank _____?",
+      "acceptedAnswers": [
+        "nearby"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi có ngân hàng gần đây không không?"
+    },
+    {
+      "id": "directions-nearby-q3",
+      "itemId": "directions-nearby",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to find a café _____.",
+      "acceptedAnswers": [
+        "nearby"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tìm quán gần đây."
+    },
+    {
+      "id": "directions-nearby-q4",
+      "itemId": "directions-nearby",
+      "type": "cloze",
+      "prompt": "Next time, I will ask whether there is a bank _____.",
+      "acceptedAnswers": [
+        "nearby"
+      ],
+      "explanationVi": "Lần sau tôi sẽ hỏi có ngân hàng gần đây không."
+    },
+    {
+      "id": "directions-cross-q1",
+      "itemId": "directions-cross",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ the street at the lights.",
+      "acceptedAnswers": [
+        "cross"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần băng qua phố tại đèn."
+    },
+    {
+      "id": "directions-cross-q2",
+      "itemId": "directions-cross",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the bridge on foot?",
+      "acceptedAnswers": [
+        "cross"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi băng qua cầu bằng chân không?"
+    },
+    {
+      "id": "directions-cross-q3",
+      "itemId": "directions-cross",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ the street at the lights.",
+      "acceptedAnswers": [
+        "cross"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn băng qua phố tại đèn."
+    },
+    {
+      "id": "directions-cross-q4",
+      "itemId": "directions-cross",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ the bridge on foot.",
+      "acceptedAnswers": [
+        "cross"
+      ],
+      "explanationVi": "Lần sau tôi sẽ băng qua cầu bằng chân."
+    }
+  ]
+}

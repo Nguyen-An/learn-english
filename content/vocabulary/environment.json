@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "environment",
+  "topicId": "weather",
+  "title": "Caring for nature",
+  "description": "Bảo vệ môi trường",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "environment-pollution",
+      "term": "pollution",
+      "meaningVi": "ô nhiễm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to reduce air pollution.",
+          "translation": "Tôi thích giảm ô nhiễm không khí."
+        },
+        {
+          "text": "We need to learn about water pollution.",
+          "translation": "Chúng ta cần tìm hiểu ô nhiễm nước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "reduce air pollution",
+          "translation": "giảm ô nhiễm không khí"
+        },
+        {
+          "text": "learn about water pollution",
+          "translation": "tìm hiểu ô nhiễm nước"
+        }
+      ]
+    },
+    {
+      "id": "environment-recycle",
+      "term": "recycle",
+      "meaningVi": "tái chế",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I like to recycle paper and glass.",
+          "translation": "Tôi thích tái chế giấy và thủy tinh."
+        },
+        {
+          "text": "We need to recycle old plastic bottles.",
+          "translation": "Chúng ta cần tái chế chai nhựa cũ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "recycle paper and glass",
+          "translation": "tái chế giấy và thủy tinh"
+        },
+        {
+          "text": "recycle old plastic bottles",
+          "translation": "tái chế chai nhựa cũ"
+        }
+      ]
+    },
+    {
+      "id": "environment-reuse",
+      "term": "reuse",
+      "meaningVi": "tái sử dụng",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I like to reuse a shopping bag.",
+          "translation": "Tôi thích tái sử dụng túi mua hàng."
+        },
+        {
+          "text": "We need to reuse a glass jar for storage.",
+          "translation": "Chúng ta cần tái sử dụng lọ thủy tinh đựng đồ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "reuse a shopping bag",
+          "translation": "tái sử dụng túi mua hàng"
+        },
+        {
+          "text": "reuse a glass jar for storage",
+          "translation": "tái sử dụng lọ thủy tinh đựng đồ"
+        }
+      ]
+    },
+    {
+      "id": "environment-reduce",
+      "term": "reduce",
+      "meaningVi": "giảm",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I like to reduce household waste.",
+          "translation": "Tôi thích giảm rác gia đình."
+        },
+        {
+          "text": "We need to reduce the amount of plastic I use.",
+          "translation": "Chúng ta cần giảm lượng nhựa dùng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "reduce household waste",
+          "translation": "giảm rác gia đình"
+        },
+        {
+          "text": "reduce the amount of plastic I use",
+          "translation": "giảm lượng nhựa dùng"
+        }
+      ]
+    },
+    {
+      "id": "environment-waste",
+      "term": "waste",
+      "meaningVi": "chất thải",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to sort household waste.",
+          "translation": "Tôi thích phân loại chất thải gia đình."
+        },
+        {
+          "text": "We need to dispose of electronic waste properly.",
+          "translation": "Chúng ta cần xử lý chất thải điện tử đúng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "sort household waste",
+          "translation": "phân loại chất thải gia đình"
+        },
+        {
+          "text": "dispose of electronic waste properly",
+          "translation": "xử lý chất thải điện tử đúng"
+        }
+      ]
+    },
+    {
+      "id": "environment-plastic",
+      "term": "plastic",
+      "meaningVi": "nhựa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to avoid single-use plastic.",
+          "translation": "Tôi thích tránh nhựa dùng một lần."
+        },
+        {
+          "text": "We need to choose an alternative to plastic.",
+          "translation": "Chúng ta cần chọn vật thay nhựa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid single-use plastic",
+          "translation": "tránh nhựa dùng một lần"
+        },
+        {
+          "text": "choose an alternative to plastic",
+          "translation": "chọn vật thay nhựa"
+        }
+      ]
+    },
+    {
+      "id": "environment-energy",
+      "term": "energy",
+      "meaningVi": "năng lượng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to save energy at home.",
+          "translation": "Tôi thích tiết kiệm năng lượng ở nhà."
+        },
+        {
+          "text": "We need to use less energy in winter.",
+          "translation": "Chúng ta cần dùng ít năng lượng mùa đông."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "save energy at home",
+          "translation": "tiết kiệm năng lượng ở nhà"
+        },
+        {
+          "text": "use less energy in winter",
+          "translation": "dùng ít năng lượng mùa đông"
+        }
+      ]
+    },
+    {
+      "id": "environment-environment",
+      "term": "environment",
+      "meaningVi": "môi trường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to protect the environment.",
+          "translation": "Tôi thích bảo vệ môi trường."
+        },
+        {
+          "text": "We need to learn about the local environment.",
+          "translation": "Chúng ta cần tìm hiểu môi trường địa phương."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "protect the environment",
+          "translation": "bảo vệ môi trường"
+        },
+        {
+          "text": "learn about the local environment",
+          "translation": "tìm hiểu môi trường địa phương"
+        }
+      ]
+    },
+    {
+      "id": "environment-renewable",
+      "term": "renewable",
+      "meaningVi": "tái tạo",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I like to choose renewable energy.",
+          "translation": "Tôi thích chọn năng lượng tái tạo."
+        },
+        {
+          "text": "We need to learn about renewable resources.",
+          "translation": "Chúng ta cần học về tài nguyên tái tạo."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose renewable energy",
+          "translation": "chọn năng lượng tái tạo"
+        },
+        {
+          "text": "learn about renewable resources",
+          "translation": "học về tài nguyên tái tạo"
+        }
+      ]
+    },
+    {
+      "id": "environment-eco-friendly",
+      "term": "eco-friendly",
+      "meaningVi": "thân thiện với môi trường",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I like to buy eco-friendly products.",
+          "translation": "Tôi thích mua sản phẩm thân thiện với môi trường."
+        },
+        {
+          "text": "We need to choose an eco-friendly alternative.",
+          "translation": "Chúng ta cần chọn giải pháp thân thiện với môi trường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy eco-friendly products",
+          "translation": "mua sản phẩm thân thiện với môi trường"
+        },
+        {
+          "text": "choose an eco-friendly alternative",
+          "translation": "chọn giải pháp thân thiện với môi trường"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "environment-pollution-q1",
+      "itemId": "environment-pollution",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to reduce air _____.",
+      "acceptedAnswers": [
+        "pollution"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn giảm ô nhiễm không khí."
+    },
+    {
+      "id": "environment-pollution-q2",
+      "itemId": "environment-pollution",
+      "type": "cloze",
+      "prompt": "Our guide explained how to learn about water _____.",
+      "acceptedAnswers": [
+        "pollution"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách tìm hiểu ô nhiễm nước."
+    },
+    {
+      "id": "environment-pollution-q3",
+      "itemId": "environment-pollution",
+      "type": "cloze",
+      "prompt": "With my family, I plan to reduce air _____.",
+      "acceptedAnswers": [
+        "pollution"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định giảm ô nhiễm không khí."
+    },
+    {
+      "id": "environment-pollution-q4",
+      "itemId": "environment-pollution",
+      "type": "cloze",
+      "prompt": "In the future, we hope to learn about water _____.",
+      "acceptedAnswers": [
+        "pollution"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng tìm hiểu ô nhiễm nước."
+    },
+    {
+      "id": "environment-recycle-q1",
+      "itemId": "environment-recycle",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to _____ paper and glass.",
+      "acceptedAnswers": [
+        "recycle"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn tái chế giấy và thủy tinh."
+    },
+    {
+      "id": "environment-recycle-q2",
+      "itemId": "environment-recycle",
+      "type": "cloze",
+      "prompt": "Our guide explained how to _____ old plastic bottles.",
+      "acceptedAnswers": [
+        "recycle"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách tái chế chai nhựa cũ."
+    },
+    {
+      "id": "environment-recycle-q3",
+      "itemId": "environment-recycle",
+      "type": "cloze",
+      "prompt": "With my family, I plan to _____ paper and glass.",
+      "acceptedAnswers": [
+        "recycle"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định tái chế giấy và thủy tinh."
+    },
+    {
+      "id": "environment-recycle-q4",
+      "itemId": "environment-recycle",
+      "type": "cloze",
+      "prompt": "In the future, we hope to _____ old plastic bottles.",
+      "acceptedAnswers": [
+        "recycle"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng tái chế chai nhựa cũ."
+    },
+    {
+      "id": "environment-reuse-q1",
+      "itemId": "environment-reuse",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to _____ a shopping bag.",
+      "acceptedAnswers": [
+        "reuse"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn tái sử dụng túi mua hàng."
+    },
+    {
+      "id": "environment-reuse-q2",
+      "itemId": "environment-reuse",
+      "type": "cloze",
+      "prompt": "Our guide explained how to _____ a glass jar for storage.",
+      "acceptedAnswers": [
+        "reuse"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách tái sử dụng lọ thủy tinh đựng đồ."
+    },
+    {
+      "id": "environment-reuse-q3",
+      "itemId": "environment-reuse",
+      "type": "cloze",
+      "prompt": "With my family, I plan to _____ a shopping bag.",
+      "acceptedAnswers": [
+        "reuse"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định tái sử dụng túi mua hàng."
+    },
+    {
+      "id": "environment-reuse-q4",
+      "itemId": "environment-reuse",
+      "type": "cloze",
+      "prompt": "In the future, we hope to _____ a glass jar for storage.",
+      "acceptedAnswers": [
+        "reuse"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng tái sử dụng lọ thủy tinh đựng đồ."
+    },
+    {
+      "id": "environment-reduce-q1",
+      "itemId": "environment-reduce",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to _____ household waste.",
+      "acceptedAnswers": [
+        "reduce"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn giảm rác gia đình."
+    },
+    {
+      "id": "environment-reduce-q2",
+      "itemId": "environment-reduce",
+      "type": "cloze",
+      "prompt": "Our guide explained how to _____ the amount of plastic I use.",
+      "acceptedAnswers": [
+        "reduce"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách giảm lượng nhựa dùng."
+    },
+    {
+      "id": "environment-reduce-q3",
+      "itemId": "environment-reduce",
+      "type": "cloze",
+      "prompt": "With my family, I plan to _____ household waste.",
+      "acceptedAnswers": [
+        "reduce"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định giảm rác gia đình."
+    },
+    {
+      "id": "environment-reduce-q4",
+      "itemId": "environment-reduce",
+      "type": "cloze",
+      "prompt": "In the future, we hope to _____ the amount of plastic I use.",
+      "acceptedAnswers": [
+        "reduce"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng giảm lượng nhựa dùng."
+    },
+    {
+      "id": "environment-waste-q1",
+      "itemId": "environment-waste",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to sort household _____.",
+      "acceptedAnswers": [
+        "waste"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn phân loại chất thải gia đình."
+    },
+    {
+      "id": "environment-waste-q2",
+      "itemId": "environment-waste",
+      "type": "cloze",
+      "prompt": "Our guide explained how to dispose of electronic _____ properly.",
+      "acceptedAnswers": [
+        "waste"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách xử lý chất thải điện tử đúng."
+    },
+    {
+      "id": "environment-waste-q3",
+      "itemId": "environment-waste",
+      "type": "cloze",
+      "prompt": "With my family, I plan to sort household _____.",
+      "acceptedAnswers": [
+        "waste"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định phân loại chất thải gia đình."
+    },
+    {
+      "id": "environment-waste-q4",
+      "itemId": "environment-waste",
+      "type": "cloze",
+      "prompt": "In the future, we hope to dispose of electronic _____ properly.",
+      "acceptedAnswers": [
+        "waste"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng xử lý chất thải điện tử đúng."
+    },
+    {
+      "id": "environment-plastic-q1",
+      "itemId": "environment-plastic",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to avoid single-use _____.",
+      "acceptedAnswers": [
+        "plastic"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn tránh nhựa dùng một lần."
+    },
+    {
+      "id": "environment-plastic-q2",
+      "itemId": "environment-plastic",
+      "type": "cloze",
+      "prompt": "Our guide explained how to choose an alternative to _____.",
+      "acceptedAnswers": [
+        "plastic"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chọn vật thay nhựa."
+    },
+    {
+      "id": "environment-plastic-q3",
+      "itemId": "environment-plastic",
+      "type": "cloze",
+      "prompt": "With my family, I plan to avoid single-use _____.",
+      "acceptedAnswers": [
+        "plastic"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định tránh nhựa dùng một lần."
+    },
+    {
+      "id": "environment-plastic-q4",
+      "itemId": "environment-plastic",
+      "type": "cloze",
+      "prompt": "In the future, we hope to choose an alternative to _____.",
+      "acceptedAnswers": [
+        "plastic"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chọn vật thay nhựa."
+    },
+    {
+      "id": "environment-energy-q1",
+      "itemId": "environment-energy",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to save _____ at home.",
+      "acceptedAnswers": [
+        "energy"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn tiết kiệm năng lượng ở nhà."
+    },
+    {
+      "id": "environment-energy-q2",
+      "itemId": "environment-energy",
+      "type": "cloze",
+      "prompt": "Our guide explained how to use less _____ in winter.",
+      "acceptedAnswers": [
+        "energy"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách dùng ít năng lượng mùa đông."
+    },
+    {
+      "id": "environment-energy-q3",
+      "itemId": "environment-energy",
+      "type": "cloze",
+      "prompt": "With my family, I plan to save _____ at home.",
+      "acceptedAnswers": [
+        "energy"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định tiết kiệm năng lượng ở nhà."
+    },
+    {
+      "id": "environment-energy-q4",
+      "itemId": "environment-energy",
+      "type": "cloze",
+      "prompt": "In the future, we hope to use less _____ in winter.",
+      "acceptedAnswers": [
+        "energy"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng dùng ít năng lượng mùa đông."
+    },
+    {
+      "id": "environment-environment-q1",
+      "itemId": "environment-environment",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to protect the _____.",
+      "acceptedAnswers": [
+        "environment"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn bảo vệ môi trường."
+    },
+    {
+      "id": "environment-environment-q2",
+      "itemId": "environment-environment",
+      "type": "cloze",
+      "prompt": "Our guide explained how to learn about the local _____.",
+      "acceptedAnswers": [
+        "environment"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách tìm hiểu môi trường địa phương."
+    },
+    {
+      "id": "environment-environment-q3",
+      "itemId": "environment-environment",
+      "type": "cloze",
+      "prompt": "With my family, I plan to protect the _____.",
+      "acceptedAnswers": [
+        "environment"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định bảo vệ môi trường."
+    },
+    {
+      "id": "environment-environment-q4",
+      "itemId": "environment-environment",
+      "type": "cloze",
+      "prompt": "In the future, we hope to learn about the local _____.",
+      "acceptedAnswers": [
+        "environment"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng tìm hiểu môi trường địa phương."
+    },
+    {
+      "id": "environment-renewable-q1",
+      "itemId": "environment-renewable",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to choose _____ energy.",
+      "acceptedAnswers": [
+        "renewable"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn chọn năng lượng tái tạo."
+    },
+    {
+      "id": "environment-renewable-q2",
+      "itemId": "environment-renewable",
+      "type": "cloze",
+      "prompt": "Our guide explained how to learn about _____ resources.",
+      "acceptedAnswers": [
+        "renewable"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách học về tài nguyên tái tạo."
+    },
+    {
+      "id": "environment-renewable-q3",
+      "itemId": "environment-renewable",
+      "type": "cloze",
+      "prompt": "With my family, I plan to choose _____ energy.",
+      "acceptedAnswers": [
+        "renewable"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định chọn năng lượng tái tạo."
+    },
+    {
+      "id": "environment-renewable-q4",
+      "itemId": "environment-renewable",
+      "type": "cloze",
+      "prompt": "In the future, we hope to learn about _____ resources.",
+      "acceptedAnswers": [
+        "renewable"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng học về tài nguyên tái tạo."
+    },
+    {
+      "id": "environment-eco-friendly-q1",
+      "itemId": "environment-eco-friendly",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to buy _____ products.",
+      "acceptedAnswers": [
+        "eco-friendly",
+        "eco friendly"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn mua sản phẩm thân thiện với môi trường."
+    },
+    {
+      "id": "environment-eco-friendly-q2",
+      "itemId": "environment-eco-friendly",
+      "type": "cloze",
+      "prompt": "Our guide explained how to choose an _____ alternative.",
+      "acceptedAnswers": [
+        "eco-friendly",
+        "eco friendly"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chọn giải pháp thân thiện với môi trường."
+    },
+    {
+      "id": "environment-eco-friendly-q3",
+      "itemId": "environment-eco-friendly",
+      "type": "cloze",
+      "prompt": "With my family, I plan to buy _____ products.",
+      "acceptedAnswers": [
+        "eco-friendly",
+        "eco friendly"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định mua sản phẩm thân thiện với môi trường."
+    },
+    {
+      "id": "environment-eco-friendly-q4",
+      "itemId": "environment-eco-friendly",
+      "type": "cloze",
+      "prompt": "In the future, we hope to choose an _____ alternative.",
+      "acceptedAnswers": [
+        "eco-friendly",
+        "eco friendly"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chọn giải pháp thân thiện với môi trường."
+    }
+  ]
+}

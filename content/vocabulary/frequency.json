@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "frequency",
+  "topicId": "time",
+  "title": "How often?",
+  "description": "Tần suất",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "frequency-always",
+      "term": "always",
+      "meaningVi": "luôn luôn",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to explain why I always arrive early.",
+          "translation": "Tôi cần giải thích vì sao tôi luôn luôn đến sớm."
+        },
+        {
+          "text": "I plan to remember that practice always helps.",
+          "translation": "Tôi định nhớ rằng luyện tập luôn luôn có ích."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "explain why I always arrive early",
+          "translation": "giải thích vì sao tôi luôn luôn đến sớm"
+        },
+        {
+          "text": "remember that practice always helps",
+          "translation": "nhớ rằng luyện tập luôn luôn có ích"
+        }
+      ]
+    },
+    {
+      "id": "frequency-usually",
+      "term": "usually",
+      "meaningVi": "thường",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to describe what I usually eat.",
+          "translation": "Tôi cần miêu tả món tôi thường ăn."
+        },
+        {
+          "text": "I plan to explain when I usually study.",
+          "translation": "Tôi định giải thích lúc tôi thường học."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "describe what I usually eat",
+          "translation": "miêu tả món tôi thường ăn"
+        },
+        {
+          "text": "explain when I usually study",
+          "translation": "giải thích lúc tôi thường học"
+        }
+      ]
+    },
+    {
+      "id": "frequency-often",
+      "term": "often",
+      "meaningVi": "thường xuyên",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to say how often I exercise.",
+          "translation": "Tôi cần nói tôi tập thường xuyên ra sao."
+        },
+        {
+          "text": "I plan to ask how often the bus runs.",
+          "translation": "Tôi định hỏi xe chạy thường xuyên ra sao."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "say how often I exercise",
+          "translation": "nói tôi tập thường xuyên ra sao"
+        },
+        {
+          "text": "ask how often the bus runs",
+          "translation": "hỏi xe chạy thường xuyên ra sao"
+        }
+      ]
+    },
+    {
+      "id": "frequency-sometimes",
+      "term": "sometimes",
+      "meaningVi": "đôi khi",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to explain that I sometimes work late.",
+          "translation": "Tôi cần giải thích tôi đôi khi làm muộn."
+        },
+        {
+          "text": "I plan to say that I sometimes walk to school.",
+          "translation": "Tôi định nói tôi đôi khi đi bộ đến trường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "explain that I sometimes work late",
+          "translation": "giải thích tôi đôi khi làm muộn"
+        },
+        {
+          "text": "say that I sometimes walk to school",
+          "translation": "nói tôi đôi khi đi bộ đến trường"
+        }
+      ]
+    },
+    {
+      "id": "frequency-rarely",
+      "term": "rarely",
+      "meaningVi": "hiếm khi",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to explain why I rarely eat out.",
+          "translation": "Tôi cần giải thích vì sao tôi hiếm khi ăn ngoài."
+        },
+        {
+          "text": "I plan to say that I rarely watch television.",
+          "translation": "Tôi định nói tôi hiếm khi xem tivi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "explain why I rarely eat out",
+          "translation": "giải thích vì sao tôi hiếm khi ăn ngoài"
+        },
+        {
+          "text": "say that I rarely watch television",
+          "translation": "nói tôi hiếm khi xem tivi"
+        }
+      ]
+    },
+    {
+      "id": "frequency-never",
+      "term": "never",
+      "meaningVi": "không bao giờ",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to promise that I will never share a password.",
+          "translation": "Tôi cần hứa tôi sẽ không bao giờ chia sẻ mật khẩu."
+        },
+        {
+          "text": "I plan to explain that I never drink coffee at night.",
+          "translation": "Tôi định giải thích tôi không bao giờ uống cà phê ban đêm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "promise that I will never share a password",
+          "translation": "hứa tôi sẽ không bao giờ chia sẻ mật khẩu"
+        },
+        {
+          "text": "explain that I never drink coffee at night",
+          "translation": "giải thích tôi không bao giờ uống cà phê ban đêm"
+        }
+      ]
+    },
+    {
+      "id": "frequency-daily",
+      "term": "daily",
+      "meaningVi": "hằng ngày",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to check my email daily.",
+          "translation": "Tôi cần kiểm tra email hằng ngày."
+        },
+        {
+          "text": "I plan to take a short walk daily.",
+          "translation": "Tôi định đi dạo ngắn hằng ngày."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check my email daily",
+          "translation": "kiểm tra email hằng ngày"
+        },
+        {
+          "text": "take a short walk daily",
+          "translation": "đi dạo ngắn hằng ngày"
+        }
+      ]
+    },
+    {
+      "id": "frequency-weekly",
+      "term": "weekly",
+      "meaningVi": "hằng tuần",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to review my plans weekly.",
+          "translation": "Tôi cần xem lại kế hoạch hằng tuần."
+        },
+        {
+          "text": "I plan to meet the team weekly.",
+          "translation": "Tôi định gặp nhóm hằng tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "review my plans weekly",
+          "translation": "xem lại kế hoạch hằng tuần"
+        },
+        {
+          "text": "meet the team weekly",
+          "translation": "gặp nhóm hằng tuần"
+        }
+      ]
+    },
+    {
+      "id": "frequency-monthly",
+      "term": "monthly",
+      "meaningVi": "hằng tháng",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to pay the rent monthly.",
+          "translation": "Tôi cần trả thuê hằng tháng."
+        },
+        {
+          "text": "I plan to check my budget monthly.",
+          "translation": "Tôi định xem ngân sách hằng tháng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pay the rent monthly",
+          "translation": "trả thuê hằng tháng"
+        },
+        {
+          "text": "check my budget monthly",
+          "translation": "xem ngân sách hằng tháng"
+        }
+      ]
+    },
+    {
+      "id": "frequency-once",
+      "term": "once",
+      "meaningVi": "một lần",
+      "partOfSpeech": "adverb",
+      "examples": [
+        {
+          "text": "I need to visit the dentist once a year.",
+          "translation": "Tôi cần đến nha sĩ một lần mỗi năm."
+        },
+        {
+          "text": "I plan to read the instructions once before starting.",
+          "translation": "Tôi định đọc hướng dẫn một lần trước bắt đầu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit the dentist once a year",
+          "translation": "đến nha sĩ một lần mỗi năm"
+        },
+        {
+          "text": "read the instructions once before starting",
+          "translation": "đọc hướng dẫn một lần trước bắt đầu"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "frequency-always-q1",
+      "itemId": "frequency-always",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to explain why I _____ arrive early.",
+      "acceptedAnswers": [
+        "always"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần giải thích vì sao tôi luôn luôn đến sớm."
+    },
+    {
+      "id": "frequency-always-q2",
+      "itemId": "frequency-always",
+      "type": "cloze",
+      "prompt": "Could you help me remember that practice _____ helps?",
+      "acceptedAnswers": [
+        "always"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhớ rằng luyện tập luôn luôn có ích không?"
+    },
+    {
+      "id": "frequency-always-q3",
+      "itemId": "frequency-always",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to explain why I _____ arrive early.",
+      "acceptedAnswers": [
+        "always"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn giải thích vì sao tôi luôn luôn đến sớm."
+    },
+    {
+      "id": "frequency-always-q4",
+      "itemId": "frequency-always",
+      "type": "cloze",
+      "prompt": "Next time, I will remember that practice _____ helps.",
+      "acceptedAnswers": [
+        "always"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nhớ rằng luyện tập luôn luôn có ích."
+    },
+    {
+      "id": "frequency-usually-q1",
+      "itemId": "frequency-usually",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to describe what I _____ eat.",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần miêu tả món tôi thường ăn."
+    },
+    {
+      "id": "frequency-usually-q2",
+      "itemId": "frequency-usually",
+      "type": "cloze",
+      "prompt": "Could you help me explain when I _____ study?",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giải thích lúc tôi thường học không?"
+    },
+    {
+      "id": "frequency-usually-q3",
+      "itemId": "frequency-usually",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to describe what I _____ eat.",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn miêu tả món tôi thường ăn."
+    },
+    {
+      "id": "frequency-usually-q4",
+      "itemId": "frequency-usually",
+      "type": "cloze",
+      "prompt": "Next time, I will explain when I _____ study.",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giải thích lúc tôi thường học."
+    },
+    {
+      "id": "frequency-often-q1",
+      "itemId": "frequency-often",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to say how _____ I exercise.",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần nói tôi tập thường xuyên ra sao."
+    },
+    {
+      "id": "frequency-often-q2",
+      "itemId": "frequency-often",
+      "type": "cloze",
+      "prompt": "Could you help me ask how _____ the bus runs?",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi xe chạy thường xuyên ra sao không?"
+    },
+    {
+      "id": "frequency-often-q3",
+      "itemId": "frequency-often",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to say how _____ I exercise.",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn nói tôi tập thường xuyên ra sao."
+    },
+    {
+      "id": "frequency-often-q4",
+      "itemId": "frequency-often",
+      "type": "cloze",
+      "prompt": "Next time, I will ask how _____ the bus runs.",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanationVi": "Lần sau tôi sẽ hỏi xe chạy thường xuyên ra sao."
+    },
+    {
+      "id": "frequency-sometimes-q1",
+      "itemId": "frequency-sometimes",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to explain that I _____ work late.",
+      "acceptedAnswers": [
+        "sometimes"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần giải thích tôi đôi khi làm muộn."
+    },
+    {
+      "id": "frequency-sometimes-q2",
+      "itemId": "frequency-sometimes",
+      "type": "cloze",
+      "prompt": "Could you help me say that I _____ walk to school?",
+      "acceptedAnswers": [
+        "sometimes"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nói tôi đôi khi đi bộ đến trường không?"
+    },
+    {
+      "id": "frequency-sometimes-q3",
+      "itemId": "frequency-sometimes",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to explain that I _____ work late.",
+      "acceptedAnswers": [
+        "sometimes"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn giải thích tôi đôi khi làm muộn."
+    },
+    {
+      "id": "frequency-sometimes-q4",
+      "itemId": "frequency-sometimes",
+      "type": "cloze",
+      "prompt": "Next time, I will say that I _____ walk to school.",
+      "acceptedAnswers": [
+        "sometimes"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nói tôi đôi khi đi bộ đến trường."
+    },
+    {
+      "id": "frequency-rarely-q1",
+      "itemId": "frequency-rarely",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to explain why I _____ eat out.",
+      "acceptedAnswers": [
+        "rarely"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần giải thích vì sao tôi hiếm khi ăn ngoài."
+    },
+    {
+      "id": "frequency-rarely-q2",
+      "itemId": "frequency-rarely",
+      "type": "cloze",
+      "prompt": "Could you help me say that I _____ watch television?",
+      "acceptedAnswers": [
+        "rarely"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nói tôi hiếm khi xem tivi không?"
+    },
+    {
+      "id": "frequency-rarely-q3",
+      "itemId": "frequency-rarely",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to explain why I _____ eat out.",
+      "acceptedAnswers": [
+        "rarely"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn giải thích vì sao tôi hiếm khi ăn ngoài."
+    },
+    {
+      "id": "frequency-rarely-q4",
+      "itemId": "frequency-rarely",
+      "type": "cloze",
+      "prompt": "Next time, I will say that I _____ watch television.",
+      "acceptedAnswers": [
+        "rarely"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nói tôi hiếm khi xem tivi."
+    },
+    {
+      "id": "frequency-never-q1",
+      "itemId": "frequency-never",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to promise that I will _____ share a password.",
+      "acceptedAnswers": [
+        "never"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần hứa tôi sẽ không bao giờ chia sẻ mật khẩu."
+    },
+    {
+      "id": "frequency-never-q2",
+      "itemId": "frequency-never",
+      "type": "cloze",
+      "prompt": "Could you help me explain that I _____ drink coffee at night?",
+      "acceptedAnswers": [
+        "never"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giải thích tôi không bao giờ uống cà phê ban đêm không?"
+    },
+    {
+      "id": "frequency-never-q3",
+      "itemId": "frequency-never",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to promise that I will _____ share a password.",
+      "acceptedAnswers": [
+        "never"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn hứa tôi sẽ không bao giờ chia sẻ mật khẩu."
+    },
+    {
+      "id": "frequency-never-q4",
+      "itemId": "frequency-never",
+      "type": "cloze",
+      "prompt": "Next time, I will explain that I _____ drink coffee at night.",
+      "acceptedAnswers": [
+        "never"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giải thích tôi không bao giờ uống cà phê ban đêm."
+    },
+    {
+      "id": "frequency-daily-q1",
+      "itemId": "frequency-daily",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to check my email _____.",
+      "acceptedAnswers": [
+        "daily"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần kiểm tra email hằng ngày."
+    },
+    {
+      "id": "frequency-daily-q2",
+      "itemId": "frequency-daily",
+      "type": "cloze",
+      "prompt": "Could you help me take a short walk _____?",
+      "acceptedAnswers": [
+        "daily"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi dạo ngắn hằng ngày không?"
+    },
+    {
+      "id": "frequency-daily-q3",
+      "itemId": "frequency-daily",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to check my email _____.",
+      "acceptedAnswers": [
+        "daily"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn kiểm tra email hằng ngày."
+    },
+    {
+      "id": "frequency-daily-q4",
+      "itemId": "frequency-daily",
+      "type": "cloze",
+      "prompt": "Next time, I will take a short walk _____.",
+      "acceptedAnswers": [
+        "daily"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi dạo ngắn hằng ngày."
+    },
+    {
+      "id": "frequency-weekly-q1",
+      "itemId": "frequency-weekly",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to review my plans _____.",
+      "acceptedAnswers": [
+        "weekly"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần xem lại kế hoạch hằng tuần."
+    },
+    {
+      "id": "frequency-weekly-q2",
+      "itemId": "frequency-weekly",
+      "type": "cloze",
+      "prompt": "Could you help me meet the team _____?",
+      "acceptedAnswers": [
+        "weekly"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp nhóm hằng tuần không?"
+    },
+    {
+      "id": "frequency-weekly-q3",
+      "itemId": "frequency-weekly",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to review my plans _____.",
+      "acceptedAnswers": [
+        "weekly"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn xem lại kế hoạch hằng tuần."
+    },
+    {
+      "id": "frequency-weekly-q4",
+      "itemId": "frequency-weekly",
+      "type": "cloze",
+      "prompt": "Next time, I will meet the team _____.",
+      "acceptedAnswers": [
+        "weekly"
+      ],
+      "explanationVi": "Lần sau tôi sẽ gặp nhóm hằng tuần."
+    },
+    {
+      "id": "frequency-monthly-q1",
+      "itemId": "frequency-monthly",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to pay the rent _____.",
+      "acceptedAnswers": [
+        "monthly"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần trả thuê hằng tháng."
+    },
+    {
+      "id": "frequency-monthly-q2",
+      "itemId": "frequency-monthly",
+      "type": "cloze",
+      "prompt": "Could you help me check my budget _____?",
+      "acceptedAnswers": [
+        "monthly"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xem ngân sách hằng tháng không?"
+    },
+    {
+      "id": "frequency-monthly-q3",
+      "itemId": "frequency-monthly",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to pay the rent _____.",
+      "acceptedAnswers": [
+        "monthly"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn trả thuê hằng tháng."
+    },
+    {
+      "id": "frequency-monthly-q4",
+      "itemId": "frequency-monthly",
+      "type": "cloze",
+      "prompt": "Next time, I will check my budget _____.",
+      "acceptedAnswers": [
+        "monthly"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xem ngân sách hằng tháng."
+    },
+    {
+      "id": "frequency-once-q1",
+      "itemId": "frequency-once",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to visit the dentist _____ a year.",
+      "acceptedAnswers": [
+        "once"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đến nha sĩ một lần mỗi năm."
+    },
+    {
+      "id": "frequency-once-q2",
+      "itemId": "frequency-once",
+      "type": "cloze",
+      "prompt": "Could you help me read the instructions _____ before starting?",
+      "acceptedAnswers": [
+        "once"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc hướng dẫn một lần trước bắt đầu không?"
+    },
+    {
+      "id": "frequency-once-q3",
+      "itemId": "frequency-once",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to visit the dentist _____ a year.",
+      "acceptedAnswers": [
+        "once"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đến nha sĩ một lần mỗi năm."
+    },
+    {
+      "id": "frequency-once-q4",
+      "itemId": "frequency-once",
+      "type": "cloze",
+      "prompt": "Next time, I will read the instructions _____ before starting.",
+      "acceptedAnswers": [
+        "once"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đọc hướng dẫn một lần trước bắt đầu."
+    }
+  ]
+}

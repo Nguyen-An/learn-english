@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "accessories",
+  "topicId": "shopping-money",
+  "title": "Shoes & accessories",
+  "description": "Giày dép và phụ kiện",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "accessories-shoes",
+      "term": "shoes",
+      "meaningVi": "giày",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on leather shoes.",
+          "translation": "Tôi muốn thử giày da."
+        },
+        {
+          "text": "I need to buy comfortable shoes for walking.",
+          "translation": "Tôi cần mua giày thoải mái để đi bộ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on leather shoes",
+          "translation": "thử giày da"
+        },
+        {
+          "text": "buy comfortable shoes for walking",
+          "translation": "mua giày thoải mái để đi bộ"
+        }
+      ]
+    },
+    {
+      "id": "accessories-trainers",
+      "term": "trainers",
+      "meaningVi": "giày thể thao",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy trainers for running.",
+          "translation": "Tôi muốn mua giày thể thao chạy bộ."
+        },
+        {
+          "text": "I need to compare two pairs of trainers.",
+          "translation": "Tôi cần so sánh hai đôi giày thể thao."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy trainers for running",
+          "translation": "mua giày thể thao chạy bộ"
+        },
+        {
+          "text": "compare two pairs of trainers",
+          "translation": "so sánh hai đôi giày thể thao"
+        }
+      ]
+    },
+    {
+      "id": "accessories-boots",
+      "term": "boots",
+      "meaningVi": "ủng, bốt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to look for waterproof boots.",
+          "translation": "Tôi muốn tìm bốt chống nước."
+        },
+        {
+          "text": "I need to try on winter boots.",
+          "translation": "Tôi cần thử bốt mùa đông."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look for waterproof boots",
+          "translation": "tìm bốt chống nước"
+        },
+        {
+          "text": "try on winter boots",
+          "translation": "thử bốt mùa đông"
+        }
+      ]
+    },
+    {
+      "id": "accessories-sandals",
+      "term": "sandals",
+      "meaningVi": "dép xăng đan",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy sandals for summer.",
+          "translation": "Tôi muốn mua dép xăng đan cho mùa hè."
+        },
+        {
+          "text": "I need to wear sandals at the beach.",
+          "translation": "Tôi cần đi dép xăng đan ở biển."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy sandals for summer",
+          "translation": "mua dép xăng đan cho mùa hè"
+        },
+        {
+          "text": "wear sandals at the beach",
+          "translation": "đi dép xăng đan ở biển"
+        }
+      ]
+    },
+    {
+      "id": "accessories-socks",
+      "term": "socks",
+      "meaningVi": "tất",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a pair of cotton socks.",
+          "translation": "Tôi muốn mua một đôi tất cotton."
+        },
+        {
+          "text": "I need to choose warm socks.",
+          "translation": "Tôi cần chọn tất ấm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a pair of cotton socks",
+          "translation": "mua một đôi tất cotton"
+        },
+        {
+          "text": "choose warm socks",
+          "translation": "chọn tất ấm"
+        }
+      ]
+    },
+    {
+      "id": "accessories-belt",
+      "term": "belt",
+      "meaningVi": "thắt lưng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on a leather belt.",
+          "translation": "Tôi muốn thử thắt lưng da."
+        },
+        {
+          "text": "I need to choose a belt for these trousers.",
+          "translation": "Tôi cần chọn thắt lưng cho quần này."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a leather belt",
+          "translation": "thử thắt lưng da"
+        },
+        {
+          "text": "choose a belt for these trousers",
+          "translation": "chọn thắt lưng cho quần này"
+        }
+      ]
+    },
+    {
+      "id": "accessories-scarf",
+      "term": "scarf",
+      "meaningVi": "khăn quàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a wool scarf.",
+          "translation": "Tôi muốn mua khăn quàng len."
+        },
+        {
+          "text": "I need to choose a colourful scarf.",
+          "translation": "Tôi cần chọn khăn quàng nhiều màu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a wool scarf",
+          "translation": "mua khăn quàng len"
+        },
+        {
+          "text": "choose a colourful scarf",
+          "translation": "chọn khăn quàng nhiều màu"
+        }
+      ]
+    },
+    {
+      "id": "accessories-hat",
+      "term": "hat",
+      "meaningVi": "mũ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on a sun hat.",
+          "translation": "Tôi muốn thử mũ chống nắng."
+        },
+        {
+          "text": "I need to buy a hat for the trip.",
+          "translation": "Tôi cần mua mũ cho chuyến đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a sun hat",
+          "translation": "thử mũ chống nắng"
+        },
+        {
+          "text": "buy a hat for the trip",
+          "translation": "mua mũ cho chuyến đi"
+        }
+      ]
+    },
+    {
+      "id": "accessories-handbag",
+      "term": "handbag",
+      "meaningVi": "túi xách tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to look for a small handbag.",
+          "translation": "Tôi muốn tìm túi xách tay nhỏ."
+        },
+        {
+          "text": "I need to check the pockets in the handbag.",
+          "translation": "Tôi cần kiểm tra ngăn trong túi xách tay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look for a small handbag",
+          "translation": "tìm túi xách tay nhỏ"
+        },
+        {
+          "text": "check the pockets in the handbag",
+          "translation": "kiểm tra ngăn trong túi xách tay"
+        }
+      ]
+    },
+    {
+      "id": "accessories-watch",
+      "term": "watch",
+      "meaningVi": "đồng hồ đeo tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on a new watch.",
+          "translation": "Tôi muốn thử đồng hồ đeo tay mới."
+        },
+        {
+          "text": "I need to replace the battery in my watch.",
+          "translation": "Tôi cần thay pin cho đồng hồ đeo tay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a new watch",
+          "translation": "thử đồng hồ đeo tay mới"
+        },
+        {
+          "text": "replace the battery in my watch",
+          "translation": "thay pin cho đồng hồ đeo tay"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "accessories-shoes-q1",
+      "itemId": "accessories-shoes",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on leather _____.",
+      "acceptedAnswers": [
+        "shoes"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử giày da."
+    },
+    {
+      "id": "accessories-shoes-q2",
+      "itemId": "accessories-shoes",
+      "type": "cloze",
+      "prompt": "Before paying, I should buy comfortable _____ for walking.",
+      "acceptedAnswers": [
+        "shoes"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mua giày thoải mái để đi bộ."
+    },
+    {
+      "id": "accessories-shoes-q3",
+      "itemId": "accessories-shoes",
+      "type": "cloze",
+      "prompt": "Could you help me try on leather _____?",
+      "acceptedAnswers": [
+        "shoes"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử giày da không?"
+    },
+    {
+      "id": "accessories-shoes-q4",
+      "itemId": "accessories-shoes",
+      "type": "cloze",
+      "prompt": "Next time, I will buy comfortable _____ for walking.",
+      "acceptedAnswers": [
+        "shoes"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mua giày thoải mái để đi bộ."
+    },
+    {
+      "id": "accessories-trainers-q1",
+      "itemId": "accessories-trainers",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy _____ for running.",
+      "acceptedAnswers": [
+        "trainers",
+        "sneakers"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua giày thể thao chạy bộ."
+    },
+    {
+      "id": "accessories-trainers-q2",
+      "itemId": "accessories-trainers",
+      "type": "cloze",
+      "prompt": "Before paying, I should compare two pairs of _____.",
+      "acceptedAnswers": [
+        "trainers",
+        "sneakers"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên so sánh hai đôi giày thể thao."
+    },
+    {
+      "id": "accessories-trainers-q3",
+      "itemId": "accessories-trainers",
+      "type": "cloze",
+      "prompt": "Could you help me buy _____ for running?",
+      "acceptedAnswers": [
+        "trainers",
+        "sneakers"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua giày thể thao chạy bộ không?"
+    },
+    {
+      "id": "accessories-trainers-q4",
+      "itemId": "accessories-trainers",
+      "type": "cloze",
+      "prompt": "Next time, I will compare two pairs of _____.",
+      "acceptedAnswers": [
+        "trainers",
+        "sneakers"
+      ],
+      "explanationVi": "Lần sau tôi sẽ so sánh hai đôi giày thể thao."
+    },
+    {
+      "id": "accessories-boots-q1",
+      "itemId": "accessories-boots",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to look for waterproof _____.",
+      "acceptedAnswers": [
+        "boots"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tìm bốt chống nước."
+    },
+    {
+      "id": "accessories-boots-q2",
+      "itemId": "accessories-boots",
+      "type": "cloze",
+      "prompt": "Before paying, I should try on winter _____.",
+      "acceptedAnswers": [
+        "boots"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thử bốt mùa đông."
+    },
+    {
+      "id": "accessories-boots-q3",
+      "itemId": "accessories-boots",
+      "type": "cloze",
+      "prompt": "Could you help me look for waterproof _____?",
+      "acceptedAnswers": [
+        "boots"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm bốt chống nước không?"
+    },
+    {
+      "id": "accessories-boots-q4",
+      "itemId": "accessories-boots",
+      "type": "cloze",
+      "prompt": "Next time, I will try on winter _____.",
+      "acceptedAnswers": [
+        "boots"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thử bốt mùa đông."
+    },
+    {
+      "id": "accessories-sandals-q1",
+      "itemId": "accessories-sandals",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy _____ for summer.",
+      "acceptedAnswers": [
+        "sandals"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua dép xăng đan cho mùa hè."
+    },
+    {
+      "id": "accessories-sandals-q2",
+      "itemId": "accessories-sandals",
+      "type": "cloze",
+      "prompt": "Before paying, I should wear _____ at the beach.",
+      "acceptedAnswers": [
+        "sandals"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên đi dép xăng đan ở biển."
+    },
+    {
+      "id": "accessories-sandals-q3",
+      "itemId": "accessories-sandals",
+      "type": "cloze",
+      "prompt": "Could you help me buy _____ for summer?",
+      "acceptedAnswers": [
+        "sandals"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua dép xăng đan cho mùa hè không?"
+    },
+    {
+      "id": "accessories-sandals-q4",
+      "itemId": "accessories-sandals",
+      "type": "cloze",
+      "prompt": "Next time, I will wear _____ at the beach.",
+      "acceptedAnswers": [
+        "sandals"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi dép xăng đan ở biển."
+    },
+    {
+      "id": "accessories-socks-q1",
+      "itemId": "accessories-socks",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a pair of cotton _____.",
+      "acceptedAnswers": [
+        "socks"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua một đôi tất cotton."
+    },
+    {
+      "id": "accessories-socks-q2",
+      "itemId": "accessories-socks",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose warm _____.",
+      "acceptedAnswers": [
+        "socks"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn tất ấm."
+    },
+    {
+      "id": "accessories-socks-q3",
+      "itemId": "accessories-socks",
+      "type": "cloze",
+      "prompt": "Could you help me buy a pair of cotton _____?",
+      "acceptedAnswers": [
+        "socks"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua một đôi tất cotton không?"
+    },
+    {
+      "id": "accessories-socks-q4",
+      "itemId": "accessories-socks",
+      "type": "cloze",
+      "prompt": "Next time, I will choose warm _____.",
+      "acceptedAnswers": [
+        "socks"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn tất ấm."
+    },
+    {
+      "id": "accessories-belt-q1",
+      "itemId": "accessories-belt",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on a leather _____.",
+      "acceptedAnswers": [
+        "belt"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử thắt lưng da."
+    },
+    {
+      "id": "accessories-belt-q2",
+      "itemId": "accessories-belt",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose a _____ for these trousers.",
+      "acceptedAnswers": [
+        "belt"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn thắt lưng cho quần này."
+    },
+    {
+      "id": "accessories-belt-q3",
+      "itemId": "accessories-belt",
+      "type": "cloze",
+      "prompt": "Could you help me try on a leather _____?",
+      "acceptedAnswers": [
+        "belt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử thắt lưng da không?"
+    },
+    {
+      "id": "accessories-belt-q4",
+      "itemId": "accessories-belt",
+      "type": "cloze",
+      "prompt": "Next time, I will choose a _____ for these trousers.",
+      "acceptedAnswers": [
+        "belt"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn thắt lưng cho quần này."
+    },
+    {
+      "id": "accessories-scarf-q1",
+      "itemId": "accessories-scarf",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a wool _____.",
+      "acceptedAnswers": [
+        "scarf"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua khăn quàng len."
+    },
+    {
+      "id": "accessories-scarf-q2",
+      "itemId": "accessories-scarf",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose a colourful _____.",
+      "acceptedAnswers": [
+        "scarf"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn khăn quàng nhiều màu."
+    },
+    {
+      "id": "accessories-scarf-q3",
+      "itemId": "accessories-scarf",
+      "type": "cloze",
+      "prompt": "Could you help me buy a wool _____?",
+      "acceptedAnswers": [
+        "scarf"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua khăn quàng len không?"
+    },
+    {
+      "id": "accessories-scarf-q4",
+      "itemId": "accessories-scarf",
+      "type": "cloze",
+      "prompt": "Next time, I will choose a colourful _____.",
+      "acceptedAnswers": [
+        "scarf"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn khăn quàng nhiều màu."
+    },
+    {
+      "id": "accessories-hat-q1",
+      "itemId": "accessories-hat",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on a sun _____.",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử mũ chống nắng."
+    },
+    {
+      "id": "accessories-hat-q2",
+      "itemId": "accessories-hat",
+      "type": "cloze",
+      "prompt": "Before paying, I should buy a _____ for the trip.",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mua mũ cho chuyến đi."
+    },
+    {
+      "id": "accessories-hat-q3",
+      "itemId": "accessories-hat",
+      "type": "cloze",
+      "prompt": "Could you help me try on a sun _____?",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử mũ chống nắng không?"
+    },
+    {
+      "id": "accessories-hat-q4",
+      "itemId": "accessories-hat",
+      "type": "cloze",
+      "prompt": "Next time, I will buy a _____ for the trip.",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mua mũ cho chuyến đi."
+    },
+    {
+      "id": "accessories-handbag-q1",
+      "itemId": "accessories-handbag",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to look for a small _____.",
+      "acceptedAnswers": [
+        "handbag"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tìm túi xách tay nhỏ."
+    },
+    {
+      "id": "accessories-handbag-q2",
+      "itemId": "accessories-handbag",
+      "type": "cloze",
+      "prompt": "Before paying, I should check the pockets in the _____.",
+      "acceptedAnswers": [
+        "handbag"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra ngăn trong túi xách tay."
+    },
+    {
+      "id": "accessories-handbag-q3",
+      "itemId": "accessories-handbag",
+      "type": "cloze",
+      "prompt": "Could you help me look for a small _____?",
+      "acceptedAnswers": [
+        "handbag"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm túi xách tay nhỏ không?"
+    },
+    {
+      "id": "accessories-handbag-q4",
+      "itemId": "accessories-handbag",
+      "type": "cloze",
+      "prompt": "Next time, I will check the pockets in the _____.",
+      "acceptedAnswers": [
+        "handbag"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra ngăn trong túi xách tay."
+    },
+    {
+      "id": "accessories-watch-q1",
+      "itemId": "accessories-watch",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on a new _____.",
+      "acceptedAnswers": [
+        "watch"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử đồng hồ đeo tay mới."
+    },
+    {
+      "id": "accessories-watch-q2",
+      "itemId": "accessories-watch",
+      "type": "cloze",
+      "prompt": "Before paying, I should replace the battery in my _____.",
+      "acceptedAnswers": [
+        "watch"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thay pin cho đồng hồ đeo tay."
+    },
+    {
+      "id": "accessories-watch-q3",
+      "itemId": "accessories-watch",
+      "type": "cloze",
+      "prompt": "Could you help me try on a new _____?",
+      "acceptedAnswers": [
+        "watch"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử đồng hồ đeo tay mới không?"
+    },
+    {
+      "id": "accessories-watch-q4",
+      "itemId": "accessories-watch",
+      "type": "cloze",
+      "prompt": "Next time, I will replace the battery in my _____.",
+      "acceptedAnswers": [
+        "watch"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thay pin cho đồng hồ đeo tay."
+    }
+  ]
+}

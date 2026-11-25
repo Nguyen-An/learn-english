@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "journeys",
+  "topicId": "transport",
+  "title": "Journey details",
+  "description": "Thông tin hành trình",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "journeys-single-ticket",
+      "term": "single ticket",
+      "meaningVi": "vé một chiều",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to buy a single ticket to Oxford.",
+          "translation": "Tôi cần mua vé một chiều đến Oxford."
+        },
+        {
+          "text": "I plan to ask the price of a single ticket.",
+          "translation": "Tôi định hỏi giá vé một chiều."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a single ticket to Oxford",
+          "translation": "mua vé một chiều đến Oxford"
+        },
+        {
+          "text": "ask the price of a single ticket",
+          "translation": "hỏi giá vé một chiều"
+        }
+      ]
+    },
+    {
+      "id": "journeys-return-ticket",
+      "term": "return ticket",
+      "meaningVi": "vé khứ hồi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a return ticket for Friday.",
+          "translation": "Tôi cần đặt vé khứ hồi thứ Sáu."
+        },
+        {
+          "text": "I plan to check the date on my return ticket.",
+          "translation": "Tôi định kiểm tra ngày trên vé khứ hồi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a return ticket for Friday",
+          "translation": "đặt vé khứ hồi thứ Sáu"
+        },
+        {
+          "text": "check the date on my return ticket",
+          "translation": "kiểm tra ngày trên vé khứ hồi"
+        }
+      ]
+    },
+    {
+      "id": "journeys-timetable",
+      "term": "timetable",
+      "meaningVi": "lịch giờ chạy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the bus timetable for Sunday.",
+          "translation": "Tôi cần kiểm tra lịch giờ chạy xe buýt Chủ nhật."
+        },
+        {
+          "text": "I plan to read the train timetable at the station.",
+          "translation": "Tôi định đọc lịch giờ chạy tàu ở ga."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the bus timetable for Sunday",
+          "translation": "kiểm tra lịch giờ chạy xe buýt Chủ nhật"
+        },
+        {
+          "text": "read the train timetable at the station",
+          "translation": "đọc lịch giờ chạy tàu ở ga"
+        }
+      ]
+    },
+    {
+      "id": "journeys-route",
+      "term": "route",
+      "meaningVi": "tuyến đường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to choose a faster route.",
+          "translation": "Tôi cần chọn tuyến đường nhanh hơn."
+        },
+        {
+          "text": "I plan to check the bus route online.",
+          "translation": "Tôi định kiểm tra tuyến đường xe buýt trực tuyến."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a faster route",
+          "translation": "chọn tuyến đường nhanh hơn"
+        },
+        {
+          "text": "check the bus route online",
+          "translation": "kiểm tra tuyến đường xe buýt trực tuyến"
+        }
+      ]
+    },
+    {
+      "id": "journeys-transfer",
+      "term": "transfer",
+      "meaningVi": "chuyển tuyến",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to transfer to another train.",
+          "translation": "Tôi cần chuyển tuyến tàu khác."
+        },
+        {
+          "text": "I plan to transfer to a different bus.",
+          "translation": "Tôi định chuyển tuyến xe buýt khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "transfer to another train",
+          "translation": "chuyển tuyến tàu khác"
+        },
+        {
+          "text": "transfer to a different bus",
+          "translation": "chuyển tuyến xe buýt khác"
+        }
+      ]
+    },
+    {
+      "id": "journeys-get-on",
+      "term": "get on",
+      "meaningVi": "lên xe",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to get on the bus at this stop.",
+          "translation": "Tôi cần lên xe buýt tại trạm này."
+        },
+        {
+          "text": "I plan to get on the train before it leaves.",
+          "translation": "Tôi định lên xe tàu trước khi chạy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "get on the bus at this stop",
+          "translation": "lên xe buýt tại trạm này"
+        },
+        {
+          "text": "get on the train before it leaves",
+          "translation": "lên xe tàu trước khi chạy"
+        }
+      ]
+    },
+    {
+      "id": "journeys-get-off",
+      "term": "get off",
+      "meaningVi": "xuống xe",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to get off the bus near the park.",
+          "translation": "Tôi cần xuống xe buýt gần công viên."
+        },
+        {
+          "text": "I plan to get off the train at the next station.",
+          "translation": "Tôi định xuống xe tàu ở ga tới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "get off the bus near the park",
+          "translation": "xuống xe buýt gần công viên"
+        },
+        {
+          "text": "get off the train at the next station",
+          "translation": "xuống xe tàu ở ga tới"
+        }
+      ]
+    },
+    {
+      "id": "journeys-miss",
+      "term": "miss",
+      "meaningVi": "lỡ",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to miss the last bus if I am late.",
+          "translation": "Tôi cần lỡ buýt cuối nếu muộn."
+        },
+        {
+          "text": "I plan to avoid rushing so I do not miss the train.",
+          "translation": "Tôi định tránh vội để không lỡ tàu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "miss the last bus if I am late",
+          "translation": "lỡ buýt cuối nếu muộn"
+        },
+        {
+          "text": "avoid rushing so I do not miss the train",
+          "translation": "tránh vội để không lỡ tàu"
+        }
+      ]
+    },
+    {
+      "id": "journeys-rush-hour",
+      "term": "rush hour",
+      "meaningVi": "giờ cao điểm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to avoid travelling during rush hour.",
+          "translation": "Tôi cần tránh đi trong giờ cao điểm."
+        },
+        {
+          "text": "I plan to leave before rush hour starts.",
+          "translation": "Tôi định đi trước khi giờ cao điểm bắt đầu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid travelling during rush hour",
+          "translation": "tránh đi trong giờ cao điểm"
+        },
+        {
+          "text": "leave before rush hour starts",
+          "translation": "đi trước khi giờ cao điểm bắt đầu"
+        }
+      ]
+    },
+    {
+      "id": "journeys-on-foot",
+      "term": "on foot",
+      "meaningVi": "đi bộ",
+      "partOfSpeech": "adverb phrase",
+      "examples": [
+        {
+          "text": "I need to explore the city on foot.",
+          "translation": "Tôi cần khám phá thành phố bằng cách đi bộ."
+        },
+        {
+          "text": "I plan to go to the station on foot.",
+          "translation": "Tôi định đến ga bằng cách đi bộ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "explore the city on foot",
+          "translation": "khám phá thành phố bằng cách đi bộ"
+        },
+        {
+          "text": "go to the station on foot",
+          "translation": "đến ga bằng cách đi bộ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "journeys-single-ticket-q1",
+      "itemId": "journeys-single-ticket",
+      "type": "cloze",
+      "prompt": "For this journey, I need to buy a _____ to Oxford.",
+      "acceptedAnswers": [
+        "single ticket"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần mua vé một chiều đến Oxford."
+    },
+    {
+      "id": "journeys-single-ticket-q2",
+      "itemId": "journeys-single-ticket",
+      "type": "cloze",
+      "prompt": "Could you help me ask the price of a _____?",
+      "acceptedAnswers": [
+        "single ticket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi giá vé một chiều không?"
+    },
+    {
+      "id": "journeys-single-ticket-q3",
+      "itemId": "journeys-single-ticket",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to buy a _____ to Oxford.",
+      "acceptedAnswers": [
+        "single ticket"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn mua vé một chiều đến Oxford."
+    },
+    {
+      "id": "journeys-single-ticket-q4",
+      "itemId": "journeys-single-ticket",
+      "type": "cloze",
+      "prompt": "Next time, I will ask the price of a _____.",
+      "acceptedAnswers": [
+        "single ticket"
+      ],
+      "explanationVi": "Lần sau tôi sẽ hỏi giá vé một chiều."
+    },
+    {
+      "id": "journeys-return-ticket-q1",
+      "itemId": "journeys-return-ticket",
+      "type": "cloze",
+      "prompt": "For this journey, I need to book a _____ for Friday.",
+      "acceptedAnswers": [
+        "return ticket"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đặt vé khứ hồi thứ Sáu."
+    },
+    {
+      "id": "journeys-return-ticket-q2",
+      "itemId": "journeys-return-ticket",
+      "type": "cloze",
+      "prompt": "Could you help me check the date on my _____?",
+      "acceptedAnswers": [
+        "return ticket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra ngày trên vé khứ hồi không?"
+    },
+    {
+      "id": "journeys-return-ticket-q3",
+      "itemId": "journeys-return-ticket",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to book a _____ for Friday.",
+      "acceptedAnswers": [
+        "return ticket"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đặt vé khứ hồi thứ Sáu."
+    },
+    {
+      "id": "journeys-return-ticket-q4",
+      "itemId": "journeys-return-ticket",
+      "type": "cloze",
+      "prompt": "Next time, I will check the date on my _____.",
+      "acceptedAnswers": [
+        "return ticket"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra ngày trên vé khứ hồi."
+    },
+    {
+      "id": "journeys-timetable-q1",
+      "itemId": "journeys-timetable",
+      "type": "cloze",
+      "prompt": "For this journey, I need to check the bus _____ for Sunday.",
+      "acceptedAnswers": [
+        "timetable"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần kiểm tra lịch giờ chạy xe buýt Chủ nhật."
+    },
+    {
+      "id": "journeys-timetable-q2",
+      "itemId": "journeys-timetable",
+      "type": "cloze",
+      "prompt": "Could you help me read the train _____ at the station?",
+      "acceptedAnswers": [
+        "timetable"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc lịch giờ chạy tàu ở ga không?"
+    },
+    {
+      "id": "journeys-timetable-q3",
+      "itemId": "journeys-timetable",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to check the bus _____ for Sunday.",
+      "acceptedAnswers": [
+        "timetable"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn kiểm tra lịch giờ chạy xe buýt Chủ nhật."
+    },
+    {
+      "id": "journeys-timetable-q4",
+      "itemId": "journeys-timetable",
+      "type": "cloze",
+      "prompt": "Next time, I will read the train _____ at the station.",
+      "acceptedAnswers": [
+        "timetable"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đọc lịch giờ chạy tàu ở ga."
+    },
+    {
+      "id": "journeys-route-q1",
+      "itemId": "journeys-route",
+      "type": "cloze",
+      "prompt": "For this journey, I need to choose a faster _____.",
+      "acceptedAnswers": [
+        "route"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần chọn tuyến đường nhanh hơn."
+    },
+    {
+      "id": "journeys-route-q2",
+      "itemId": "journeys-route",
+      "type": "cloze",
+      "prompt": "Could you help me check the bus _____ online?",
+      "acceptedAnswers": [
+        "route"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra tuyến đường xe buýt trực tuyến không?"
+    },
+    {
+      "id": "journeys-route-q3",
+      "itemId": "journeys-route",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to choose a faster _____.",
+      "acceptedAnswers": [
+        "route"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn chọn tuyến đường nhanh hơn."
+    },
+    {
+      "id": "journeys-route-q4",
+      "itemId": "journeys-route",
+      "type": "cloze",
+      "prompt": "Next time, I will check the bus _____ online.",
+      "acceptedAnswers": [
+        "route"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra tuyến đường xe buýt trực tuyến."
+    },
+    {
+      "id": "journeys-transfer-q1",
+      "itemId": "journeys-transfer",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ to another train.",
+      "acceptedAnswers": [
+        "transfer"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần chuyển tuyến tàu khác."
+    },
+    {
+      "id": "journeys-transfer-q2",
+      "itemId": "journeys-transfer",
+      "type": "cloze",
+      "prompt": "Could you help me _____ to a different bus?",
+      "acceptedAnswers": [
+        "transfer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chuyển tuyến xe buýt khác không?"
+    },
+    {
+      "id": "journeys-transfer-q3",
+      "itemId": "journeys-transfer",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ to another train.",
+      "acceptedAnswers": [
+        "transfer"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn chuyển tuyến tàu khác."
+    },
+    {
+      "id": "journeys-transfer-q4",
+      "itemId": "journeys-transfer",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ to a different bus.",
+      "acceptedAnswers": [
+        "transfer"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chuyển tuyến xe buýt khác."
+    },
+    {
+      "id": "journeys-get-on-q1",
+      "itemId": "journeys-get-on",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ the bus at this stop.",
+      "acceptedAnswers": [
+        "get on"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần lên xe buýt tại trạm này."
+    },
+    {
+      "id": "journeys-get-on-q2",
+      "itemId": "journeys-get-on",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the train before it leaves?",
+      "acceptedAnswers": [
+        "get on"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lên xe tàu trước khi chạy không?"
+    },
+    {
+      "id": "journeys-get-on-q3",
+      "itemId": "journeys-get-on",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ the bus at this stop.",
+      "acceptedAnswers": [
+        "get on"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn lên xe buýt tại trạm này."
+    },
+    {
+      "id": "journeys-get-on-q4",
+      "itemId": "journeys-get-on",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ the train before it leaves.",
+      "acceptedAnswers": [
+        "get on"
+      ],
+      "explanationVi": "Lần sau tôi sẽ lên xe tàu trước khi chạy."
+    },
+    {
+      "id": "journeys-get-off-q1",
+      "itemId": "journeys-get-off",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ the bus near the park.",
+      "acceptedAnswers": [
+        "get off"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần xuống xe buýt gần công viên."
+    },
+    {
+      "id": "journeys-get-off-q2",
+      "itemId": "journeys-get-off",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the train at the next station?",
+      "acceptedAnswers": [
+        "get off"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xuống xe tàu ở ga tới không?"
+    },
+    {
+      "id": "journeys-get-off-q3",
+      "itemId": "journeys-get-off",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ the bus near the park.",
+      "acceptedAnswers": [
+        "get off"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn xuống xe buýt gần công viên."
+    },
+    {
+      "id": "journeys-get-off-q4",
+      "itemId": "journeys-get-off",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ the train at the next station.",
+      "acceptedAnswers": [
+        "get off"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xuống xe tàu ở ga tới."
+    },
+    {
+      "id": "journeys-miss-q1",
+      "itemId": "journeys-miss",
+      "type": "cloze",
+      "prompt": "For this journey, I need to _____ the last bus if I am late.",
+      "acceptedAnswers": [
+        "miss"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần lỡ buýt cuối nếu muộn."
+    },
+    {
+      "id": "journeys-miss-q2",
+      "itemId": "journeys-miss",
+      "type": "cloze",
+      "prompt": "Could you help me avoid rushing so I do not _____ the train?",
+      "acceptedAnswers": [
+        "miss"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh vội để không lỡ tàu không?"
+    },
+    {
+      "id": "journeys-miss-q3",
+      "itemId": "journeys-miss",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to _____ the last bus if I am late.",
+      "acceptedAnswers": [
+        "miss"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn lỡ buýt cuối nếu muộn."
+    },
+    {
+      "id": "journeys-miss-q4",
+      "itemId": "journeys-miss",
+      "type": "cloze",
+      "prompt": "Next time, I will avoid rushing so I do not _____ the train.",
+      "acceptedAnswers": [
+        "miss"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tránh vội để không lỡ tàu."
+    },
+    {
+      "id": "journeys-rush-hour-q1",
+      "itemId": "journeys-rush-hour",
+      "type": "cloze",
+      "prompt": "For this journey, I need to avoid travelling during _____.",
+      "acceptedAnswers": [
+        "rush hour"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tránh đi trong giờ cao điểm."
+    },
+    {
+      "id": "journeys-rush-hour-q2",
+      "itemId": "journeys-rush-hour",
+      "type": "cloze",
+      "prompt": "Could you help me leave before _____ starts?",
+      "acceptedAnswers": [
+        "rush hour"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi trước khi giờ cao điểm bắt đầu không?"
+    },
+    {
+      "id": "journeys-rush-hour-q3",
+      "itemId": "journeys-rush-hour",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to avoid travelling during _____.",
+      "acceptedAnswers": [
+        "rush hour"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tránh đi trong giờ cao điểm."
+    },
+    {
+      "id": "journeys-rush-hour-q4",
+      "itemId": "journeys-rush-hour",
+      "type": "cloze",
+      "prompt": "Next time, I will leave before _____ starts.",
+      "acceptedAnswers": [
+        "rush hour"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi trước khi giờ cao điểm bắt đầu."
+    },
+    {
+      "id": "journeys-on-foot-q1",
+      "itemId": "journeys-on-foot",
+      "type": "cloze",
+      "prompt": "For this journey, I need to explore the city _____.",
+      "acceptedAnswers": [
+        "on foot"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần khám phá thành phố bằng cách đi bộ."
+    },
+    {
+      "id": "journeys-on-foot-q2",
+      "itemId": "journeys-on-foot",
+      "type": "cloze",
+      "prompt": "Could you help me go to the station _____?",
+      "acceptedAnswers": [
+        "on foot"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đến ga bằng cách đi bộ không?"
+    },
+    {
+      "id": "journeys-on-foot-q3",
+      "itemId": "journeys-on-foot",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to explore the city _____.",
+      "acceptedAnswers": [
+        "on foot"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn khám phá thành phố bằng cách đi bộ."
+    },
+    {
+      "id": "journeys-on-foot-q4",
+      "itemId": "journeys-on-foot",
+      "type": "cloze",
+      "prompt": "Next time, I will go to the station _____.",
+      "acceptedAnswers": [
+        "on foot"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đến ga bằng cách đi bộ."
+    }
+  ]
+}

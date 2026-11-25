@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "landscapes",
+  "topicId": "weather",
+  "title": "Natural landscapes",
+  "description": "Cảnh quan thiên nhiên",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "landscapes-mountain",
+      "term": "mountain",
+      "meaningVi": "núi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to climb a small mountain.",
+          "translation": "Tôi thích leo núi nhỏ."
+        },
+        {
+          "text": "We need to photograph a mountain at sunrise.",
+          "translation": "Chúng ta cần chụp núi bình minh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "climb a small mountain",
+          "translation": "leo núi nhỏ"
+        },
+        {
+          "text": "photograph a mountain at sunrise",
+          "translation": "chụp núi bình minh"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-hill",
+      "term": "hill",
+      "meaningVi": "đồi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to walk up the hill.",
+          "translation": "Tôi thích đi lên đồi."
+        },
+        {
+          "text": "We need to enjoy the view from a hill.",
+          "translation": "Chúng ta cần ngắm cảnh từ đồi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk up the hill",
+          "translation": "đi lên đồi"
+        },
+        {
+          "text": "enjoy the view from a hill",
+          "translation": "ngắm cảnh từ đồi"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-valley",
+      "term": "valley",
+      "meaningVi": "thung lũng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to walk through a green valley.",
+          "translation": "Tôi thích đi qua thung lũng xanh."
+        },
+        {
+          "text": "We need to see a river in the valley.",
+          "translation": "Chúng ta cần ngắm sông trong thung lũng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk through a green valley",
+          "translation": "đi qua thung lũng xanh"
+        },
+        {
+          "text": "see a river in the valley",
+          "translation": "ngắm sông trong thung lũng"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-forest",
+      "term": "forest",
+      "meaningVi": "rừng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to hike through the forest.",
+          "translation": "Tôi thích đi bộ qua rừng."
+        },
+        {
+          "text": "We need to listen to birds in the forest.",
+          "translation": "Chúng ta cần nghe chim trong rừng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hike through the forest",
+          "translation": "đi bộ qua rừng"
+        },
+        {
+          "text": "listen to birds in the forest",
+          "translation": "nghe chim trong rừng"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-river",
+      "term": "river",
+      "meaningVi": "sông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to walk along the river through town.",
+          "translation": "Tôi thích đi dọc sông qua phố."
+        },
+        {
+          "text": "We need to cross the river by boat.",
+          "translation": "Chúng ta cần qua sông bằng thuyền."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk along the river through town",
+          "translation": "đi dọc sông qua phố"
+        },
+        {
+          "text": "cross the river by boat",
+          "translation": "qua sông bằng thuyền"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-lake",
+      "term": "lake",
+      "meaningVi": "hồ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to camp beside a lake.",
+          "translation": "Tôi thích cắm trại bên hồ."
+        },
+        {
+          "text": "We need to take photos of the lake.",
+          "translation": "Chúng ta cần chụp hồ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "camp beside a lake",
+          "translation": "cắm trại bên hồ"
+        },
+        {
+          "text": "take photos of the lake",
+          "translation": "chụp hồ"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-waterfall",
+      "term": "waterfall",
+      "meaningVi": "thác nước",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to visit a waterfall after the rain.",
+          "translation": "Tôi thích thăm thác nước sau mưa."
+        },
+        {
+          "text": "We need to take a picture of the waterfall.",
+          "translation": "Chúng ta cần chụp ảnh thác nước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit a waterfall after the rain",
+          "translation": "thăm thác nước sau mưa"
+        },
+        {
+          "text": "take a picture of the waterfall",
+          "translation": "chụp ảnh thác nước"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-beach",
+      "term": "beach",
+      "meaningVi": "bãi biển",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to walk along the beach.",
+          "translation": "Tôi thích đi dọc bãi biển."
+        },
+        {
+          "text": "We need to collect shells on the beach.",
+          "translation": "Chúng ta cần nhặt vỏ sò ở bãi biển."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk along the beach",
+          "translation": "đi dọc bãi biển"
+        },
+        {
+          "text": "collect shells on the beach",
+          "translation": "nhặt vỏ sò ở bãi biển"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-island",
+      "term": "island",
+      "meaningVi": "đảo",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to take a boat to the island.",
+          "translation": "Tôi thích đi thuyền ra đảo."
+        },
+        {
+          "text": "We need to explore a small island.",
+          "translation": "Chúng ta cần khám phá đảo nhỏ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a boat to the island",
+          "translation": "đi thuyền ra đảo"
+        },
+        {
+          "text": "explore a small island",
+          "translation": "khám phá đảo nhỏ"
+        }
+      ]
+    },
+    {
+      "id": "landscapes-coast",
+      "term": "coast",
+      "meaningVi": "bờ biển",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to drive along the coast.",
+          "translation": "Tôi thích lái xe dọc bờ biển."
+        },
+        {
+          "text": "We need to spend a holiday on the coast.",
+          "translation": "Chúng ta cần nghỉ ở bờ biển."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drive along the coast",
+          "translation": "lái xe dọc bờ biển"
+        },
+        {
+          "text": "spend a holiday on the coast",
+          "translation": "nghỉ ở bờ biển"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "landscapes-mountain-q1",
+      "itemId": "landscapes-mountain",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to climb a small _____.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn leo núi nhỏ."
+    },
+    {
+      "id": "landscapes-mountain-q2",
+      "itemId": "landscapes-mountain",
+      "type": "cloze",
+      "prompt": "Our guide explained how to photograph a _____ at sunrise.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chụp núi bình minh."
+    },
+    {
+      "id": "landscapes-mountain-q3",
+      "itemId": "landscapes-mountain",
+      "type": "cloze",
+      "prompt": "With my family, I plan to climb a small _____.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định leo núi nhỏ."
+    },
+    {
+      "id": "landscapes-mountain-q4",
+      "itemId": "landscapes-mountain",
+      "type": "cloze",
+      "prompt": "In the future, we hope to photograph a _____ at sunrise.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chụp núi bình minh."
+    },
+    {
+      "id": "landscapes-hill-q1",
+      "itemId": "landscapes-hill",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to walk up the _____.",
+      "acceptedAnswers": [
+        "hill"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi lên đồi."
+    },
+    {
+      "id": "landscapes-hill-q2",
+      "itemId": "landscapes-hill",
+      "type": "cloze",
+      "prompt": "Our guide explained how to enjoy the view from a _____.",
+      "acceptedAnswers": [
+        "hill"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách ngắm cảnh từ đồi."
+    },
+    {
+      "id": "landscapes-hill-q3",
+      "itemId": "landscapes-hill",
+      "type": "cloze",
+      "prompt": "With my family, I plan to walk up the _____.",
+      "acceptedAnswers": [
+        "hill"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi lên đồi."
+    },
+    {
+      "id": "landscapes-hill-q4",
+      "itemId": "landscapes-hill",
+      "type": "cloze",
+      "prompt": "In the future, we hope to enjoy the view from a _____.",
+      "acceptedAnswers": [
+        "hill"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng ngắm cảnh từ đồi."
+    },
+    {
+      "id": "landscapes-valley-q1",
+      "itemId": "landscapes-valley",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to walk through a green _____.",
+      "acceptedAnswers": [
+        "valley"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi qua thung lũng xanh."
+    },
+    {
+      "id": "landscapes-valley-q2",
+      "itemId": "landscapes-valley",
+      "type": "cloze",
+      "prompt": "Our guide explained how to see a river in the _____.",
+      "acceptedAnswers": [
+        "valley"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách ngắm sông trong thung lũng."
+    },
+    {
+      "id": "landscapes-valley-q3",
+      "itemId": "landscapes-valley",
+      "type": "cloze",
+      "prompt": "With my family, I plan to walk through a green _____.",
+      "acceptedAnswers": [
+        "valley"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi qua thung lũng xanh."
+    },
+    {
+      "id": "landscapes-valley-q4",
+      "itemId": "landscapes-valley",
+      "type": "cloze",
+      "prompt": "In the future, we hope to see a river in the _____.",
+      "acceptedAnswers": [
+        "valley"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng ngắm sông trong thung lũng."
+    },
+    {
+      "id": "landscapes-forest-q1",
+      "itemId": "landscapes-forest",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to hike through the _____.",
+      "acceptedAnswers": [
+        "forest"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi bộ qua rừng."
+    },
+    {
+      "id": "landscapes-forest-q2",
+      "itemId": "landscapes-forest",
+      "type": "cloze",
+      "prompt": "Our guide explained how to listen to birds in the _____.",
+      "acceptedAnswers": [
+        "forest"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách nghe chim trong rừng."
+    },
+    {
+      "id": "landscapes-forest-q3",
+      "itemId": "landscapes-forest",
+      "type": "cloze",
+      "prompt": "With my family, I plan to hike through the _____.",
+      "acceptedAnswers": [
+        "forest"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi bộ qua rừng."
+    },
+    {
+      "id": "landscapes-forest-q4",
+      "itemId": "landscapes-forest",
+      "type": "cloze",
+      "prompt": "In the future, we hope to listen to birds in the _____.",
+      "acceptedAnswers": [
+        "forest"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng nghe chim trong rừng."
+    },
+    {
+      "id": "landscapes-river-q1",
+      "itemId": "landscapes-river",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to walk along the _____ through town.",
+      "acceptedAnswers": [
+        "river"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi dọc sông qua phố."
+    },
+    {
+      "id": "landscapes-river-q2",
+      "itemId": "landscapes-river",
+      "type": "cloze",
+      "prompt": "Our guide explained how to cross the _____ by boat.",
+      "acceptedAnswers": [
+        "river"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách qua sông bằng thuyền."
+    },
+    {
+      "id": "landscapes-river-q3",
+      "itemId": "landscapes-river",
+      "type": "cloze",
+      "prompt": "With my family, I plan to walk along the _____ through town.",
+      "acceptedAnswers": [
+        "river"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi dọc sông qua phố."
+    },
+    {
+      "id": "landscapes-river-q4",
+      "itemId": "landscapes-river",
+      "type": "cloze",
+      "prompt": "In the future, we hope to cross the _____ by boat.",
+      "acceptedAnswers": [
+        "river"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng qua sông bằng thuyền."
+    },
+    {
+      "id": "landscapes-lake-q1",
+      "itemId": "landscapes-lake",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to camp beside a _____.",
+      "acceptedAnswers": [
+        "lake"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn cắm trại bên hồ."
+    },
+    {
+      "id": "landscapes-lake-q2",
+      "itemId": "landscapes-lake",
+      "type": "cloze",
+      "prompt": "Our guide explained how to take photos of the _____.",
+      "acceptedAnswers": [
+        "lake"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chụp hồ."
+    },
+    {
+      "id": "landscapes-lake-q3",
+      "itemId": "landscapes-lake",
+      "type": "cloze",
+      "prompt": "With my family, I plan to camp beside a _____.",
+      "acceptedAnswers": [
+        "lake"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định cắm trại bên hồ."
+    },
+    {
+      "id": "landscapes-lake-q4",
+      "itemId": "landscapes-lake",
+      "type": "cloze",
+      "prompt": "In the future, we hope to take photos of the _____.",
+      "acceptedAnswers": [
+        "lake"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chụp hồ."
+    },
+    {
+      "id": "landscapes-waterfall-q1",
+      "itemId": "landscapes-waterfall",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to visit a _____ after the rain.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn thăm thác nước sau mưa."
+    },
+    {
+      "id": "landscapes-waterfall-q2",
+      "itemId": "landscapes-waterfall",
+      "type": "cloze",
+      "prompt": "Our guide explained how to take a picture of the _____.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chụp ảnh thác nước."
+    },
+    {
+      "id": "landscapes-waterfall-q3",
+      "itemId": "landscapes-waterfall",
+      "type": "cloze",
+      "prompt": "With my family, I plan to visit a _____ after the rain.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định thăm thác nước sau mưa."
+    },
+    {
+      "id": "landscapes-waterfall-q4",
+      "itemId": "landscapes-waterfall",
+      "type": "cloze",
+      "prompt": "In the future, we hope to take a picture of the _____.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chụp ảnh thác nước."
+    },
+    {
+      "id": "landscapes-beach-q1",
+      "itemId": "landscapes-beach",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to walk along the _____.",
+      "acceptedAnswers": [
+        "beach"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi dọc bãi biển."
+    },
+    {
+      "id": "landscapes-beach-q2",
+      "itemId": "landscapes-beach",
+      "type": "cloze",
+      "prompt": "Our guide explained how to collect shells on the _____.",
+      "acceptedAnswers": [
+        "beach"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách nhặt vỏ sò ở bãi biển."
+    },
+    {
+      "id": "landscapes-beach-q3",
+      "itemId": "landscapes-beach",
+      "type": "cloze",
+      "prompt": "With my family, I plan to walk along the _____.",
+      "acceptedAnswers": [
+        "beach"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi dọc bãi biển."
+    },
+    {
+      "id": "landscapes-beach-q4",
+      "itemId": "landscapes-beach",
+      "type": "cloze",
+      "prompt": "In the future, we hope to collect shells on the _____.",
+      "acceptedAnswers": [
+        "beach"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng nhặt vỏ sò ở bãi biển."
+    },
+    {
+      "id": "landscapes-island-q1",
+      "itemId": "landscapes-island",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to take a boat to the _____.",
+      "acceptedAnswers": [
+        "island"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi thuyền ra đảo."
+    },
+    {
+      "id": "landscapes-island-q2",
+      "itemId": "landscapes-island",
+      "type": "cloze",
+      "prompt": "Our guide explained how to explore a small _____.",
+      "acceptedAnswers": [
+        "island"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách khám phá đảo nhỏ."
+    },
+    {
+      "id": "landscapes-island-q3",
+      "itemId": "landscapes-island",
+      "type": "cloze",
+      "prompt": "With my family, I plan to take a boat to the _____.",
+      "acceptedAnswers": [
+        "island"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi thuyền ra đảo."
+    },
+    {
+      "id": "landscapes-island-q4",
+      "itemId": "landscapes-island",
+      "type": "cloze",
+      "prompt": "In the future, we hope to explore a small _____.",
+      "acceptedAnswers": [
+        "island"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng khám phá đảo nhỏ."
+    },
+    {
+      "id": "landscapes-coast-q1",
+      "itemId": "landscapes-coast",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to drive along the _____.",
+      "acceptedAnswers": [
+        "coast"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn lái xe dọc bờ biển."
+    },
+    {
+      "id": "landscapes-coast-q2",
+      "itemId": "landscapes-coast",
+      "type": "cloze",
+      "prompt": "Our guide explained how to spend a holiday on the _____.",
+      "acceptedAnswers": [
+        "coast"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách nghỉ ở bờ biển."
+    },
+    {
+      "id": "landscapes-coast-q3",
+      "itemId": "landscapes-coast",
+      "type": "cloze",
+      "prompt": "With my family, I plan to drive along the _____.",
+      "acceptedAnswers": [
+        "coast"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định lái xe dọc bờ biển."
+    },
+    {
+      "id": "landscapes-coast-q4",
+      "itemId": "landscapes-coast",
+      "type": "cloze",
+      "prompt": "In the future, we hope to spend a holiday on the _____.",
+      "acceptedAnswers": [
+        "coast"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng nghỉ ở bờ biển."
+    }
+  ]
+}

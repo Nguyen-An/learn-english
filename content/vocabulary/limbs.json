@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "limbs",
+  "topicId": "health",
+  "title": "Hands & feet",
+  "description": "Tay và chân",
+  "level": "A2",
+  "order": 1,
+  "items": [
+    {
+      "id": "limbs-arm",
+      "term": "arm",
+      "meaningVi": "cánh tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to raise my arm slowly.",
+          "translation": "Tôi cần nâng cánh tay từ từ."
+        },
+        {
+          "text": "I try to rest my arm on the desk.",
+          "translation": "Tôi cố gắng đặt cánh tay lên bàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "raise my arm slowly",
+          "translation": "nâng cánh tay từ từ"
+        },
+        {
+          "text": "rest my arm on the desk",
+          "translation": "đặt cánh tay lên bàn"
+        }
+      ]
+    },
+    {
+      "id": "limbs-elbow",
+      "term": "elbow",
+      "meaningVi": "khuỷu tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to bend my elbow.",
+          "translation": "Tôi cần gập khuỷu tay."
+        },
+        {
+          "text": "I try to protect my elbow during sports.",
+          "translation": "Tôi cố gắng bảo vệ khuỷu tay khi chơi thể thao."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "bend my elbow",
+          "translation": "gập khuỷu tay"
+        },
+        {
+          "text": "protect my elbow during sports",
+          "translation": "bảo vệ khuỷu tay khi chơi thể thao"
+        }
+      ]
+    },
+    {
+      "id": "limbs-wrist",
+      "term": "wrist",
+      "meaningVi": "cổ tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to support my wrist while typing.",
+          "translation": "Tôi cần đỡ cổ tay khi gõ phím."
+        },
+        {
+          "text": "I try to move my wrist gently.",
+          "translation": "Tôi cố gắng cử động cổ tay nhẹ nhàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "support my wrist while typing",
+          "translation": "đỡ cổ tay khi gõ phím"
+        },
+        {
+          "text": "move my wrist gently",
+          "translation": "cử động cổ tay nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "limbs-hand",
+      "term": "hand",
+      "meaningVi": "bàn tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to wash my hand with soap.",
+          "translation": "Tôi cần rửa bàn tay bằng xà phòng."
+        },
+        {
+          "text": "I try to raise my hand to ask a question.",
+          "translation": "Tôi cố gắng giơ bàn tay đặt câu hỏi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wash my hand with soap",
+          "translation": "rửa bàn tay bằng xà phòng"
+        },
+        {
+          "text": "raise my hand to ask a question",
+          "translation": "giơ bàn tay đặt câu hỏi"
+        }
+      ]
+    },
+    {
+      "id": "limbs-finger",
+      "term": "finger",
+      "meaningVi": "ngón tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to point with my finger.",
+          "translation": "Tôi cần chỉ bằng ngón tay."
+        },
+        {
+          "text": "I try to put a bandage on my finger.",
+          "translation": "Tôi cố gắng băng ngón tay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "point with my finger",
+          "translation": "chỉ bằng ngón tay"
+        },
+        {
+          "text": "put a bandage on my finger",
+          "translation": "băng ngón tay"
+        }
+      ]
+    },
+    {
+      "id": "limbs-leg",
+      "term": "leg",
+      "meaningVi": "chân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stretch my leg before running.",
+          "translation": "Tôi cần duỗi chân trước khi chạy."
+        },
+        {
+          "text": "I try to raise my leg during the exercise.",
+          "translation": "Tôi cố gắng nâng chân khi tập."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stretch my leg before running",
+          "translation": "duỗi chân trước khi chạy"
+        },
+        {
+          "text": "raise my leg during the exercise",
+          "translation": "nâng chân khi tập"
+        }
+      ]
+    },
+    {
+      "id": "limbs-knee",
+      "term": "knee",
+      "meaningVi": "đầu gối",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to bend my knee carefully.",
+          "translation": "Tôi cần gập đầu gối cẩn thận."
+        },
+        {
+          "text": "I try to put a cold pack on my knee.",
+          "translation": "Tôi cố gắng chườm lạnh lên đầu gối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "bend my knee carefully",
+          "translation": "gập đầu gối cẩn thận"
+        },
+        {
+          "text": "put a cold pack on my knee",
+          "translation": "chườm lạnh lên đầu gối"
+        }
+      ]
+    },
+    {
+      "id": "limbs-ankle",
+      "term": "ankle",
+      "meaningVi": "mắt cá chân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to rest my injured ankle after the match.",
+          "translation": "Tôi cần cho mắt cá chân bị thương nghỉ sau trận."
+        },
+        {
+          "text": "I try to support my ankle with a bandage.",
+          "translation": "Tôi cố gắng cố định mắt cá chân bằng băng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "rest my injured ankle after the match",
+          "translation": "cho mắt cá chân bị thương nghỉ sau trận"
+        },
+        {
+          "text": "support my ankle with a bandage",
+          "translation": "cố định mắt cá chân bằng băng"
+        }
+      ]
+    },
+    {
+      "id": "limbs-foot",
+      "term": "foot",
+      "meaningVi": "bàn chân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to put my foot on the step.",
+          "translation": "Tôi cần đặt bàn chân lên bậc thang."
+        },
+        {
+          "text": "I try to check my foot for blisters.",
+          "translation": "Tôi cố gắng kiểm tra phồng rộp ở bàn chân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put my foot on the step",
+          "translation": "đặt bàn chân lên bậc thang"
+        },
+        {
+          "text": "check my foot for blisters",
+          "translation": "kiểm tra phồng rộp ở bàn chân"
+        }
+      ]
+    },
+    {
+      "id": "limbs-toe",
+      "term": "toe",
+      "meaningVi": "ngón chân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check a swollen toe.",
+          "translation": "Tôi cần kiểm tra ngón chân sưng."
+        },
+        {
+          "text": "I try to put a plaster on my toe.",
+          "translation": "Tôi cố gắng dán băng cá nhân lên ngón chân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check a swollen toe",
+          "translation": "kiểm tra ngón chân sưng"
+        },
+        {
+          "text": "put a plaster on my toe",
+          "translation": "dán băng cá nhân lên ngón chân"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "limbs-arm-q1",
+      "itemId": "limbs-arm",
+      "type": "cloze",
+      "prompt": "During this activity, I need to raise my _____ slowly.",
+      "acceptedAnswers": [
+        "arm"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần nâng cánh tay từ từ."
+    },
+    {
+      "id": "limbs-arm-q2",
+      "itemId": "limbs-arm",
+      "type": "cloze",
+      "prompt": "Could you show me how to rest my _____ on the desk?",
+      "acceptedAnswers": [
+        "arm"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đặt cánh tay lên bàn không?"
+    },
+    {
+      "id": "limbs-arm-q3",
+      "itemId": "limbs-arm",
+      "type": "cloze",
+      "prompt": "I am learning how to raise my _____ slowly.",
+      "acceptedAnswers": [
+        "arm"
+      ],
+      "explanationVi": "Tôi đang học cách nâng cánh tay từ từ."
+    },
+    {
+      "id": "limbs-arm-q4",
+      "itemId": "limbs-arm",
+      "type": "cloze",
+      "prompt": "It may be necessary to rest my _____ on the desk.",
+      "acceptedAnswers": [
+        "arm"
+      ],
+      "explanationVi": "Có thể cần đặt cánh tay lên bàn."
+    },
+    {
+      "id": "limbs-elbow-q1",
+      "itemId": "limbs-elbow",
+      "type": "cloze",
+      "prompt": "During this activity, I need to bend my _____.",
+      "acceptedAnswers": [
+        "elbow"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần gập khuỷu tay."
+    },
+    {
+      "id": "limbs-elbow-q2",
+      "itemId": "limbs-elbow",
+      "type": "cloze",
+      "prompt": "Could you show me how to protect my _____ during sports?",
+      "acceptedAnswers": [
+        "elbow"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách bảo vệ khuỷu tay khi chơi thể thao không?"
+    },
+    {
+      "id": "limbs-elbow-q3",
+      "itemId": "limbs-elbow",
+      "type": "cloze",
+      "prompt": "I am learning how to bend my _____.",
+      "acceptedAnswers": [
+        "elbow"
+      ],
+      "explanationVi": "Tôi đang học cách gập khuỷu tay."
+    },
+    {
+      "id": "limbs-elbow-q4",
+      "itemId": "limbs-elbow",
+      "type": "cloze",
+      "prompt": "It may be necessary to protect my _____ during sports.",
+      "acceptedAnswers": [
+        "elbow"
+      ],
+      "explanationVi": "Có thể cần bảo vệ khuỷu tay khi chơi thể thao."
+    },
+    {
+      "id": "limbs-wrist-q1",
+      "itemId": "limbs-wrist",
+      "type": "cloze",
+      "prompt": "During this activity, I need to support my _____ while typing.",
+      "acceptedAnswers": [
+        "wrist"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần đỡ cổ tay khi gõ phím."
+    },
+    {
+      "id": "limbs-wrist-q2",
+      "itemId": "limbs-wrist",
+      "type": "cloze",
+      "prompt": "Could you show me how to move my _____ gently?",
+      "acceptedAnswers": [
+        "wrist"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách cử động cổ tay nhẹ nhàng không?"
+    },
+    {
+      "id": "limbs-wrist-q3",
+      "itemId": "limbs-wrist",
+      "type": "cloze",
+      "prompt": "I am learning how to support my _____ while typing.",
+      "acceptedAnswers": [
+        "wrist"
+      ],
+      "explanationVi": "Tôi đang học cách đỡ cổ tay khi gõ phím."
+    },
+    {
+      "id": "limbs-wrist-q4",
+      "itemId": "limbs-wrist",
+      "type": "cloze",
+      "prompt": "It may be necessary to move my _____ gently.",
+      "acceptedAnswers": [
+        "wrist"
+      ],
+      "explanationVi": "Có thể cần cử động cổ tay nhẹ nhàng."
+    },
+    {
+      "id": "limbs-hand-q1",
+      "itemId": "limbs-hand",
+      "type": "cloze",
+      "prompt": "During this activity, I need to wash my _____ with soap.",
+      "acceptedAnswers": [
+        "hand"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần rửa bàn tay bằng xà phòng."
+    },
+    {
+      "id": "limbs-hand-q2",
+      "itemId": "limbs-hand",
+      "type": "cloze",
+      "prompt": "Could you show me how to raise my _____ to ask a question?",
+      "acceptedAnswers": [
+        "hand"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách giơ bàn tay đặt câu hỏi không?"
+    },
+    {
+      "id": "limbs-hand-q3",
+      "itemId": "limbs-hand",
+      "type": "cloze",
+      "prompt": "I am learning how to wash my _____ with soap.",
+      "acceptedAnswers": [
+        "hand"
+      ],
+      "explanationVi": "Tôi đang học cách rửa bàn tay bằng xà phòng."
+    },
+    {
+      "id": "limbs-hand-q4",
+      "itemId": "limbs-hand",
+      "type": "cloze",
+      "prompt": "It may be necessary to raise my _____ to ask a question.",
+      "acceptedAnswers": [
+        "hand"
+      ],
+      "explanationVi": "Có thể cần giơ bàn tay đặt câu hỏi."
+    },
+    {
+      "id": "limbs-finger-q1",
+      "itemId": "limbs-finger",
+      "type": "cloze",
+      "prompt": "During this activity, I need to point with my _____.",
+      "acceptedAnswers": [
+        "finger"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần chỉ bằng ngón tay."
+    },
+    {
+      "id": "limbs-finger-q2",
+      "itemId": "limbs-finger",
+      "type": "cloze",
+      "prompt": "Could you show me how to put a bandage on my _____?",
+      "acceptedAnswers": [
+        "finger"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách băng ngón tay không?"
+    },
+    {
+      "id": "limbs-finger-q3",
+      "itemId": "limbs-finger",
+      "type": "cloze",
+      "prompt": "I am learning how to point with my _____.",
+      "acceptedAnswers": [
+        "finger"
+      ],
+      "explanationVi": "Tôi đang học cách chỉ bằng ngón tay."
+    },
+    {
+      "id": "limbs-finger-q4",
+      "itemId": "limbs-finger",
+      "type": "cloze",
+      "prompt": "It may be necessary to put a bandage on my _____.",
+      "acceptedAnswers": [
+        "finger"
+      ],
+      "explanationVi": "Có thể cần băng ngón tay."
+    },
+    {
+      "id": "limbs-leg-q1",
+      "itemId": "limbs-leg",
+      "type": "cloze",
+      "prompt": "During this activity, I need to stretch my _____ before running.",
+      "acceptedAnswers": [
+        "leg"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần duỗi chân trước khi chạy."
+    },
+    {
+      "id": "limbs-leg-q2",
+      "itemId": "limbs-leg",
+      "type": "cloze",
+      "prompt": "Could you show me how to raise my _____ during the exercise?",
+      "acceptedAnswers": [
+        "leg"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách nâng chân khi tập không?"
+    },
+    {
+      "id": "limbs-leg-q3",
+      "itemId": "limbs-leg",
+      "type": "cloze",
+      "prompt": "I am learning how to stretch my _____ before running.",
+      "acceptedAnswers": [
+        "leg"
+      ],
+      "explanationVi": "Tôi đang học cách duỗi chân trước khi chạy."
+    },
+    {
+      "id": "limbs-leg-q4",
+      "itemId": "limbs-leg",
+      "type": "cloze",
+      "prompt": "It may be necessary to raise my _____ during the exercise.",
+      "acceptedAnswers": [
+        "leg"
+      ],
+      "explanationVi": "Có thể cần nâng chân khi tập."
+    },
+    {
+      "id": "limbs-knee-q1",
+      "itemId": "limbs-knee",
+      "type": "cloze",
+      "prompt": "During this activity, I need to bend my _____ carefully.",
+      "acceptedAnswers": [
+        "knee"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần gập đầu gối cẩn thận."
+    },
+    {
+      "id": "limbs-knee-q2",
+      "itemId": "limbs-knee",
+      "type": "cloze",
+      "prompt": "Could you show me how to put a cold pack on my _____?",
+      "acceptedAnswers": [
+        "knee"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chườm lạnh lên đầu gối không?"
+    },
+    {
+      "id": "limbs-knee-q3",
+      "itemId": "limbs-knee",
+      "type": "cloze",
+      "prompt": "I am learning how to bend my _____ carefully.",
+      "acceptedAnswers": [
+        "knee"
+      ],
+      "explanationVi": "Tôi đang học cách gập đầu gối cẩn thận."
+    },
+    {
+      "id": "limbs-knee-q4",
+      "itemId": "limbs-knee",
+      "type": "cloze",
+      "prompt": "It may be necessary to put a cold pack on my _____.",
+      "acceptedAnswers": [
+        "knee"
+      ],
+      "explanationVi": "Có thể cần chườm lạnh lên đầu gối."
+    },
+    {
+      "id": "limbs-ankle-q1",
+      "itemId": "limbs-ankle",
+      "type": "cloze",
+      "prompt": "During this activity, I need to rest my injured _____ after the match.",
+      "acceptedAnswers": [
+        "ankle"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần cho mắt cá chân bị thương nghỉ sau trận."
+    },
+    {
+      "id": "limbs-ankle-q2",
+      "itemId": "limbs-ankle",
+      "type": "cloze",
+      "prompt": "Could you show me how to support my _____ with a bandage?",
+      "acceptedAnswers": [
+        "ankle"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách cố định mắt cá chân bằng băng không?"
+    },
+    {
+      "id": "limbs-ankle-q3",
+      "itemId": "limbs-ankle",
+      "type": "cloze",
+      "prompt": "I am learning how to rest my injured _____ after the match.",
+      "acceptedAnswers": [
+        "ankle"
+      ],
+      "explanationVi": "Tôi đang học cách cho mắt cá chân bị thương nghỉ sau trận."
+    },
+    {
+      "id": "limbs-ankle-q4",
+      "itemId": "limbs-ankle",
+      "type": "cloze",
+      "prompt": "It may be necessary to support my _____ with a bandage.",
+      "acceptedAnswers": [
+        "ankle"
+      ],
+      "explanationVi": "Có thể cần cố định mắt cá chân bằng băng."
+    },
+    {
+      "id": "limbs-foot-q1",
+      "itemId": "limbs-foot",
+      "type": "cloze",
+      "prompt": "During this activity, I need to put my _____ on the step.",
+      "acceptedAnswers": [
+        "foot"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần đặt bàn chân lên bậc thang."
+    },
+    {
+      "id": "limbs-foot-q2",
+      "itemId": "limbs-foot",
+      "type": "cloze",
+      "prompt": "Could you show me how to check my _____ for blisters?",
+      "acceptedAnswers": [
+        "foot"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách kiểm tra phồng rộp ở bàn chân không?"
+    },
+    {
+      "id": "limbs-foot-q3",
+      "itemId": "limbs-foot",
+      "type": "cloze",
+      "prompt": "I am learning how to put my _____ on the step.",
+      "acceptedAnswers": [
+        "foot"
+      ],
+      "explanationVi": "Tôi đang học cách đặt bàn chân lên bậc thang."
+    },
+    {
+      "id": "limbs-foot-q4",
+      "itemId": "limbs-foot",
+      "type": "cloze",
+      "prompt": "It may be necessary to check my _____ for blisters.",
+      "acceptedAnswers": [
+        "foot"
+      ],
+      "explanationVi": "Có thể cần kiểm tra phồng rộp ở bàn chân."
+    },
+    {
+      "id": "limbs-toe-q1",
+      "itemId": "limbs-toe",
+      "type": "cloze",
+      "prompt": "During this activity, I need to check a swollen _____.",
+      "acceptedAnswers": [
+        "toe"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần kiểm tra ngón chân sưng."
+    },
+    {
+      "id": "limbs-toe-q2",
+      "itemId": "limbs-toe",
+      "type": "cloze",
+      "prompt": "Could you show me how to put a plaster on my _____?",
+      "acceptedAnswers": [
+        "toe"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách dán băng cá nhân lên ngón chân không?"
+    },
+    {
+      "id": "limbs-toe-q3",
+      "itemId": "limbs-toe",
+      "type": "cloze",
+      "prompt": "I am learning how to check a swollen _____.",
+      "acceptedAnswers": [
+        "toe"
+      ],
+      "explanationVi": "Tôi đang học cách kiểm tra ngón chân sưng."
+    },
+    {
+      "id": "limbs-toe-q4",
+      "itemId": "limbs-toe",
+      "type": "cloze",
+      "prompt": "It may be necessary to put a plaster on my _____.",
+      "acceptedAnswers": [
+        "toe"
+      ],
+      "explanationVi": "Có thể cần dán băng cá nhân lên ngón chân."
+    }
+  ]
+}

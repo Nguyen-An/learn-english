@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "appliances",
+  "topicId": "home",
+  "title": "Household appliances",
+  "description": "Thiết bị gia dụng",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "appliances-fridge",
+      "term": "fridge",
+      "meaningVi": "tủ lạnh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to put milk in the fridge.",
+          "translation": "Tôi cần cất sữa trong tủ lạnh."
+        },
+        {
+          "text": "We plan to clean the inside of the fridge.",
+          "translation": "Chúng ta định lau bên trong tủ lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put milk in the fridge",
+          "translation": "cất sữa trong tủ lạnh"
+        },
+        {
+          "text": "clean the inside of the fridge",
+          "translation": "lau bên trong tủ lạnh"
+        }
+      ]
+    },
+    {
+      "id": "appliances-oven",
+      "term": "oven",
+      "meaningVi": "lò nướng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to heat the oven before baking.",
+          "translation": "Tôi cần làm nóng lò nướng trước khi nướng."
+        },
+        {
+          "text": "We plan to take the bread out of the oven.",
+          "translation": "Chúng ta định lấy bánh mì khỏi lò nướng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "heat the oven before baking",
+          "translation": "làm nóng lò nướng trước khi nướng"
+        },
+        {
+          "text": "take the bread out of the oven",
+          "translation": "lấy bánh mì khỏi lò nướng"
+        }
+      ]
+    },
+    {
+      "id": "appliances-microwave",
+      "term": "microwave",
+      "meaningVi": "lò vi sóng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to heat soup in the microwave.",
+          "translation": "Tôi cần hâm súp trong lò vi sóng."
+        },
+        {
+          "text": "We plan to wipe the inside of the microwave.",
+          "translation": "Chúng ta định lau bên trong lò vi sóng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "heat soup in the microwave",
+          "translation": "hâm súp trong lò vi sóng"
+        },
+        {
+          "text": "wipe the inside of the microwave",
+          "translation": "lau bên trong lò vi sóng"
+        }
+      ]
+    },
+    {
+      "id": "appliances-washing-machine",
+      "term": "washing machine",
+      "meaningVi": "máy giặt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to load clothes into the washing machine.",
+          "translation": "Tôi cần cho đồ vào máy giặt."
+        },
+        {
+          "text": "We plan to start the washing machine after breakfast.",
+          "translation": "Chúng ta định bật máy giặt sau bữa sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "load clothes into the washing machine",
+          "translation": "cho đồ vào máy giặt"
+        },
+        {
+          "text": "start the washing machine after breakfast",
+          "translation": "bật máy giặt sau bữa sáng"
+        }
+      ]
+    },
+    {
+      "id": "appliances-vacuum-cleaner",
+      "term": "vacuum cleaner",
+      "meaningVi": "máy hút bụi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to use the vacuum cleaner on the carpet.",
+          "translation": "Tôi cần dùng máy hút bụi trên thảm."
+        },
+        {
+          "text": "We plan to empty the vacuum cleaner after cleaning.",
+          "translation": "Chúng ta định đổ bụi khỏi máy hút bụi sau khi dọn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use the vacuum cleaner on the carpet",
+          "translation": "dùng máy hút bụi trên thảm"
+        },
+        {
+          "text": "empty the vacuum cleaner after cleaning",
+          "translation": "đổ bụi khỏi máy hút bụi sau khi dọn"
+        }
+      ]
+    },
+    {
+      "id": "appliances-fan",
+      "term": "fan",
+      "meaningVi": "quạt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to turn on the fan.",
+          "translation": "Tôi cần bật quạt."
+        },
+        {
+          "text": "We plan to point the fan towards the bed.",
+          "translation": "Chúng ta định hướng quạt về giường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "turn on the fan",
+          "translation": "bật quạt"
+        },
+        {
+          "text": "point the fan towards the bed",
+          "translation": "hướng quạt về giường"
+        }
+      ]
+    },
+    {
+      "id": "appliances-air-conditioner",
+      "term": "air conditioner",
+      "meaningVi": "máy điều hòa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to set the air conditioner to a cooler temperature.",
+          "translation": "Tôi cần chỉnh máy điều hòa mát hơn."
+        },
+        {
+          "text": "We plan to clean the filter in the air conditioner.",
+          "translation": "Chúng ta định vệ sinh bộ lọc của máy điều hòa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "set the air conditioner to a cooler temperature",
+          "translation": "chỉnh máy điều hòa mát hơn"
+        },
+        {
+          "text": "clean the filter in the air conditioner",
+          "translation": "vệ sinh bộ lọc của máy điều hòa"
+        }
+      ]
+    },
+    {
+      "id": "appliances-kettle",
+      "term": "kettle",
+      "meaningVi": "ấm đun nước",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to fill the kettle with water.",
+          "translation": "Tôi cần đổ nước vào ấm đun nước."
+        },
+        {
+          "text": "We plan to switch off the kettle.",
+          "translation": "Chúng ta định tắt ấm đun nước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fill the kettle with water",
+          "translation": "đổ nước vào ấm đun nước"
+        },
+        {
+          "text": "switch off the kettle",
+          "translation": "tắt ấm đun nước"
+        }
+      ]
+    },
+    {
+      "id": "appliances-dishwasher",
+      "term": "dishwasher",
+      "meaningVi": "máy rửa bát",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to load plates into the dishwasher.",
+          "translation": "Tôi cần xếp đĩa vào máy rửa bát."
+        },
+        {
+          "text": "We plan to empty the dishwasher after the cycle.",
+          "translation": "Chúng ta định lấy đồ khỏi máy rửa bát sau chu trình."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "load plates into the dishwasher",
+          "translation": "xếp đĩa vào máy rửa bát"
+        },
+        {
+          "text": "empty the dishwasher after the cycle",
+          "translation": "lấy đồ khỏi máy rửa bát sau chu trình"
+        }
+      ]
+    },
+    {
+      "id": "appliances-lamp",
+      "term": "lamp",
+      "meaningVi": "đèn bàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to switch on the lamp to read.",
+          "translation": "Tôi cần bật đèn bàn để đọc."
+        },
+        {
+          "text": "We plan to replace the bulb in the lamp.",
+          "translation": "Chúng ta định thay bóng trong đèn bàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "switch on the lamp to read",
+          "translation": "bật đèn bàn để đọc"
+        },
+        {
+          "text": "replace the bulb in the lamp",
+          "translation": "thay bóng trong đèn bàn"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "appliances-fridge-q1",
+      "itemId": "appliances-fridge",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to put milk in the _____.",
+      "acceptedAnswers": [
+        "fridge",
+        "refrigerator"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần cất sữa trong tủ lạnh."
+    },
+    {
+      "id": "appliances-fridge-q2",
+      "itemId": "appliances-fridge",
+      "type": "cloze",
+      "prompt": "Could you clean the inside of the _____?",
+      "acceptedAnswers": [
+        "fridge",
+        "refrigerator"
+      ],
+      "explanationVi": "Bạn có thể lau bên trong tủ lạnh không?"
+    },
+    {
+      "id": "appliances-fridge-q3",
+      "itemId": "appliances-fridge",
+      "type": "cloze",
+      "prompt": "Please remember to put milk in the _____.",
+      "acceptedAnswers": [
+        "fridge",
+        "refrigerator"
+      ],
+      "explanationVi": "Xin nhớ cất sữa trong tủ lạnh."
+    },
+    {
+      "id": "appliances-fridge-q4",
+      "itemId": "appliances-fridge",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to clean the inside of the _____.",
+      "acceptedAnswers": [
+        "fridge",
+        "refrigerator"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lau bên trong tủ lạnh."
+    },
+    {
+      "id": "appliances-oven-q1",
+      "itemId": "appliances-oven",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to heat the _____ before baking.",
+      "acceptedAnswers": [
+        "oven"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần làm nóng lò nướng trước khi nướng."
+    },
+    {
+      "id": "appliances-oven-q2",
+      "itemId": "appliances-oven",
+      "type": "cloze",
+      "prompt": "Could you take the bread out of the _____?",
+      "acceptedAnswers": [
+        "oven"
+      ],
+      "explanationVi": "Bạn có thể lấy bánh mì khỏi lò nướng không?"
+    },
+    {
+      "id": "appliances-oven-q3",
+      "itemId": "appliances-oven",
+      "type": "cloze",
+      "prompt": "Please remember to heat the _____ before baking.",
+      "acceptedAnswers": [
+        "oven"
+      ],
+      "explanationVi": "Xin nhớ làm nóng lò nướng trước khi nướng."
+    },
+    {
+      "id": "appliances-oven-q4",
+      "itemId": "appliances-oven",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to take the bread out of the _____.",
+      "acceptedAnswers": [
+        "oven"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lấy bánh mì khỏi lò nướng."
+    },
+    {
+      "id": "appliances-microwave-q1",
+      "itemId": "appliances-microwave",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to heat soup in the _____.",
+      "acceptedAnswers": [
+        "microwave"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần hâm súp trong lò vi sóng."
+    },
+    {
+      "id": "appliances-microwave-q2",
+      "itemId": "appliances-microwave",
+      "type": "cloze",
+      "prompt": "Could you wipe the inside of the _____?",
+      "acceptedAnswers": [
+        "microwave"
+      ],
+      "explanationVi": "Bạn có thể lau bên trong lò vi sóng không?"
+    },
+    {
+      "id": "appliances-microwave-q3",
+      "itemId": "appliances-microwave",
+      "type": "cloze",
+      "prompt": "Please remember to heat soup in the _____.",
+      "acceptedAnswers": [
+        "microwave"
+      ],
+      "explanationVi": "Xin nhớ hâm súp trong lò vi sóng."
+    },
+    {
+      "id": "appliances-microwave-q4",
+      "itemId": "appliances-microwave",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to wipe the inside of the _____.",
+      "acceptedAnswers": [
+        "microwave"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lau bên trong lò vi sóng."
+    },
+    {
+      "id": "appliances-washing-machine-q1",
+      "itemId": "appliances-washing-machine",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to load clothes into the _____.",
+      "acceptedAnswers": [
+        "washing machine"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần cho đồ vào máy giặt."
+    },
+    {
+      "id": "appliances-washing-machine-q2",
+      "itemId": "appliances-washing-machine",
+      "type": "cloze",
+      "prompt": "Could you start the _____ after breakfast?",
+      "acceptedAnswers": [
+        "washing machine"
+      ],
+      "explanationVi": "Bạn có thể bật máy giặt sau bữa sáng không?"
+    },
+    {
+      "id": "appliances-washing-machine-q3",
+      "itemId": "appliances-washing-machine",
+      "type": "cloze",
+      "prompt": "Please remember to load clothes into the _____.",
+      "acceptedAnswers": [
+        "washing machine"
+      ],
+      "explanationVi": "Xin nhớ cho đồ vào máy giặt."
+    },
+    {
+      "id": "appliances-washing-machine-q4",
+      "itemId": "appliances-washing-machine",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to start the _____ after breakfast.",
+      "acceptedAnswers": [
+        "washing machine"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian bật máy giặt sau bữa sáng."
+    },
+    {
+      "id": "appliances-vacuum-cleaner-q1",
+      "itemId": "appliances-vacuum-cleaner",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to use the _____ on the carpet.",
+      "acceptedAnswers": [
+        "vacuum cleaner"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dùng máy hút bụi trên thảm."
+    },
+    {
+      "id": "appliances-vacuum-cleaner-q2",
+      "itemId": "appliances-vacuum-cleaner",
+      "type": "cloze",
+      "prompt": "Could you empty the _____ after cleaning?",
+      "acceptedAnswers": [
+        "vacuum cleaner"
+      ],
+      "explanationVi": "Bạn có thể đổ bụi khỏi máy hút bụi sau khi dọn không?"
+    },
+    {
+      "id": "appliances-vacuum-cleaner-q3",
+      "itemId": "appliances-vacuum-cleaner",
+      "type": "cloze",
+      "prompt": "Please remember to use the _____ on the carpet.",
+      "acceptedAnswers": [
+        "vacuum cleaner"
+      ],
+      "explanationVi": "Xin nhớ dùng máy hút bụi trên thảm."
+    },
+    {
+      "id": "appliances-vacuum-cleaner-q4",
+      "itemId": "appliances-vacuum-cleaner",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to empty the _____ after cleaning.",
+      "acceptedAnswers": [
+        "vacuum cleaner"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đổ bụi khỏi máy hút bụi sau khi dọn."
+    },
+    {
+      "id": "appliances-fan-q1",
+      "itemId": "appliances-fan",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to turn on the _____.",
+      "acceptedAnswers": [
+        "fan"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần bật quạt."
+    },
+    {
+      "id": "appliances-fan-q2",
+      "itemId": "appliances-fan",
+      "type": "cloze",
+      "prompt": "Could you point the _____ towards the bed?",
+      "acceptedAnswers": [
+        "fan"
+      ],
+      "explanationVi": "Bạn có thể hướng quạt về giường không?"
+    },
+    {
+      "id": "appliances-fan-q3",
+      "itemId": "appliances-fan",
+      "type": "cloze",
+      "prompt": "Please remember to turn on the _____.",
+      "acceptedAnswers": [
+        "fan"
+      ],
+      "explanationVi": "Xin nhớ bật quạt."
+    },
+    {
+      "id": "appliances-fan-q4",
+      "itemId": "appliances-fan",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to point the _____ towards the bed.",
+      "acceptedAnswers": [
+        "fan"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian hướng quạt về giường."
+    },
+    {
+      "id": "appliances-air-conditioner-q1",
+      "itemId": "appliances-air-conditioner",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to set the _____ to a cooler temperature.",
+      "acceptedAnswers": [
+        "air conditioner"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần chỉnh máy điều hòa mát hơn."
+    },
+    {
+      "id": "appliances-air-conditioner-q2",
+      "itemId": "appliances-air-conditioner",
+      "type": "cloze",
+      "prompt": "Could you clean the filter in the _____?",
+      "acceptedAnswers": [
+        "air conditioner"
+      ],
+      "explanationVi": "Bạn có thể vệ sinh bộ lọc của máy điều hòa không?"
+    },
+    {
+      "id": "appliances-air-conditioner-q3",
+      "itemId": "appliances-air-conditioner",
+      "type": "cloze",
+      "prompt": "Please remember to set the _____ to a cooler temperature.",
+      "acceptedAnswers": [
+        "air conditioner"
+      ],
+      "explanationVi": "Xin nhớ chỉnh máy điều hòa mát hơn."
+    },
+    {
+      "id": "appliances-air-conditioner-q4",
+      "itemId": "appliances-air-conditioner",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to clean the filter in the _____.",
+      "acceptedAnswers": [
+        "air conditioner"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian vệ sinh bộ lọc của máy điều hòa."
+    },
+    {
+      "id": "appliances-kettle-q1",
+      "itemId": "appliances-kettle",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to fill the _____ with water.",
+      "acceptedAnswers": [
+        "kettle"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đổ nước vào ấm đun nước."
+    },
+    {
+      "id": "appliances-kettle-q2",
+      "itemId": "appliances-kettle",
+      "type": "cloze",
+      "prompt": "Could you switch off the _____?",
+      "acceptedAnswers": [
+        "kettle"
+      ],
+      "explanationVi": "Bạn có thể tắt ấm đun nước không?"
+    },
+    {
+      "id": "appliances-kettle-q3",
+      "itemId": "appliances-kettle",
+      "type": "cloze",
+      "prompt": "Please remember to fill the _____ with water.",
+      "acceptedAnswers": [
+        "kettle"
+      ],
+      "explanationVi": "Xin nhớ đổ nước vào ấm đun nước."
+    },
+    {
+      "id": "appliances-kettle-q4",
+      "itemId": "appliances-kettle",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to switch off the _____.",
+      "acceptedAnswers": [
+        "kettle"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian tắt ấm đun nước."
+    },
+    {
+      "id": "appliances-dishwasher-q1",
+      "itemId": "appliances-dishwasher",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to load plates into the _____.",
+      "acceptedAnswers": [
+        "dishwasher"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần xếp đĩa vào máy rửa bát."
+    },
+    {
+      "id": "appliances-dishwasher-q2",
+      "itemId": "appliances-dishwasher",
+      "type": "cloze",
+      "prompt": "Could you empty the _____ after the cycle?",
+      "acceptedAnswers": [
+        "dishwasher"
+      ],
+      "explanationVi": "Bạn có thể lấy đồ khỏi máy rửa bát sau chu trình không?"
+    },
+    {
+      "id": "appliances-dishwasher-q3",
+      "itemId": "appliances-dishwasher",
+      "type": "cloze",
+      "prompt": "Please remember to load plates into the _____.",
+      "acceptedAnswers": [
+        "dishwasher"
+      ],
+      "explanationVi": "Xin nhớ xếp đĩa vào máy rửa bát."
+    },
+    {
+      "id": "appliances-dishwasher-q4",
+      "itemId": "appliances-dishwasher",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to empty the _____ after the cycle.",
+      "acceptedAnswers": [
+        "dishwasher"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lấy đồ khỏi máy rửa bát sau chu trình."
+    },
+    {
+      "id": "appliances-lamp-q1",
+      "itemId": "appliances-lamp",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to switch on the _____ to read.",
+      "acceptedAnswers": [
+        "lamp"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần bật đèn bàn để đọc."
+    },
+    {
+      "id": "appliances-lamp-q2",
+      "itemId": "appliances-lamp",
+      "type": "cloze",
+      "prompt": "Could you replace the bulb in the _____?",
+      "acceptedAnswers": [
+        "lamp"
+      ],
+      "explanationVi": "Bạn có thể thay bóng trong đèn bàn không?"
+    },
+    {
+      "id": "appliances-lamp-q3",
+      "itemId": "appliances-lamp",
+      "type": "cloze",
+      "prompt": "Please remember to switch on the _____ to read.",
+      "acceptedAnswers": [
+        "lamp"
+      ],
+      "explanationVi": "Xin nhớ bật đèn bàn để đọc."
+    },
+    {
+      "id": "appliances-lamp-q4",
+      "itemId": "appliances-lamp",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to replace the bulb in the _____.",
+      "acceptedAnswers": [
+        "lamp"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian thay bóng trong đèn bàn."
+    }
+  ]
+}

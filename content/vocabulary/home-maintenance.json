@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "home-maintenance",
+  "topicId": "home",
+  "title": "Looking after a home",
+  "description": "Chăm sóc và sửa nhà",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "home-maintenance-leak",
+      "term": "leak",
+      "meaningVi": "chỗ rò rỉ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to fix a leak under the sink.",
+          "translation": "Tôi cần sửa chỗ rò rỉ dưới bồn rửa."
+        },
+        {
+          "text": "We plan to look for a leak in the pipe.",
+          "translation": "Chúng ta định tìm chỗ rò rỉ ở đường ống."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fix a leak under the sink",
+          "translation": "sửa chỗ rò rỉ dưới bồn rửa"
+        },
+        {
+          "text": "look for a leak in the pipe",
+          "translation": "tìm chỗ rò rỉ ở đường ống"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-plumber",
+      "term": "plumber",
+      "meaningVi": "thợ sửa ống nước",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to call a plumber about the sink.",
+          "translation": "Tôi cần gọi thợ sửa ống nước về bồn rửa."
+        },
+        {
+          "text": "We plan to ask a plumber to fix the pipe.",
+          "translation": "Chúng ta định nhờ thợ sửa ống nước sửa đường ống."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "call a plumber about the sink",
+          "translation": "gọi thợ sửa ống nước về bồn rửa"
+        },
+        {
+          "text": "ask a plumber to fix the pipe",
+          "translation": "nhờ thợ sửa ống nước sửa đường ống"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-electrician",
+      "term": "electrician",
+      "meaningVi": "thợ điện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask an electrician to check the wiring.",
+          "translation": "Tôi cần nhờ thợ điện kiểm tra dây điện."
+        },
+        {
+          "text": "We plan to call an electrician about the socket.",
+          "translation": "Chúng ta định gọi thợ điện về ổ cắm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask an electrician to check the wiring",
+          "translation": "nhờ thợ điện kiểm tra dây điện"
+        },
+        {
+          "text": "call an electrician about the socket",
+          "translation": "gọi thợ điện về ổ cắm"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-bulb",
+      "term": "bulb",
+      "meaningVi": "bóng đèn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to replace a broken bulb.",
+          "translation": "Tôi cần thay bóng đèn hỏng."
+        },
+        {
+          "text": "We plan to buy a brighter bulb.",
+          "translation": "Chúng ta định mua bóng đèn sáng hơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "replace a broken bulb",
+          "translation": "thay bóng đèn hỏng"
+        },
+        {
+          "text": "buy a brighter bulb",
+          "translation": "mua bóng đèn sáng hơn"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-socket",
+      "term": "socket",
+      "meaningVi": "ổ cắm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to plug the charger into the socket.",
+          "translation": "Tôi cần cắm sạc vào ổ cắm."
+        },
+        {
+          "text": "We plan to keep water away from the socket.",
+          "translation": "Chúng ta định để nước xa ổ cắm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plug the charger into the socket",
+          "translation": "cắm sạc vào ổ cắm"
+        },
+        {
+          "text": "keep water away from the socket",
+          "translation": "để nước xa ổ cắm"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-pipe",
+      "term": "pipe",
+      "meaningVi": "đường ống",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the pipe for damage.",
+          "translation": "Tôi cần kiểm tra hư hỏng trên đường ống."
+        },
+        {
+          "text": "We plan to replace the rusty pipe.",
+          "translation": "Chúng ta định thay đường ống gỉ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the pipe for damage",
+          "translation": "kiểm tra hư hỏng trên đường ống"
+        },
+        {
+          "text": "replace the rusty pipe",
+          "translation": "thay đường ống gỉ"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-repair",
+      "term": "repair",
+      "meaningVi": "sửa chữa",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to repair a broken chair.",
+          "translation": "Tôi cần sửa chữa ghế hỏng."
+        },
+        {
+          "text": "We plan to repair the front gate.",
+          "translation": "Chúng ta định sửa chữa cổng trước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "repair a broken chair",
+          "translation": "sửa chữa ghế hỏng"
+        },
+        {
+          "text": "repair the front gate",
+          "translation": "sửa chữa cổng trước"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-rent",
+      "term": "rent",
+      "meaningVi": "thuê",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to rent a small flat.",
+          "translation": "Tôi cần thuê căn hộ nhỏ."
+        },
+        {
+          "text": "We plan to rent a room near work.",
+          "translation": "Chúng ta định thuê phòng gần chỗ làm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "rent a small flat",
+          "translation": "thuê căn hộ nhỏ"
+        },
+        {
+          "text": "rent a room near work",
+          "translation": "thuê phòng gần chỗ làm"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-landlord",
+      "term": "landlord",
+      "meaningVi": "chủ nhà cho thuê",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to contact the landlord about a repair.",
+          "translation": "Tôi cần liên hệ chủ nhà cho thuê về việc sửa."
+        },
+        {
+          "text": "We plan to pay the landlord on time.",
+          "translation": "Chúng ta định trả tiền chủ nhà cho thuê đúng hạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "contact the landlord about a repair",
+          "translation": "liên hệ chủ nhà cho thuê về việc sửa"
+        },
+        {
+          "text": "pay the landlord on time",
+          "translation": "trả tiền chủ nhà cho thuê đúng hạn"
+        }
+      ]
+    },
+    {
+      "id": "home-maintenance-move-in",
+      "term": "move in",
+      "meaningVi": "dọn vào ở",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to move in after signing the contract.",
+          "translation": "Tôi cần dọn vào ở sau khi ký hợp đồng."
+        },
+        {
+          "text": "We plan to move in before the new term.",
+          "translation": "Chúng ta định dọn vào ở trước học kỳ mới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "move in after signing the contract",
+          "translation": "dọn vào ở sau khi ký hợp đồng"
+        },
+        {
+          "text": "move in before the new term",
+          "translation": "dọn vào ở trước học kỳ mới"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "home-maintenance-leak-q1",
+      "itemId": "home-maintenance-leak",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to fix a _____ under the sink.",
+      "acceptedAnswers": [
+        "leak"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần sửa chỗ rò rỉ dưới bồn rửa."
+    },
+    {
+      "id": "home-maintenance-leak-q2",
+      "itemId": "home-maintenance-leak",
+      "type": "cloze",
+      "prompt": "Could you look for a _____ in the pipe?",
+      "acceptedAnswers": [
+        "leak"
+      ],
+      "explanationVi": "Bạn có thể tìm chỗ rò rỉ ở đường ống không?"
+    },
+    {
+      "id": "home-maintenance-leak-q3",
+      "itemId": "home-maintenance-leak",
+      "type": "cloze",
+      "prompt": "Please remember to fix a _____ under the sink.",
+      "acceptedAnswers": [
+        "leak"
+      ],
+      "explanationVi": "Xin nhớ sửa chỗ rò rỉ dưới bồn rửa."
+    },
+    {
+      "id": "home-maintenance-leak-q4",
+      "itemId": "home-maintenance-leak",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to look for a _____ in the pipe.",
+      "acceptedAnswers": [
+        "leak"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian tìm chỗ rò rỉ ở đường ống."
+    },
+    {
+      "id": "home-maintenance-plumber-q1",
+      "itemId": "home-maintenance-plumber",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to call a _____ about the sink.",
+      "acceptedAnswers": [
+        "plumber"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần gọi thợ sửa ống nước về bồn rửa."
+    },
+    {
+      "id": "home-maintenance-plumber-q2",
+      "itemId": "home-maintenance-plumber",
+      "type": "cloze",
+      "prompt": "Could you ask a _____ to fix the pipe?",
+      "acceptedAnswers": [
+        "plumber"
+      ],
+      "explanationVi": "Bạn có thể nhờ thợ sửa ống nước sửa đường ống không?"
+    },
+    {
+      "id": "home-maintenance-plumber-q3",
+      "itemId": "home-maintenance-plumber",
+      "type": "cloze",
+      "prompt": "Please remember to call a _____ about the sink.",
+      "acceptedAnswers": [
+        "plumber"
+      ],
+      "explanationVi": "Xin nhớ gọi thợ sửa ống nước về bồn rửa."
+    },
+    {
+      "id": "home-maintenance-plumber-q4",
+      "itemId": "home-maintenance-plumber",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to ask a _____ to fix the pipe.",
+      "acceptedAnswers": [
+        "plumber"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian nhờ thợ sửa ống nước sửa đường ống."
+    },
+    {
+      "id": "home-maintenance-electrician-q1",
+      "itemId": "home-maintenance-electrician",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to ask an _____ to check the wiring.",
+      "acceptedAnswers": [
+        "electrician"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần nhờ thợ điện kiểm tra dây điện."
+    },
+    {
+      "id": "home-maintenance-electrician-q2",
+      "itemId": "home-maintenance-electrician",
+      "type": "cloze",
+      "prompt": "Could you call an _____ about the socket?",
+      "acceptedAnswers": [
+        "electrician"
+      ],
+      "explanationVi": "Bạn có thể gọi thợ điện về ổ cắm không?"
+    },
+    {
+      "id": "home-maintenance-electrician-q3",
+      "itemId": "home-maintenance-electrician",
+      "type": "cloze",
+      "prompt": "Please remember to ask an _____ to check the wiring.",
+      "acceptedAnswers": [
+        "electrician"
+      ],
+      "explanationVi": "Xin nhớ nhờ thợ điện kiểm tra dây điện."
+    },
+    {
+      "id": "home-maintenance-electrician-q4",
+      "itemId": "home-maintenance-electrician",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to call an _____ about the socket.",
+      "acceptedAnswers": [
+        "electrician"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian gọi thợ điện về ổ cắm."
+    },
+    {
+      "id": "home-maintenance-bulb-q1",
+      "itemId": "home-maintenance-bulb",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to replace a broken _____.",
+      "acceptedAnswers": [
+        "bulb"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần thay bóng đèn hỏng."
+    },
+    {
+      "id": "home-maintenance-bulb-q2",
+      "itemId": "home-maintenance-bulb",
+      "type": "cloze",
+      "prompt": "Could you buy a brighter _____?",
+      "acceptedAnswers": [
+        "bulb"
+      ],
+      "explanationVi": "Bạn có thể mua bóng đèn sáng hơn không?"
+    },
+    {
+      "id": "home-maintenance-bulb-q3",
+      "itemId": "home-maintenance-bulb",
+      "type": "cloze",
+      "prompt": "Please remember to replace a broken _____.",
+      "acceptedAnswers": [
+        "bulb"
+      ],
+      "explanationVi": "Xin nhớ thay bóng đèn hỏng."
+    },
+    {
+      "id": "home-maintenance-bulb-q4",
+      "itemId": "home-maintenance-bulb",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to buy a brighter _____.",
+      "acceptedAnswers": [
+        "bulb"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian mua bóng đèn sáng hơn."
+    },
+    {
+      "id": "home-maintenance-socket-q1",
+      "itemId": "home-maintenance-socket",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to plug the charger into the _____.",
+      "acceptedAnswers": [
+        "socket"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần cắm sạc vào ổ cắm."
+    },
+    {
+      "id": "home-maintenance-socket-q2",
+      "itemId": "home-maintenance-socket",
+      "type": "cloze",
+      "prompt": "Could you keep water away from the _____?",
+      "acceptedAnswers": [
+        "socket"
+      ],
+      "explanationVi": "Bạn có thể để nước xa ổ cắm không?"
+    },
+    {
+      "id": "home-maintenance-socket-q3",
+      "itemId": "home-maintenance-socket",
+      "type": "cloze",
+      "prompt": "Please remember to plug the charger into the _____.",
+      "acceptedAnswers": [
+        "socket"
+      ],
+      "explanationVi": "Xin nhớ cắm sạc vào ổ cắm."
+    },
+    {
+      "id": "home-maintenance-socket-q4",
+      "itemId": "home-maintenance-socket",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to keep water away from the _____.",
+      "acceptedAnswers": [
+        "socket"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian để nước xa ổ cắm."
+    },
+    {
+      "id": "home-maintenance-pipe-q1",
+      "itemId": "home-maintenance-pipe",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to check the _____ for damage.",
+      "acceptedAnswers": [
+        "pipe"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần kiểm tra hư hỏng trên đường ống."
+    },
+    {
+      "id": "home-maintenance-pipe-q2",
+      "itemId": "home-maintenance-pipe",
+      "type": "cloze",
+      "prompt": "Could you replace the rusty _____?",
+      "acceptedAnswers": [
+        "pipe"
+      ],
+      "explanationVi": "Bạn có thể thay đường ống gỉ không?"
+    },
+    {
+      "id": "home-maintenance-pipe-q3",
+      "itemId": "home-maintenance-pipe",
+      "type": "cloze",
+      "prompt": "Please remember to check the _____ for damage.",
+      "acceptedAnswers": [
+        "pipe"
+      ],
+      "explanationVi": "Xin nhớ kiểm tra hư hỏng trên đường ống."
+    },
+    {
+      "id": "home-maintenance-pipe-q4",
+      "itemId": "home-maintenance-pipe",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to replace the rusty _____.",
+      "acceptedAnswers": [
+        "pipe"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian thay đường ống gỉ."
+    },
+    {
+      "id": "home-maintenance-repair-q1",
+      "itemId": "home-maintenance-repair",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ a broken chair.",
+      "acceptedAnswers": [
+        "repair"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần sửa chữa ghế hỏng."
+    },
+    {
+      "id": "home-maintenance-repair-q2",
+      "itemId": "home-maintenance-repair",
+      "type": "cloze",
+      "prompt": "Could you _____ the front gate?",
+      "acceptedAnswers": [
+        "repair"
+      ],
+      "explanationVi": "Bạn có thể sửa chữa cổng trước không?"
+    },
+    {
+      "id": "home-maintenance-repair-q3",
+      "itemId": "home-maintenance-repair",
+      "type": "cloze",
+      "prompt": "Please remember to _____ a broken chair.",
+      "acceptedAnswers": [
+        "repair"
+      ],
+      "explanationVi": "Xin nhớ sửa chữa ghế hỏng."
+    },
+    {
+      "id": "home-maintenance-repair-q4",
+      "itemId": "home-maintenance-repair",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ the front gate.",
+      "acceptedAnswers": [
+        "repair"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian sửa chữa cổng trước."
+    },
+    {
+      "id": "home-maintenance-rent-q1",
+      "itemId": "home-maintenance-rent",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ a small flat.",
+      "acceptedAnswers": [
+        "rent"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần thuê căn hộ nhỏ."
+    },
+    {
+      "id": "home-maintenance-rent-q2",
+      "itemId": "home-maintenance-rent",
+      "type": "cloze",
+      "prompt": "Could you _____ a room near work?",
+      "acceptedAnswers": [
+        "rent"
+      ],
+      "explanationVi": "Bạn có thể thuê phòng gần chỗ làm không?"
+    },
+    {
+      "id": "home-maintenance-rent-q3",
+      "itemId": "home-maintenance-rent",
+      "type": "cloze",
+      "prompt": "Please remember to _____ a small flat.",
+      "acceptedAnswers": [
+        "rent"
+      ],
+      "explanationVi": "Xin nhớ thuê căn hộ nhỏ."
+    },
+    {
+      "id": "home-maintenance-rent-q4",
+      "itemId": "home-maintenance-rent",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ a room near work.",
+      "acceptedAnswers": [
+        "rent"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian thuê phòng gần chỗ làm."
+    },
+    {
+      "id": "home-maintenance-landlord-q1",
+      "itemId": "home-maintenance-landlord",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to contact the _____ about a repair.",
+      "acceptedAnswers": [
+        "landlord"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần liên hệ chủ nhà cho thuê về việc sửa."
+    },
+    {
+      "id": "home-maintenance-landlord-q2",
+      "itemId": "home-maintenance-landlord",
+      "type": "cloze",
+      "prompt": "Could you pay the _____ on time?",
+      "acceptedAnswers": [
+        "landlord"
+      ],
+      "explanationVi": "Bạn có thể trả tiền chủ nhà cho thuê đúng hạn không?"
+    },
+    {
+      "id": "home-maintenance-landlord-q3",
+      "itemId": "home-maintenance-landlord",
+      "type": "cloze",
+      "prompt": "Please remember to contact the _____ about a repair.",
+      "acceptedAnswers": [
+        "landlord"
+      ],
+      "explanationVi": "Xin nhớ liên hệ chủ nhà cho thuê về việc sửa."
+    },
+    {
+      "id": "home-maintenance-landlord-q4",
+      "itemId": "home-maintenance-landlord",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to pay the _____ on time.",
+      "acceptedAnswers": [
+        "landlord"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian trả tiền chủ nhà cho thuê đúng hạn."
+    },
+    {
+      "id": "home-maintenance-move-in-q1",
+      "itemId": "home-maintenance-move-in",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ after signing the contract.",
+      "acceptedAnswers": [
+        "move in"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dọn vào ở sau khi ký hợp đồng."
+    },
+    {
+      "id": "home-maintenance-move-in-q2",
+      "itemId": "home-maintenance-move-in",
+      "type": "cloze",
+      "prompt": "Could you _____ before the new term?",
+      "acceptedAnswers": [
+        "move in"
+      ],
+      "explanationVi": "Bạn có thể dọn vào ở trước học kỳ mới không?"
+    },
+    {
+      "id": "home-maintenance-move-in-q3",
+      "itemId": "home-maintenance-move-in",
+      "type": "cloze",
+      "prompt": "Please remember to _____ after signing the contract.",
+      "acceptedAnswers": [
+        "move in"
+      ],
+      "explanationVi": "Xin nhớ dọn vào ở sau khi ký hợp đồng."
+    },
+    {
+      "id": "home-maintenance-move-in-q4",
+      "itemId": "home-maintenance-move-in",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ before the new term.",
+      "acceptedAnswers": [
+        "move in"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian dọn vào ở trước học kỳ mới."
+    }
+  ]
+}

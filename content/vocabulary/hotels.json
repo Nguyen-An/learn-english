@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "hotels",
+  "topicId": "travel",
+  "title": "At a hotel",
+  "description": "Ở khách sạn",
+  "level": "A2",
+  "order": 2,
+  "items": [
+    {
+      "id": "hotels-hotel",
+      "term": "hotel",
+      "meaningVi": "khách sạn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a hotel near the station.",
+          "translation": "Tôi cần đặt khách sạn gần ga."
+        },
+        {
+          "text": "I would like to find the entrance to the hotel.",
+          "translation": "Tôi muốn tìm lối vào khách sạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a hotel near the station",
+          "translation": "đặt khách sạn gần ga"
+        },
+        {
+          "text": "find the entrance to the hotel",
+          "translation": "tìm lối vào khách sạn"
+        }
+      ]
+    },
+    {
+      "id": "hotels-booking",
+      "term": "booking",
+      "meaningVi": "đặt phòng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to confirm my hotel booking.",
+          "translation": "Tôi cần xác nhận đặt phòng khách sạn."
+        },
+        {
+          "text": "I would like to change my booking dates.",
+          "translation": "Tôi muốn đổi ngày đặt phòng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "confirm my hotel booking",
+          "translation": "xác nhận đặt phòng khách sạn"
+        },
+        {
+          "text": "change my booking dates",
+          "translation": "đổi ngày đặt phòng"
+        }
+      ]
+    },
+    {
+      "id": "hotels-reception",
+      "term": "reception",
+      "meaningVi": "quầy lễ tân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to leave my key at reception.",
+          "translation": "Tôi cần để chìa ở quầy lễ tân."
+        },
+        {
+          "text": "I would like to ask at reception for a map.",
+          "translation": "Tôi muốn xin bản đồ tại quầy lễ tân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "leave my key at reception",
+          "translation": "để chìa ở quầy lễ tân"
+        },
+        {
+          "text": "ask at reception for a map",
+          "translation": "xin bản đồ tại quầy lễ tân"
+        }
+      ]
+    },
+    {
+      "id": "hotels-single-room",
+      "term": "single room",
+      "meaningVi": "phòng đơn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a single room for one night.",
+          "translation": "Tôi cần đặt phòng đơn một đêm."
+        },
+        {
+          "text": "I would like to ask for the price of a single room.",
+          "translation": "Tôi muốn hỏi giá phòng đơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a single room for one night",
+          "translation": "đặt phòng đơn một đêm"
+        },
+        {
+          "text": "ask for the price of a single room",
+          "translation": "hỏi giá phòng đơn"
+        }
+      ]
+    },
+    {
+      "id": "hotels-double-room",
+      "term": "double room",
+      "meaningVi": "phòng giường đôi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to reserve a double room for two.",
+          "translation": "Tôi cần đặt phòng giường đôi cho hai người."
+        },
+        {
+          "text": "I would like to ask whether a double room is available.",
+          "translation": "Tôi muốn hỏi có phòng giường đôi không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "reserve a double room for two",
+          "translation": "đặt phòng giường đôi cho hai người"
+        },
+        {
+          "text": "ask whether a double room is available",
+          "translation": "hỏi có phòng giường đôi không"
+        }
+      ]
+    },
+    {
+      "id": "hotels-twin-room",
+      "term": "twin room",
+      "meaningVi": "phòng hai giường đơn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a twin room with a friend.",
+          "translation": "Tôi cần đặt phòng hai giường đơn với bạn."
+        },
+        {
+          "text": "I would like to request a twin room instead of a double.",
+          "translation": "Tôi muốn xin phòng hai giường đơn thay phòng giường đôi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a twin room with a friend",
+          "translation": "đặt phòng hai giường đơn với bạn"
+        },
+        {
+          "text": "request a twin room instead of a double",
+          "translation": "xin phòng hai giường đơn thay phòng giường đôi"
+        }
+      ]
+    },
+    {
+      "id": "hotels-room-key",
+      "term": "room key",
+      "meaningVi": "chìa khóa phòng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to collect my room key at reception.",
+          "translation": "Tôi cần lấy chìa khóa phòng tại lễ tân."
+        },
+        {
+          "text": "I would like to return my room key before leaving.",
+          "translation": "Tôi muốn trả chìa khóa phòng trước khi đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "collect my room key at reception",
+          "translation": "lấy chìa khóa phòng tại lễ tân"
+        },
+        {
+          "text": "return my room key before leaving",
+          "translation": "trả chìa khóa phòng trước khi đi"
+        }
+      ]
+    },
+    {
+      "id": "hotels-lift",
+      "term": "lift",
+      "meaningVi": "thang máy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take the lift to the third floor.",
+          "translation": "Tôi cần đi thang máy lên tầng ba."
+        },
+        {
+          "text": "I would like to wait for the lift in the lobby.",
+          "translation": "Tôi muốn đợi thang máy ở sảnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take the lift to the third floor",
+          "translation": "đi thang máy lên tầng ba"
+        },
+        {
+          "text": "wait for the lift in the lobby",
+          "translation": "đợi thang máy ở sảnh"
+        }
+      ]
+    },
+    {
+      "id": "hotels-lobby",
+      "term": "lobby",
+      "meaningVi": "sảnh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to meet my guide in the lobby.",
+          "translation": "Tôi cần gặp hướng dẫn viên ở sảnh."
+        },
+        {
+          "text": "I would like to wait in the lobby for a taxi.",
+          "translation": "Tôi muốn đợi taxi trong sảnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet my guide in the lobby",
+          "translation": "gặp hướng dẫn viên ở sảnh"
+        },
+        {
+          "text": "wait in the lobby for a taxi",
+          "translation": "đợi taxi trong sảnh"
+        }
+      ]
+    },
+    {
+      "id": "hotels-room-service",
+      "term": "room service",
+      "meaningVi": "dịch vụ phòng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to order dinner through room service.",
+          "translation": "Tôi cần gọi tối qua dịch vụ phòng."
+        },
+        {
+          "text": "I would like to ask about the hours for room service.",
+          "translation": "Tôi muốn hỏi giờ dịch vụ phòng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order dinner through room service",
+          "translation": "gọi tối qua dịch vụ phòng"
+        },
+        {
+          "text": "ask about the hours for room service",
+          "translation": "hỏi giờ dịch vụ phòng"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "hotels-hotel-q1",
+      "itemId": "hotels-hotel",
+      "type": "cloze",
+      "prompt": "On this trip, I need to book a _____ near the station.",
+      "acceptedAnswers": [
+        "hotel"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đặt khách sạn gần ga."
+    },
+    {
+      "id": "hotels-hotel-q2",
+      "itemId": "hotels-hotel",
+      "type": "cloze",
+      "prompt": "Could you help me find the entrance to the _____?",
+      "acceptedAnswers": [
+        "hotel"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm lối vào khách sạn không?"
+    },
+    {
+      "id": "hotels-hotel-q3",
+      "itemId": "hotels-hotel",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to book a _____ near the station.",
+      "acceptedAnswers": [
+        "hotel"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đặt khách sạn gần ga."
+    },
+    {
+      "id": "hotels-hotel-q4",
+      "itemId": "hotels-hotel",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will find the entrance to the _____.",
+      "acceptedAnswers": [
+        "hotel"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tìm lối vào khách sạn."
+    },
+    {
+      "id": "hotels-booking-q1",
+      "itemId": "hotels-booking",
+      "type": "cloze",
+      "prompt": "On this trip, I need to confirm my hotel _____.",
+      "acceptedAnswers": [
+        "booking"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xác nhận đặt phòng khách sạn."
+    },
+    {
+      "id": "hotels-booking-q2",
+      "itemId": "hotels-booking",
+      "type": "cloze",
+      "prompt": "Could you help me change my _____ dates?",
+      "acceptedAnswers": [
+        "booking"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đổi ngày đặt phòng không?"
+    },
+    {
+      "id": "hotels-booking-q3",
+      "itemId": "hotels-booking",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to confirm my hotel _____.",
+      "acceptedAnswers": [
+        "booking"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xác nhận đặt phòng khách sạn."
+    },
+    {
+      "id": "hotels-booking-q4",
+      "itemId": "hotels-booking",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will change my _____ dates.",
+      "acceptedAnswers": [
+        "booking"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đổi ngày đặt phòng."
+    },
+    {
+      "id": "hotels-reception-q1",
+      "itemId": "hotels-reception",
+      "type": "cloze",
+      "prompt": "On this trip, I need to leave my key at _____.",
+      "acceptedAnswers": [
+        "reception"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần để chìa ở quầy lễ tân."
+    },
+    {
+      "id": "hotels-reception-q2",
+      "itemId": "hotels-reception",
+      "type": "cloze",
+      "prompt": "Could you help me ask at _____ for a map?",
+      "acceptedAnswers": [
+        "reception"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin bản đồ tại quầy lễ tân không?"
+    },
+    {
+      "id": "hotels-reception-q3",
+      "itemId": "hotels-reception",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to leave my key at _____.",
+      "acceptedAnswers": [
+        "reception"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn để chìa ở quầy lễ tân."
+    },
+    {
+      "id": "hotels-reception-q4",
+      "itemId": "hotels-reception",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask at _____ for a map.",
+      "acceptedAnswers": [
+        "reception"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ xin bản đồ tại quầy lễ tân."
+    },
+    {
+      "id": "hotels-single-room-q1",
+      "itemId": "hotels-single-room",
+      "type": "cloze",
+      "prompt": "On this trip, I need to book a _____ for one night.",
+      "acceptedAnswers": [
+        "single room"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đặt phòng đơn một đêm."
+    },
+    {
+      "id": "hotels-single-room-q2",
+      "itemId": "hotels-single-room",
+      "type": "cloze",
+      "prompt": "Could you help me ask for the price of a _____?",
+      "acceptedAnswers": [
+        "single room"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi giá phòng đơn không?"
+    },
+    {
+      "id": "hotels-single-room-q3",
+      "itemId": "hotels-single-room",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to book a _____ for one night.",
+      "acceptedAnswers": [
+        "single room"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đặt phòng đơn một đêm."
+    },
+    {
+      "id": "hotels-single-room-q4",
+      "itemId": "hotels-single-room",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask for the price of a _____.",
+      "acceptedAnswers": [
+        "single room"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi giá phòng đơn."
+    },
+    {
+      "id": "hotels-double-room-q1",
+      "itemId": "hotels-double-room",
+      "type": "cloze",
+      "prompt": "On this trip, I need to reserve a _____ for two.",
+      "acceptedAnswers": [
+        "double room"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đặt phòng giường đôi cho hai người."
+    },
+    {
+      "id": "hotels-double-room-q2",
+      "itemId": "hotels-double-room",
+      "type": "cloze",
+      "prompt": "Could you help me ask whether a _____ is available?",
+      "acceptedAnswers": [
+        "double room"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi có phòng giường đôi không không?"
+    },
+    {
+      "id": "hotels-double-room-q3",
+      "itemId": "hotels-double-room",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to reserve a _____ for two.",
+      "acceptedAnswers": [
+        "double room"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đặt phòng giường đôi cho hai người."
+    },
+    {
+      "id": "hotels-double-room-q4",
+      "itemId": "hotels-double-room",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask whether a _____ is available.",
+      "acceptedAnswers": [
+        "double room"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi có phòng giường đôi không."
+    },
+    {
+      "id": "hotels-twin-room-q1",
+      "itemId": "hotels-twin-room",
+      "type": "cloze",
+      "prompt": "On this trip, I need to book a _____ with a friend.",
+      "acceptedAnswers": [
+        "twin room"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đặt phòng hai giường đơn với bạn."
+    },
+    {
+      "id": "hotels-twin-room-q2",
+      "itemId": "hotels-twin-room",
+      "type": "cloze",
+      "prompt": "Could you help me request a _____ instead of a double?",
+      "acceptedAnswers": [
+        "twin room"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin phòng hai giường đơn thay phòng giường đôi không?"
+    },
+    {
+      "id": "hotels-twin-room-q3",
+      "itemId": "hotels-twin-room",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to book a _____ with a friend.",
+      "acceptedAnswers": [
+        "twin room"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đặt phòng hai giường đơn với bạn."
+    },
+    {
+      "id": "hotels-twin-room-q4",
+      "itemId": "hotels-twin-room",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will request a _____ instead of a double.",
+      "acceptedAnswers": [
+        "twin room"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ xin phòng hai giường đơn thay phòng giường đôi."
+    },
+    {
+      "id": "hotels-room-key-q1",
+      "itemId": "hotels-room-key",
+      "type": "cloze",
+      "prompt": "On this trip, I need to collect my _____ at reception.",
+      "acceptedAnswers": [
+        "room key"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần lấy chìa khóa phòng tại lễ tân."
+    },
+    {
+      "id": "hotels-room-key-q2",
+      "itemId": "hotels-room-key",
+      "type": "cloze",
+      "prompt": "Could you help me return my _____ before leaving?",
+      "acceptedAnswers": [
+        "room key"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả chìa khóa phòng trước khi đi không?"
+    },
+    {
+      "id": "hotels-room-key-q3",
+      "itemId": "hotels-room-key",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to collect my _____ at reception.",
+      "acceptedAnswers": [
+        "room key"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn lấy chìa khóa phòng tại lễ tân."
+    },
+    {
+      "id": "hotels-room-key-q4",
+      "itemId": "hotels-room-key",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will return my _____ before leaving.",
+      "acceptedAnswers": [
+        "room key"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ trả chìa khóa phòng trước khi đi."
+    },
+    {
+      "id": "hotels-lift-q1",
+      "itemId": "hotels-lift",
+      "type": "cloze",
+      "prompt": "On this trip, I need to take the _____ to the third floor.",
+      "acceptedAnswers": [
+        "lift",
+        "elevator"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đi thang máy lên tầng ba."
+    },
+    {
+      "id": "hotels-lift-q2",
+      "itemId": "hotels-lift",
+      "type": "cloze",
+      "prompt": "Could you help me wait for the _____ in the lobby?",
+      "acceptedAnswers": [
+        "lift",
+        "elevator"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi thang máy ở sảnh không?"
+    },
+    {
+      "id": "hotels-lift-q3",
+      "itemId": "hotels-lift",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to take the _____ to the third floor.",
+      "acceptedAnswers": [
+        "lift",
+        "elevator"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đi thang máy lên tầng ba."
+    },
+    {
+      "id": "hotels-lift-q4",
+      "itemId": "hotels-lift",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will wait for the _____ in the lobby.",
+      "acceptedAnswers": [
+        "lift",
+        "elevator"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đợi thang máy ở sảnh."
+    },
+    {
+      "id": "hotels-lobby-q1",
+      "itemId": "hotels-lobby",
+      "type": "cloze",
+      "prompt": "On this trip, I need to meet my guide in the _____.",
+      "acceptedAnswers": [
+        "lobby"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần gặp hướng dẫn viên ở sảnh."
+    },
+    {
+      "id": "hotels-lobby-q2",
+      "itemId": "hotels-lobby",
+      "type": "cloze",
+      "prompt": "Could you help me wait in the _____ for a taxi?",
+      "acceptedAnswers": [
+        "lobby"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi taxi trong sảnh không?"
+    },
+    {
+      "id": "hotels-lobby-q3",
+      "itemId": "hotels-lobby",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to meet my guide in the _____.",
+      "acceptedAnswers": [
+        "lobby"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn gặp hướng dẫn viên ở sảnh."
+    },
+    {
+      "id": "hotels-lobby-q4",
+      "itemId": "hotels-lobby",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will wait in the _____ for a taxi.",
+      "acceptedAnswers": [
+        "lobby"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đợi taxi trong sảnh."
+    },
+    {
+      "id": "hotels-room-service-q1",
+      "itemId": "hotels-room-service",
+      "type": "cloze",
+      "prompt": "On this trip, I need to order dinner through _____.",
+      "acceptedAnswers": [
+        "room service"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần gọi tối qua dịch vụ phòng."
+    },
+    {
+      "id": "hotels-room-service-q2",
+      "itemId": "hotels-room-service",
+      "type": "cloze",
+      "prompt": "Could you help me ask about the hours for _____?",
+      "acceptedAnswers": [
+        "room service"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi giờ dịch vụ phòng không?"
+    },
+    {
+      "id": "hotels-room-service-q3",
+      "itemId": "hotels-room-service",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to order dinner through _____.",
+      "acceptedAnswers": [
+        "room service"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn gọi tối qua dịch vụ phòng."
+    },
+    {
+      "id": "hotels-room-service-q4",
+      "itemId": "hotels-room-service",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask about the hours for _____.",
+      "acceptedAnswers": [
+        "room service"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi giờ dịch vụ phòng."
+    }
+  ]
+}

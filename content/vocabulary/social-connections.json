@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "social-connections",
+  "topicId": "people",
+  "title": "Keeping in touch",
+  "description": "Duy trì quan hệ",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "social-connections-introduce",
+      "term": "introduce",
+      "meaningVi": "giới thiệu",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to introduce myself to the group.",
+          "translation": "Tôi muốn giới thiệu bản thân với nhóm."
+        },
+        {
+          "text": "I plan to introduce two friends to each other.",
+          "translation": "Tôi định giới thiệu hai người bạn với nhau."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "introduce myself to the group",
+          "translation": "giới thiệu bản thân với nhóm"
+        },
+        {
+          "text": "introduce two friends to each other",
+          "translation": "giới thiệu hai người bạn với nhau"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-invite",
+      "term": "invite",
+      "meaningVi": "mời",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to invite friends to my birthday.",
+          "translation": "Tôi muốn mời bạn đến sinh nhật."
+        },
+        {
+          "text": "I plan to invite a neighbour for tea.",
+          "translation": "Tôi định mời hàng xóm uống trà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "invite friends to my birthday",
+          "translation": "mời bạn đến sinh nhật"
+        },
+        {
+          "text": "invite a neighbour for tea",
+          "translation": "mời hàng xóm uống trà"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-keep-in-touch",
+      "term": "keep in touch",
+      "meaningVi": "giữ liên lạc",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to keep in touch with old classmates.",
+          "translation": "Tôi muốn giữ liên lạc với bạn học cũ."
+        },
+        {
+          "text": "I plan to keep in touch after moving away.",
+          "translation": "Tôi định giữ liên lạc sau khi chuyển đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "keep in touch with old classmates",
+          "translation": "giữ liên lạc với bạn học cũ"
+        },
+        {
+          "text": "keep in touch after moving away",
+          "translation": "giữ liên lạc sau khi chuyển đi"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-get-along",
+      "term": "get along",
+      "meaningVi": "hòa thuận",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to get along with my neighbours.",
+          "translation": "Tôi muốn hòa thuận với hàng xóm."
+        },
+        {
+          "text": "I plan to get along with my new roommate.",
+          "translation": "Tôi định hòa thuận với bạn cùng phòng mới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "get along with my neighbours",
+          "translation": "hòa thuận với hàng xóm"
+        },
+        {
+          "text": "get along with my new roommate",
+          "translation": "hòa thuận với bạn cùng phòng mới"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-trust",
+      "term": "trust",
+      "meaningVi": "tin tưởng",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to trust my closest friend.",
+          "translation": "Tôi muốn tin tưởng bạn thân nhất."
+        },
+        {
+          "text": "I plan to trust someone who keeps promises.",
+          "translation": "Tôi định tin tưởng người giữ lời."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "trust my closest friend",
+          "translation": "tin tưởng bạn thân nhất"
+        },
+        {
+          "text": "trust someone who keeps promises",
+          "translation": "tin tưởng người giữ lời"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-support",
+      "term": "support",
+      "meaningVi": "ủng hộ, hỗ trợ",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to support a friend in difficulty.",
+          "translation": "Tôi muốn ủng hộ, hỗ trợ bạn đang khó khăn."
+        },
+        {
+          "text": "I plan to support my family during a change.",
+          "translation": "Tôi định ủng hộ, hỗ trợ gia đình trong thay đổi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "support a friend in difficulty",
+          "translation": "ủng hộ, hỗ trợ bạn đang khó khăn"
+        },
+        {
+          "text": "support my family during a change",
+          "translation": "ủng hộ, hỗ trợ gia đình trong thay đổi"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-apologize",
+      "term": "apologize",
+      "meaningVi": "xin lỗi",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to apologize for being late.",
+          "translation": "Tôi muốn xin lỗi vì đến muộn."
+        },
+        {
+          "text": "I plan to apologize after an argument.",
+          "translation": "Tôi định xin lỗi sau cuộc tranh cãi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "apologize for being late",
+          "translation": "xin lỗi vì đến muộn"
+        },
+        {
+          "text": "apologize after an argument",
+          "translation": "xin lỗi sau cuộc tranh cãi"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-forgive",
+      "term": "forgive",
+      "meaningVi": "tha thứ",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to forgive a friend for a mistake.",
+          "translation": "Tôi muốn tha thứ cho bạn vì lỗi lầm."
+        },
+        {
+          "text": "I plan to forgive someone who says sorry.",
+          "translation": "Tôi định tha thứ người đã xin lỗi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "forgive a friend for a mistake",
+          "translation": "tha thứ cho bạn vì lỗi lầm"
+        },
+        {
+          "text": "forgive someone who says sorry",
+          "translation": "tha thứ người đã xin lỗi"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-celebrate",
+      "term": "celebrate",
+      "meaningVi": "ăn mừng",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to celebrate a birthday together.",
+          "translation": "Tôi muốn ăn mừng sinh nhật cùng nhau."
+        },
+        {
+          "text": "I plan to celebrate a friend's success.",
+          "translation": "Tôi định ăn mừng thành công của bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "celebrate a birthday together",
+          "translation": "ăn mừng sinh nhật cùng nhau"
+        },
+        {
+          "text": "celebrate a friend's success",
+          "translation": "ăn mừng thành công của bạn"
+        }
+      ]
+    },
+    {
+      "id": "social-connections-argue",
+      "term": "argue",
+      "meaningVi": "tranh cãi",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I would like to argue about small things.",
+          "translation": "Tôi muốn tranh cãi về chuyện nhỏ."
+        },
+        {
+          "text": "I plan to argue with someone over money.",
+          "translation": "Tôi định tranh cãi với ai đó về tiền."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "argue about small things",
+          "translation": "tranh cãi về chuyện nhỏ"
+        },
+        {
+          "text": "argue with someone over money",
+          "translation": "tranh cãi với ai đó về tiền"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "social-connections-introduce-q1",
+      "itemId": "social-connections-introduce",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ myself to the group.",
+      "acceptedAnswers": [
+        "introduce"
+      ],
+      "explanationVi": "Tuần này tôi muốn giới thiệu bản thân với nhóm."
+    },
+    {
+      "id": "social-connections-introduce-q2",
+      "itemId": "social-connections-introduce",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ two friends to each other.",
+      "acceptedAnswers": [
+        "introduce"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu giới thiệu hai người bạn với nhau."
+    },
+    {
+      "id": "social-connections-introduce-q3",
+      "itemId": "social-connections-introduce",
+      "type": "cloze",
+      "prompt": "Can you help me _____ myself to the group?",
+      "acceptedAnswers": [
+        "introduce"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giới thiệu bản thân với nhóm không?"
+    },
+    {
+      "id": "social-connections-introduce-q4",
+      "itemId": "social-connections-introduce",
+      "type": "cloze",
+      "prompt": "We have decided to _____ two friends to each other.",
+      "acceptedAnswers": [
+        "introduce"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định giới thiệu hai người bạn với nhau."
+    },
+    {
+      "id": "social-connections-invite-q1",
+      "itemId": "social-connections-invite",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ friends to my birthday.",
+      "acceptedAnswers": [
+        "invite"
+      ],
+      "explanationVi": "Tuần này tôi muốn mời bạn đến sinh nhật."
+    },
+    {
+      "id": "social-connections-invite-q2",
+      "itemId": "social-connections-invite",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ a neighbour for tea.",
+      "acceptedAnswers": [
+        "invite"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mời hàng xóm uống trà."
+    },
+    {
+      "id": "social-connections-invite-q3",
+      "itemId": "social-connections-invite",
+      "type": "cloze",
+      "prompt": "Can you help me _____ friends to my birthday?",
+      "acceptedAnswers": [
+        "invite"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mời bạn đến sinh nhật không?"
+    },
+    {
+      "id": "social-connections-invite-q4",
+      "itemId": "social-connections-invite",
+      "type": "cloze",
+      "prompt": "We have decided to _____ a neighbour for tea.",
+      "acceptedAnswers": [
+        "invite"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mời hàng xóm uống trà."
+    },
+    {
+      "id": "social-connections-keep-in-touch-q1",
+      "itemId": "social-connections-keep-in-touch",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ with old classmates.",
+      "acceptedAnswers": [
+        "keep in touch"
+      ],
+      "explanationVi": "Tuần này tôi muốn giữ liên lạc với bạn học cũ."
+    },
+    {
+      "id": "social-connections-keep-in-touch-q2",
+      "itemId": "social-connections-keep-in-touch",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ after moving away.",
+      "acceptedAnswers": [
+        "keep in touch"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu giữ liên lạc sau khi chuyển đi."
+    },
+    {
+      "id": "social-connections-keep-in-touch-q3",
+      "itemId": "social-connections-keep-in-touch",
+      "type": "cloze",
+      "prompt": "Can you help me _____ with old classmates?",
+      "acceptedAnswers": [
+        "keep in touch"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ liên lạc với bạn học cũ không?"
+    },
+    {
+      "id": "social-connections-keep-in-touch-q4",
+      "itemId": "social-connections-keep-in-touch",
+      "type": "cloze",
+      "prompt": "We have decided to _____ after moving away.",
+      "acceptedAnswers": [
+        "keep in touch"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định giữ liên lạc sau khi chuyển đi."
+    },
+    {
+      "id": "social-connections-get-along-q1",
+      "itemId": "social-connections-get-along",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ with my neighbours.",
+      "acceptedAnswers": [
+        "get along"
+      ],
+      "explanationVi": "Tuần này tôi muốn hòa thuận với hàng xóm."
+    },
+    {
+      "id": "social-connections-get-along-q2",
+      "itemId": "social-connections-get-along",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ with my new roommate.",
+      "acceptedAnswers": [
+        "get along"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu hòa thuận với bạn cùng phòng mới."
+    },
+    {
+      "id": "social-connections-get-along-q3",
+      "itemId": "social-connections-get-along",
+      "type": "cloze",
+      "prompt": "Can you help me _____ with my neighbours?",
+      "acceptedAnswers": [
+        "get along"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hòa thuận với hàng xóm không?"
+    },
+    {
+      "id": "social-connections-get-along-q4",
+      "itemId": "social-connections-get-along",
+      "type": "cloze",
+      "prompt": "We have decided to _____ with my new roommate.",
+      "acceptedAnswers": [
+        "get along"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định hòa thuận với bạn cùng phòng mới."
+    },
+    {
+      "id": "social-connections-trust-q1",
+      "itemId": "social-connections-trust",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ my closest friend.",
+      "acceptedAnswers": [
+        "trust"
+      ],
+      "explanationVi": "Tuần này tôi muốn tin tưởng bạn thân nhất."
+    },
+    {
+      "id": "social-connections-trust-q2",
+      "itemId": "social-connections-trust",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ someone who keeps promises.",
+      "acceptedAnswers": [
+        "trust"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu tin tưởng người giữ lời."
+    },
+    {
+      "id": "social-connections-trust-q3",
+      "itemId": "social-connections-trust",
+      "type": "cloze",
+      "prompt": "Can you help me _____ my closest friend?",
+      "acceptedAnswers": [
+        "trust"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tin tưởng bạn thân nhất không?"
+    },
+    {
+      "id": "social-connections-trust-q4",
+      "itemId": "social-connections-trust",
+      "type": "cloze",
+      "prompt": "We have decided to _____ someone who keeps promises.",
+      "acceptedAnswers": [
+        "trust"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định tin tưởng người giữ lời."
+    },
+    {
+      "id": "social-connections-support-q1",
+      "itemId": "social-connections-support",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ a friend in difficulty.",
+      "acceptedAnswers": [
+        "support"
+      ],
+      "explanationVi": "Tuần này tôi muốn ủng hộ, hỗ trợ bạn đang khó khăn."
+    },
+    {
+      "id": "social-connections-support-q2",
+      "itemId": "social-connections-support",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ my family during a change.",
+      "acceptedAnswers": [
+        "support"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu ủng hộ, hỗ trợ gia đình trong thay đổi."
+    },
+    {
+      "id": "social-connections-support-q3",
+      "itemId": "social-connections-support",
+      "type": "cloze",
+      "prompt": "Can you help me _____ a friend in difficulty?",
+      "acceptedAnswers": [
+        "support"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ủng hộ, hỗ trợ bạn đang khó khăn không?"
+    },
+    {
+      "id": "social-connections-support-q4",
+      "itemId": "social-connections-support",
+      "type": "cloze",
+      "prompt": "We have decided to _____ my family during a change.",
+      "acceptedAnswers": [
+        "support"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định ủng hộ, hỗ trợ gia đình trong thay đổi."
+    },
+    {
+      "id": "social-connections-apologize-q1",
+      "itemId": "social-connections-apologize",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ for being late.",
+      "acceptedAnswers": [
+        "apologize",
+        "apologise"
+      ],
+      "explanationVi": "Tuần này tôi muốn xin lỗi vì đến muộn."
+    },
+    {
+      "id": "social-connections-apologize-q2",
+      "itemId": "social-connections-apologize",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ after an argument.",
+      "acceptedAnswers": [
+        "apologize",
+        "apologise"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu xin lỗi sau cuộc tranh cãi."
+    },
+    {
+      "id": "social-connections-apologize-q3",
+      "itemId": "social-connections-apologize",
+      "type": "cloze",
+      "prompt": "Can you help me _____ for being late?",
+      "acceptedAnswers": [
+        "apologize",
+        "apologise"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin lỗi vì đến muộn không?"
+    },
+    {
+      "id": "social-connections-apologize-q4",
+      "itemId": "social-connections-apologize",
+      "type": "cloze",
+      "prompt": "We have decided to _____ after an argument.",
+      "acceptedAnswers": [
+        "apologize",
+        "apologise"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định xin lỗi sau cuộc tranh cãi."
+    },
+    {
+      "id": "social-connections-forgive-q1",
+      "itemId": "social-connections-forgive",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ a friend for a mistake.",
+      "acceptedAnswers": [
+        "forgive"
+      ],
+      "explanationVi": "Tuần này tôi muốn tha thứ cho bạn vì lỗi lầm."
+    },
+    {
+      "id": "social-connections-forgive-q2",
+      "itemId": "social-connections-forgive",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ someone who says sorry.",
+      "acceptedAnswers": [
+        "forgive"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu tha thứ người đã xin lỗi."
+    },
+    {
+      "id": "social-connections-forgive-q3",
+      "itemId": "social-connections-forgive",
+      "type": "cloze",
+      "prompt": "Can you help me _____ a friend for a mistake?",
+      "acceptedAnswers": [
+        "forgive"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tha thứ cho bạn vì lỗi lầm không?"
+    },
+    {
+      "id": "social-connections-forgive-q4",
+      "itemId": "social-connections-forgive",
+      "type": "cloze",
+      "prompt": "We have decided to _____ someone who says sorry.",
+      "acceptedAnswers": [
+        "forgive"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định tha thứ người đã xin lỗi."
+    },
+    {
+      "id": "social-connections-celebrate-q1",
+      "itemId": "social-connections-celebrate",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ a birthday together.",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "explanationVi": "Tuần này tôi muốn ăn mừng sinh nhật cùng nhau."
+    },
+    {
+      "id": "social-connections-celebrate-q2",
+      "itemId": "social-connections-celebrate",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ a friend's success.",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu ăn mừng thành công của bạn."
+    },
+    {
+      "id": "social-connections-celebrate-q3",
+      "itemId": "social-connections-celebrate",
+      "type": "cloze",
+      "prompt": "Can you help me _____ a birthday together?",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ăn mừng sinh nhật cùng nhau không?"
+    },
+    {
+      "id": "social-connections-celebrate-q4",
+      "itemId": "social-connections-celebrate",
+      "type": "cloze",
+      "prompt": "We have decided to _____ a friend's success.",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định ăn mừng thành công của bạn."
+    },
+    {
+      "id": "social-connections-argue-q1",
+      "itemId": "social-connections-argue",
+      "type": "cloze",
+      "prompt": "This week, I want to _____ about small things.",
+      "acceptedAnswers": [
+        "argue"
+      ],
+      "explanationVi": "Tuần này tôi muốn tranh cãi về chuyện nhỏ."
+    },
+    {
+      "id": "social-connections-argue-q2",
+      "itemId": "social-connections-argue",
+      "type": "cloze",
+      "prompt": "It would be nice to _____ with someone over money.",
+      "acceptedAnswers": [
+        "argue"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu tranh cãi với ai đó về tiền."
+    },
+    {
+      "id": "social-connections-argue-q3",
+      "itemId": "social-connections-argue",
+      "type": "cloze",
+      "prompt": "Can you help me _____ about small things?",
+      "acceptedAnswers": [
+        "argue"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tranh cãi về chuyện nhỏ không?"
+    },
+    {
+      "id": "social-connections-argue-q4",
+      "itemId": "social-connections-argue",
+      "type": "cloze",
+      "prompt": "We have decided to _____ with someone over money.",
+      "acceptedAnswers": [
+        "argue"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định tranh cãi với ai đó về tiền."
+    }
+  ]
+}

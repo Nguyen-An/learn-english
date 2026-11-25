@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "seasons",
+  "topicId": "weather",
+  "title": "Seasons & climate",
+  "description": "Mùa và khí hậu",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "seasons-spring",
+      "term": "spring",
+      "meaningVi": "mùa xuân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to see flowers in spring.",
+          "translation": "Tôi muốn ngắm hoa vào mùa xuân."
+        },
+        {
+          "text": "I need to plan a trip for spring.",
+          "translation": "Tôi cần lên chuyến đi vào mùa xuân."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "see flowers in spring",
+          "translation": "ngắm hoa vào mùa xuân"
+        },
+        {
+          "text": "plan a trip for spring",
+          "translation": "lên chuyến đi vào mùa xuân"
+        }
+      ]
+    },
+    {
+      "id": "seasons-summer",
+      "term": "summer",
+      "meaningVi": "mùa hè",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go swimming in summer.",
+          "translation": "Tôi muốn đi bơi vào mùa hè."
+        },
+        {
+          "text": "I need to visit the coast in summer.",
+          "translation": "Tôi cần thăm bờ biển vào mùa hè."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go swimming in summer",
+          "translation": "đi bơi vào mùa hè"
+        },
+        {
+          "text": "visit the coast in summer",
+          "translation": "thăm bờ biển vào mùa hè"
+        }
+      ]
+    },
+    {
+      "id": "seasons-autumn",
+      "term": "autumn",
+      "meaningVi": "mùa thu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to collect colourful leaves in autumn.",
+          "translation": "Tôi muốn nhặt lá màu vào mùa thu."
+        },
+        {
+          "text": "I need to walk in the park during autumn.",
+          "translation": "Tôi cần đi công viên trong mùa thu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "collect colourful leaves in autumn",
+          "translation": "nhặt lá màu vào mùa thu"
+        },
+        {
+          "text": "walk in the park during autumn",
+          "translation": "đi công viên trong mùa thu"
+        }
+      ]
+    },
+    {
+      "id": "seasons-winter",
+      "term": "winter",
+      "meaningVi": "mùa đông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to wear a coat in winter.",
+          "translation": "Tôi muốn mặc áo khoác vào mùa đông."
+        },
+        {
+          "text": "I need to prepare the house for winter.",
+          "translation": "Tôi cần chuẩn bị nhà cho mùa đông."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wear a coat in winter",
+          "translation": "mặc áo khoác vào mùa đông"
+        },
+        {
+          "text": "prepare the house for winter",
+          "translation": "chuẩn bị nhà cho mùa đông"
+        }
+      ]
+    },
+    {
+      "id": "seasons-temperature",
+      "term": "temperature",
+      "meaningVi": "nhiệt độ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the temperature outside.",
+          "translation": "Tôi muốn kiểm tra nhiệt độ ngoài trời."
+        },
+        {
+          "text": "I need to notice a change in temperature.",
+          "translation": "Tôi cần nhận thấy thay đổi nhiệt độ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the temperature outside",
+          "translation": "kiểm tra nhiệt độ ngoài trời"
+        },
+        {
+          "text": "notice a change in temperature",
+          "translation": "nhận thấy thay đổi nhiệt độ"
+        }
+      ]
+    },
+    {
+      "id": "seasons-forecast",
+      "term": "forecast",
+      "meaningVi": "dự báo thời tiết",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the forecast before hiking.",
+          "translation": "Tôi muốn xem dự báo thời tiết trước đi bộ."
+        },
+        {
+          "text": "I need to listen to the evening forecast.",
+          "translation": "Tôi cần nghe dự báo thời tiết buổi tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the forecast before hiking",
+          "translation": "xem dự báo thời tiết trước đi bộ"
+        },
+        {
+          "text": "listen to the evening forecast",
+          "translation": "nghe dự báo thời tiết buổi tối"
+        }
+      ]
+    },
+    {
+      "id": "seasons-climate",
+      "term": "climate",
+      "meaningVi": "khí hậu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to learn about the local climate.",
+          "translation": "Tôi muốn tìm hiểu khí hậu địa phương."
+        },
+        {
+          "text": "I need to compare the climate of two countries.",
+          "translation": "Tôi cần so khí hậu hai nước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "learn about the local climate",
+          "translation": "tìm hiểu khí hậu địa phương"
+        },
+        {
+          "text": "compare the climate of two countries",
+          "translation": "so khí hậu hai nước"
+        }
+      ]
+    },
+    {
+      "id": "seasons-humidity",
+      "term": "humidity",
+      "meaningVi": "độ ẩm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the humidity indoors.",
+          "translation": "Tôi muốn kiểm tra độ ẩm trong nhà."
+        },
+        {
+          "text": "I need to notice high humidity in summer.",
+          "translation": "Tôi cần nhận thấy độ ẩm cao mùa hè."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the humidity indoors",
+          "translation": "kiểm tra độ ẩm trong nhà"
+        },
+        {
+          "text": "notice high humidity in summer",
+          "translation": "nhận thấy độ ẩm cao mùa hè"
+        }
+      ]
+    },
+    {
+      "id": "seasons-heatwave",
+      "term": "heatwave",
+      "meaningVi": "đợt nắng nóng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to prepare for a heatwave.",
+          "translation": "Tôi muốn chuẩn bị đợt nắng nóng."
+        },
+        {
+          "text": "I need to stay cool during a heatwave.",
+          "translation": "Tôi cần giữ mát trong đợt nắng nóng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "prepare for a heatwave",
+          "translation": "chuẩn bị đợt nắng nóng"
+        },
+        {
+          "text": "stay cool during a heatwave",
+          "translation": "giữ mát trong đợt nắng nóng"
+        }
+      ]
+    },
+    {
+      "id": "seasons-drought",
+      "term": "drought",
+      "meaningVi": "hạn hán",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to learn about a long drought.",
+          "translation": "Tôi muốn tìm hiểu đợt hạn hán dài."
+        },
+        {
+          "text": "I need to save water during a drought.",
+          "translation": "Tôi cần tiết kiệm nước trong hạn hán."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "learn about a long drought",
+          "translation": "tìm hiểu đợt hạn hán dài"
+        },
+        {
+          "text": "save water during a drought",
+          "translation": "tiết kiệm nước trong hạn hán"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "seasons-spring-q1",
+      "itemId": "seasons-spring",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to see flowers in _____.",
+      "acceptedAnswers": [
+        "spring"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn ngắm hoa vào mùa xuân."
+    },
+    {
+      "id": "seasons-spring-q2",
+      "itemId": "seasons-spring",
+      "type": "cloze",
+      "prompt": "Could you help me plan a trip for _____?",
+      "acceptedAnswers": [
+        "spring"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lên chuyến đi vào mùa xuân không?"
+    },
+    {
+      "id": "seasons-spring-q3",
+      "itemId": "seasons-spring",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to see flowers in _____.",
+      "acceptedAnswers": [
+        "spring"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng ngắm hoa vào mùa xuân."
+    },
+    {
+      "id": "seasons-spring-q4",
+      "itemId": "seasons-spring",
+      "type": "cloze",
+      "prompt": "This year, I plan to plan a trip for _____.",
+      "acceptedAnswers": [
+        "spring"
+      ],
+      "explanationVi": "Năm nay tôi định lên chuyến đi vào mùa xuân."
+    },
+    {
+      "id": "seasons-summer-q1",
+      "itemId": "seasons-summer",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to go swimming in _____.",
+      "acceptedAnswers": [
+        "summer"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn đi bơi vào mùa hè."
+    },
+    {
+      "id": "seasons-summer-q2",
+      "itemId": "seasons-summer",
+      "type": "cloze",
+      "prompt": "Could you help me visit the coast in _____?",
+      "acceptedAnswers": [
+        "summer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm bờ biển vào mùa hè không?"
+    },
+    {
+      "id": "seasons-summer-q3",
+      "itemId": "seasons-summer",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to go swimming in _____.",
+      "acceptedAnswers": [
+        "summer"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng đi bơi vào mùa hè."
+    },
+    {
+      "id": "seasons-summer-q4",
+      "itemId": "seasons-summer",
+      "type": "cloze",
+      "prompt": "This year, I plan to visit the coast in _____.",
+      "acceptedAnswers": [
+        "summer"
+      ],
+      "explanationVi": "Năm nay tôi định thăm bờ biển vào mùa hè."
+    },
+    {
+      "id": "seasons-autumn-q1",
+      "itemId": "seasons-autumn",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to collect colourful leaves in _____.",
+      "acceptedAnswers": [
+        "autumn"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn nhặt lá màu vào mùa thu."
+    },
+    {
+      "id": "seasons-autumn-q2",
+      "itemId": "seasons-autumn",
+      "type": "cloze",
+      "prompt": "Could you help me walk in the park during _____?",
+      "acceptedAnswers": [
+        "autumn"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi công viên trong mùa thu không?"
+    },
+    {
+      "id": "seasons-autumn-q3",
+      "itemId": "seasons-autumn",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to collect colourful leaves in _____.",
+      "acceptedAnswers": [
+        "autumn"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng nhặt lá màu vào mùa thu."
+    },
+    {
+      "id": "seasons-autumn-q4",
+      "itemId": "seasons-autumn",
+      "type": "cloze",
+      "prompt": "This year, I plan to walk in the park during _____.",
+      "acceptedAnswers": [
+        "autumn"
+      ],
+      "explanationVi": "Năm nay tôi định đi công viên trong mùa thu."
+    },
+    {
+      "id": "seasons-winter-q1",
+      "itemId": "seasons-winter",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to wear a coat in _____.",
+      "acceptedAnswers": [
+        "winter"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn mặc áo khoác vào mùa đông."
+    },
+    {
+      "id": "seasons-winter-q2",
+      "itemId": "seasons-winter",
+      "type": "cloze",
+      "prompt": "Could you help me prepare the house for _____?",
+      "acceptedAnswers": [
+        "winter"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chuẩn bị nhà cho mùa đông không?"
+    },
+    {
+      "id": "seasons-winter-q3",
+      "itemId": "seasons-winter",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to wear a coat in _____.",
+      "acceptedAnswers": [
+        "winter"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng mặc áo khoác vào mùa đông."
+    },
+    {
+      "id": "seasons-winter-q4",
+      "itemId": "seasons-winter",
+      "type": "cloze",
+      "prompt": "This year, I plan to prepare the house for _____.",
+      "acceptedAnswers": [
+        "winter"
+      ],
+      "explanationVi": "Năm nay tôi định chuẩn bị nhà cho mùa đông."
+    },
+    {
+      "id": "seasons-temperature-q1",
+      "itemId": "seasons-temperature",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to check the _____ outside.",
+      "acceptedAnswers": [
+        "temperature"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn kiểm tra nhiệt độ ngoài trời."
+    },
+    {
+      "id": "seasons-temperature-q2",
+      "itemId": "seasons-temperature",
+      "type": "cloze",
+      "prompt": "Could you help me notice a change in _____?",
+      "acceptedAnswers": [
+        "temperature"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhận thấy thay đổi nhiệt độ không?"
+    },
+    {
+      "id": "seasons-temperature-q3",
+      "itemId": "seasons-temperature",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to check the _____ outside.",
+      "acceptedAnswers": [
+        "temperature"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng kiểm tra nhiệt độ ngoài trời."
+    },
+    {
+      "id": "seasons-temperature-q4",
+      "itemId": "seasons-temperature",
+      "type": "cloze",
+      "prompt": "This year, I plan to notice a change in _____.",
+      "acceptedAnswers": [
+        "temperature"
+      ],
+      "explanationVi": "Năm nay tôi định nhận thấy thay đổi nhiệt độ."
+    },
+    {
+      "id": "seasons-forecast-q1",
+      "itemId": "seasons-forecast",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to check the _____ before hiking.",
+      "acceptedAnswers": [
+        "forecast"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn xem dự báo thời tiết trước đi bộ."
+    },
+    {
+      "id": "seasons-forecast-q2",
+      "itemId": "seasons-forecast",
+      "type": "cloze",
+      "prompt": "Could you help me listen to the evening _____?",
+      "acceptedAnswers": [
+        "forecast"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghe dự báo thời tiết buổi tối không?"
+    },
+    {
+      "id": "seasons-forecast-q3",
+      "itemId": "seasons-forecast",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to check the _____ before hiking.",
+      "acceptedAnswers": [
+        "forecast"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng xem dự báo thời tiết trước đi bộ."
+    },
+    {
+      "id": "seasons-forecast-q4",
+      "itemId": "seasons-forecast",
+      "type": "cloze",
+      "prompt": "This year, I plan to listen to the evening _____.",
+      "acceptedAnswers": [
+        "forecast"
+      ],
+      "explanationVi": "Năm nay tôi định nghe dự báo thời tiết buổi tối."
+    },
+    {
+      "id": "seasons-climate-q1",
+      "itemId": "seasons-climate",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to learn about the local _____.",
+      "acceptedAnswers": [
+        "climate"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn tìm hiểu khí hậu địa phương."
+    },
+    {
+      "id": "seasons-climate-q2",
+      "itemId": "seasons-climate",
+      "type": "cloze",
+      "prompt": "Could you help me compare the _____ of two countries?",
+      "acceptedAnswers": [
+        "climate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi so khí hậu hai nước không?"
+    },
+    {
+      "id": "seasons-climate-q3",
+      "itemId": "seasons-climate",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to learn about the local _____.",
+      "acceptedAnswers": [
+        "climate"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng tìm hiểu khí hậu địa phương."
+    },
+    {
+      "id": "seasons-climate-q4",
+      "itemId": "seasons-climate",
+      "type": "cloze",
+      "prompt": "This year, I plan to compare the _____ of two countries.",
+      "acceptedAnswers": [
+        "climate"
+      ],
+      "explanationVi": "Năm nay tôi định so khí hậu hai nước."
+    },
+    {
+      "id": "seasons-humidity-q1",
+      "itemId": "seasons-humidity",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to check the _____ indoors.",
+      "acceptedAnswers": [
+        "humidity"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn kiểm tra độ ẩm trong nhà."
+    },
+    {
+      "id": "seasons-humidity-q2",
+      "itemId": "seasons-humidity",
+      "type": "cloze",
+      "prompt": "Could you help me notice high _____ in summer?",
+      "acceptedAnswers": [
+        "humidity"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhận thấy độ ẩm cao mùa hè không?"
+    },
+    {
+      "id": "seasons-humidity-q3",
+      "itemId": "seasons-humidity",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to check the _____ indoors.",
+      "acceptedAnswers": [
+        "humidity"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng kiểm tra độ ẩm trong nhà."
+    },
+    {
+      "id": "seasons-humidity-q4",
+      "itemId": "seasons-humidity",
+      "type": "cloze",
+      "prompt": "This year, I plan to notice high _____ in summer.",
+      "acceptedAnswers": [
+        "humidity"
+      ],
+      "explanationVi": "Năm nay tôi định nhận thấy độ ẩm cao mùa hè."
+    },
+    {
+      "id": "seasons-heatwave-q1",
+      "itemId": "seasons-heatwave",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to prepare for a _____.",
+      "acceptedAnswers": [
+        "heatwave"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn chuẩn bị đợt nắng nóng."
+    },
+    {
+      "id": "seasons-heatwave-q2",
+      "itemId": "seasons-heatwave",
+      "type": "cloze",
+      "prompt": "Could you help me stay cool during a _____?",
+      "acceptedAnswers": [
+        "heatwave"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ mát trong đợt nắng nóng không?"
+    },
+    {
+      "id": "seasons-heatwave-q3",
+      "itemId": "seasons-heatwave",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to prepare for a _____.",
+      "acceptedAnswers": [
+        "heatwave"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng chuẩn bị đợt nắng nóng."
+    },
+    {
+      "id": "seasons-heatwave-q4",
+      "itemId": "seasons-heatwave",
+      "type": "cloze",
+      "prompt": "This year, I plan to stay cool during a _____.",
+      "acceptedAnswers": [
+        "heatwave"
+      ],
+      "explanationVi": "Năm nay tôi định giữ mát trong đợt nắng nóng."
+    },
+    {
+      "id": "seasons-drought-q1",
+      "itemId": "seasons-drought",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to learn about a long _____.",
+      "acceptedAnswers": [
+        "drought"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn tìm hiểu đợt hạn hán dài."
+    },
+    {
+      "id": "seasons-drought-q2",
+      "itemId": "seasons-drought",
+      "type": "cloze",
+      "prompt": "Could you help me save water during a _____?",
+      "acceptedAnswers": [
+        "drought"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tiết kiệm nước trong hạn hán không?"
+    },
+    {
+      "id": "seasons-drought-q3",
+      "itemId": "seasons-drought",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to learn about a long _____.",
+      "acceptedAnswers": [
+        "drought"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng tìm hiểu đợt hạn hán dài."
+    },
+    {
+      "id": "seasons-drought-q4",
+      "itemId": "seasons-drought",
+      "type": "cloze",
+      "prompt": "This year, I plan to save water during a _____.",
+      "acceptedAnswers": [
+        "drought"
+      ],
+      "explanationVi": "Năm nay tôi định tiết kiệm nước trong hạn hán."
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "events",
+  "topicId": "hobbies",
+  "title": "Events & free time",
+  "description": "Sự kiện và thời gian rảnh",
+  "level": "A2",
+  "order": 4,
+  "items": [
+    {
+      "id": "events-festival",
+      "term": "festival",
+      "meaningVi": "lễ hội",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to visit a local festival.",
+          "translation": "Tôi thích thăm lễ hội địa phương."
+        },
+        {
+          "text": "I want to buy tickets for a music festival.",
+          "translation": "Tôi muốn mua vé lễ hội âm nhạc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit a local festival",
+          "translation": "thăm lễ hội địa phương"
+        },
+        {
+          "text": "buy tickets for a music festival",
+          "translation": "mua vé lễ hội âm nhạc"
+        }
+      ]
+    },
+    {
+      "id": "events-exhibition",
+      "term": "exhibition",
+      "meaningVi": "triển lãm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to visit an art exhibition.",
+          "translation": "Tôi thích thăm triển lãm nghệ thuật."
+        },
+        {
+          "text": "I want to show a painting at an exhibition.",
+          "translation": "Tôi muốn trưng tranh tại triển lãm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit an art exhibition",
+          "translation": "thăm triển lãm nghệ thuật"
+        },
+        {
+          "text": "show a painting at an exhibition",
+          "translation": "trưng tranh tại triển lãm"
+        }
+      ]
+    },
+    {
+      "id": "events-theatre",
+      "term": "theatre",
+      "meaningVi": "nhà hát",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to go to the theatre on Saturday.",
+          "translation": "Tôi thích đến nhà hát thứ Bảy."
+        },
+        {
+          "text": "I want to book seats at the theatre.",
+          "translation": "Tôi muốn đặt ghế tại nhà hát."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go to the theatre on Saturday",
+          "translation": "đến nhà hát thứ Bảy"
+        },
+        {
+          "text": "book seats at the theatre",
+          "translation": "đặt ghế tại nhà hát"
+        }
+      ]
+    },
+    {
+      "id": "events-performance",
+      "term": "performance",
+      "meaningVi": "buổi biểu diễn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a live performance.",
+          "translation": "Tôi thích xem buổi biểu diễn trực tiếp."
+        },
+        {
+          "text": "I want to prepare for a school performance.",
+          "translation": "Tôi muốn chuẩn bị buổi biểu diễn trường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a live performance",
+          "translation": "xem buổi biểu diễn trực tiếp"
+        },
+        {
+          "text": "prepare for a school performance",
+          "translation": "chuẩn bị buổi biểu diễn trường"
+        }
+      ]
+    },
+    {
+      "id": "events-hobby",
+      "term": "hobby",
+      "meaningVi": "sở thích",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to start a new hobby.",
+          "translation": "Tôi thích bắt đầu sở thích mới."
+        },
+        {
+          "text": "I want to make time for my hobby.",
+          "translation": "Tôi muốn dành giờ cho sở thích."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "start a new hobby",
+          "translation": "bắt đầu sở thích mới"
+        },
+        {
+          "text": "make time for my hobby",
+          "translation": "dành giờ cho sở thích"
+        }
+      ]
+    },
+    {
+      "id": "events-leisure",
+      "term": "leisure",
+      "meaningVi": "sự thư nhàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to plan my leisure activities.",
+          "translation": "Tôi thích lên hoạt động lúc sự thư nhàn."
+        },
+        {
+          "text": "I want to make time for leisure.",
+          "translation": "Tôi muốn dành giờ cho sự thư nhàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan my leisure activities",
+          "translation": "lên hoạt động lúc sự thư nhàn"
+        },
+        {
+          "text": "make time for leisure",
+          "translation": "dành giờ cho sự thư nhàn"
+        }
+      ]
+    },
+    {
+      "id": "events-club",
+      "term": "club",
+      "meaningVi": "câu lạc bộ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to join a book club.",
+          "translation": "Tôi thích vào câu lạc bộ sách."
+        },
+        {
+          "text": "I want to meet people at a photography club.",
+          "translation": "Tôi muốn gặp người ở câu lạc bộ ảnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "join a book club",
+          "translation": "vào câu lạc bộ sách"
+        },
+        {
+          "text": "meet people at a photography club",
+          "translation": "gặp người ở câu lạc bộ ảnh"
+        }
+      ]
+    },
+    {
+      "id": "events-workshop",
+      "term": "workshop",
+      "meaningVi": "buổi thực hành",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to attend a pottery workshop.",
+          "translation": "Tôi thích dự buổi thực hành làm gốm."
+        },
+        {
+          "text": "I want to book a place at a workshop.",
+          "translation": "Tôi muốn đặt chỗ buổi thực hành."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "attend a pottery workshop",
+          "translation": "dự buổi thực hành làm gốm"
+        },
+        {
+          "text": "book a place at a workshop",
+          "translation": "đặt chỗ buổi thực hành"
+        }
+      ]
+    },
+    {
+      "id": "events-audience",
+      "term": "audience",
+      "meaningVi": "khán giả",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to welcome the audience before a show.",
+          "translation": "Tôi thích chào khán giả trước buổi diễn."
+        },
+        {
+          "text": "I want to thank the audience after a performance.",
+          "translation": "Tôi muốn cảm ơn khán giả sau biểu diễn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "welcome the audience before a show",
+          "translation": "chào khán giả trước buổi diễn"
+        },
+        {
+          "text": "thank the audience after a performance",
+          "translation": "cảm ơn khán giả sau biểu diễn"
+        }
+      ]
+    },
+    {
+      "id": "events-applause",
+      "term": "applause",
+      "meaningVi": "tiếng vỗ tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to hear the applause after the song.",
+          "translation": "Tôi thích nghe tiếng vỗ tay sau bài hát."
+        },
+        {
+          "text": "I want to join in the applause for the performers.",
+          "translation": "Tôi muốn góp tiếng vỗ tay cho người biểu diễn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hear the applause after the song",
+          "translation": "nghe tiếng vỗ tay sau bài hát"
+        },
+        {
+          "text": "join in the applause for the performers",
+          "translation": "góp tiếng vỗ tay cho người biểu diễn"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "events-festival-q1",
+      "itemId": "events-festival",
+      "type": "cloze",
+      "prompt": "In my free time, I like to visit a local _____.",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích thăm lễ hội địa phương."
+    },
+    {
+      "id": "events-festival-q2",
+      "itemId": "events-festival",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to buy tickets for a music _____.",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "explanationVi": "Cuối tuần này tôi định mua vé lễ hội âm nhạc."
+    },
+    {
+      "id": "events-festival-q3",
+      "itemId": "events-festival",
+      "type": "cloze",
+      "prompt": "Could you show me how to visit a local _____?",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách thăm lễ hội địa phương không?"
+    },
+    {
+      "id": "events-festival-q4",
+      "itemId": "events-festival",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to buy tickets for a music _____.",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn mua vé lễ hội âm nhạc."
+    },
+    {
+      "id": "events-exhibition-q1",
+      "itemId": "events-exhibition",
+      "type": "cloze",
+      "prompt": "In my free time, I like to visit an art _____.",
+      "acceptedAnswers": [
+        "exhibition"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích thăm triển lãm nghệ thuật."
+    },
+    {
+      "id": "events-exhibition-q2",
+      "itemId": "events-exhibition",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to show a painting at an _____.",
+      "acceptedAnswers": [
+        "exhibition"
+      ],
+      "explanationVi": "Cuối tuần này tôi định trưng tranh tại triển lãm."
+    },
+    {
+      "id": "events-exhibition-q3",
+      "itemId": "events-exhibition",
+      "type": "cloze",
+      "prompt": "Could you show me how to visit an art _____?",
+      "acceptedAnswers": [
+        "exhibition"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách thăm triển lãm nghệ thuật không?"
+    },
+    {
+      "id": "events-exhibition-q4",
+      "itemId": "events-exhibition",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to show a painting at an _____.",
+      "acceptedAnswers": [
+        "exhibition"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn trưng tranh tại triển lãm."
+    },
+    {
+      "id": "events-theatre-q1",
+      "itemId": "events-theatre",
+      "type": "cloze",
+      "prompt": "In my free time, I like to go to the _____ on Saturday.",
+      "acceptedAnswers": [
+        "theatre",
+        "theater"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích đến nhà hát thứ Bảy."
+    },
+    {
+      "id": "events-theatre-q2",
+      "itemId": "events-theatre",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to book seats at the _____.",
+      "acceptedAnswers": [
+        "theatre",
+        "theater"
+      ],
+      "explanationVi": "Cuối tuần này tôi định đặt ghế tại nhà hát."
+    },
+    {
+      "id": "events-theatre-q3",
+      "itemId": "events-theatre",
+      "type": "cloze",
+      "prompt": "Could you show me how to go to the _____ on Saturday?",
+      "acceptedAnswers": [
+        "theatre",
+        "theater"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đến nhà hát thứ Bảy không?"
+    },
+    {
+      "id": "events-theatre-q4",
+      "itemId": "events-theatre",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to book seats at the _____.",
+      "acceptedAnswers": [
+        "theatre",
+        "theater"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn đặt ghế tại nhà hát."
+    },
+    {
+      "id": "events-performance-q1",
+      "itemId": "events-performance",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a live _____.",
+      "acceptedAnswers": [
+        "performance"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem buổi biểu diễn trực tiếp."
+    },
+    {
+      "id": "events-performance-q2",
+      "itemId": "events-performance",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to prepare for a school _____.",
+      "acceptedAnswers": [
+        "performance"
+      ],
+      "explanationVi": "Cuối tuần này tôi định chuẩn bị buổi biểu diễn trường."
+    },
+    {
+      "id": "events-performance-q3",
+      "itemId": "events-performance",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a live _____?",
+      "acceptedAnswers": [
+        "performance"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem buổi biểu diễn trực tiếp không?"
+    },
+    {
+      "id": "events-performance-q4",
+      "itemId": "events-performance",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to prepare for a school _____.",
+      "acceptedAnswers": [
+        "performance"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn chuẩn bị buổi biểu diễn trường."
+    },
+    {
+      "id": "events-hobby-q1",
+      "itemId": "events-hobby",
+      "type": "cloze",
+      "prompt": "In my free time, I like to start a new _____.",
+      "acceptedAnswers": [
+        "hobby"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích bắt đầu sở thích mới."
+    },
+    {
+      "id": "events-hobby-q2",
+      "itemId": "events-hobby",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to make time for my _____.",
+      "acceptedAnswers": [
+        "hobby"
+      ],
+      "explanationVi": "Cuối tuần này tôi định dành giờ cho sở thích."
+    },
+    {
+      "id": "events-hobby-q3",
+      "itemId": "events-hobby",
+      "type": "cloze",
+      "prompt": "Could you show me how to start a new _____?",
+      "acceptedAnswers": [
+        "hobby"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách bắt đầu sở thích mới không?"
+    },
+    {
+      "id": "events-hobby-q4",
+      "itemId": "events-hobby",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to make time for my _____.",
+      "acceptedAnswers": [
+        "hobby"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn dành giờ cho sở thích."
+    },
+    {
+      "id": "events-leisure-q1",
+      "itemId": "events-leisure",
+      "type": "cloze",
+      "prompt": "In my free time, I like to plan my _____ activities.",
+      "acceptedAnswers": [
+        "leisure"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích lên hoạt động lúc sự thư nhàn."
+    },
+    {
+      "id": "events-leisure-q2",
+      "itemId": "events-leisure",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to make time for _____.",
+      "acceptedAnswers": [
+        "leisure"
+      ],
+      "explanationVi": "Cuối tuần này tôi định dành giờ cho sự thư nhàn."
+    },
+    {
+      "id": "events-leisure-q3",
+      "itemId": "events-leisure",
+      "type": "cloze",
+      "prompt": "Could you show me how to plan my _____ activities?",
+      "acceptedAnswers": [
+        "leisure"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách lên hoạt động lúc sự thư nhàn không?"
+    },
+    {
+      "id": "events-leisure-q4",
+      "itemId": "events-leisure",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to make time for _____.",
+      "acceptedAnswers": [
+        "leisure"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn dành giờ cho sự thư nhàn."
+    },
+    {
+      "id": "events-club-q1",
+      "itemId": "events-club",
+      "type": "cloze",
+      "prompt": "In my free time, I like to join a book _____.",
+      "acceptedAnswers": [
+        "club"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích vào câu lạc bộ sách."
+    },
+    {
+      "id": "events-club-q2",
+      "itemId": "events-club",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to meet people at a photography _____.",
+      "acceptedAnswers": [
+        "club"
+      ],
+      "explanationVi": "Cuối tuần này tôi định gặp người ở câu lạc bộ ảnh."
+    },
+    {
+      "id": "events-club-q3",
+      "itemId": "events-club",
+      "type": "cloze",
+      "prompt": "Could you show me how to join a book _____?",
+      "acceptedAnswers": [
+        "club"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách vào câu lạc bộ sách không?"
+    },
+    {
+      "id": "events-club-q4",
+      "itemId": "events-club",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to meet people at a photography _____.",
+      "acceptedAnswers": [
+        "club"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn gặp người ở câu lạc bộ ảnh."
+    },
+    {
+      "id": "events-workshop-q1",
+      "itemId": "events-workshop",
+      "type": "cloze",
+      "prompt": "In my free time, I like to attend a pottery _____.",
+      "acceptedAnswers": [
+        "workshop"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích dự buổi thực hành làm gốm."
+    },
+    {
+      "id": "events-workshop-q2",
+      "itemId": "events-workshop",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to book a place at a _____.",
+      "acceptedAnswers": [
+        "workshop"
+      ],
+      "explanationVi": "Cuối tuần này tôi định đặt chỗ buổi thực hành."
+    },
+    {
+      "id": "events-workshop-q3",
+      "itemId": "events-workshop",
+      "type": "cloze",
+      "prompt": "Could you show me how to attend a pottery _____?",
+      "acceptedAnswers": [
+        "workshop"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách dự buổi thực hành làm gốm không?"
+    },
+    {
+      "id": "events-workshop-q4",
+      "itemId": "events-workshop",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to book a place at a _____.",
+      "acceptedAnswers": [
+        "workshop"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn đặt chỗ buổi thực hành."
+    },
+    {
+      "id": "events-audience-q1",
+      "itemId": "events-audience",
+      "type": "cloze",
+      "prompt": "In my free time, I like to welcome the _____ before a show.",
+      "acceptedAnswers": [
+        "audience"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích chào khán giả trước buổi diễn."
+    },
+    {
+      "id": "events-audience-q2",
+      "itemId": "events-audience",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to thank the _____ after a performance.",
+      "acceptedAnswers": [
+        "audience"
+      ],
+      "explanationVi": "Cuối tuần này tôi định cảm ơn khán giả sau biểu diễn."
+    },
+    {
+      "id": "events-audience-q3",
+      "itemId": "events-audience",
+      "type": "cloze",
+      "prompt": "Could you show me how to welcome the _____ before a show?",
+      "acceptedAnswers": [
+        "audience"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chào khán giả trước buổi diễn không?"
+    },
+    {
+      "id": "events-audience-q4",
+      "itemId": "events-audience",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to thank the _____ after a performance.",
+      "acceptedAnswers": [
+        "audience"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn cảm ơn khán giả sau biểu diễn."
+    },
+    {
+      "id": "events-applause-q1",
+      "itemId": "events-applause",
+      "type": "cloze",
+      "prompt": "In my free time, I like to hear the _____ after the song.",
+      "acceptedAnswers": [
+        "applause"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích nghe tiếng vỗ tay sau bài hát."
+    },
+    {
+      "id": "events-applause-q2",
+      "itemId": "events-applause",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to join in the _____ for the performers.",
+      "acceptedAnswers": [
+        "applause"
+      ],
+      "explanationVi": "Cuối tuần này tôi định góp tiếng vỗ tay cho người biểu diễn."
+    },
+    {
+      "id": "events-applause-q3",
+      "itemId": "events-applause",
+      "type": "cloze",
+      "prompt": "Could you show me how to hear the _____ after the song?",
+      "acceptedAnswers": [
+        "applause"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách nghe tiếng vỗ tay sau bài hát không?"
+    },
+    {
+      "id": "events-applause-q4",
+      "itemId": "events-applause",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to join in the _____ for the performers.",
+      "acceptedAnswers": [
+        "applause"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn góp tiếng vỗ tay cho người biểu diễn."
+    }
+  ]
+}

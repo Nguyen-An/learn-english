@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "medical-visits",
+  "topicId": "health",
+  "title": "At the clinic",
+  "description": "Ở phòng khám",
+  "level": "A2",
+  "order": 3,
+  "items": [
+    {
+      "id": "medical-visits-doctor",
+      "term": "doctor",
+      "meaningVi": "bác sĩ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to see a doctor about a cough.",
+          "translation": "Tôi cần gặp bác sĩ vì ho."
+        },
+        {
+          "text": "I would like to ask the doctor a question.",
+          "translation": "Tôi muốn hỏi bác sĩ một câu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "see a doctor about a cough",
+          "translation": "gặp bác sĩ vì ho"
+        },
+        {
+          "text": "ask the doctor a question",
+          "translation": "hỏi bác sĩ một câu"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-nurse",
+      "term": "nurse",
+      "meaningVi": "y tá",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to tell the nurse my symptoms.",
+          "translation": "Tôi cần nói triệu chứng với y tá."
+        },
+        {
+          "text": "I would like to ask the nurse for help.",
+          "translation": "Tôi muốn nhờ y tá giúp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "tell the nurse my symptoms",
+          "translation": "nói triệu chứng với y tá"
+        },
+        {
+          "text": "ask the nurse for help",
+          "translation": "nhờ y tá giúp"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-dentist",
+      "term": "dentist",
+      "meaningVi": "nha sĩ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to visit the dentist for a check-up.",
+          "translation": "Tôi cần đến nha sĩ kiểm tra."
+        },
+        {
+          "text": "I would like to ask the dentist about tooth pain.",
+          "translation": "Tôi muốn hỏi nha sĩ về đau răng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit the dentist for a check-up",
+          "translation": "đến nha sĩ kiểm tra"
+        },
+        {
+          "text": "ask the dentist about tooth pain",
+          "translation": "hỏi nha sĩ về đau răng"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-patient",
+      "term": "patient",
+      "meaningVi": "bệnh nhân",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to help a patient fill in a form.",
+          "translation": "Tôi cần giúp bệnh nhân điền đơn."
+        },
+        {
+          "text": "I would like to ask a patient about symptoms.",
+          "translation": "Tôi muốn hỏi bệnh nhân về triệu chứng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help a patient fill in a form",
+          "translation": "giúp bệnh nhân điền đơn"
+        },
+        {
+          "text": "ask a patient about symptoms",
+          "translation": "hỏi bệnh nhân về triệu chứng"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-appointment",
+      "term": "appointment",
+      "meaningVi": "cuộc hẹn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to make an appointment at the clinic.",
+          "translation": "Tôi cần đặt cuộc hẹn tại phòng khám."
+        },
+        {
+          "text": "I would like to cancel my appointment by phone.",
+          "translation": "Tôi muốn hủy cuộc hẹn qua điện thoại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make an appointment at the clinic",
+          "translation": "đặt cuộc hẹn tại phòng khám"
+        },
+        {
+          "text": "cancel my appointment by phone",
+          "translation": "hủy cuộc hẹn qua điện thoại"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-prescription",
+      "term": "prescription",
+      "meaningVi": "đơn thuốc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take my prescription to the pharmacy.",
+          "translation": "Tôi cần mang đơn thuốc tới nhà thuốc."
+        },
+        {
+          "text": "I would like to ask the doctor about my prescription.",
+          "translation": "Tôi muốn hỏi bác sĩ về đơn thuốc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take my prescription to the pharmacy",
+          "translation": "mang đơn thuốc tới nhà thuốc"
+        },
+        {
+          "text": "ask the doctor about my prescription",
+          "translation": "hỏi bác sĩ về đơn thuốc"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-medicine",
+      "term": "medicine",
+      "meaningVi": "thuốc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask a pharmacist about the medicine.",
+          "translation": "Tôi cần hỏi dược sĩ về thuốc."
+        },
+        {
+          "text": "I would like to read the label on the medicine.",
+          "translation": "Tôi muốn đọc nhãn thuốc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a pharmacist about the medicine",
+          "translation": "hỏi dược sĩ về thuốc"
+        },
+        {
+          "text": "read the label on the medicine",
+          "translation": "đọc nhãn thuốc"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-pharmacy",
+      "term": "pharmacy",
+      "meaningVi": "nhà thuốc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to find the nearest pharmacy.",
+          "translation": "Tôi cần tìm nhà thuốc gần nhất."
+        },
+        {
+          "text": "I would like to take a prescription to the pharmacy.",
+          "translation": "Tôi muốn mang đơn thuốc đến nhà thuốc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the nearest pharmacy",
+          "translation": "tìm nhà thuốc gần nhất"
+        },
+        {
+          "text": "take a prescription to the pharmacy",
+          "translation": "mang đơn thuốc đến nhà thuốc"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-check-up",
+      "term": "check-up",
+      "meaningVi": "buổi khám kiểm tra",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a routine check-up.",
+          "translation": "Tôi cần đặt buổi khám kiểm tra định kỳ."
+        },
+        {
+          "text": "I would like to visit the dentist for a check-up.",
+          "translation": "Tôi muốn đến nha sĩ để buổi khám kiểm tra."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a routine check-up",
+          "translation": "đặt buổi khám kiểm tra định kỳ"
+        },
+        {
+          "text": "visit the dentist for a check-up",
+          "translation": "đến nha sĩ để buổi khám kiểm tra"
+        }
+      ]
+    },
+    {
+      "id": "medical-visits-thermometer",
+      "term": "thermometer",
+      "meaningVi": "nhiệt kế",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to use a thermometer to check my temperature.",
+          "translation": "Tôi cần dùng nhiệt kế đo nhiệt độ."
+        },
+        {
+          "text": "I would like to clean the thermometer after use.",
+          "translation": "Tôi muốn lau nhiệt kế sau sử dụng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use a thermometer to check my temperature",
+          "translation": "dùng nhiệt kế đo nhiệt độ"
+        },
+        {
+          "text": "clean the thermometer after use",
+          "translation": "lau nhiệt kế sau sử dụng"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "medical-visits-doctor-q1",
+      "itemId": "medical-visits-doctor",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to see a _____ about a cough.",
+      "acceptedAnswers": [
+        "doctor"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn gặp bác sĩ vì ho."
+    },
+    {
+      "id": "medical-visits-doctor-q2",
+      "itemId": "medical-visits-doctor",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ a question?",
+      "acceptedAnswers": [
+        "doctor"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi bác sĩ một câu không?"
+    },
+    {
+      "id": "medical-visits-doctor-q3",
+      "itemId": "medical-visits-doctor",
+      "type": "cloze",
+      "prompt": "I think I should see a _____ about a cough.",
+      "acceptedAnswers": [
+        "doctor"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên gặp bác sĩ vì ho."
+    },
+    {
+      "id": "medical-visits-doctor-q4",
+      "itemId": "medical-visits-doctor",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to ask the _____ a question.",
+      "acceptedAnswers": [
+        "doctor"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách hỏi bác sĩ một câu."
+    },
+    {
+      "id": "medical-visits-nurse-q1",
+      "itemId": "medical-visits-nurse",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to tell the _____ my symptoms.",
+      "acceptedAnswers": [
+        "nurse"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn nói triệu chứng với y tá."
+    },
+    {
+      "id": "medical-visits-nurse-q2",
+      "itemId": "medical-visits-nurse",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ for help?",
+      "acceptedAnswers": [
+        "nurse"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhờ y tá giúp không?"
+    },
+    {
+      "id": "medical-visits-nurse-q3",
+      "itemId": "medical-visits-nurse",
+      "type": "cloze",
+      "prompt": "I think I should tell the _____ my symptoms.",
+      "acceptedAnswers": [
+        "nurse"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên nói triệu chứng với y tá."
+    },
+    {
+      "id": "medical-visits-nurse-q4",
+      "itemId": "medical-visits-nurse",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to ask the _____ for help.",
+      "acceptedAnswers": [
+        "nurse"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách nhờ y tá giúp."
+    },
+    {
+      "id": "medical-visits-dentist-q1",
+      "itemId": "medical-visits-dentist",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to visit the _____ for a check-up.",
+      "acceptedAnswers": [
+        "dentist"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn đến nha sĩ kiểm tra."
+    },
+    {
+      "id": "medical-visits-dentist-q2",
+      "itemId": "medical-visits-dentist",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ about tooth pain?",
+      "acceptedAnswers": [
+        "dentist"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi nha sĩ về đau răng không?"
+    },
+    {
+      "id": "medical-visits-dentist-q3",
+      "itemId": "medical-visits-dentist",
+      "type": "cloze",
+      "prompt": "I think I should visit the _____ for a check-up.",
+      "acceptedAnswers": [
+        "dentist"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên đến nha sĩ kiểm tra."
+    },
+    {
+      "id": "medical-visits-dentist-q4",
+      "itemId": "medical-visits-dentist",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to ask the _____ about tooth pain.",
+      "acceptedAnswers": [
+        "dentist"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách hỏi nha sĩ về đau răng."
+    },
+    {
+      "id": "medical-visits-patient-q1",
+      "itemId": "medical-visits-patient",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to help a _____ fill in a form.",
+      "acceptedAnswers": [
+        "patient"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn giúp bệnh nhân điền đơn."
+    },
+    {
+      "id": "medical-visits-patient-q2",
+      "itemId": "medical-visits-patient",
+      "type": "cloze",
+      "prompt": "Could you help me ask a _____ about symptoms?",
+      "acceptedAnswers": [
+        "patient"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi bệnh nhân về triệu chứng không?"
+    },
+    {
+      "id": "medical-visits-patient-q3",
+      "itemId": "medical-visits-patient",
+      "type": "cloze",
+      "prompt": "I think I should help a _____ fill in a form.",
+      "acceptedAnswers": [
+        "patient"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên giúp bệnh nhân điền đơn."
+    },
+    {
+      "id": "medical-visits-patient-q4",
+      "itemId": "medical-visits-patient",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to ask a _____ about symptoms.",
+      "acceptedAnswers": [
+        "patient"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách hỏi bệnh nhân về triệu chứng."
+    },
+    {
+      "id": "medical-visits-appointment-q1",
+      "itemId": "medical-visits-appointment",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to make an _____ at the clinic.",
+      "acceptedAnswers": [
+        "appointment"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn đặt cuộc hẹn tại phòng khám."
+    },
+    {
+      "id": "medical-visits-appointment-q2",
+      "itemId": "medical-visits-appointment",
+      "type": "cloze",
+      "prompt": "Could you help me cancel my _____ by phone?",
+      "acceptedAnswers": [
+        "appointment"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hủy cuộc hẹn qua điện thoại không?"
+    },
+    {
+      "id": "medical-visits-appointment-q3",
+      "itemId": "medical-visits-appointment",
+      "type": "cloze",
+      "prompt": "I think I should make an _____ at the clinic.",
+      "acceptedAnswers": [
+        "appointment"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên đặt cuộc hẹn tại phòng khám."
+    },
+    {
+      "id": "medical-visits-appointment-q4",
+      "itemId": "medical-visits-appointment",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to cancel my _____ by phone.",
+      "acceptedAnswers": [
+        "appointment"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách hủy cuộc hẹn qua điện thoại."
+    },
+    {
+      "id": "medical-visits-prescription-q1",
+      "itemId": "medical-visits-prescription",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to take my _____ to the pharmacy.",
+      "acceptedAnswers": [
+        "prescription"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn mang đơn thuốc tới nhà thuốc."
+    },
+    {
+      "id": "medical-visits-prescription-q2",
+      "itemId": "medical-visits-prescription",
+      "type": "cloze",
+      "prompt": "Could you help me ask the doctor about my _____?",
+      "acceptedAnswers": [
+        "prescription"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi bác sĩ về đơn thuốc không?"
+    },
+    {
+      "id": "medical-visits-prescription-q3",
+      "itemId": "medical-visits-prescription",
+      "type": "cloze",
+      "prompt": "I think I should take my _____ to the pharmacy.",
+      "acceptedAnswers": [
+        "prescription"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên mang đơn thuốc tới nhà thuốc."
+    },
+    {
+      "id": "medical-visits-prescription-q4",
+      "itemId": "medical-visits-prescription",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to ask the doctor about my _____.",
+      "acceptedAnswers": [
+        "prescription"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách hỏi bác sĩ về đơn thuốc."
+    },
+    {
+      "id": "medical-visits-medicine-q1",
+      "itemId": "medical-visits-medicine",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to ask a pharmacist about the _____.",
+      "acceptedAnswers": [
+        "medicine"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn hỏi dược sĩ về thuốc."
+    },
+    {
+      "id": "medical-visits-medicine-q2",
+      "itemId": "medical-visits-medicine",
+      "type": "cloze",
+      "prompt": "Could you help me read the label on the _____?",
+      "acceptedAnswers": [
+        "medicine"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc nhãn thuốc không?"
+    },
+    {
+      "id": "medical-visits-medicine-q3",
+      "itemId": "medical-visits-medicine",
+      "type": "cloze",
+      "prompt": "I think I should ask a pharmacist about the _____.",
+      "acceptedAnswers": [
+        "medicine"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên hỏi dược sĩ về thuốc."
+    },
+    {
+      "id": "medical-visits-medicine-q4",
+      "itemId": "medical-visits-medicine",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to read the label on the _____.",
+      "acceptedAnswers": [
+        "medicine"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách đọc nhãn thuốc."
+    },
+    {
+      "id": "medical-visits-pharmacy-q1",
+      "itemId": "medical-visits-pharmacy",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to find the nearest _____.",
+      "acceptedAnswers": [
+        "pharmacy"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn tìm nhà thuốc gần nhất."
+    },
+    {
+      "id": "medical-visits-pharmacy-q2",
+      "itemId": "medical-visits-pharmacy",
+      "type": "cloze",
+      "prompt": "Could you help me take a prescription to the _____?",
+      "acceptedAnswers": [
+        "pharmacy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mang đơn thuốc đến nhà thuốc không?"
+    },
+    {
+      "id": "medical-visits-pharmacy-q3",
+      "itemId": "medical-visits-pharmacy",
+      "type": "cloze",
+      "prompt": "I think I should find the nearest _____.",
+      "acceptedAnswers": [
+        "pharmacy"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên tìm nhà thuốc gần nhất."
+    },
+    {
+      "id": "medical-visits-pharmacy-q4",
+      "itemId": "medical-visits-pharmacy",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to take a prescription to the _____.",
+      "acceptedAnswers": [
+        "pharmacy"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách mang đơn thuốc đến nhà thuốc."
+    },
+    {
+      "id": "medical-visits-check-up-q1",
+      "itemId": "medical-visits-check-up",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to book a routine _____.",
+      "acceptedAnswers": [
+        "check-up"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn đặt buổi khám kiểm tra định kỳ."
+    },
+    {
+      "id": "medical-visits-check-up-q2",
+      "itemId": "medical-visits-check-up",
+      "type": "cloze",
+      "prompt": "Could you help me visit the dentist for a _____?",
+      "acceptedAnswers": [
+        "check-up"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đến nha sĩ để buổi khám kiểm tra không?"
+    },
+    {
+      "id": "medical-visits-check-up-q3",
+      "itemId": "medical-visits-check-up",
+      "type": "cloze",
+      "prompt": "I think I should book a routine _____.",
+      "acceptedAnswers": [
+        "check-up"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên đặt buổi khám kiểm tra định kỳ."
+    },
+    {
+      "id": "medical-visits-check-up-q4",
+      "itemId": "medical-visits-check-up",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to visit the dentist for a _____.",
+      "acceptedAnswers": [
+        "check-up"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách đến nha sĩ để buổi khám kiểm tra."
+    },
+    {
+      "id": "medical-visits-thermometer-q1",
+      "itemId": "medical-visits-thermometer",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to use a _____ to check my temperature.",
+      "acceptedAnswers": [
+        "thermometer"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn dùng nhiệt kế đo nhiệt độ."
+    },
+    {
+      "id": "medical-visits-thermometer-q2",
+      "itemId": "medical-visits-thermometer",
+      "type": "cloze",
+      "prompt": "Could you help me clean the _____ after use?",
+      "acceptedAnswers": [
+        "thermometer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lau nhiệt kế sau sử dụng không?"
+    },
+    {
+      "id": "medical-visits-thermometer-q3",
+      "itemId": "medical-visits-thermometer",
+      "type": "cloze",
+      "prompt": "I think I should use a _____ to check my temperature.",
+      "acceptedAnswers": [
+        "thermometer"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên dùng nhiệt kế đo nhiệt độ."
+    },
+    {
+      "id": "medical-visits-thermometer-q4",
+      "itemId": "medical-visits-thermometer",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to clean the _____ after use.",
+      "acceptedAnswers": [
+        "thermometer"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách lau nhiệt kế sau sử dụng."
+    }
+  ]
+}

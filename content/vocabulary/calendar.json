@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "calendar",
+  "topicId": "time",
+  "title": "Dates & calendar",
+  "description": "Ngày tháng và lịch",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "calendar-calendar",
+      "term": "calendar",
+      "meaningVi": "lịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to mark the date on my calendar.",
+          "translation": "Tôi cần đánh dấu ngày trên lịch."
+        },
+        {
+          "text": "I plan to check the calendar before booking.",
+          "translation": "Tôi định xem lịch trước đặt chỗ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "mark the date on my calendar",
+          "translation": "đánh dấu ngày trên lịch"
+        },
+        {
+          "text": "check the calendar before booking",
+          "translation": "xem lịch trước đặt chỗ"
+        }
+      ]
+    },
+    {
+      "id": "calendar-date",
+      "term": "date",
+      "meaningVi": "ngày tháng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to confirm the date of the meeting.",
+          "translation": "Tôi cần xác nhận ngày tháng cuộc họp."
+        },
+        {
+          "text": "I plan to write the date on the form.",
+          "translation": "Tôi định ghi ngày tháng trên đơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "confirm the date of the meeting",
+          "translation": "xác nhận ngày tháng cuộc họp"
+        },
+        {
+          "text": "write the date on the form",
+          "translation": "ghi ngày tháng trên đơn"
+        }
+      ]
+    },
+    {
+      "id": "calendar-week",
+      "term": "week",
+      "meaningVi": "tuần",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to plan meals for the week.",
+          "translation": "Tôi cần lên bữa ăn cho tuần."
+        },
+        {
+          "text": "I plan to take a week off work.",
+          "translation": "Tôi định nghỉ làm một tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan meals for the week",
+          "translation": "lên bữa ăn cho tuần"
+        },
+        {
+          "text": "take a week off work",
+          "translation": "nghỉ làm một tuần"
+        }
+      ]
+    },
+    {
+      "id": "calendar-month",
+      "term": "month",
+      "meaningVi": "tháng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to set a goal for the month.",
+          "translation": "Tôi cần đặt mục tiêu cho tháng."
+        },
+        {
+          "text": "I plan to visit my parents once a month.",
+          "translation": "Tôi định thăm bố mẹ mỗi tháng một lần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "set a goal for the month",
+          "translation": "đặt mục tiêu cho tháng"
+        },
+        {
+          "text": "visit my parents once a month",
+          "translation": "thăm bố mẹ mỗi tháng một lần"
+        }
+      ]
+    },
+    {
+      "id": "calendar-year",
+      "term": "year",
+      "meaningVi": "năm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to make plans for the new year.",
+          "translation": "Tôi cần lên kế hoạch năm mới."
+        },
+        {
+          "text": "I plan to travel twice a year.",
+          "translation": "Tôi định du lịch mỗi năm hai lần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make plans for the new year",
+          "translation": "lên kế hoạch năm mới"
+        },
+        {
+          "text": "travel twice a year",
+          "translation": "du lịch mỗi năm hai lần"
+        }
+      ]
+    },
+    {
+      "id": "calendar-decade",
+      "term": "decade",
+      "meaningVi": "thập kỷ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to make plans for the next decade.",
+          "translation": "Tôi cần lập kế hoạch cho thập kỷ tới."
+        },
+        {
+          "text": "I plan to look back over the past decade.",
+          "translation": "Tôi định nhìn lại thập kỷ qua."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make plans for the next decade",
+          "translation": "lập kế hoạch cho thập kỷ tới"
+        },
+        {
+          "text": "look back over the past decade",
+          "translation": "nhìn lại thập kỷ qua"
+        }
+      ]
+    },
+    {
+      "id": "calendar-public-holiday",
+      "term": "public holiday",
+      "meaningVi": "ngày nghỉ lễ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to plan a trip for a public holiday.",
+          "translation": "Tôi cần lên chuyến đi vào ngày nghỉ lễ."
+        },
+        {
+          "text": "I plan to check transport on a public holiday.",
+          "translation": "Tôi định kiểm tra xe vào ngày nghỉ lễ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan a trip for a public holiday",
+          "translation": "lên chuyến đi vào ngày nghỉ lễ"
+        },
+        {
+          "text": "check transport on a public holiday",
+          "translation": "kiểm tra xe vào ngày nghỉ lễ"
+        }
+      ]
+    },
+    {
+      "id": "calendar-birthday",
+      "term": "birthday",
+      "meaningVi": "sinh nhật",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to remember a friend's birthday.",
+          "translation": "Tôi cần nhớ sinh nhật bạn."
+        },
+        {
+          "text": "I plan to plan a surprise for a birthday.",
+          "translation": "Tôi định lên bất ngờ cho sinh nhật."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "remember a friend's birthday",
+          "translation": "nhớ sinh nhật bạn"
+        },
+        {
+          "text": "plan a surprise for a birthday",
+          "translation": "lên bất ngờ cho sinh nhật"
+        }
+      ]
+    },
+    {
+      "id": "calendar-anniversary",
+      "term": "anniversary",
+      "meaningVi": "ngày kỷ niệm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to celebrate a wedding anniversary.",
+          "translation": "Tôi cần mừng ngày kỷ niệm cưới."
+        },
+        {
+          "text": "I plan to plan dinner for our anniversary.",
+          "translation": "Tôi định lên bữa tối cho ngày kỷ niệm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "celebrate a wedding anniversary",
+          "translation": "mừng ngày kỷ niệm cưới"
+        },
+        {
+          "text": "plan dinner for our anniversary",
+          "translation": "lên bữa tối cho ngày kỷ niệm"
+        }
+      ]
+    },
+    {
+      "id": "calendar-fortnight",
+      "term": "fortnight",
+      "meaningVi": "hai tuần",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stay for a fortnight.",
+          "translation": "Tôi cần ở hai tuần."
+        },
+        {
+          "text": "I plan to finish a project in a fortnight.",
+          "translation": "Tôi định xong dự án trong hai tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stay for a fortnight",
+          "translation": "ở hai tuần"
+        },
+        {
+          "text": "finish a project in a fortnight",
+          "translation": "xong dự án trong hai tuần"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "calendar-calendar-q1",
+      "itemId": "calendar-calendar",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to mark the date on my _____.",
+      "acceptedAnswers": [
+        "calendar"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đánh dấu ngày trên lịch."
+    },
+    {
+      "id": "calendar-calendar-q2",
+      "itemId": "calendar-calendar",
+      "type": "cloze",
+      "prompt": "Could you help me check the _____ before booking?",
+      "acceptedAnswers": [
+        "calendar"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xem lịch trước đặt chỗ không?"
+    },
+    {
+      "id": "calendar-calendar-q3",
+      "itemId": "calendar-calendar",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to mark the date on my _____.",
+      "acceptedAnswers": [
+        "calendar"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đánh dấu ngày trên lịch."
+    },
+    {
+      "id": "calendar-calendar-q4",
+      "itemId": "calendar-calendar",
+      "type": "cloze",
+      "prompt": "Next time, I will check the _____ before booking.",
+      "acceptedAnswers": [
+        "calendar"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xem lịch trước đặt chỗ."
+    },
+    {
+      "id": "calendar-date-q1",
+      "itemId": "calendar-date",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to confirm the _____ of the meeting.",
+      "acceptedAnswers": [
+        "date"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần xác nhận ngày tháng cuộc họp."
+    },
+    {
+      "id": "calendar-date-q2",
+      "itemId": "calendar-date",
+      "type": "cloze",
+      "prompt": "Could you help me write the _____ on the form?",
+      "acceptedAnswers": [
+        "date"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ghi ngày tháng trên đơn không?"
+    },
+    {
+      "id": "calendar-date-q3",
+      "itemId": "calendar-date",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to confirm the _____ of the meeting.",
+      "acceptedAnswers": [
+        "date"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn xác nhận ngày tháng cuộc họp."
+    },
+    {
+      "id": "calendar-date-q4",
+      "itemId": "calendar-date",
+      "type": "cloze",
+      "prompt": "Next time, I will write the _____ on the form.",
+      "acceptedAnswers": [
+        "date"
+      ],
+      "explanationVi": "Lần sau tôi sẽ ghi ngày tháng trên đơn."
+    },
+    {
+      "id": "calendar-week-q1",
+      "itemId": "calendar-week",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to plan meals for the _____.",
+      "acceptedAnswers": [
+        "week"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần lên bữa ăn cho tuần."
+    },
+    {
+      "id": "calendar-week-q2",
+      "itemId": "calendar-week",
+      "type": "cloze",
+      "prompt": "Could you help me take a _____ off work?",
+      "acceptedAnswers": [
+        "week"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghỉ làm một tuần không?"
+    },
+    {
+      "id": "calendar-week-q3",
+      "itemId": "calendar-week",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to plan meals for the _____.",
+      "acceptedAnswers": [
+        "week"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn lên bữa ăn cho tuần."
+    },
+    {
+      "id": "calendar-week-q4",
+      "itemId": "calendar-week",
+      "type": "cloze",
+      "prompt": "Next time, I will take a _____ off work.",
+      "acceptedAnswers": [
+        "week"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nghỉ làm một tuần."
+    },
+    {
+      "id": "calendar-month-q1",
+      "itemId": "calendar-month",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to set a goal for the _____.",
+      "acceptedAnswers": [
+        "month"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đặt mục tiêu cho tháng."
+    },
+    {
+      "id": "calendar-month-q2",
+      "itemId": "calendar-month",
+      "type": "cloze",
+      "prompt": "Could you help me visit my parents once a _____?",
+      "acceptedAnswers": [
+        "month"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm bố mẹ mỗi tháng một lần không?"
+    },
+    {
+      "id": "calendar-month-q3",
+      "itemId": "calendar-month",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to set a goal for the _____.",
+      "acceptedAnswers": [
+        "month"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đặt mục tiêu cho tháng."
+    },
+    {
+      "id": "calendar-month-q4",
+      "itemId": "calendar-month",
+      "type": "cloze",
+      "prompt": "Next time, I will visit my parents once a _____.",
+      "acceptedAnswers": [
+        "month"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thăm bố mẹ mỗi tháng một lần."
+    },
+    {
+      "id": "calendar-year-q1",
+      "itemId": "calendar-year",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to make plans for the new _____.",
+      "acceptedAnswers": [
+        "year"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần lên kế hoạch năm mới."
+    },
+    {
+      "id": "calendar-year-q2",
+      "itemId": "calendar-year",
+      "type": "cloze",
+      "prompt": "Could you help me travel twice a _____?",
+      "acceptedAnswers": [
+        "year"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi du lịch mỗi năm hai lần không?"
+    },
+    {
+      "id": "calendar-year-q3",
+      "itemId": "calendar-year",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to make plans for the new _____.",
+      "acceptedAnswers": [
+        "year"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn lên kế hoạch năm mới."
+    },
+    {
+      "id": "calendar-year-q4",
+      "itemId": "calendar-year",
+      "type": "cloze",
+      "prompt": "Next time, I will travel twice a _____.",
+      "acceptedAnswers": [
+        "year"
+      ],
+      "explanationVi": "Lần sau tôi sẽ du lịch mỗi năm hai lần."
+    },
+    {
+      "id": "calendar-decade-q1",
+      "itemId": "calendar-decade",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to make plans for the next _____.",
+      "acceptedAnswers": [
+        "decade"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần lập kế hoạch cho thập kỷ tới."
+    },
+    {
+      "id": "calendar-decade-q2",
+      "itemId": "calendar-decade",
+      "type": "cloze",
+      "prompt": "Could you help me look back over the past _____?",
+      "acceptedAnswers": [
+        "decade"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhìn lại thập kỷ qua không?"
+    },
+    {
+      "id": "calendar-decade-q3",
+      "itemId": "calendar-decade",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to make plans for the next _____.",
+      "acceptedAnswers": [
+        "decade"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn lập kế hoạch cho thập kỷ tới."
+    },
+    {
+      "id": "calendar-decade-q4",
+      "itemId": "calendar-decade",
+      "type": "cloze",
+      "prompt": "Next time, I will look back over the past _____.",
+      "acceptedAnswers": [
+        "decade"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nhìn lại thập kỷ qua."
+    },
+    {
+      "id": "calendar-public-holiday-q1",
+      "itemId": "calendar-public-holiday",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to plan a trip for a _____.",
+      "acceptedAnswers": [
+        "public holiday"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần lên chuyến đi vào ngày nghỉ lễ."
+    },
+    {
+      "id": "calendar-public-holiday-q2",
+      "itemId": "calendar-public-holiday",
+      "type": "cloze",
+      "prompt": "Could you help me check transport on a _____?",
+      "acceptedAnswers": [
+        "public holiday"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra xe vào ngày nghỉ lễ không?"
+    },
+    {
+      "id": "calendar-public-holiday-q3",
+      "itemId": "calendar-public-holiday",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to plan a trip for a _____.",
+      "acceptedAnswers": [
+        "public holiday"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn lên chuyến đi vào ngày nghỉ lễ."
+    },
+    {
+      "id": "calendar-public-holiday-q4",
+      "itemId": "calendar-public-holiday",
+      "type": "cloze",
+      "prompt": "Next time, I will check transport on a _____.",
+      "acceptedAnswers": [
+        "public holiday"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra xe vào ngày nghỉ lễ."
+    },
+    {
+      "id": "calendar-birthday-q1",
+      "itemId": "calendar-birthday",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to remember a friend's _____.",
+      "acceptedAnswers": [
+        "birthday"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần nhớ sinh nhật bạn."
+    },
+    {
+      "id": "calendar-birthday-q2",
+      "itemId": "calendar-birthday",
+      "type": "cloze",
+      "prompt": "Could you help me plan a surprise for a _____?",
+      "acceptedAnswers": [
+        "birthday"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lên bất ngờ cho sinh nhật không?"
+    },
+    {
+      "id": "calendar-birthday-q3",
+      "itemId": "calendar-birthday",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to remember a friend's _____.",
+      "acceptedAnswers": [
+        "birthday"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn nhớ sinh nhật bạn."
+    },
+    {
+      "id": "calendar-birthday-q4",
+      "itemId": "calendar-birthday",
+      "type": "cloze",
+      "prompt": "Next time, I will plan a surprise for a _____.",
+      "acceptedAnswers": [
+        "birthday"
+      ],
+      "explanationVi": "Lần sau tôi sẽ lên bất ngờ cho sinh nhật."
+    },
+    {
+      "id": "calendar-anniversary-q1",
+      "itemId": "calendar-anniversary",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to celebrate a wedding _____.",
+      "acceptedAnswers": [
+        "anniversary"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần mừng ngày kỷ niệm cưới."
+    },
+    {
+      "id": "calendar-anniversary-q2",
+      "itemId": "calendar-anniversary",
+      "type": "cloze",
+      "prompt": "Could you help me plan dinner for our _____?",
+      "acceptedAnswers": [
+        "anniversary"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lên bữa tối cho ngày kỷ niệm không?"
+    },
+    {
+      "id": "calendar-anniversary-q3",
+      "itemId": "calendar-anniversary",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to celebrate a wedding _____.",
+      "acceptedAnswers": [
+        "anniversary"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn mừng ngày kỷ niệm cưới."
+    },
+    {
+      "id": "calendar-anniversary-q4",
+      "itemId": "calendar-anniversary",
+      "type": "cloze",
+      "prompt": "Next time, I will plan dinner for our _____.",
+      "acceptedAnswers": [
+        "anniversary"
+      ],
+      "explanationVi": "Lần sau tôi sẽ lên bữa tối cho ngày kỷ niệm."
+    },
+    {
+      "id": "calendar-fortnight-q1",
+      "itemId": "calendar-fortnight",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to stay for a _____.",
+      "acceptedAnswers": [
+        "fortnight"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần ở hai tuần."
+    },
+    {
+      "id": "calendar-fortnight-q2",
+      "itemId": "calendar-fortnight",
+      "type": "cloze",
+      "prompt": "Could you help me finish a project in a _____?",
+      "acceptedAnswers": [
+        "fortnight"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xong dự án trong hai tuần không?"
+    },
+    {
+      "id": "calendar-fortnight-q3",
+      "itemId": "calendar-fortnight",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to stay for a _____.",
+      "acceptedAnswers": [
+        "fortnight"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn ở hai tuần."
+    },
+    {
+      "id": "calendar-fortnight-q4",
+      "itemId": "calendar-fortnight",
+      "type": "cloze",
+      "prompt": "Next time, I will finish a project in a _____.",
+      "acceptedAnswers": [
+        "fortnight"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xong dự án trong hai tuần."
+    }
+  ]
+}

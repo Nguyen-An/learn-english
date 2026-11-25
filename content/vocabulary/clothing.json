@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "id": "clothing",
+  "topicId": "shopping-money",
+  "title": "Clothes",
+  "description": "Quần áo",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "clothing-shirt",
+      "term": "shirt",
+      "meaningVi": "áo sơ mi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a white shirt for work.",
+          "translation": "Tôi muốn mua áo sơ mi trắng đi làm."
+        },
+        {
+          "text": "I need to try on a cotton shirt.",
+          "translation": "Tôi cần thử áo sơ mi cotton."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a white shirt for work",
+          "translation": "mua áo sơ mi trắng đi làm"
+        },
+        {
+          "text": "try on a cotton shirt",
+          "translation": "thử áo sơ mi cotton"
+        }
+      ]
+    },
+    {
+      "id": "clothing-t-shirt",
+      "term": "T-shirt",
+      "meaningVi": "áo phông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to choose a loose T-shirt.",
+          "translation": "Tôi muốn chọn áo phông rộng."
+        },
+        {
+          "text": "I need to buy a printed T-shirt.",
+          "translation": "Tôi cần mua áo phông có hình in."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a loose T-shirt",
+          "translation": "chọn áo phông rộng"
+        },
+        {
+          "text": "buy a printed T-shirt",
+          "translation": "mua áo phông có hình in"
+        }
+      ]
+    },
+    {
+      "id": "clothing-trousers",
+      "term": "trousers",
+      "meaningVi": "quần dài",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on black trousers.",
+          "translation": "Tôi muốn thử quần dài đen."
+        },
+        {
+          "text": "I need to look for comfortable trousers.",
+          "translation": "Tôi cần tìm quần dài thoải mái."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on black trousers",
+          "translation": "thử quần dài đen"
+        },
+        {
+          "text": "look for comfortable trousers",
+          "translation": "tìm quần dài thoải mái"
+        }
+      ]
+    },
+    {
+      "id": "clothing-jeans",
+      "term": "jeans",
+      "meaningVi": "quần bò",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a pair of jeans.",
+          "translation": "Tôi muốn mua một chiếc quần bò."
+        },
+        {
+          "text": "I need to choose dark blue jeans.",
+          "translation": "Tôi cần chọn quần bò xanh đậm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a pair of jeans",
+          "translation": "mua một chiếc quần bò"
+        },
+        {
+          "text": "choose dark blue jeans",
+          "translation": "chọn quần bò xanh đậm"
+        }
+      ]
+    },
+    {
+      "id": "clothing-dress",
+      "term": "dress",
+      "meaningVi": "váy liền",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on a summer dress.",
+          "translation": "Tôi muốn thử váy liền mùa hè."
+        },
+        {
+          "text": "I need to choose a dress for a wedding.",
+          "translation": "Tôi cần chọn váy liền dự đám cưới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a summer dress",
+          "translation": "thử váy liền mùa hè"
+        },
+        {
+          "text": "choose a dress for a wedding",
+          "translation": "chọn váy liền dự đám cưới"
+        }
+      ]
+    },
+    {
+      "id": "clothing-skirt",
+      "term": "skirt",
+      "meaningVi": "chân váy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a long skirt.",
+          "translation": "Tôi muốn mua chân váy dài."
+        },
+        {
+          "text": "I need to match the skirt with a blouse.",
+          "translation": "Tôi cần phối chân váy với áo kiểu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a long skirt",
+          "translation": "mua chân váy dài"
+        },
+        {
+          "text": "match the skirt with a blouse",
+          "translation": "phối chân váy với áo kiểu"
+        }
+      ]
+    },
+    {
+      "id": "clothing-jacket",
+      "term": "jacket",
+      "meaningVi": "áo khoác ngắn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try on a waterproof jacket.",
+          "translation": "Tôi muốn thử áo khoác ngắn chống nước."
+        },
+        {
+          "text": "I need to choose a warm jacket.",
+          "translation": "Tôi cần chọn áo khoác ngắn ấm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a waterproof jacket",
+          "translation": "thử áo khoác ngắn chống nước"
+        },
+        {
+          "text": "choose a warm jacket",
+          "translation": "chọn áo khoác ngắn ấm"
+        }
+      ]
+    },
+    {
+      "id": "clothing-coat",
+      "term": "coat",
+      "meaningVi": "áo khoác dài",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy a winter coat.",
+          "translation": "Tôi muốn mua áo khoác dài mùa đông."
+        },
+        {
+          "text": "I need to hang up my new coat.",
+          "translation": "Tôi cần treo áo khoác dài mới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a winter coat",
+          "translation": "mua áo khoác dài mùa đông"
+        },
+        {
+          "text": "hang up my new coat",
+          "translation": "treo áo khoác dài mới"
+        }
+      ]
+    },
+    {
+      "id": "clothing-sweater",
+      "term": "sweater",
+      "meaningVi": "áo len",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to look for a wool sweater.",
+          "translation": "Tôi muốn tìm áo len bằng len."
+        },
+        {
+          "text": "I need to buy a soft sweater.",
+          "translation": "Tôi cần mua áo len mềm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look for a wool sweater",
+          "translation": "tìm áo len bằng len"
+        },
+        {
+          "text": "buy a soft sweater",
+          "translation": "mua áo len mềm"
+        }
+      ]
+    },
+    {
+      "id": "clothing-shorts",
+      "term": "shorts",
+      "meaningVi": "quần soóc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy shorts for the beach.",
+          "translation": "Tôi muốn mua quần soóc đi biển."
+        },
+        {
+          "text": "I need to choose lightweight shorts.",
+          "translation": "Tôi cần chọn quần soóc nhẹ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy shorts for the beach",
+          "translation": "mua quần soóc đi biển"
+        },
+        {
+          "text": "choose lightweight shorts",
+          "translation": "chọn quần soóc nhẹ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "clothing-shirt-q1",
+      "itemId": "clothing-shirt",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a white _____ for work.",
+      "acceptedAnswers": [
+        "shirt"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua áo sơ mi trắng đi làm."
+    },
+    {
+      "id": "clothing-shirt-q2",
+      "itemId": "clothing-shirt",
+      "type": "cloze",
+      "prompt": "Before paying, I should try on a cotton _____.",
+      "acceptedAnswers": [
+        "shirt"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thử áo sơ mi cotton."
+    },
+    {
+      "id": "clothing-shirt-q3",
+      "itemId": "clothing-shirt",
+      "type": "cloze",
+      "prompt": "Could you help me buy a white _____ for work?",
+      "acceptedAnswers": [
+        "shirt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua áo sơ mi trắng đi làm không?"
+    },
+    {
+      "id": "clothing-shirt-q4",
+      "itemId": "clothing-shirt",
+      "type": "cloze",
+      "prompt": "Next time, I will try on a cotton _____.",
+      "acceptedAnswers": [
+        "shirt"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thử áo sơ mi cotton."
+    },
+    {
+      "id": "clothing-t-shirt-q1",
+      "itemId": "clothing-t-shirt",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to choose a loose _____.",
+      "acceptedAnswers": [
+        "T-shirt",
+        "t shirt"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định chọn áo phông rộng."
+    },
+    {
+      "id": "clothing-t-shirt-q2",
+      "itemId": "clothing-t-shirt",
+      "type": "cloze",
+      "prompt": "Before paying, I should buy a printed _____.",
+      "acceptedAnswers": [
+        "T-shirt",
+        "t shirt"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mua áo phông có hình in."
+    },
+    {
+      "id": "clothing-t-shirt-q3",
+      "itemId": "clothing-t-shirt",
+      "type": "cloze",
+      "prompt": "Could you help me choose a loose _____?",
+      "acceptedAnswers": [
+        "T-shirt",
+        "t shirt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn áo phông rộng không?"
+    },
+    {
+      "id": "clothing-t-shirt-q4",
+      "itemId": "clothing-t-shirt",
+      "type": "cloze",
+      "prompt": "Next time, I will buy a printed _____.",
+      "acceptedAnswers": [
+        "T-shirt",
+        "t shirt"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mua áo phông có hình in."
+    },
+    {
+      "id": "clothing-trousers-q1",
+      "itemId": "clothing-trousers",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on black _____.",
+      "acceptedAnswers": [
+        "trousers",
+        "pants"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử quần dài đen."
+    },
+    {
+      "id": "clothing-trousers-q2",
+      "itemId": "clothing-trousers",
+      "type": "cloze",
+      "prompt": "Before paying, I should look for comfortable _____.",
+      "acceptedAnswers": [
+        "trousers",
+        "pants"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên tìm quần dài thoải mái."
+    },
+    {
+      "id": "clothing-trousers-q3",
+      "itemId": "clothing-trousers",
+      "type": "cloze",
+      "prompt": "Could you help me try on black _____?",
+      "acceptedAnswers": [
+        "trousers",
+        "pants"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử quần dài đen không?"
+    },
+    {
+      "id": "clothing-trousers-q4",
+      "itemId": "clothing-trousers",
+      "type": "cloze",
+      "prompt": "Next time, I will look for comfortable _____.",
+      "acceptedAnswers": [
+        "trousers",
+        "pants"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm quần dài thoải mái."
+    },
+    {
+      "id": "clothing-jeans-q1",
+      "itemId": "clothing-jeans",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a pair of _____.",
+      "acceptedAnswers": [
+        "jeans"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua một chiếc quần bò."
+    },
+    {
+      "id": "clothing-jeans-q2",
+      "itemId": "clothing-jeans",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose dark blue _____.",
+      "acceptedAnswers": [
+        "jeans"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn quần bò xanh đậm."
+    },
+    {
+      "id": "clothing-jeans-q3",
+      "itemId": "clothing-jeans",
+      "type": "cloze",
+      "prompt": "Could you help me buy a pair of _____?",
+      "acceptedAnswers": [
+        "jeans"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua một chiếc quần bò không?"
+    },
+    {
+      "id": "clothing-jeans-q4",
+      "itemId": "clothing-jeans",
+      "type": "cloze",
+      "prompt": "Next time, I will choose dark blue _____.",
+      "acceptedAnswers": [
+        "jeans"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn quần bò xanh đậm."
+    },
+    {
+      "id": "clothing-dress-q1",
+      "itemId": "clothing-dress",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on a summer _____.",
+      "acceptedAnswers": [
+        "dress"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử váy liền mùa hè."
+    },
+    {
+      "id": "clothing-dress-q2",
+      "itemId": "clothing-dress",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose a _____ for a wedding.",
+      "acceptedAnswers": [
+        "dress"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn váy liền dự đám cưới."
+    },
+    {
+      "id": "clothing-dress-q3",
+      "itemId": "clothing-dress",
+      "type": "cloze",
+      "prompt": "Could you help me try on a summer _____?",
+      "acceptedAnswers": [
+        "dress"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử váy liền mùa hè không?"
+    },
+    {
+      "id": "clothing-dress-q4",
+      "itemId": "clothing-dress",
+      "type": "cloze",
+      "prompt": "Next time, I will choose a _____ for a wedding.",
+      "acceptedAnswers": [
+        "dress"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn váy liền dự đám cưới."
+    },
+    {
+      "id": "clothing-skirt-q1",
+      "itemId": "clothing-skirt",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a long _____.",
+      "acceptedAnswers": [
+        "skirt"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua chân váy dài."
+    },
+    {
+      "id": "clothing-skirt-q2",
+      "itemId": "clothing-skirt",
+      "type": "cloze",
+      "prompt": "Before paying, I should match the _____ with a blouse.",
+      "acceptedAnswers": [
+        "skirt"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên phối chân váy với áo kiểu."
+    },
+    {
+      "id": "clothing-skirt-q3",
+      "itemId": "clothing-skirt",
+      "type": "cloze",
+      "prompt": "Could you help me buy a long _____?",
+      "acceptedAnswers": [
+        "skirt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua chân váy dài không?"
+    },
+    {
+      "id": "clothing-skirt-q4",
+      "itemId": "clothing-skirt",
+      "type": "cloze",
+      "prompt": "Next time, I will match the _____ with a blouse.",
+      "acceptedAnswers": [
+        "skirt"
+      ],
+      "explanationVi": "Lần sau tôi sẽ phối chân váy với áo kiểu."
+    },
+    {
+      "id": "clothing-jacket-q1",
+      "itemId": "clothing-jacket",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to try on a waterproof _____.",
+      "acceptedAnswers": [
+        "jacket"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử áo khoác ngắn chống nước."
+    },
+    {
+      "id": "clothing-jacket-q2",
+      "itemId": "clothing-jacket",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose a warm _____.",
+      "acceptedAnswers": [
+        "jacket"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn áo khoác ngắn ấm."
+    },
+    {
+      "id": "clothing-jacket-q3",
+      "itemId": "clothing-jacket",
+      "type": "cloze",
+      "prompt": "Could you help me try on a waterproof _____?",
+      "acceptedAnswers": [
+        "jacket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử áo khoác ngắn chống nước không?"
+    },
+    {
+      "id": "clothing-jacket-q4",
+      "itemId": "clothing-jacket",
+      "type": "cloze",
+      "prompt": "Next time, I will choose a warm _____.",
+      "acceptedAnswers": [
+        "jacket"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn áo khoác ngắn ấm."
+    },
+    {
+      "id": "clothing-coat-q1",
+      "itemId": "clothing-coat",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy a winter _____.",
+      "acceptedAnswers": [
+        "coat"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua áo khoác dài mùa đông."
+    },
+    {
+      "id": "clothing-coat-q2",
+      "itemId": "clothing-coat",
+      "type": "cloze",
+      "prompt": "Before paying, I should hang up my new _____.",
+      "acceptedAnswers": [
+        "coat"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên treo áo khoác dài mới."
+    },
+    {
+      "id": "clothing-coat-q3",
+      "itemId": "clothing-coat",
+      "type": "cloze",
+      "prompt": "Could you help me buy a winter _____?",
+      "acceptedAnswers": [
+        "coat"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua áo khoác dài mùa đông không?"
+    },
+    {
+      "id": "clothing-coat-q4",
+      "itemId": "clothing-coat",
+      "type": "cloze",
+      "prompt": "Next time, I will hang up my new _____.",
+      "acceptedAnswers": [
+        "coat"
+      ],
+      "explanationVi": "Lần sau tôi sẽ treo áo khoác dài mới."
+    },
+    {
+      "id": "clothing-sweater-q1",
+      "itemId": "clothing-sweater",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to look for a wool _____.",
+      "acceptedAnswers": [
+        "sweater"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tìm áo len bằng len."
+    },
+    {
+      "id": "clothing-sweater-q2",
+      "itemId": "clothing-sweater",
+      "type": "cloze",
+      "prompt": "Before paying, I should buy a soft _____.",
+      "acceptedAnswers": [
+        "sweater"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mua áo len mềm."
+    },
+    {
+      "id": "clothing-sweater-q3",
+      "itemId": "clothing-sweater",
+      "type": "cloze",
+      "prompt": "Could you help me look for a wool _____?",
+      "acceptedAnswers": [
+        "sweater"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm áo len bằng len không?"
+    },
+    {
+      "id": "clothing-sweater-q4",
+      "itemId": "clothing-sweater",
+      "type": "cloze",
+      "prompt": "Next time, I will buy a soft _____.",
+      "acceptedAnswers": [
+        "sweater"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mua áo len mềm."
+    },
+    {
+      "id": "clothing-shorts-q1",
+      "itemId": "clothing-shorts",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to buy _____ for the beach.",
+      "acceptedAnswers": [
+        "shorts"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua quần soóc đi biển."
+    },
+    {
+      "id": "clothing-shorts-q2",
+      "itemId": "clothing-shorts",
+      "type": "cloze",
+      "prompt": "Before paying, I should choose lightweight _____.",
+      "acceptedAnswers": [
+        "shorts"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chọn quần soóc nhẹ."
+    },
+    {
+      "id": "clothing-shorts-q3",
+      "itemId": "clothing-shorts",
+      "type": "cloze",
+      "prompt": "Could you help me buy _____ for the beach?",
+      "acceptedAnswers": [
+        "shorts"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua quần soóc đi biển không?"
+    },
+    {
+      "id": "clothing-shorts-q4",
+      "itemId": "clothing-shorts",
+      "type": "cloze",
+      "prompt": "Next time, I will choose lightweight _____.",
+      "acceptedAnswers": [
+        "shorts"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chọn quần soóc nhẹ."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "symptoms",
+  "topicId": "health",
+  "title": "Feeling unwell",
+  "description": "Những triệu chứng thường gặp",
+  "level": "A2",
+  "order": 2,
+  "items": [
+    {
+      "id": "symptoms-headache",
+      "term": "headache",
+      "meaningVi": "đau đầu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to tell a doctor about my headache.",
+          "translation": "Tôi cần kể với bác sĩ về đau đầu."
+        },
+        {
+          "text": "I would like to rest because of a headache.",
+          "translation": "Tôi muốn nghỉ vì đau đầu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "tell a doctor about my headache",
+          "translation": "kể với bác sĩ về đau đầu"
+        },
+        {
+          "text": "rest because of a headache",
+          "translation": "nghỉ vì đau đầu"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-fever",
+      "term": "fever",
+      "meaningVi": "sốt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check whether I have a fever.",
+          "translation": "Tôi cần kiểm tra xem có sốt không."
+        },
+        {
+          "text": "I would like to stay home with a fever.",
+          "translation": "Tôi muốn ở nhà vì sốt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check whether I have a fever",
+          "translation": "kiểm tra xem có sốt không"
+        },
+        {
+          "text": "stay home with a fever",
+          "translation": "ở nhà vì sốt"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-cough",
+      "term": "cough",
+      "meaningVi": "ho",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to describe my cough to a doctor.",
+          "translation": "Tôi cần miêu tả cơn ho với bác sĩ."
+        },
+        {
+          "text": "I would like to cover my mouth during a cough.",
+          "translation": "Tôi muốn che miệng khi ho."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "describe my cough to a doctor",
+          "translation": "miêu tả cơn ho với bác sĩ"
+        },
+        {
+          "text": "cover my mouth during a cough",
+          "translation": "che miệng khi ho"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-cold",
+      "term": "cold",
+      "meaningVi": "cảm lạnh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stay home with a cold.",
+          "translation": "Tôi cần ở nhà vì cảm lạnh."
+        },
+        {
+          "text": "I would like to tell the doctor about my cold.",
+          "translation": "Tôi muốn kể với bác sĩ về cảm lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stay home with a cold",
+          "translation": "ở nhà vì cảm lạnh"
+        },
+        {
+          "text": "tell the doctor about my cold",
+          "translation": "kể với bác sĩ về cảm lạnh"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-sore-throat",
+      "term": "sore throat",
+      "meaningVi": "đau họng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to mention my sore throat at the clinic.",
+          "translation": "Tôi cần nói về đau họng tại phòng khám."
+        },
+        {
+          "text": "I would like to rest my voice with a sore throat.",
+          "translation": "Tôi muốn nghỉ giọng khi đau họng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "mention my sore throat at the clinic",
+          "translation": "nói về đau họng tại phòng khám"
+        },
+        {
+          "text": "rest my voice with a sore throat",
+          "translation": "nghỉ giọng khi đau họng"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-toothache",
+      "term": "toothache",
+      "meaningVi": "đau răng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to see a dentist about a toothache.",
+          "translation": "Tôi cần gặp nha sĩ vì đau răng."
+        },
+        {
+          "text": "I would like to describe when my toothache started.",
+          "translation": "Tôi muốn miêu tả lúc bắt đầu đau răng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "see a dentist about a toothache",
+          "translation": "gặp nha sĩ vì đau răng"
+        },
+        {
+          "text": "describe when my toothache started",
+          "translation": "miêu tả lúc bắt đầu đau răng"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-stomachache",
+      "term": "stomachache",
+      "meaningVi": "đau bụng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to explain my stomachache to the nurse.",
+          "translation": "Tôi cần giải thích đau bụng với y tá."
+        },
+        {
+          "text": "I would like to stay home because of a stomachache.",
+          "translation": "Tôi muốn ở nhà vì đau bụng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "explain my stomachache to the nurse",
+          "translation": "giải thích đau bụng với y tá"
+        },
+        {
+          "text": "stay home because of a stomachache",
+          "translation": "ở nhà vì đau bụng"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-rash",
+      "term": "rash",
+      "meaningVi": "phát ban",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to show the doctor a rash.",
+          "translation": "Tôi cần cho bác sĩ xem phát ban."
+        },
+        {
+          "text": "I would like to notice a rash on my arm.",
+          "translation": "Tôi muốn thấy phát ban trên tay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "show the doctor a rash",
+          "translation": "cho bác sĩ xem phát ban"
+        },
+        {
+          "text": "notice a rash on my arm",
+          "translation": "thấy phát ban trên tay"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-pain",
+      "term": "pain",
+      "meaningVi": "cơn đau",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to describe the pain clearly.",
+          "translation": "Tôi cần miêu tả cơn đau rõ ràng."
+        },
+        {
+          "text": "I would like to tell the nurse where the pain is.",
+          "translation": "Tôi muốn chỉ y tá vị trí cơn đau."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "describe the pain clearly",
+          "translation": "miêu tả cơn đau rõ ràng"
+        },
+        {
+          "text": "tell the nurse where the pain is",
+          "translation": "chỉ y tá vị trí cơn đau"
+        }
+      ]
+    },
+    {
+      "id": "symptoms-swelling",
+      "term": "swelling",
+      "meaningVi": "chỗ sưng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to show the doctor the swelling.",
+          "translation": "Tôi cần cho bác sĩ xem chỗ sưng."
+        },
+        {
+          "text": "I would like to check the swelling around my ankle.",
+          "translation": "Tôi muốn kiểm tra chỗ sưng quanh mắt cá."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "show the doctor the swelling",
+          "translation": "cho bác sĩ xem chỗ sưng"
+        },
+        {
+          "text": "check the swelling around my ankle",
+          "translation": "kiểm tra chỗ sưng quanh mắt cá"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "symptoms-headache-q1",
+      "itemId": "symptoms-headache",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to tell a doctor about my _____.",
+      "acceptedAnswers": [
+        "headache"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn kể với bác sĩ về đau đầu."
+    },
+    {
+      "id": "symptoms-headache-q2",
+      "itemId": "symptoms-headache",
+      "type": "cloze",
+      "prompt": "Could you help me rest because of a _____?",
+      "acceptedAnswers": [
+        "headache"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghỉ vì đau đầu không?"
+    },
+    {
+      "id": "symptoms-headache-q3",
+      "itemId": "symptoms-headache",
+      "type": "cloze",
+      "prompt": "I think I should tell a doctor about my _____.",
+      "acceptedAnswers": [
+        "headache"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên kể với bác sĩ về đau đầu."
+    },
+    {
+      "id": "symptoms-headache-q4",
+      "itemId": "symptoms-headache",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to rest because of a _____.",
+      "acceptedAnswers": [
+        "headache"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách nghỉ vì đau đầu."
+    },
+    {
+      "id": "symptoms-fever-q1",
+      "itemId": "symptoms-fever",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to check whether I have a _____.",
+      "acceptedAnswers": [
+        "fever"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn kiểm tra xem có sốt không."
+    },
+    {
+      "id": "symptoms-fever-q2",
+      "itemId": "symptoms-fever",
+      "type": "cloze",
+      "prompt": "Could you help me stay home with a _____?",
+      "acceptedAnswers": [
+        "fever"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ở nhà vì sốt không?"
+    },
+    {
+      "id": "symptoms-fever-q3",
+      "itemId": "symptoms-fever",
+      "type": "cloze",
+      "prompt": "I think I should check whether I have a _____.",
+      "acceptedAnswers": [
+        "fever"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên kiểm tra xem có sốt không."
+    },
+    {
+      "id": "symptoms-fever-q4",
+      "itemId": "symptoms-fever",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to stay home with a _____.",
+      "acceptedAnswers": [
+        "fever"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách ở nhà vì sốt."
+    },
+    {
+      "id": "symptoms-cough-q1",
+      "itemId": "symptoms-cough",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to describe my _____ to a doctor.",
+      "acceptedAnswers": [
+        "cough"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn miêu tả cơn ho với bác sĩ."
+    },
+    {
+      "id": "symptoms-cough-q2",
+      "itemId": "symptoms-cough",
+      "type": "cloze",
+      "prompt": "Could you help me cover my mouth during a _____?",
+      "acceptedAnswers": [
+        "cough"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi che miệng khi ho không?"
+    },
+    {
+      "id": "symptoms-cough-q3",
+      "itemId": "symptoms-cough",
+      "type": "cloze",
+      "prompt": "I think I should describe my _____ to a doctor.",
+      "acceptedAnswers": [
+        "cough"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên miêu tả cơn ho với bác sĩ."
+    },
+    {
+      "id": "symptoms-cough-q4",
+      "itemId": "symptoms-cough",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to cover my mouth during a _____.",
+      "acceptedAnswers": [
+        "cough"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách che miệng khi ho."
+    },
+    {
+      "id": "symptoms-cold-q1",
+      "itemId": "symptoms-cold",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to stay home with a _____.",
+      "acceptedAnswers": [
+        "cold"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn ở nhà vì cảm lạnh."
+    },
+    {
+      "id": "symptoms-cold-q2",
+      "itemId": "symptoms-cold",
+      "type": "cloze",
+      "prompt": "Could you help me tell the doctor about my _____?",
+      "acceptedAnswers": [
+        "cold"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kể với bác sĩ về cảm lạnh không?"
+    },
+    {
+      "id": "symptoms-cold-q3",
+      "itemId": "symptoms-cold",
+      "type": "cloze",
+      "prompt": "I think I should stay home with a _____.",
+      "acceptedAnswers": [
+        "cold"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên ở nhà vì cảm lạnh."
+    },
+    {
+      "id": "symptoms-cold-q4",
+      "itemId": "symptoms-cold",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to tell the doctor about my _____.",
+      "acceptedAnswers": [
+        "cold"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách kể với bác sĩ về cảm lạnh."
+    },
+    {
+      "id": "symptoms-sore-throat-q1",
+      "itemId": "symptoms-sore-throat",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to mention my _____ at the clinic.",
+      "acceptedAnswers": [
+        "sore throat"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn nói về đau họng tại phòng khám."
+    },
+    {
+      "id": "symptoms-sore-throat-q2",
+      "itemId": "symptoms-sore-throat",
+      "type": "cloze",
+      "prompt": "Could you help me rest my voice with a _____?",
+      "acceptedAnswers": [
+        "sore throat"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghỉ giọng khi đau họng không?"
+    },
+    {
+      "id": "symptoms-sore-throat-q3",
+      "itemId": "symptoms-sore-throat",
+      "type": "cloze",
+      "prompt": "I think I should mention my _____ at the clinic.",
+      "acceptedAnswers": [
+        "sore throat"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên nói về đau họng tại phòng khám."
+    },
+    {
+      "id": "symptoms-sore-throat-q4",
+      "itemId": "symptoms-sore-throat",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to rest my voice with a _____.",
+      "acceptedAnswers": [
+        "sore throat"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách nghỉ giọng khi đau họng."
+    },
+    {
+      "id": "symptoms-toothache-q1",
+      "itemId": "symptoms-toothache",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to see a dentist about a _____.",
+      "acceptedAnswers": [
+        "toothache"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn gặp nha sĩ vì đau răng."
+    },
+    {
+      "id": "symptoms-toothache-q2",
+      "itemId": "symptoms-toothache",
+      "type": "cloze",
+      "prompt": "Could you help me describe when my _____ started?",
+      "acceptedAnswers": [
+        "toothache"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi miêu tả lúc bắt đầu đau răng không?"
+    },
+    {
+      "id": "symptoms-toothache-q3",
+      "itemId": "symptoms-toothache",
+      "type": "cloze",
+      "prompt": "I think I should see a dentist about a _____.",
+      "acceptedAnswers": [
+        "toothache"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên gặp nha sĩ vì đau răng."
+    },
+    {
+      "id": "symptoms-toothache-q4",
+      "itemId": "symptoms-toothache",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to describe when my _____ started.",
+      "acceptedAnswers": [
+        "toothache"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách miêu tả lúc bắt đầu đau răng."
+    },
+    {
+      "id": "symptoms-stomachache-q1",
+      "itemId": "symptoms-stomachache",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to explain my _____ to the nurse.",
+      "acceptedAnswers": [
+        "stomachache"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn giải thích đau bụng với y tá."
+    },
+    {
+      "id": "symptoms-stomachache-q2",
+      "itemId": "symptoms-stomachache",
+      "type": "cloze",
+      "prompt": "Could you help me stay home because of a _____?",
+      "acceptedAnswers": [
+        "stomachache"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ở nhà vì đau bụng không?"
+    },
+    {
+      "id": "symptoms-stomachache-q3",
+      "itemId": "symptoms-stomachache",
+      "type": "cloze",
+      "prompt": "I think I should explain my _____ to the nurse.",
+      "acceptedAnswers": [
+        "stomachache"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên giải thích đau bụng với y tá."
+    },
+    {
+      "id": "symptoms-stomachache-q4",
+      "itemId": "symptoms-stomachache",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to stay home because of a _____.",
+      "acceptedAnswers": [
+        "stomachache"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách ở nhà vì đau bụng."
+    },
+    {
+      "id": "symptoms-rash-q1",
+      "itemId": "symptoms-rash",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to show the doctor a _____.",
+      "acceptedAnswers": [
+        "rash"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn cho bác sĩ xem phát ban."
+    },
+    {
+      "id": "symptoms-rash-q2",
+      "itemId": "symptoms-rash",
+      "type": "cloze",
+      "prompt": "Could you help me notice a _____ on my arm?",
+      "acceptedAnswers": [
+        "rash"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thấy phát ban trên tay không?"
+    },
+    {
+      "id": "symptoms-rash-q3",
+      "itemId": "symptoms-rash",
+      "type": "cloze",
+      "prompt": "I think I should show the doctor a _____.",
+      "acceptedAnswers": [
+        "rash"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên cho bác sĩ xem phát ban."
+    },
+    {
+      "id": "symptoms-rash-q4",
+      "itemId": "symptoms-rash",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to notice a _____ on my arm.",
+      "acceptedAnswers": [
+        "rash"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách thấy phát ban trên tay."
+    },
+    {
+      "id": "symptoms-pain-q1",
+      "itemId": "symptoms-pain",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to describe the _____ clearly.",
+      "acceptedAnswers": [
+        "pain"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn miêu tả cơn đau rõ ràng."
+    },
+    {
+      "id": "symptoms-pain-q2",
+      "itemId": "symptoms-pain",
+      "type": "cloze",
+      "prompt": "Could you help me tell the nurse where the _____ is?",
+      "acceptedAnswers": [
+        "pain"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chỉ y tá vị trí cơn đau không?"
+    },
+    {
+      "id": "symptoms-pain-q3",
+      "itemId": "symptoms-pain",
+      "type": "cloze",
+      "prompt": "I think I should describe the _____ clearly.",
+      "acceptedAnswers": [
+        "pain"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên miêu tả cơn đau rõ ràng."
+    },
+    {
+      "id": "symptoms-pain-q4",
+      "itemId": "symptoms-pain",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to tell the nurse where the _____ is.",
+      "acceptedAnswers": [
+        "pain"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách chỉ y tá vị trí cơn đau."
+    },
+    {
+      "id": "symptoms-swelling-q1",
+      "itemId": "symptoms-swelling",
+      "type": "cloze",
+      "prompt": "When discussing my health, I want to show the doctor the _____.",
+      "acceptedAnswers": [
+        "swelling"
+      ],
+      "explanationVi": "Khi nói về sức khỏe, tôi muốn cho bác sĩ xem chỗ sưng."
+    },
+    {
+      "id": "symptoms-swelling-q2",
+      "itemId": "symptoms-swelling",
+      "type": "cloze",
+      "prompt": "Could you help me check the _____ around my ankle?",
+      "acceptedAnswers": [
+        "swelling"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra chỗ sưng quanh mắt cá không?"
+    },
+    {
+      "id": "symptoms-swelling-q3",
+      "itemId": "symptoms-swelling",
+      "type": "cloze",
+      "prompt": "I think I should show the doctor the _____.",
+      "acceptedAnswers": [
+        "swelling"
+      ],
+      "explanationVi": "Tôi nghĩ tôi nên cho bác sĩ xem chỗ sưng."
+    },
+    {
+      "id": "symptoms-swelling-q4",
+      "itemId": "symptoms-swelling",
+      "type": "cloze",
+      "prompt": "At my next visit, I will ask how to check the _____ around my ankle.",
+      "acceptedAnswers": [
+        "swelling"
+      ],
+      "explanationVi": "Lần tới, tôi sẽ hỏi cách kiểm tra chỗ sưng quanh mắt cá."
+    }
+  ]
+}

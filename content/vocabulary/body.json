@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "body",
+  "topicId": "health",
+  "title": "The body",
+  "description": "Các bộ phận cơ thể",
+  "level": "A2",
+  "order": 0,
+  "items": [
+    {
+      "id": "body-head",
+      "term": "head",
+      "meaningVi": "đầu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to protect my head with a helmet.",
+          "translation": "Tôi cần bảo vệ đầu bằng mũ bảo hiểm."
+        },
+        {
+          "text": "I try to turn my head to the left.",
+          "translation": "Tôi cố gắng quay đầu sang trái."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "protect my head with a helmet",
+          "translation": "bảo vệ đầu bằng mũ bảo hiểm"
+        },
+        {
+          "text": "turn my head to the left",
+          "translation": "quay đầu sang trái"
+        }
+      ]
+    },
+    {
+      "id": "body-face",
+      "term": "face",
+      "meaningVi": "khuôn mặt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to wash my face gently.",
+          "translation": "Tôi cần rửa khuôn mặt nhẹ nhàng."
+        },
+        {
+          "text": "I try to cover my face in cold wind.",
+          "translation": "Tôi cố gắng che khuôn mặt khi gió lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wash my face gently",
+          "translation": "rửa khuôn mặt nhẹ nhàng"
+        },
+        {
+          "text": "cover my face in cold wind",
+          "translation": "che khuôn mặt khi gió lạnh"
+        }
+      ]
+    },
+    {
+      "id": "body-eye",
+      "term": "eye",
+      "meaningVi": "mắt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to cover one eye for the test.",
+          "translation": "Tôi cần che một mắt để kiểm tra."
+        },
+        {
+          "text": "I try to protect my eye from dust.",
+          "translation": "Tôi cố gắng bảo vệ mắt khỏi bụi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cover one eye for the test",
+          "translation": "che một mắt để kiểm tra"
+        },
+        {
+          "text": "protect my eye from dust",
+          "translation": "bảo vệ mắt khỏi bụi"
+        }
+      ]
+    },
+    {
+      "id": "body-ear",
+      "term": "ear",
+      "meaningVi": "tai",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to cover my ear against the noise.",
+          "translation": "Tôi cần che tai vì tiếng ồn."
+        },
+        {
+          "text": "I try to ask a doctor to check my ear.",
+          "translation": "Tôi cố gắng nhờ bác sĩ kiểm tra tai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cover my ear against the noise",
+          "translation": "che tai vì tiếng ồn"
+        },
+        {
+          "text": "ask a doctor to check my ear",
+          "translation": "nhờ bác sĩ kiểm tra tai"
+        }
+      ]
+    },
+    {
+      "id": "body-nose",
+      "term": "nose",
+      "meaningVi": "mũi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to blow my nose with a tissue.",
+          "translation": "Tôi cần xì mũi bằng khăn giấy."
+        },
+        {
+          "text": "I try to cover my nose when sneezing.",
+          "translation": "Tôi cố gắng che mũi khi hắt hơi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "blow my nose with a tissue",
+          "translation": "xì mũi bằng khăn giấy"
+        },
+        {
+          "text": "cover my nose when sneezing",
+          "translation": "che mũi khi hắt hơi"
+        }
+      ]
+    },
+    {
+      "id": "body-mouth",
+      "term": "mouth",
+      "meaningVi": "miệng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to open my mouth for the dentist.",
+          "translation": "Tôi cần mở miệng cho nha sĩ."
+        },
+        {
+          "text": "I try to cover my mouth when coughing.",
+          "translation": "Tôi cố gắng che miệng khi ho."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "open my mouth for the dentist",
+          "translation": "mở miệng cho nha sĩ"
+        },
+        {
+          "text": "cover my mouth when coughing",
+          "translation": "che miệng khi ho"
+        }
+      ]
+    },
+    {
+      "id": "body-neck",
+      "term": "neck",
+      "meaningVi": "cổ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stretch my neck gently.",
+          "translation": "Tôi cần duỗi cổ nhẹ nhàng."
+        },
+        {
+          "text": "I try to support my neck with a pillow.",
+          "translation": "Tôi cố gắng đỡ cổ bằng gối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stretch my neck gently",
+          "translation": "duỗi cổ nhẹ nhàng"
+        },
+        {
+          "text": "support my neck with a pillow",
+          "translation": "đỡ cổ bằng gối"
+        }
+      ]
+    },
+    {
+      "id": "body-shoulder",
+      "term": "shoulder",
+      "meaningVi": "vai",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to rest my injured shoulder.",
+          "translation": "Tôi cần cho vai bị thương nghỉ."
+        },
+        {
+          "text": "I try to put an ice pack on my shoulder.",
+          "translation": "Tôi cố gắng chườm đá lên vai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "rest my injured shoulder",
+          "translation": "cho vai bị thương nghỉ"
+        },
+        {
+          "text": "put an ice pack on my shoulder",
+          "translation": "chườm đá lên vai"
+        }
+      ]
+    },
+    {
+      "id": "body-back",
+      "term": "back",
+      "meaningVi": "lưng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to keep my back straight.",
+          "translation": "Tôi cần giữ lưng thẳng."
+        },
+        {
+          "text": "I try to stretch my back after sitting.",
+          "translation": "Tôi cố gắng duỗi lưng sau khi ngồi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "keep my back straight",
+          "translation": "giữ lưng thẳng"
+        },
+        {
+          "text": "stretch my back after sitting",
+          "translation": "duỗi lưng sau khi ngồi"
+        }
+      ]
+    },
+    {
+      "id": "body-stomach",
+      "term": "stomach",
+      "meaningVi": "bụng, dạ dày",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to avoid sleeping on my stomach.",
+          "translation": "Tôi cần tránh ngủ nằm sấp."
+        },
+        {
+          "text": "I try to ask a doctor about my stomach pain.",
+          "translation": "Tôi cố gắng hỏi bác sĩ về đau bụng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid sleeping on my stomach",
+          "translation": "tránh ngủ nằm sấp"
+        },
+        {
+          "text": "ask a doctor about my stomach pain",
+          "translation": "hỏi bác sĩ về đau bụng"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "body-head-q1",
+      "itemId": "body-head",
+      "type": "cloze",
+      "prompt": "During this activity, I need to protect my _____ with a helmet.",
+      "acceptedAnswers": [
+        "head"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần bảo vệ đầu bằng mũ bảo hiểm."
+    },
+    {
+      "id": "body-head-q2",
+      "itemId": "body-head",
+      "type": "cloze",
+      "prompt": "Could you show me how to turn my _____ to the left?",
+      "acceptedAnswers": [
+        "head"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách quay đầu sang trái không?"
+    },
+    {
+      "id": "body-head-q3",
+      "itemId": "body-head",
+      "type": "cloze",
+      "prompt": "I am learning how to protect my _____ with a helmet.",
+      "acceptedAnswers": [
+        "head"
+      ],
+      "explanationVi": "Tôi đang học cách bảo vệ đầu bằng mũ bảo hiểm."
+    },
+    {
+      "id": "body-head-q4",
+      "itemId": "body-head",
+      "type": "cloze",
+      "prompt": "It may be necessary to turn my _____ to the left.",
+      "acceptedAnswers": [
+        "head"
+      ],
+      "explanationVi": "Có thể cần quay đầu sang trái."
+    },
+    {
+      "id": "body-face-q1",
+      "itemId": "body-face",
+      "type": "cloze",
+      "prompt": "During this activity, I need to wash my _____ gently.",
+      "acceptedAnswers": [
+        "face"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần rửa khuôn mặt nhẹ nhàng."
+    },
+    {
+      "id": "body-face-q2",
+      "itemId": "body-face",
+      "type": "cloze",
+      "prompt": "Could you show me how to cover my _____ in cold wind?",
+      "acceptedAnswers": [
+        "face"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách che khuôn mặt khi gió lạnh không?"
+    },
+    {
+      "id": "body-face-q3",
+      "itemId": "body-face",
+      "type": "cloze",
+      "prompt": "I am learning how to wash my _____ gently.",
+      "acceptedAnswers": [
+        "face"
+      ],
+      "explanationVi": "Tôi đang học cách rửa khuôn mặt nhẹ nhàng."
+    },
+    {
+      "id": "body-face-q4",
+      "itemId": "body-face",
+      "type": "cloze",
+      "prompt": "It may be necessary to cover my _____ in cold wind.",
+      "acceptedAnswers": [
+        "face"
+      ],
+      "explanationVi": "Có thể cần che khuôn mặt khi gió lạnh."
+    },
+    {
+      "id": "body-eye-q1",
+      "itemId": "body-eye",
+      "type": "cloze",
+      "prompt": "During this activity, I need to cover one _____ for the test.",
+      "acceptedAnswers": [
+        "eye"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần che một mắt để kiểm tra."
+    },
+    {
+      "id": "body-eye-q2",
+      "itemId": "body-eye",
+      "type": "cloze",
+      "prompt": "Could you show me how to protect my _____ from dust?",
+      "acceptedAnswers": [
+        "eye"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách bảo vệ mắt khỏi bụi không?"
+    },
+    {
+      "id": "body-eye-q3",
+      "itemId": "body-eye",
+      "type": "cloze",
+      "prompt": "I am learning how to cover one _____ for the test.",
+      "acceptedAnswers": [
+        "eye"
+      ],
+      "explanationVi": "Tôi đang học cách che một mắt để kiểm tra."
+    },
+    {
+      "id": "body-eye-q4",
+      "itemId": "body-eye",
+      "type": "cloze",
+      "prompt": "It may be necessary to protect my _____ from dust.",
+      "acceptedAnswers": [
+        "eye"
+      ],
+      "explanationVi": "Có thể cần bảo vệ mắt khỏi bụi."
+    },
+    {
+      "id": "body-ear-q1",
+      "itemId": "body-ear",
+      "type": "cloze",
+      "prompt": "During this activity, I need to cover my _____ against the noise.",
+      "acceptedAnswers": [
+        "ear"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần che tai vì tiếng ồn."
+    },
+    {
+      "id": "body-ear-q2",
+      "itemId": "body-ear",
+      "type": "cloze",
+      "prompt": "Could you show me how to ask a doctor to check my _____?",
+      "acceptedAnswers": [
+        "ear"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách nhờ bác sĩ kiểm tra tai không?"
+    },
+    {
+      "id": "body-ear-q3",
+      "itemId": "body-ear",
+      "type": "cloze",
+      "prompt": "I am learning how to cover my _____ against the noise.",
+      "acceptedAnswers": [
+        "ear"
+      ],
+      "explanationVi": "Tôi đang học cách che tai vì tiếng ồn."
+    },
+    {
+      "id": "body-ear-q4",
+      "itemId": "body-ear",
+      "type": "cloze",
+      "prompt": "It may be necessary to ask a doctor to check my _____.",
+      "acceptedAnswers": [
+        "ear"
+      ],
+      "explanationVi": "Có thể cần nhờ bác sĩ kiểm tra tai."
+    },
+    {
+      "id": "body-nose-q1",
+      "itemId": "body-nose",
+      "type": "cloze",
+      "prompt": "During this activity, I need to blow my _____ with a tissue.",
+      "acceptedAnswers": [
+        "nose"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần xì mũi bằng khăn giấy."
+    },
+    {
+      "id": "body-nose-q2",
+      "itemId": "body-nose",
+      "type": "cloze",
+      "prompt": "Could you show me how to cover my _____ when sneezing?",
+      "acceptedAnswers": [
+        "nose"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách che mũi khi hắt hơi không?"
+    },
+    {
+      "id": "body-nose-q3",
+      "itemId": "body-nose",
+      "type": "cloze",
+      "prompt": "I am learning how to blow my _____ with a tissue.",
+      "acceptedAnswers": [
+        "nose"
+      ],
+      "explanationVi": "Tôi đang học cách xì mũi bằng khăn giấy."
+    },
+    {
+      "id": "body-nose-q4",
+      "itemId": "body-nose",
+      "type": "cloze",
+      "prompt": "It may be necessary to cover my _____ when sneezing.",
+      "acceptedAnswers": [
+        "nose"
+      ],
+      "explanationVi": "Có thể cần che mũi khi hắt hơi."
+    },
+    {
+      "id": "body-mouth-q1",
+      "itemId": "body-mouth",
+      "type": "cloze",
+      "prompt": "During this activity, I need to open my _____ for the dentist.",
+      "acceptedAnswers": [
+        "mouth"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần mở miệng cho nha sĩ."
+    },
+    {
+      "id": "body-mouth-q2",
+      "itemId": "body-mouth",
+      "type": "cloze",
+      "prompt": "Could you show me how to cover my _____ when coughing?",
+      "acceptedAnswers": [
+        "mouth"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách che miệng khi ho không?"
+    },
+    {
+      "id": "body-mouth-q3",
+      "itemId": "body-mouth",
+      "type": "cloze",
+      "prompt": "I am learning how to open my _____ for the dentist.",
+      "acceptedAnswers": [
+        "mouth"
+      ],
+      "explanationVi": "Tôi đang học cách mở miệng cho nha sĩ."
+    },
+    {
+      "id": "body-mouth-q4",
+      "itemId": "body-mouth",
+      "type": "cloze",
+      "prompt": "It may be necessary to cover my _____ when coughing.",
+      "acceptedAnswers": [
+        "mouth"
+      ],
+      "explanationVi": "Có thể cần che miệng khi ho."
+    },
+    {
+      "id": "body-neck-q1",
+      "itemId": "body-neck",
+      "type": "cloze",
+      "prompt": "During this activity, I need to stretch my _____ gently.",
+      "acceptedAnswers": [
+        "neck"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần duỗi cổ nhẹ nhàng."
+    },
+    {
+      "id": "body-neck-q2",
+      "itemId": "body-neck",
+      "type": "cloze",
+      "prompt": "Could you show me how to support my _____ with a pillow?",
+      "acceptedAnswers": [
+        "neck"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đỡ cổ bằng gối không?"
+    },
+    {
+      "id": "body-neck-q3",
+      "itemId": "body-neck",
+      "type": "cloze",
+      "prompt": "I am learning how to stretch my _____ gently.",
+      "acceptedAnswers": [
+        "neck"
+      ],
+      "explanationVi": "Tôi đang học cách duỗi cổ nhẹ nhàng."
+    },
+    {
+      "id": "body-neck-q4",
+      "itemId": "body-neck",
+      "type": "cloze",
+      "prompt": "It may be necessary to support my _____ with a pillow.",
+      "acceptedAnswers": [
+        "neck"
+      ],
+      "explanationVi": "Có thể cần đỡ cổ bằng gối."
+    },
+    {
+      "id": "body-shoulder-q1",
+      "itemId": "body-shoulder",
+      "type": "cloze",
+      "prompt": "During this activity, I need to rest my injured _____.",
+      "acceptedAnswers": [
+        "shoulder"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần cho vai bị thương nghỉ."
+    },
+    {
+      "id": "body-shoulder-q2",
+      "itemId": "body-shoulder",
+      "type": "cloze",
+      "prompt": "Could you show me how to put an ice pack on my _____?",
+      "acceptedAnswers": [
+        "shoulder"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chườm đá lên vai không?"
+    },
+    {
+      "id": "body-shoulder-q3",
+      "itemId": "body-shoulder",
+      "type": "cloze",
+      "prompt": "I am learning how to rest my injured _____.",
+      "acceptedAnswers": [
+        "shoulder"
+      ],
+      "explanationVi": "Tôi đang học cách cho vai bị thương nghỉ."
+    },
+    {
+      "id": "body-shoulder-q4",
+      "itemId": "body-shoulder",
+      "type": "cloze",
+      "prompt": "It may be necessary to put an ice pack on my _____.",
+      "acceptedAnswers": [
+        "shoulder"
+      ],
+      "explanationVi": "Có thể cần chườm đá lên vai."
+    },
+    {
+      "id": "body-back-q1",
+      "itemId": "body-back",
+      "type": "cloze",
+      "prompt": "During this activity, I need to keep my _____ straight.",
+      "acceptedAnswers": [
+        "back"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần giữ lưng thẳng."
+    },
+    {
+      "id": "body-back-q2",
+      "itemId": "body-back",
+      "type": "cloze",
+      "prompt": "Could you show me how to stretch my _____ after sitting?",
+      "acceptedAnswers": [
+        "back"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách duỗi lưng sau khi ngồi không?"
+    },
+    {
+      "id": "body-back-q3",
+      "itemId": "body-back",
+      "type": "cloze",
+      "prompt": "I am learning how to keep my _____ straight.",
+      "acceptedAnswers": [
+        "back"
+      ],
+      "explanationVi": "Tôi đang học cách giữ lưng thẳng."
+    },
+    {
+      "id": "body-back-q4",
+      "itemId": "body-back",
+      "type": "cloze",
+      "prompt": "It may be necessary to stretch my _____ after sitting.",
+      "acceptedAnswers": [
+        "back"
+      ],
+      "explanationVi": "Có thể cần duỗi lưng sau khi ngồi."
+    },
+    {
+      "id": "body-stomach-q1",
+      "itemId": "body-stomach",
+      "type": "cloze",
+      "prompt": "During this activity, I need to avoid sleeping on my _____.",
+      "acceptedAnswers": [
+        "stomach"
+      ],
+      "explanationVi": "Trong hoạt động này, tôi cần tránh ngủ nằm sấp."
+    },
+    {
+      "id": "body-stomach-q2",
+      "itemId": "body-stomach",
+      "type": "cloze",
+      "prompt": "Could you show me how to ask a doctor about my _____ pain?",
+      "acceptedAnswers": [
+        "stomach"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách hỏi bác sĩ về đau bụng không?"
+    },
+    {
+      "id": "body-stomach-q3",
+      "itemId": "body-stomach",
+      "type": "cloze",
+      "prompt": "I am learning how to avoid sleeping on my _____.",
+      "acceptedAnswers": [
+        "stomach"
+      ],
+      "explanationVi": "Tôi đang học cách tránh ngủ nằm sấp."
+    },
+    {
+      "id": "body-stomach-q4",
+      "itemId": "body-stomach",
+      "type": "cloze",
+      "prompt": "It may be necessary to ask a doctor about my _____ pain.",
+      "acceptedAnswers": [
+        "stomach"
+      ],
+      "explanationVi": "Có thể cần hỏi bác sĩ về đau bụng."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "special-requests",
+  "topicId": "eating-out",
+  "title": "Special requests",
+  "description": "Yêu cầu khi ăn ngoài",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "special-requests-vegetarian",
+      "term": "vegetarian",
+      "meaningVi": "chay, không ăn thịt",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to order a vegetarian meal.",
+          "translation": "Tôi muốn gọi bữa chay, không ăn thịt."
+        },
+        {
+          "text": "We can ask for a vegetarian option.",
+          "translation": "Chúng ta có thể xin lựa chọn chay, không ăn thịt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a vegetarian meal",
+          "translation": "gọi bữa chay, không ăn thịt"
+        },
+        {
+          "text": "ask for a vegetarian option",
+          "translation": "xin lựa chọn chay, không ăn thịt"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-vegan",
+      "term": "vegan",
+      "meaningVi": "thuần chay",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to choose a vegan dessert.",
+          "translation": "Tôi muốn chọn tráng miệng thuần chay."
+        },
+        {
+          "text": "We can ask whether the soup is vegan.",
+          "translation": "Chúng ta có thể hỏi súp có thuần chay không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a vegan dessert",
+          "translation": "chọn tráng miệng thuần chay"
+        },
+        {
+          "text": "ask whether the soup is vegan",
+          "translation": "hỏi súp có thuần chay không"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-allergy",
+      "term": "allergy",
+      "meaningVi": "dị ứng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to mention my nut allergy.",
+          "translation": "Tôi muốn nói về dị ứng hạt."
+        },
+        {
+          "text": "We can tell the waiter about a food allergy.",
+          "translation": "Chúng ta có thể cho phục vụ biết dị ứng thực phẩm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "mention my nut allergy",
+          "translation": "nói về dị ứng hạt"
+        },
+        {
+          "text": "tell the waiter about a food allergy",
+          "translation": "cho phục vụ biết dị ứng thực phẩm"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-portion",
+      "term": "portion",
+      "meaningVi": "khẩu phần",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a smaller portion.",
+          "translation": "Tôi muốn gọi khẩu phần nhỏ hơn."
+        },
+        {
+          "text": "We can share a large portion.",
+          "translation": "Chúng ta có thể chia sẻ khẩu phần lớn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a smaller portion",
+          "translation": "gọi khẩu phần nhỏ hơn"
+        },
+        {
+          "text": "share a large portion",
+          "translation": "chia sẻ khẩu phần lớn"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-takeaway",
+      "term": "takeaway",
+      "meaningVi": "đồ ăn mang đi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a takeaway after work.",
+          "translation": "Tôi muốn gọi đồ ăn mang đi sau giờ làm."
+        },
+        {
+          "text": "We can collect my takeaway at the counter.",
+          "translation": "Chúng ta có thể lấy đồ ăn mang đi tại quầy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a takeaway after work",
+          "translation": "gọi đồ ăn mang đi sau giờ làm"
+        },
+        {
+          "text": "collect my takeaway at the counter",
+          "translation": "lấy đồ ăn mang đi tại quầy"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-refill",
+      "term": "refill",
+      "meaningVi": "lần rót thêm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for a free refill.",
+          "translation": "Tôi muốn xin lần rót thêm miễn phí."
+        },
+        {
+          "text": "We can check the price of a refill.",
+          "translation": "Chúng ta có thể kiểm tra giá lần rót thêm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a free refill",
+          "translation": "xin lần rót thêm miễn phí"
+        },
+        {
+          "text": "check the price of a refill",
+          "translation": "kiểm tra giá lần rót thêm"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-napkin",
+      "term": "napkin",
+      "meaningVi": "khăn ăn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for an extra napkin.",
+          "translation": "Tôi muốn xin thêm khăn ăn."
+        },
+        {
+          "text": "We can put a napkin on my lap.",
+          "translation": "Chúng ta có thể đặt khăn ăn lên đùi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for an extra napkin",
+          "translation": "xin thêm khăn ăn"
+        },
+        {
+          "text": "put a napkin on my lap",
+          "translation": "đặt khăn ăn lên đùi"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-fork",
+      "term": "fork",
+      "meaningVi": "nĩa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for a clean fork.",
+          "translation": "Tôi muốn xin nĩa sạch."
+        },
+        {
+          "text": "We can eat pasta with a fork.",
+          "translation": "Chúng ta có thể ăn mì Ý bằng nĩa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a clean fork",
+          "translation": "xin nĩa sạch"
+        },
+        {
+          "text": "eat pasta with a fork",
+          "translation": "ăn mì Ý bằng nĩa"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-spoon",
+      "term": "spoon",
+      "meaningVi": "thìa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to stir soup with a spoon.",
+          "translation": "Tôi muốn khuấy súp bằng thìa."
+        },
+        {
+          "text": "We can ask for a dessert spoon.",
+          "translation": "Chúng ta có thể xin thìa ăn tráng miệng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stir soup with a spoon",
+          "translation": "khuấy súp bằng thìa"
+        },
+        {
+          "text": "ask for a dessert spoon",
+          "translation": "xin thìa ăn tráng miệng"
+        }
+      ]
+    },
+    {
+      "id": "special-requests-chopsticks",
+      "term": "chopsticks",
+      "meaningVi": "đũa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to eat noodles with chopsticks.",
+          "translation": "Tôi muốn ăn mì bằng đũa."
+        },
+        {
+          "text": "We can ask for a pair of chopsticks.",
+          "translation": "Chúng ta có thể xin đôi đũa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "eat noodles with chopsticks",
+          "translation": "ăn mì bằng đũa"
+        },
+        {
+          "text": "ask for a pair of chopsticks",
+          "translation": "xin đôi đũa"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "special-requests-vegetarian-q1",
+      "itemId": "special-requests-vegetarian",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a _____ meal.",
+      "acceptedAnswers": [
+        "vegetarian"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi bữa chay, không ăn thịt."
+    },
+    {
+      "id": "special-requests-vegetarian-q2",
+      "itemId": "special-requests-vegetarian",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for a _____ option.",
+      "acceptedAnswers": [
+        "vegetarian"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin lựa chọn chay, không ăn thịt."
+    },
+    {
+      "id": "special-requests-vegetarian-q3",
+      "itemId": "special-requests-vegetarian",
+      "type": "cloze",
+      "prompt": "Could you help me order a _____ meal?",
+      "acceptedAnswers": [
+        "vegetarian"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi bữa chay, không ăn thịt không?"
+    },
+    {
+      "id": "special-requests-vegetarian-q4",
+      "itemId": "special-requests-vegetarian",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for a _____ option.",
+      "acceptedAnswers": [
+        "vegetarian"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin lựa chọn chay, không ăn thịt."
+    },
+    {
+      "id": "special-requests-vegan-q1",
+      "itemId": "special-requests-vegan",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to choose a _____ dessert.",
+      "acceptedAnswers": [
+        "vegan"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn chọn tráng miệng thuần chay."
+    },
+    {
+      "id": "special-requests-vegan-q2",
+      "itemId": "special-requests-vegan",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask whether the soup is _____.",
+      "acceptedAnswers": [
+        "vegan"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi súp có thuần chay không."
+    },
+    {
+      "id": "special-requests-vegan-q3",
+      "itemId": "special-requests-vegan",
+      "type": "cloze",
+      "prompt": "Could you help me choose a _____ dessert?",
+      "acceptedAnswers": [
+        "vegan"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn tráng miệng thuần chay không?"
+    },
+    {
+      "id": "special-requests-vegan-q4",
+      "itemId": "special-requests-vegan",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask whether the soup is _____.",
+      "acceptedAnswers": [
+        "vegan"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi súp có thuần chay không."
+    },
+    {
+      "id": "special-requests-allergy-q1",
+      "itemId": "special-requests-allergy",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to mention my nut _____.",
+      "acceptedAnswers": [
+        "allergy"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn nói về dị ứng hạt."
+    },
+    {
+      "id": "special-requests-allergy-q2",
+      "itemId": "special-requests-allergy",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to tell the waiter about a food _____.",
+      "acceptedAnswers": [
+        "allergy"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần cho phục vụ biết dị ứng thực phẩm."
+    },
+    {
+      "id": "special-requests-allergy-q3",
+      "itemId": "special-requests-allergy",
+      "type": "cloze",
+      "prompt": "Could you help me mention my nut _____?",
+      "acceptedAnswers": [
+        "allergy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nói về dị ứng hạt không?"
+    },
+    {
+      "id": "special-requests-allergy-q4",
+      "itemId": "special-requests-allergy",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should tell the waiter about a food _____.",
+      "acceptedAnswers": [
+        "allergy"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên cho phục vụ biết dị ứng thực phẩm."
+    },
+    {
+      "id": "special-requests-portion-q1",
+      "itemId": "special-requests-portion",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a smaller _____.",
+      "acceptedAnswers": [
+        "portion"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi khẩu phần nhỏ hơn."
+    },
+    {
+      "id": "special-requests-portion-q2",
+      "itemId": "special-requests-portion",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to share a large _____.",
+      "acceptedAnswers": [
+        "portion"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chia sẻ khẩu phần lớn."
+    },
+    {
+      "id": "special-requests-portion-q3",
+      "itemId": "special-requests-portion",
+      "type": "cloze",
+      "prompt": "Could you help me order a smaller _____?",
+      "acceptedAnswers": [
+        "portion"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi khẩu phần nhỏ hơn không?"
+    },
+    {
+      "id": "special-requests-portion-q4",
+      "itemId": "special-requests-portion",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should share a large _____.",
+      "acceptedAnswers": [
+        "portion"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chia sẻ khẩu phần lớn."
+    },
+    {
+      "id": "special-requests-takeaway-q1",
+      "itemId": "special-requests-takeaway",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a _____ after work.",
+      "acceptedAnswers": [
+        "takeaway"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi đồ ăn mang đi sau giờ làm."
+    },
+    {
+      "id": "special-requests-takeaway-q2",
+      "itemId": "special-requests-takeaway",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to collect my _____ at the counter.",
+      "acceptedAnswers": [
+        "takeaway"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần lấy đồ ăn mang đi tại quầy."
+    },
+    {
+      "id": "special-requests-takeaway-q3",
+      "itemId": "special-requests-takeaway",
+      "type": "cloze",
+      "prompt": "Could you help me order a _____ after work?",
+      "acceptedAnswers": [
+        "takeaway"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi đồ ăn mang đi sau giờ làm không?"
+    },
+    {
+      "id": "special-requests-takeaway-q4",
+      "itemId": "special-requests-takeaway",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should collect my _____ at the counter.",
+      "acceptedAnswers": [
+        "takeaway"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên lấy đồ ăn mang đi tại quầy."
+    },
+    {
+      "id": "special-requests-refill-q1",
+      "itemId": "special-requests-refill",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for a free _____.",
+      "acceptedAnswers": [
+        "refill"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin lần rót thêm miễn phí."
+    },
+    {
+      "id": "special-requests-refill-q2",
+      "itemId": "special-requests-refill",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to check the price of a _____.",
+      "acceptedAnswers": [
+        "refill"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần kiểm tra giá lần rót thêm."
+    },
+    {
+      "id": "special-requests-refill-q3",
+      "itemId": "special-requests-refill",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a free _____?",
+      "acceptedAnswers": [
+        "refill"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin lần rót thêm miễn phí không?"
+    },
+    {
+      "id": "special-requests-refill-q4",
+      "itemId": "special-requests-refill",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should check the price of a _____.",
+      "acceptedAnswers": [
+        "refill"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên kiểm tra giá lần rót thêm."
+    },
+    {
+      "id": "special-requests-napkin-q1",
+      "itemId": "special-requests-napkin",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for an extra _____.",
+      "acceptedAnswers": [
+        "napkin"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin thêm khăn ăn."
+    },
+    {
+      "id": "special-requests-napkin-q2",
+      "itemId": "special-requests-napkin",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to put a _____ on my lap.",
+      "acceptedAnswers": [
+        "napkin"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần đặt khăn ăn lên đùi."
+    },
+    {
+      "id": "special-requests-napkin-q3",
+      "itemId": "special-requests-napkin",
+      "type": "cloze",
+      "prompt": "Could you help me ask for an extra _____?",
+      "acceptedAnswers": [
+        "napkin"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin thêm khăn ăn không?"
+    },
+    {
+      "id": "special-requests-napkin-q4",
+      "itemId": "special-requests-napkin",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should put a _____ on my lap.",
+      "acceptedAnswers": [
+        "napkin"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên đặt khăn ăn lên đùi."
+    },
+    {
+      "id": "special-requests-fork-q1",
+      "itemId": "special-requests-fork",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for a clean _____.",
+      "acceptedAnswers": [
+        "fork"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin nĩa sạch."
+    },
+    {
+      "id": "special-requests-fork-q2",
+      "itemId": "special-requests-fork",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to eat pasta with a _____.",
+      "acceptedAnswers": [
+        "fork"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần ăn mì Ý bằng nĩa."
+    },
+    {
+      "id": "special-requests-fork-q3",
+      "itemId": "special-requests-fork",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a clean _____?",
+      "acceptedAnswers": [
+        "fork"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin nĩa sạch không?"
+    },
+    {
+      "id": "special-requests-fork-q4",
+      "itemId": "special-requests-fork",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should eat pasta with a _____.",
+      "acceptedAnswers": [
+        "fork"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên ăn mì Ý bằng nĩa."
+    },
+    {
+      "id": "special-requests-spoon-q1",
+      "itemId": "special-requests-spoon",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to stir soup with a _____.",
+      "acceptedAnswers": [
+        "spoon"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn khuấy súp bằng thìa."
+    },
+    {
+      "id": "special-requests-spoon-q2",
+      "itemId": "special-requests-spoon",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for a dessert _____.",
+      "acceptedAnswers": [
+        "spoon"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin thìa ăn tráng miệng."
+    },
+    {
+      "id": "special-requests-spoon-q3",
+      "itemId": "special-requests-spoon",
+      "type": "cloze",
+      "prompt": "Could you help me stir soup with a _____?",
+      "acceptedAnswers": [
+        "spoon"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi khuấy súp bằng thìa không?"
+    },
+    {
+      "id": "special-requests-spoon-q4",
+      "itemId": "special-requests-spoon",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for a dessert _____.",
+      "acceptedAnswers": [
+        "spoon"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin thìa ăn tráng miệng."
+    },
+    {
+      "id": "special-requests-chopsticks-q1",
+      "itemId": "special-requests-chopsticks",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to eat noodles with _____.",
+      "acceptedAnswers": [
+        "chopsticks"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn ăn mì bằng đũa."
+    },
+    {
+      "id": "special-requests-chopsticks-q2",
+      "itemId": "special-requests-chopsticks",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for a pair of _____.",
+      "acceptedAnswers": [
+        "chopsticks"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin đôi đũa."
+    },
+    {
+      "id": "special-requests-chopsticks-q3",
+      "itemId": "special-requests-chopsticks",
+      "type": "cloze",
+      "prompt": "Could you help me eat noodles with _____?",
+      "acceptedAnswers": [
+        "chopsticks"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ăn mì bằng đũa không?"
+    },
+    {
+      "id": "special-requests-chopsticks-q4",
+      "itemId": "special-requests-chopsticks",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for a pair of _____.",
+      "acceptedAnswers": [
+        "chopsticks"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin đôi đũa."
+    }
+  ]
+}

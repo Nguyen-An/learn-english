@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "around-town",
+  "topicId": "places",
+  "title": "Around town",
+  "description": "Địa điểm trong phố",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "around-town-supermarket",
+      "term": "supermarket",
+      "meaningVi": "siêu thị",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy groceries at the supermarket.",
+          "translation": "Tôi muốn mua thực phẩm ở siêu thị."
+        },
+        {
+          "text": "I need to find a supermarket near home.",
+          "translation": "Tôi cần tìm siêu thị gần nhà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy groceries at the supermarket",
+          "translation": "mua thực phẩm ở siêu thị"
+        },
+        {
+          "text": "find a supermarket near home",
+          "translation": "tìm siêu thị gần nhà"
+        }
+      ]
+    },
+    {
+      "id": "around-town-bakery",
+      "term": "bakery",
+      "meaningVi": "tiệm bánh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy bread from the bakery.",
+          "translation": "Tôi muốn mua bánh mì ở tiệm bánh."
+        },
+        {
+          "text": "I need to visit the bakery in the morning.",
+          "translation": "Tôi cần ghé tiệm bánh buổi sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy bread from the bakery",
+          "translation": "mua bánh mì ở tiệm bánh"
+        },
+        {
+          "text": "visit the bakery in the morning",
+          "translation": "ghé tiệm bánh buổi sáng"
+        }
+      ]
+    },
+    {
+      "id": "around-town-butcher-s",
+      "term": "butcher's",
+      "meaningVi": "cửa hàng thịt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy meat at the butcher's.",
+          "translation": "Tôi muốn mua thịt ở cửa hàng thịt."
+        },
+        {
+          "text": "I need to ask at the butcher's for fresh chicken.",
+          "translation": "Tôi cần hỏi cửa hàng thịt mua gà tươi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy meat at the butcher's",
+          "translation": "mua thịt ở cửa hàng thịt"
+        },
+        {
+          "text": "ask at the butcher's for fresh chicken",
+          "translation": "hỏi cửa hàng thịt mua gà tươi"
+        }
+      ]
+    },
+    {
+      "id": "around-town-grocery-store",
+      "term": "grocery store",
+      "meaningVi": "cửa hàng thực phẩm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to stop at the grocery store for milk.",
+          "translation": "Tôi muốn ghé cửa hàng thực phẩm mua sữa."
+        },
+        {
+          "text": "I need to find a local grocery store.",
+          "translation": "Tôi cần tìm cửa hàng thực phẩm địa phương."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stop at the grocery store for milk",
+          "translation": "ghé cửa hàng thực phẩm mua sữa"
+        },
+        {
+          "text": "find a local grocery store",
+          "translation": "tìm cửa hàng thực phẩm địa phương"
+        }
+      ]
+    },
+    {
+      "id": "around-town-market",
+      "term": "market",
+      "meaningVi": "chợ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to buy vegetables at the market.",
+          "translation": "Tôi muốn mua rau ở chợ."
+        },
+        {
+          "text": "I need to walk around the weekend market.",
+          "translation": "Tôi cần đi quanh chợ cuối tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy vegetables at the market",
+          "translation": "mua rau ở chợ"
+        },
+        {
+          "text": "walk around the weekend market",
+          "translation": "đi quanh chợ cuối tuần"
+        }
+      ]
+    },
+    {
+      "id": "around-town-shopping-centre",
+      "term": "shopping centre",
+      "meaningVi": "trung tâm mua sắm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to meet a friend at the shopping centre.",
+          "translation": "Tôi muốn gặp bạn ở trung tâm mua sắm."
+        },
+        {
+          "text": "I need to find a shoe shop in the shopping centre.",
+          "translation": "Tôi cần tìm tiệm giày trong trung tâm mua sắm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet a friend at the shopping centre",
+          "translation": "gặp bạn ở trung tâm mua sắm"
+        },
+        {
+          "text": "find a shoe shop in the shopping centre",
+          "translation": "tìm tiệm giày trong trung tâm mua sắm"
+        }
+      ]
+    },
+    {
+      "id": "around-town-library",
+      "term": "library",
+      "meaningVi": "thư viện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to borrow a book from the library.",
+          "translation": "Tôi muốn mượn sách từ thư viện."
+        },
+        {
+          "text": "I need to study at the library after class.",
+          "translation": "Tôi cần học ở thư viện sau giờ học."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "borrow a book from the library",
+          "translation": "mượn sách từ thư viện"
+        },
+        {
+          "text": "study at the library after class",
+          "translation": "học ở thư viện sau giờ học"
+        }
+      ]
+    },
+    {
+      "id": "around-town-museum",
+      "term": "museum",
+      "meaningVi": "bảo tàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to visit the local museum.",
+          "translation": "Tôi muốn thăm bảo tàng địa phương."
+        },
+        {
+          "text": "I need to buy a ticket for the museum.",
+          "translation": "Tôi cần mua vé bảo tàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit the local museum",
+          "translation": "thăm bảo tàng địa phương"
+        },
+        {
+          "text": "buy a ticket for the museum",
+          "translation": "mua vé bảo tàng"
+        }
+      ]
+    },
+    {
+      "id": "around-town-cinema",
+      "term": "cinema",
+      "meaningVi": "rạp chiếu phim",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to watch a film at the cinema.",
+          "translation": "Tôi muốn xem phim ở rạp chiếu phim."
+        },
+        {
+          "text": "I need to meet outside the cinema.",
+          "translation": "Tôi cần gặp bên ngoài rạp chiếu phim."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a film at the cinema",
+          "translation": "xem phim ở rạp chiếu phim"
+        },
+        {
+          "text": "meet outside the cinema",
+          "translation": "gặp bên ngoài rạp chiếu phim"
+        }
+      ]
+    },
+    {
+      "id": "around-town-park",
+      "term": "park",
+      "meaningVi": "công viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go for a walk in the park.",
+          "translation": "Tôi muốn đi dạo trong công viên."
+        },
+        {
+          "text": "I need to have a picnic in the park.",
+          "translation": "Tôi cần dã ngoại trong công viên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go for a walk in the park",
+          "translation": "đi dạo trong công viên"
+        },
+        {
+          "text": "have a picnic in the park",
+          "translation": "dã ngoại trong công viên"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "around-town-supermarket-q1",
+      "itemId": "around-town-supermarket",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to buy groceries at the _____.",
+      "acceptedAnswers": [
+        "supermarket"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mua thực phẩm ở siêu thị."
+    },
+    {
+      "id": "around-town-supermarket-q2",
+      "itemId": "around-town-supermarket",
+      "type": "cloze",
+      "prompt": "Could you help me find a _____ near home?",
+      "acceptedAnswers": [
+        "supermarket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm siêu thị gần nhà không?"
+    },
+    {
+      "id": "around-town-supermarket-q3",
+      "itemId": "around-town-supermarket",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to buy groceries at the _____.",
+      "acceptedAnswers": [
+        "supermarket"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mua thực phẩm ở siêu thị."
+    },
+    {
+      "id": "around-town-supermarket-q4",
+      "itemId": "around-town-supermarket",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find a _____ near home.",
+      "acceptedAnswers": [
+        "supermarket"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm siêu thị gần nhà."
+    },
+    {
+      "id": "around-town-bakery-q1",
+      "itemId": "around-town-bakery",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to buy bread from the _____.",
+      "acceptedAnswers": [
+        "bakery"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mua bánh mì ở tiệm bánh."
+    },
+    {
+      "id": "around-town-bakery-q2",
+      "itemId": "around-town-bakery",
+      "type": "cloze",
+      "prompt": "Could you help me visit the _____ in the morning?",
+      "acceptedAnswers": [
+        "bakery"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ghé tiệm bánh buổi sáng không?"
+    },
+    {
+      "id": "around-town-bakery-q3",
+      "itemId": "around-town-bakery",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to buy bread from the _____.",
+      "acceptedAnswers": [
+        "bakery"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mua bánh mì ở tiệm bánh."
+    },
+    {
+      "id": "around-town-bakery-q4",
+      "itemId": "around-town-bakery",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will visit the _____ in the morning.",
+      "acceptedAnswers": [
+        "bakery"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ ghé tiệm bánh buổi sáng."
+    },
+    {
+      "id": "around-town-butcher-s-q1",
+      "itemId": "around-town-butcher-s",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to buy meat at the _____.",
+      "acceptedAnswers": [
+        "butcher's"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mua thịt ở cửa hàng thịt."
+    },
+    {
+      "id": "around-town-butcher-s-q2",
+      "itemId": "around-town-butcher-s",
+      "type": "cloze",
+      "prompt": "Could you help me ask at the _____ for fresh chicken?",
+      "acceptedAnswers": [
+        "butcher's"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi cửa hàng thịt mua gà tươi không?"
+    },
+    {
+      "id": "around-town-butcher-s-q3",
+      "itemId": "around-town-butcher-s",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to buy meat at the _____.",
+      "acceptedAnswers": [
+        "butcher's"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mua thịt ở cửa hàng thịt."
+    },
+    {
+      "id": "around-town-butcher-s-q4",
+      "itemId": "around-town-butcher-s",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask at the _____ for fresh chicken.",
+      "acceptedAnswers": [
+        "butcher's"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ hỏi cửa hàng thịt mua gà tươi."
+    },
+    {
+      "id": "around-town-grocery-store-q1",
+      "itemId": "around-town-grocery-store",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to stop at the _____ for milk.",
+      "acceptedAnswers": [
+        "grocery store"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định ghé cửa hàng thực phẩm mua sữa."
+    },
+    {
+      "id": "around-town-grocery-store-q2",
+      "itemId": "around-town-grocery-store",
+      "type": "cloze",
+      "prompt": "Could you help me find a local _____?",
+      "acceptedAnswers": [
+        "grocery store"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm cửa hàng thực phẩm địa phương không?"
+    },
+    {
+      "id": "around-town-grocery-store-q3",
+      "itemId": "around-town-grocery-store",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to stop at the _____ for milk.",
+      "acceptedAnswers": [
+        "grocery store"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn ghé cửa hàng thực phẩm mua sữa."
+    },
+    {
+      "id": "around-town-grocery-store-q4",
+      "itemId": "around-town-grocery-store",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find a local _____.",
+      "acceptedAnswers": [
+        "grocery store"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm cửa hàng thực phẩm địa phương."
+    },
+    {
+      "id": "around-town-market-q1",
+      "itemId": "around-town-market",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to buy vegetables at the _____.",
+      "acceptedAnswers": [
+        "market"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mua rau ở chợ."
+    },
+    {
+      "id": "around-town-market-q2",
+      "itemId": "around-town-market",
+      "type": "cloze",
+      "prompt": "Could you help me walk around the weekend _____?",
+      "acceptedAnswers": [
+        "market"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi quanh chợ cuối tuần không?"
+    },
+    {
+      "id": "around-town-market-q3",
+      "itemId": "around-town-market",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to buy vegetables at the _____.",
+      "acceptedAnswers": [
+        "market"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mua rau ở chợ."
+    },
+    {
+      "id": "around-town-market-q4",
+      "itemId": "around-town-market",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will walk around the weekend _____.",
+      "acceptedAnswers": [
+        "market"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ đi quanh chợ cuối tuần."
+    },
+    {
+      "id": "around-town-shopping-centre-q1",
+      "itemId": "around-town-shopping-centre",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to meet a friend at the _____.",
+      "acceptedAnswers": [
+        "shopping centre",
+        "shopping center"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định gặp bạn ở trung tâm mua sắm."
+    },
+    {
+      "id": "around-town-shopping-centre-q2",
+      "itemId": "around-town-shopping-centre",
+      "type": "cloze",
+      "prompt": "Could you help me find a shoe shop in the _____?",
+      "acceptedAnswers": [
+        "shopping centre",
+        "shopping center"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm tiệm giày trong trung tâm mua sắm không?"
+    },
+    {
+      "id": "around-town-shopping-centre-q3",
+      "itemId": "around-town-shopping-centre",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to meet a friend at the _____.",
+      "acceptedAnswers": [
+        "shopping centre",
+        "shopping center"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn gặp bạn ở trung tâm mua sắm."
+    },
+    {
+      "id": "around-town-shopping-centre-q4",
+      "itemId": "around-town-shopping-centre",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find a shoe shop in the _____.",
+      "acceptedAnswers": [
+        "shopping centre",
+        "shopping center"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm tiệm giày trong trung tâm mua sắm."
+    },
+    {
+      "id": "around-town-library-q1",
+      "itemId": "around-town-library",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to borrow a book from the _____.",
+      "acceptedAnswers": [
+        "library"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mượn sách từ thư viện."
+    },
+    {
+      "id": "around-town-library-q2",
+      "itemId": "around-town-library",
+      "type": "cloze",
+      "prompt": "Could you help me study at the _____ after class?",
+      "acceptedAnswers": [
+        "library"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi học ở thư viện sau giờ học không?"
+    },
+    {
+      "id": "around-town-library-q3",
+      "itemId": "around-town-library",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to borrow a book from the _____.",
+      "acceptedAnswers": [
+        "library"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mượn sách từ thư viện."
+    },
+    {
+      "id": "around-town-library-q4",
+      "itemId": "around-town-library",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will study at the _____ after class.",
+      "acceptedAnswers": [
+        "library"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ học ở thư viện sau giờ học."
+    },
+    {
+      "id": "around-town-museum-q1",
+      "itemId": "around-town-museum",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to visit the local _____.",
+      "acceptedAnswers": [
+        "museum"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thăm bảo tàng địa phương."
+    },
+    {
+      "id": "around-town-museum-q2",
+      "itemId": "around-town-museum",
+      "type": "cloze",
+      "prompt": "Could you help me buy a ticket for the _____?",
+      "acceptedAnswers": [
+        "museum"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua vé bảo tàng không?"
+    },
+    {
+      "id": "around-town-museum-q3",
+      "itemId": "around-town-museum",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to visit the local _____.",
+      "acceptedAnswers": [
+        "museum"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thăm bảo tàng địa phương."
+    },
+    {
+      "id": "around-town-museum-q4",
+      "itemId": "around-town-museum",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will buy a ticket for the _____.",
+      "acceptedAnswers": [
+        "museum"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ mua vé bảo tàng."
+    },
+    {
+      "id": "around-town-cinema-q1",
+      "itemId": "around-town-cinema",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to watch a film at the _____.",
+      "acceptedAnswers": [
+        "cinema"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định xem phim ở rạp chiếu phim."
+    },
+    {
+      "id": "around-town-cinema-q2",
+      "itemId": "around-town-cinema",
+      "type": "cloze",
+      "prompt": "Could you help me meet outside the _____?",
+      "acceptedAnswers": [
+        "cinema"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp bên ngoài rạp chiếu phim không?"
+    },
+    {
+      "id": "around-town-cinema-q3",
+      "itemId": "around-town-cinema",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to watch a film at the _____.",
+      "acceptedAnswers": [
+        "cinema"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn xem phim ở rạp chiếu phim."
+    },
+    {
+      "id": "around-town-cinema-q4",
+      "itemId": "around-town-cinema",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will meet outside the _____.",
+      "acceptedAnswers": [
+        "cinema"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ gặp bên ngoài rạp chiếu phim."
+    },
+    {
+      "id": "around-town-park-q1",
+      "itemId": "around-town-park",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to go for a walk in the _____.",
+      "acceptedAnswers": [
+        "park"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định đi dạo trong công viên."
+    },
+    {
+      "id": "around-town-park-q2",
+      "itemId": "around-town-park",
+      "type": "cloze",
+      "prompt": "Could you help me have a picnic in the _____?",
+      "acceptedAnswers": [
+        "park"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dã ngoại trong công viên không?"
+    },
+    {
+      "id": "around-town-park-q3",
+      "itemId": "around-town-park",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to go for a walk in the _____.",
+      "acceptedAnswers": [
+        "park"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn đi dạo trong công viên."
+    },
+    {
+      "id": "around-town-park-q4",
+      "itemId": "around-town-park",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will have a picnic in the _____.",
+      "acceptedAnswers": [
+        "park"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ dã ngoại trong công viên."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "outdoors",
+  "topicId": "sports-outdoors",
+  "title": "Outdoor adventures",
+  "description": "Hoạt động ngoài trời",
+  "level": "A2",
+  "order": 4,
+  "items": [
+    {
+      "id": "outdoors-hiking",
+      "term": "hiking",
+      "meaningVi": "đi bộ đường dài",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go hiking in the hills.",
+          "translation": "Tôi muốn đi đi bộ đường dài trên đồi."
+        },
+        {
+          "text": "I am learning to pack water for hiking.",
+          "translation": "Tôi đang học cách xếp nước cho đi bộ đường dài."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go hiking in the hills",
+          "translation": "đi đi bộ đường dài trên đồi"
+        },
+        {
+          "text": "pack water for hiking",
+          "translation": "xếp nước cho đi bộ đường dài"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-camping",
+      "term": "camping",
+      "meaningVi": "cắm trại",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go camping by a lake.",
+          "translation": "Tôi muốn đi cắm trại bên hồ."
+        },
+        {
+          "text": "I am learning to buy equipment for camping.",
+          "translation": "Tôi đang học cách mua đồ cắm trại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go camping by a lake",
+          "translation": "đi cắm trại bên hồ"
+        },
+        {
+          "text": "buy equipment for camping",
+          "translation": "mua đồ cắm trại"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-fishing",
+      "term": "fishing",
+      "meaningVi": "câu cá",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go fishing with my uncle.",
+          "translation": "Tôi muốn đi câu cá với chú."
+        },
+        {
+          "text": "I am learning to learn fishing by the river.",
+          "translation": "Tôi đang học cách học câu cá bên sông."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go fishing with my uncle",
+          "translation": "đi câu cá với chú"
+        },
+        {
+          "text": "learn fishing by the river",
+          "translation": "học câu cá bên sông"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-climbing",
+      "term": "climbing",
+      "meaningVi": "leo núi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to try climbing with an instructor.",
+          "translation": "Tôi muốn thử leo núi với người hướng dẫn."
+        },
+        {
+          "text": "I am learning to wear safety equipment for climbing.",
+          "translation": "Tôi đang học cách mặc đồ an toàn khi leo núi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try climbing with an instructor",
+          "translation": "thử leo núi với người hướng dẫn"
+        },
+        {
+          "text": "wear safety equipment for climbing",
+          "translation": "mặc đồ an toàn khi leo núi"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-picnic",
+      "term": "picnic",
+      "meaningVi": "buổi dã ngoại",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to plan a picnic in the park.",
+          "translation": "Tôi muốn lên buổi dã ngoại trong công viên."
+        },
+        {
+          "text": "I am learning to pack food for a picnic.",
+          "translation": "Tôi đang học cách xếp đồ ăn cho buổi dã ngoại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan a picnic in the park",
+          "translation": "lên buổi dã ngoại trong công viên"
+        },
+        {
+          "text": "pack food for a picnic",
+          "translation": "xếp đồ ăn cho buổi dã ngoại"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-tent",
+      "term": "tent",
+      "meaningVi": "lều",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to put up a tent before dark.",
+          "translation": "Tôi muốn dựng lều trước tối."
+        },
+        {
+          "text": "I am learning to pack the tent after camping.",
+          "translation": "Tôi đang học cách gấp lều sau cắm trại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put up a tent before dark",
+          "translation": "dựng lều trước tối"
+        },
+        {
+          "text": "pack the tent after camping",
+          "translation": "gấp lều sau cắm trại"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-trail",
+      "term": "trail",
+      "meaningVi": "đường mòn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to follow the marked trail.",
+          "translation": "Tôi muốn đi theo đường mòn có dấu."
+        },
+        {
+          "text": "I am learning to choose an easy trail.",
+          "translation": "Tôi đang học cách chọn đường mòn dễ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "follow the marked trail",
+          "translation": "đi theo đường mòn có dấu"
+        },
+        {
+          "text": "choose an easy trail",
+          "translation": "chọn đường mòn dễ"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-campfire",
+      "term": "campfire",
+      "meaningVi": "lửa trại",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to sit around the campfire.",
+          "translation": "Tôi muốn ngồi quanh lửa trại."
+        },
+        {
+          "text": "I am learning to put out the campfire safely.",
+          "translation": "Tôi đang học cách dập lửa trại an toàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "sit around the campfire",
+          "translation": "ngồi quanh lửa trại"
+        },
+        {
+          "text": "put out the campfire safely",
+          "translation": "dập lửa trại an toàn"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-water-bottle",
+      "term": "water bottle",
+      "meaningVi": "bình nước",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to fill my water bottle before hiking.",
+          "translation": "Tôi muốn đổ đầy bình nước trước đi bộ."
+        },
+        {
+          "text": "I am learning to carry a reusable water bottle.",
+          "translation": "Tôi đang học cách mang bình nước dùng lại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fill my water bottle before hiking",
+          "translation": "đổ đầy bình nước trước đi bộ"
+        },
+        {
+          "text": "carry a reusable water bottle",
+          "translation": "mang bình nước dùng lại"
+        }
+      ]
+    },
+    {
+      "id": "outdoors-compass",
+      "term": "compass",
+      "meaningVi": "la bàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to use a compass to find north.",
+          "translation": "Tôi muốn dùng la bàn tìm hướng bắc."
+        },
+        {
+          "text": "I am learning to check the direction with a compass.",
+          "translation": "Tôi đang học cách kiểm tra hướng bằng la bàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use a compass to find north",
+          "translation": "dùng la bàn tìm hướng bắc"
+        },
+        {
+          "text": "check the direction with a compass",
+          "translation": "kiểm tra hướng bằng la bàn"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "outdoors-hiking-q1",
+      "itemId": "outdoors-hiking",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ in the hills.",
+      "acceptedAnswers": [
+        "hiking"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi đi bộ đường dài trên đồi."
+    },
+    {
+      "id": "outdoors-hiking-q2",
+      "itemId": "outdoors-hiking",
+      "type": "cloze",
+      "prompt": "Could you show me how to pack water for _____?",
+      "acceptedAnswers": [
+        "hiking"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xếp nước cho đi bộ đường dài không?"
+    },
+    {
+      "id": "outdoors-hiking-q3",
+      "itemId": "outdoors-hiking",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ in the hills.",
+      "acceptedAnswers": [
+        "hiking"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi đi bộ đường dài trên đồi."
+    },
+    {
+      "id": "outdoors-hiking-q4",
+      "itemId": "outdoors-hiking",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to pack water for _____.",
+      "acceptedAnswers": [
+        "hiking"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định xếp nước cho đi bộ đường dài."
+    },
+    {
+      "id": "outdoors-camping-q1",
+      "itemId": "outdoors-camping",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ by a lake.",
+      "acceptedAnswers": [
+        "camping"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi cắm trại bên hồ."
+    },
+    {
+      "id": "outdoors-camping-q2",
+      "itemId": "outdoors-camping",
+      "type": "cloze",
+      "prompt": "Could you show me how to buy equipment for _____?",
+      "acceptedAnswers": [
+        "camping"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mua đồ cắm trại không?"
+    },
+    {
+      "id": "outdoors-camping-q3",
+      "itemId": "outdoors-camping",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ by a lake.",
+      "acceptedAnswers": [
+        "camping"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi cắm trại bên hồ."
+    },
+    {
+      "id": "outdoors-camping-q4",
+      "itemId": "outdoors-camping",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to buy equipment for _____.",
+      "acceptedAnswers": [
+        "camping"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định mua đồ cắm trại."
+    },
+    {
+      "id": "outdoors-fishing-q1",
+      "itemId": "outdoors-fishing",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ with my uncle.",
+      "acceptedAnswers": [
+        "fishing"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi câu cá với chú."
+    },
+    {
+      "id": "outdoors-fishing-q2",
+      "itemId": "outdoors-fishing",
+      "type": "cloze",
+      "prompt": "Could you show me how to learn _____ by the river?",
+      "acceptedAnswers": [
+        "fishing"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học câu cá bên sông không?"
+    },
+    {
+      "id": "outdoors-fishing-q3",
+      "itemId": "outdoors-fishing",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ with my uncle.",
+      "acceptedAnswers": [
+        "fishing"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi câu cá với chú."
+    },
+    {
+      "id": "outdoors-fishing-q4",
+      "itemId": "outdoors-fishing",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to learn _____ by the river.",
+      "acceptedAnswers": [
+        "fishing"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định học câu cá bên sông."
+    },
+    {
+      "id": "outdoors-climbing-q1",
+      "itemId": "outdoors-climbing",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to try _____ with an instructor.",
+      "acceptedAnswers": [
+        "climbing"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn thử leo núi với người hướng dẫn."
+    },
+    {
+      "id": "outdoors-climbing-q2",
+      "itemId": "outdoors-climbing",
+      "type": "cloze",
+      "prompt": "Could you show me how to wear safety equipment for _____?",
+      "acceptedAnswers": [
+        "climbing"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mặc đồ an toàn khi leo núi không?"
+    },
+    {
+      "id": "outdoors-climbing-q3",
+      "itemId": "outdoors-climbing",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we try _____ with an instructor.",
+      "acceptedAnswers": [
+        "climbing"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta thử leo núi với người hướng dẫn."
+    },
+    {
+      "id": "outdoors-climbing-q4",
+      "itemId": "outdoors-climbing",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to wear safety equipment for _____.",
+      "acceptedAnswers": [
+        "climbing"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định mặc đồ an toàn khi leo núi."
+    },
+    {
+      "id": "outdoors-picnic-q1",
+      "itemId": "outdoors-picnic",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to plan a _____ in the park.",
+      "acceptedAnswers": [
+        "picnic"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn lên buổi dã ngoại trong công viên."
+    },
+    {
+      "id": "outdoors-picnic-q2",
+      "itemId": "outdoors-picnic",
+      "type": "cloze",
+      "prompt": "Could you show me how to pack food for a _____?",
+      "acceptedAnswers": [
+        "picnic"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xếp đồ ăn cho buổi dã ngoại không?"
+    },
+    {
+      "id": "outdoors-picnic-q3",
+      "itemId": "outdoors-picnic",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we plan a _____ in the park.",
+      "acceptedAnswers": [
+        "picnic"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta lên buổi dã ngoại trong công viên."
+    },
+    {
+      "id": "outdoors-picnic-q4",
+      "itemId": "outdoors-picnic",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to pack food for a _____.",
+      "acceptedAnswers": [
+        "picnic"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định xếp đồ ăn cho buổi dã ngoại."
+    },
+    {
+      "id": "outdoors-tent-q1",
+      "itemId": "outdoors-tent",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to put up a _____ before dark.",
+      "acceptedAnswers": [
+        "tent"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn dựng lều trước tối."
+    },
+    {
+      "id": "outdoors-tent-q2",
+      "itemId": "outdoors-tent",
+      "type": "cloze",
+      "prompt": "Could you show me how to pack the _____ after camping?",
+      "acceptedAnswers": [
+        "tent"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách gấp lều sau cắm trại không?"
+    },
+    {
+      "id": "outdoors-tent-q3",
+      "itemId": "outdoors-tent",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we put up a _____ before dark.",
+      "acceptedAnswers": [
+        "tent"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta dựng lều trước tối."
+    },
+    {
+      "id": "outdoors-tent-q4",
+      "itemId": "outdoors-tent",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to pack the _____ after camping.",
+      "acceptedAnswers": [
+        "tent"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định gấp lều sau cắm trại."
+    },
+    {
+      "id": "outdoors-trail-q1",
+      "itemId": "outdoors-trail",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to follow the marked _____.",
+      "acceptedAnswers": [
+        "trail"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi theo đường mòn có dấu."
+    },
+    {
+      "id": "outdoors-trail-q2",
+      "itemId": "outdoors-trail",
+      "type": "cloze",
+      "prompt": "Could you show me how to choose an easy _____?",
+      "acceptedAnswers": [
+        "trail"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chọn đường mòn dễ không?"
+    },
+    {
+      "id": "outdoors-trail-q3",
+      "itemId": "outdoors-trail",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we follow the marked _____.",
+      "acceptedAnswers": [
+        "trail"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi theo đường mòn có dấu."
+    },
+    {
+      "id": "outdoors-trail-q4",
+      "itemId": "outdoors-trail",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to choose an easy _____.",
+      "acceptedAnswers": [
+        "trail"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định chọn đường mòn dễ."
+    },
+    {
+      "id": "outdoors-campfire-q1",
+      "itemId": "outdoors-campfire",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to sit around the _____.",
+      "acceptedAnswers": [
+        "campfire"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn ngồi quanh lửa trại."
+    },
+    {
+      "id": "outdoors-campfire-q2",
+      "itemId": "outdoors-campfire",
+      "type": "cloze",
+      "prompt": "Could you show me how to put out the _____ safely?",
+      "acceptedAnswers": [
+        "campfire"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách dập lửa trại an toàn không?"
+    },
+    {
+      "id": "outdoors-campfire-q3",
+      "itemId": "outdoors-campfire",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we sit around the _____.",
+      "acceptedAnswers": [
+        "campfire"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta ngồi quanh lửa trại."
+    },
+    {
+      "id": "outdoors-campfire-q4",
+      "itemId": "outdoors-campfire",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to put out the _____ safely.",
+      "acceptedAnswers": [
+        "campfire"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định dập lửa trại an toàn."
+    },
+    {
+      "id": "outdoors-water-bottle-q1",
+      "itemId": "outdoors-water-bottle",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to fill my _____ before hiking.",
+      "acceptedAnswers": [
+        "water bottle"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đổ đầy bình nước trước đi bộ."
+    },
+    {
+      "id": "outdoors-water-bottle-q2",
+      "itemId": "outdoors-water-bottle",
+      "type": "cloze",
+      "prompt": "Could you show me how to carry a reusable _____?",
+      "acceptedAnswers": [
+        "water bottle"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mang bình nước dùng lại không?"
+    },
+    {
+      "id": "outdoors-water-bottle-q3",
+      "itemId": "outdoors-water-bottle",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we fill my _____ before hiking.",
+      "acceptedAnswers": [
+        "water bottle"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đổ đầy bình nước trước đi bộ."
+    },
+    {
+      "id": "outdoors-water-bottle-q4",
+      "itemId": "outdoors-water-bottle",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to carry a reusable _____.",
+      "acceptedAnswers": [
+        "water bottle"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định mang bình nước dùng lại."
+    },
+    {
+      "id": "outdoors-compass-q1",
+      "itemId": "outdoors-compass",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to use a _____ to find north.",
+      "acceptedAnswers": [
+        "compass"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn dùng la bàn tìm hướng bắc."
+    },
+    {
+      "id": "outdoors-compass-q2",
+      "itemId": "outdoors-compass",
+      "type": "cloze",
+      "prompt": "Could you show me how to check the direction with a _____?",
+      "acceptedAnswers": [
+        "compass"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách kiểm tra hướng bằng la bàn không?"
+    },
+    {
+      "id": "outdoors-compass-q3",
+      "itemId": "outdoors-compass",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we use a _____ to find north.",
+      "acceptedAnswers": [
+        "compass"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta dùng la bàn tìm hướng bắc."
+    },
+    {
+      "id": "outdoors-compass-q4",
+      "itemId": "outdoors-compass",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to check the direction with a _____.",
+      "acceptedAnswers": [
+        "compass"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định kiểm tra hướng bằng la bàn."
+    }
+  ]
+}

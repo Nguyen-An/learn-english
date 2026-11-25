@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "furniture",
+  "topicId": "home",
+  "title": "Furniture",
+  "description": "Đồ nội thất",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "furniture-sofa",
+      "term": "sofa",
+      "meaningVi": "ghế sô pha",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to sit on the sofa.",
+          "translation": "Tôi cần ngồi trên ghế sô pha."
+        },
+        {
+          "text": "We plan to move the sofa near the window.",
+          "translation": "Chúng ta định chuyển ghế sô pha gần cửa sổ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "sit on the sofa",
+          "translation": "ngồi trên ghế sô pha"
+        },
+        {
+          "text": "move the sofa near the window",
+          "translation": "chuyển ghế sô pha gần cửa sổ"
+        }
+      ]
+    },
+    {
+      "id": "furniture-armchair",
+      "term": "armchair",
+      "meaningVi": "ghế bành",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to read in the armchair.",
+          "translation": "Tôi cần đọc sách trên ghế bành."
+        },
+        {
+          "text": "We plan to put a cushion on the armchair.",
+          "translation": "Chúng ta định đặt đệm lên ghế bành."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read in the armchair",
+          "translation": "đọc sách trên ghế bành"
+        },
+        {
+          "text": "put a cushion on the armchair",
+          "translation": "đặt đệm lên ghế bành"
+        }
+      ]
+    },
+    {
+      "id": "furniture-wardrobe",
+      "term": "wardrobe",
+      "meaningVi": "tủ quần áo",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to hang clothes in the wardrobe.",
+          "translation": "Tôi cần treo đồ trong tủ quần áo."
+        },
+        {
+          "text": "We plan to organize the wardrobe by colour.",
+          "translation": "Chúng ta định sắp tủ quần áo theo màu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hang clothes in the wardrobe",
+          "translation": "treo đồ trong tủ quần áo"
+        },
+        {
+          "text": "organize the wardrobe by colour",
+          "translation": "sắp tủ quần áo theo màu"
+        }
+      ]
+    },
+    {
+      "id": "furniture-shelf",
+      "term": "shelf",
+      "meaningVi": "kệ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to put books on the shelf.",
+          "translation": "Tôi cần đặt sách lên kệ."
+        },
+        {
+          "text": "We plan to fix the shelf to the wall.",
+          "translation": "Chúng ta định gắn kệ lên tường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put books on the shelf",
+          "translation": "đặt sách lên kệ"
+        },
+        {
+          "text": "fix the shelf to the wall",
+          "translation": "gắn kệ lên tường"
+        }
+      ]
+    },
+    {
+      "id": "furniture-desk",
+      "term": "desk",
+      "meaningVi": "bàn làm việc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to study at my desk.",
+          "translation": "Tôi cần học ở bàn làm việc."
+        },
+        {
+          "text": "We plan to clear the papers off my desk.",
+          "translation": "Chúng ta định dọn giấy khỏi bàn làm việc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "study at my desk",
+          "translation": "học ở bàn làm việc"
+        },
+        {
+          "text": "clear the papers off my desk",
+          "translation": "dọn giấy khỏi bàn làm việc"
+        }
+      ]
+    },
+    {
+      "id": "furniture-drawer",
+      "term": "drawer",
+      "meaningVi": "ngăn kéo",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to keep pens in the drawer.",
+          "translation": "Tôi cần cất bút trong ngăn kéo."
+        },
+        {
+          "text": "We plan to open the top drawer.",
+          "translation": "Chúng ta định mở ngăn kéo trên cùng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "keep pens in the drawer",
+          "translation": "cất bút trong ngăn kéo"
+        },
+        {
+          "text": "open the top drawer",
+          "translation": "mở ngăn kéo trên cùng"
+        }
+      ]
+    },
+    {
+      "id": "furniture-cupboard",
+      "term": "cupboard",
+      "meaningVi": "tủ có cánh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to store dishes in the cupboard.",
+          "translation": "Tôi cần cất bát đĩa trong tủ có cánh."
+        },
+        {
+          "text": "We plan to close the kitchen cupboard.",
+          "translation": "Chúng ta định đóng tủ có cánh trong bếp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "store dishes in the cupboard",
+          "translation": "cất bát đĩa trong tủ có cánh"
+        },
+        {
+          "text": "close the kitchen cupboard",
+          "translation": "đóng tủ có cánh trong bếp"
+        }
+      ]
+    },
+    {
+      "id": "furniture-curtain",
+      "term": "curtain",
+      "meaningVi": "rèm cửa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to wash the curtain.",
+          "translation": "Tôi cần giặt rèm cửa."
+        },
+        {
+          "text": "We plan to draw the curtain across the window.",
+          "translation": "Chúng ta định kéo rèm cửa che cửa sổ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wash the curtain",
+          "translation": "giặt rèm cửa"
+        },
+        {
+          "text": "draw the curtain across the window",
+          "translation": "kéo rèm cửa che cửa sổ"
+        }
+      ]
+    },
+    {
+      "id": "furniture-carpet",
+      "term": "carpet",
+      "meaningVi": "thảm trải sàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to vacuum the carpet.",
+          "translation": "Tôi cần hút bụi thảm trải sàn."
+        },
+        {
+          "text": "We plan to remove a stain from the carpet.",
+          "translation": "Chúng ta định tẩy vết bẩn trên thảm trải sàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "vacuum the carpet",
+          "translation": "hút bụi thảm trải sàn"
+        },
+        {
+          "text": "remove a stain from the carpet",
+          "translation": "tẩy vết bẩn trên thảm trải sàn"
+        }
+      ]
+    },
+    {
+      "id": "furniture-mirror",
+      "term": "mirror",
+      "meaningVi": "gương",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to hang a mirror in the hall.",
+          "translation": "Tôi cần treo gương ở sảnh."
+        },
+        {
+          "text": "We plan to wipe the mirror with a cloth.",
+          "translation": "Chúng ta định lau gương bằng khăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hang a mirror in the hall",
+          "translation": "treo gương ở sảnh"
+        },
+        {
+          "text": "wipe the mirror with a cloth",
+          "translation": "lau gương bằng khăn"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "furniture-sofa-q1",
+      "itemId": "furniture-sofa",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to sit on the _____.",
+      "acceptedAnswers": [
+        "sofa"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần ngồi trên ghế sô pha."
+    },
+    {
+      "id": "furniture-sofa-q2",
+      "itemId": "furniture-sofa",
+      "type": "cloze",
+      "prompt": "Could you move the _____ near the window?",
+      "acceptedAnswers": [
+        "sofa"
+      ],
+      "explanationVi": "Bạn có thể chuyển ghế sô pha gần cửa sổ không?"
+    },
+    {
+      "id": "furniture-sofa-q3",
+      "itemId": "furniture-sofa",
+      "type": "cloze",
+      "prompt": "Please remember to sit on the _____.",
+      "acceptedAnswers": [
+        "sofa"
+      ],
+      "explanationVi": "Xin nhớ ngồi trên ghế sô pha."
+    },
+    {
+      "id": "furniture-sofa-q4",
+      "itemId": "furniture-sofa",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to move the _____ near the window.",
+      "acceptedAnswers": [
+        "sofa"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian chuyển ghế sô pha gần cửa sổ."
+    },
+    {
+      "id": "furniture-armchair-q1",
+      "itemId": "furniture-armchair",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to read in the _____.",
+      "acceptedAnswers": [
+        "armchair"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đọc sách trên ghế bành."
+    },
+    {
+      "id": "furniture-armchair-q2",
+      "itemId": "furniture-armchair",
+      "type": "cloze",
+      "prompt": "Could you put a cushion on the _____?",
+      "acceptedAnswers": [
+        "armchair"
+      ],
+      "explanationVi": "Bạn có thể đặt đệm lên ghế bành không?"
+    },
+    {
+      "id": "furniture-armchair-q3",
+      "itemId": "furniture-armchair",
+      "type": "cloze",
+      "prompt": "Please remember to read in the _____.",
+      "acceptedAnswers": [
+        "armchair"
+      ],
+      "explanationVi": "Xin nhớ đọc sách trên ghế bành."
+    },
+    {
+      "id": "furniture-armchair-q4",
+      "itemId": "furniture-armchair",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to put a cushion on the _____.",
+      "acceptedAnswers": [
+        "armchair"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đặt đệm lên ghế bành."
+    },
+    {
+      "id": "furniture-wardrobe-q1",
+      "itemId": "furniture-wardrobe",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to hang clothes in the _____.",
+      "acceptedAnswers": [
+        "wardrobe"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần treo đồ trong tủ quần áo."
+    },
+    {
+      "id": "furniture-wardrobe-q2",
+      "itemId": "furniture-wardrobe",
+      "type": "cloze",
+      "prompt": "Could you organize the _____ by colour?",
+      "acceptedAnswers": [
+        "wardrobe"
+      ],
+      "explanationVi": "Bạn có thể sắp tủ quần áo theo màu không?"
+    },
+    {
+      "id": "furniture-wardrobe-q3",
+      "itemId": "furniture-wardrobe",
+      "type": "cloze",
+      "prompt": "Please remember to hang clothes in the _____.",
+      "acceptedAnswers": [
+        "wardrobe"
+      ],
+      "explanationVi": "Xin nhớ treo đồ trong tủ quần áo."
+    },
+    {
+      "id": "furniture-wardrobe-q4",
+      "itemId": "furniture-wardrobe",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to organize the _____ by colour.",
+      "acceptedAnswers": [
+        "wardrobe"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian sắp tủ quần áo theo màu."
+    },
+    {
+      "id": "furniture-shelf-q1",
+      "itemId": "furniture-shelf",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to put books on the _____.",
+      "acceptedAnswers": [
+        "shelf"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đặt sách lên kệ."
+    },
+    {
+      "id": "furniture-shelf-q2",
+      "itemId": "furniture-shelf",
+      "type": "cloze",
+      "prompt": "Could you fix the _____ to the wall?",
+      "acceptedAnswers": [
+        "shelf"
+      ],
+      "explanationVi": "Bạn có thể gắn kệ lên tường không?"
+    },
+    {
+      "id": "furniture-shelf-q3",
+      "itemId": "furniture-shelf",
+      "type": "cloze",
+      "prompt": "Please remember to put books on the _____.",
+      "acceptedAnswers": [
+        "shelf"
+      ],
+      "explanationVi": "Xin nhớ đặt sách lên kệ."
+    },
+    {
+      "id": "furniture-shelf-q4",
+      "itemId": "furniture-shelf",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to fix the _____ to the wall.",
+      "acceptedAnswers": [
+        "shelf"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian gắn kệ lên tường."
+    },
+    {
+      "id": "furniture-desk-q1",
+      "itemId": "furniture-desk",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to study at my _____.",
+      "acceptedAnswers": [
+        "desk"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần học ở bàn làm việc."
+    },
+    {
+      "id": "furniture-desk-q2",
+      "itemId": "furniture-desk",
+      "type": "cloze",
+      "prompt": "Could you clear the papers off my _____?",
+      "acceptedAnswers": [
+        "desk"
+      ],
+      "explanationVi": "Bạn có thể dọn giấy khỏi bàn làm việc không?"
+    },
+    {
+      "id": "furniture-desk-q3",
+      "itemId": "furniture-desk",
+      "type": "cloze",
+      "prompt": "Please remember to study at my _____.",
+      "acceptedAnswers": [
+        "desk"
+      ],
+      "explanationVi": "Xin nhớ học ở bàn làm việc."
+    },
+    {
+      "id": "furniture-desk-q4",
+      "itemId": "furniture-desk",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to clear the papers off my _____.",
+      "acceptedAnswers": [
+        "desk"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian dọn giấy khỏi bàn làm việc."
+    },
+    {
+      "id": "furniture-drawer-q1",
+      "itemId": "furniture-drawer",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to keep pens in the _____.",
+      "acceptedAnswers": [
+        "drawer"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần cất bút trong ngăn kéo."
+    },
+    {
+      "id": "furniture-drawer-q2",
+      "itemId": "furniture-drawer",
+      "type": "cloze",
+      "prompt": "Could you open the top _____?",
+      "acceptedAnswers": [
+        "drawer"
+      ],
+      "explanationVi": "Bạn có thể mở ngăn kéo trên cùng không?"
+    },
+    {
+      "id": "furniture-drawer-q3",
+      "itemId": "furniture-drawer",
+      "type": "cloze",
+      "prompt": "Please remember to keep pens in the _____.",
+      "acceptedAnswers": [
+        "drawer"
+      ],
+      "explanationVi": "Xin nhớ cất bút trong ngăn kéo."
+    },
+    {
+      "id": "furniture-drawer-q4",
+      "itemId": "furniture-drawer",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to open the top _____.",
+      "acceptedAnswers": [
+        "drawer"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian mở ngăn kéo trên cùng."
+    },
+    {
+      "id": "furniture-cupboard-q1",
+      "itemId": "furniture-cupboard",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to store dishes in the _____.",
+      "acceptedAnswers": [
+        "cupboard"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần cất bát đĩa trong tủ có cánh."
+    },
+    {
+      "id": "furniture-cupboard-q2",
+      "itemId": "furniture-cupboard",
+      "type": "cloze",
+      "prompt": "Could you close the kitchen _____?",
+      "acceptedAnswers": [
+        "cupboard"
+      ],
+      "explanationVi": "Bạn có thể đóng tủ có cánh trong bếp không?"
+    },
+    {
+      "id": "furniture-cupboard-q3",
+      "itemId": "furniture-cupboard",
+      "type": "cloze",
+      "prompt": "Please remember to store dishes in the _____.",
+      "acceptedAnswers": [
+        "cupboard"
+      ],
+      "explanationVi": "Xin nhớ cất bát đĩa trong tủ có cánh."
+    },
+    {
+      "id": "furniture-cupboard-q4",
+      "itemId": "furniture-cupboard",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to close the kitchen _____.",
+      "acceptedAnswers": [
+        "cupboard"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đóng tủ có cánh trong bếp."
+    },
+    {
+      "id": "furniture-curtain-q1",
+      "itemId": "furniture-curtain",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to wash the _____.",
+      "acceptedAnswers": [
+        "curtain"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần giặt rèm cửa."
+    },
+    {
+      "id": "furniture-curtain-q2",
+      "itemId": "furniture-curtain",
+      "type": "cloze",
+      "prompt": "Could you draw the _____ across the window?",
+      "acceptedAnswers": [
+        "curtain"
+      ],
+      "explanationVi": "Bạn có thể kéo rèm cửa che cửa sổ không?"
+    },
+    {
+      "id": "furniture-curtain-q3",
+      "itemId": "furniture-curtain",
+      "type": "cloze",
+      "prompt": "Please remember to wash the _____.",
+      "acceptedAnswers": [
+        "curtain"
+      ],
+      "explanationVi": "Xin nhớ giặt rèm cửa."
+    },
+    {
+      "id": "furniture-curtain-q4",
+      "itemId": "furniture-curtain",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to draw the _____ across the window.",
+      "acceptedAnswers": [
+        "curtain"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian kéo rèm cửa che cửa sổ."
+    },
+    {
+      "id": "furniture-carpet-q1",
+      "itemId": "furniture-carpet",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to vacuum the _____.",
+      "acceptedAnswers": [
+        "carpet"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần hút bụi thảm trải sàn."
+    },
+    {
+      "id": "furniture-carpet-q2",
+      "itemId": "furniture-carpet",
+      "type": "cloze",
+      "prompt": "Could you remove a stain from the _____?",
+      "acceptedAnswers": [
+        "carpet"
+      ],
+      "explanationVi": "Bạn có thể tẩy vết bẩn trên thảm trải sàn không?"
+    },
+    {
+      "id": "furniture-carpet-q3",
+      "itemId": "furniture-carpet",
+      "type": "cloze",
+      "prompt": "Please remember to vacuum the _____.",
+      "acceptedAnswers": [
+        "carpet"
+      ],
+      "explanationVi": "Xin nhớ hút bụi thảm trải sàn."
+    },
+    {
+      "id": "furniture-carpet-q4",
+      "itemId": "furniture-carpet",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to remove a stain from the _____.",
+      "acceptedAnswers": [
+        "carpet"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian tẩy vết bẩn trên thảm trải sàn."
+    },
+    {
+      "id": "furniture-mirror-q1",
+      "itemId": "furniture-mirror",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to hang a _____ in the hall.",
+      "acceptedAnswers": [
+        "mirror"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần treo gương ở sảnh."
+    },
+    {
+      "id": "furniture-mirror-q2",
+      "itemId": "furniture-mirror",
+      "type": "cloze",
+      "prompt": "Could you wipe the _____ with a cloth?",
+      "acceptedAnswers": [
+        "mirror"
+      ],
+      "explanationVi": "Bạn có thể lau gương bằng khăn không?"
+    },
+    {
+      "id": "furniture-mirror-q3",
+      "itemId": "furniture-mirror",
+      "type": "cloze",
+      "prompt": "Please remember to hang a _____ in the hall.",
+      "acceptedAnswers": [
+        "mirror"
+      ],
+      "explanationVi": "Xin nhớ treo gương ở sảnh."
+    },
+    {
+      "id": "furniture-mirror-q4",
+      "itemId": "furniture-mirror",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to wipe the _____ with a cloth.",
+      "acceptedAnswers": [
+        "mirror"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lau gương bằng khăn."
+    }
+  ]
+}

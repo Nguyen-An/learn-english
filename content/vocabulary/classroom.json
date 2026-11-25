@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "classroom",
+  "topicId": "study",
+  "title": "In the classroom",
+  "description": "Trong lớp học",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "classroom-teacher",
+      "term": "teacher",
+      "meaningVi": "giáo viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask the teacher a question.",
+          "translation": "Tôi muốn hỏi giáo viên một câu."
+        },
+        {
+          "text": "I am learning to listen to the teacher carefully.",
+          "translation": "Tôi đang học cách lắng nghe giáo viên cẩn thận."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask the teacher a question",
+          "translation": "hỏi giáo viên một câu"
+        },
+        {
+          "text": "listen to the teacher carefully",
+          "translation": "lắng nghe giáo viên cẩn thận"
+        }
+      ]
+    },
+    {
+      "id": "classroom-student",
+      "term": "student",
+      "meaningVi": "học sinh, sinh viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to help a new student.",
+          "translation": "Tôi muốn giúp người học mới."
+        },
+        {
+          "text": "I am learning to work with another student.",
+          "translation": "Tôi đang học cách làm việc với người học khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help a new student",
+          "translation": "giúp người học mới"
+        },
+        {
+          "text": "work with another student",
+          "translation": "làm việc với người học khác"
+        }
+      ]
+    },
+    {
+      "id": "classroom-lesson",
+      "term": "lesson",
+      "meaningVi": "bài học",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to review the previous lesson.",
+          "translation": "Tôi muốn ôn bài học trước."
+        },
+        {
+          "text": "I am learning to prepare for the next lesson.",
+          "translation": "Tôi đang học cách chuẩn bị bài học tiếp theo."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "review the previous lesson",
+          "translation": "ôn bài học trước"
+        },
+        {
+          "text": "prepare for the next lesson",
+          "translation": "chuẩn bị bài học tiếp theo"
+        }
+      ]
+    },
+    {
+      "id": "classroom-classroom",
+      "term": "classroom",
+      "meaningVi": "phòng học",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to find the right classroom.",
+          "translation": "Tôi muốn tìm đúng phòng học."
+        },
+        {
+          "text": "I am learning to clean the classroom after class.",
+          "translation": "Tôi đang học cách dọn phòng học sau giờ học."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the right classroom",
+          "translation": "tìm đúng phòng học"
+        },
+        {
+          "text": "clean the classroom after class",
+          "translation": "dọn phòng học sau giờ học"
+        }
+      ]
+    },
+    {
+      "id": "classroom-board",
+      "term": "board",
+      "meaningVi": "bảng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to write an answer on the board.",
+          "translation": "Tôi muốn viết đáp án lên bảng."
+        },
+        {
+          "text": "I am learning to copy the words from the board.",
+          "translation": "Tôi đang học cách chép từ trên bảng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write an answer on the board",
+          "translation": "viết đáp án lên bảng"
+        },
+        {
+          "text": "copy the words from the board",
+          "translation": "chép từ trên bảng"
+        }
+      ]
+    },
+    {
+      "id": "classroom-textbook",
+      "term": "textbook",
+      "meaningVi": "sách giáo khoa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to bring my textbook to class.",
+          "translation": "Tôi muốn mang sách giáo khoa đến lớp."
+        },
+        {
+          "text": "I am learning to read a chapter in the textbook.",
+          "translation": "Tôi đang học cách đọc chương trong sách giáo khoa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "bring my textbook to class",
+          "translation": "mang sách giáo khoa đến lớp"
+        },
+        {
+          "text": "read a chapter in the textbook",
+          "translation": "đọc chương trong sách giáo khoa"
+        }
+      ]
+    },
+    {
+      "id": "classroom-notebook",
+      "term": "notebook",
+      "meaningVi": "vở ghi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to write a sentence in my notebook.",
+          "translation": "Tôi muốn viết câu trong vở ghi."
+        },
+        {
+          "text": "I am learning to buy a new notebook for English.",
+          "translation": "Tôi đang học cách mua vở ghi mới học tiếng Anh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write a sentence in my notebook",
+          "translation": "viết câu trong vở ghi"
+        },
+        {
+          "text": "buy a new notebook for English",
+          "translation": "mua vở ghi mới học tiếng Anh"
+        }
+      ]
+    },
+    {
+      "id": "classroom-pencil",
+      "term": "pencil",
+      "meaningVi": "bút chì",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to draw a diagram with a pencil.",
+          "translation": "Tôi muốn vẽ sơ đồ bằng bút chì."
+        },
+        {
+          "text": "I am learning to sharpen my pencil.",
+          "translation": "Tôi đang học cách gọt bút chì."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "draw a diagram with a pencil",
+          "translation": "vẽ sơ đồ bằng bút chì"
+        },
+        {
+          "text": "sharpen my pencil",
+          "translation": "gọt bút chì"
+        }
+      ]
+    },
+    {
+      "id": "classroom-eraser",
+      "term": "eraser",
+      "meaningVi": "tẩy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to use an eraser to correct the drawing.",
+          "translation": "Tôi muốn dùng tẩy sửa hình vẽ."
+        },
+        {
+          "text": "I am learning to lend my eraser to a classmate.",
+          "translation": "Tôi đang học cách cho bạn mượn tẩy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use an eraser to correct the drawing",
+          "translation": "dùng tẩy sửa hình vẽ"
+        },
+        {
+          "text": "lend my eraser to a classmate",
+          "translation": "cho bạn mượn tẩy"
+        }
+      ]
+    },
+    {
+      "id": "classroom-ruler",
+      "term": "ruler",
+      "meaningVi": "thước kẻ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to measure a line with a ruler.",
+          "translation": "Tôi muốn đo đoạn bằng thước kẻ."
+        },
+        {
+          "text": "I am learning to draw a straight line with a ruler.",
+          "translation": "Tôi đang học cách kẻ đường thẳng bằng thước kẻ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "measure a line with a ruler",
+          "translation": "đo đoạn bằng thước kẻ"
+        },
+        {
+          "text": "draw a straight line with a ruler",
+          "translation": "kẻ đường thẳng bằng thước kẻ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "classroom-teacher-q1",
+      "itemId": "classroom-teacher",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to ask the _____ a question.",
+      "acceptedAnswers": [
+        "teacher"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần hỏi giáo viên một câu."
+    },
+    {
+      "id": "classroom-teacher-q2",
+      "itemId": "classroom-teacher",
+      "type": "cloze",
+      "prompt": "Could you show me how to listen to the _____ carefully?",
+      "acceptedAnswers": [
+        "teacher"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách lắng nghe giáo viên cẩn thận không?"
+    },
+    {
+      "id": "classroom-teacher-q3",
+      "itemId": "classroom-teacher",
+      "type": "cloze",
+      "prompt": "During this study session, I will ask the _____ a question.",
+      "acceptedAnswers": [
+        "teacher"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ hỏi giáo viên một câu."
+    },
+    {
+      "id": "classroom-teacher-q4",
+      "itemId": "classroom-teacher",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to listen to the _____ carefully.",
+      "acceptedAnswers": [
+        "teacher"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định lắng nghe giáo viên cẩn thận."
+    },
+    {
+      "id": "classroom-student-q1",
+      "itemId": "classroom-student",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to help a new _____.",
+      "acceptedAnswers": [
+        "student"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần giúp người học mới."
+    },
+    {
+      "id": "classroom-student-q2",
+      "itemId": "classroom-student",
+      "type": "cloze",
+      "prompt": "Could you show me how to work with another _____?",
+      "acceptedAnswers": [
+        "student"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách làm việc với người học khác không?"
+    },
+    {
+      "id": "classroom-student-q3",
+      "itemId": "classroom-student",
+      "type": "cloze",
+      "prompt": "During this study session, I will help a new _____.",
+      "acceptedAnswers": [
+        "student"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ giúp người học mới."
+    },
+    {
+      "id": "classroom-student-q4",
+      "itemId": "classroom-student",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to work with another _____.",
+      "acceptedAnswers": [
+        "student"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định làm việc với người học khác."
+    },
+    {
+      "id": "classroom-lesson-q1",
+      "itemId": "classroom-lesson",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to review the previous _____.",
+      "acceptedAnswers": [
+        "lesson"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần ôn bài học trước."
+    },
+    {
+      "id": "classroom-lesson-q2",
+      "itemId": "classroom-lesson",
+      "type": "cloze",
+      "prompt": "Could you show me how to prepare for the next _____?",
+      "acceptedAnswers": [
+        "lesson"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chuẩn bị bài học tiếp theo không?"
+    },
+    {
+      "id": "classroom-lesson-q3",
+      "itemId": "classroom-lesson",
+      "type": "cloze",
+      "prompt": "During this study session, I will review the previous _____.",
+      "acceptedAnswers": [
+        "lesson"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ ôn bài học trước."
+    },
+    {
+      "id": "classroom-lesson-q4",
+      "itemId": "classroom-lesson",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to prepare for the next _____.",
+      "acceptedAnswers": [
+        "lesson"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định chuẩn bị bài học tiếp theo."
+    },
+    {
+      "id": "classroom-classroom-q1",
+      "itemId": "classroom-classroom",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to find the right _____.",
+      "acceptedAnswers": [
+        "classroom"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần tìm đúng phòng học."
+    },
+    {
+      "id": "classroom-classroom-q2",
+      "itemId": "classroom-classroom",
+      "type": "cloze",
+      "prompt": "Could you show me how to clean the _____ after class?",
+      "acceptedAnswers": [
+        "classroom"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách dọn phòng học sau giờ học không?"
+    },
+    {
+      "id": "classroom-classroom-q3",
+      "itemId": "classroom-classroom",
+      "type": "cloze",
+      "prompt": "During this study session, I will find the right _____.",
+      "acceptedAnswers": [
+        "classroom"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ tìm đúng phòng học."
+    },
+    {
+      "id": "classroom-classroom-q4",
+      "itemId": "classroom-classroom",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to clean the _____ after class.",
+      "acceptedAnswers": [
+        "classroom"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định dọn phòng học sau giờ học."
+    },
+    {
+      "id": "classroom-board-q1",
+      "itemId": "classroom-board",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to write an answer on the _____.",
+      "acceptedAnswers": [
+        "board"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần viết đáp án lên bảng."
+    },
+    {
+      "id": "classroom-board-q2",
+      "itemId": "classroom-board",
+      "type": "cloze",
+      "prompt": "Could you show me how to copy the words from the _____?",
+      "acceptedAnswers": [
+        "board"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chép từ trên bảng không?"
+    },
+    {
+      "id": "classroom-board-q3",
+      "itemId": "classroom-board",
+      "type": "cloze",
+      "prompt": "During this study session, I will write an answer on the _____.",
+      "acceptedAnswers": [
+        "board"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ viết đáp án lên bảng."
+    },
+    {
+      "id": "classroom-board-q4",
+      "itemId": "classroom-board",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to copy the words from the _____.",
+      "acceptedAnswers": [
+        "board"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định chép từ trên bảng."
+    },
+    {
+      "id": "classroom-textbook-q1",
+      "itemId": "classroom-textbook",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to bring my _____ to class.",
+      "acceptedAnswers": [
+        "textbook"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần mang sách giáo khoa đến lớp."
+    },
+    {
+      "id": "classroom-textbook-q2",
+      "itemId": "classroom-textbook",
+      "type": "cloze",
+      "prompt": "Could you show me how to read a chapter in the _____?",
+      "acceptedAnswers": [
+        "textbook"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc chương trong sách giáo khoa không?"
+    },
+    {
+      "id": "classroom-textbook-q3",
+      "itemId": "classroom-textbook",
+      "type": "cloze",
+      "prompt": "During this study session, I will bring my _____ to class.",
+      "acceptedAnswers": [
+        "textbook"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ mang sách giáo khoa đến lớp."
+    },
+    {
+      "id": "classroom-textbook-q4",
+      "itemId": "classroom-textbook",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to read a chapter in the _____.",
+      "acceptedAnswers": [
+        "textbook"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định đọc chương trong sách giáo khoa."
+    },
+    {
+      "id": "classroom-notebook-q1",
+      "itemId": "classroom-notebook",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to write a sentence in my _____.",
+      "acceptedAnswers": [
+        "notebook"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần viết câu trong vở ghi."
+    },
+    {
+      "id": "classroom-notebook-q2",
+      "itemId": "classroom-notebook",
+      "type": "cloze",
+      "prompt": "Could you show me how to buy a new _____ for English?",
+      "acceptedAnswers": [
+        "notebook"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mua vở ghi mới học tiếng Anh không?"
+    },
+    {
+      "id": "classroom-notebook-q3",
+      "itemId": "classroom-notebook",
+      "type": "cloze",
+      "prompt": "During this study session, I will write a sentence in my _____.",
+      "acceptedAnswers": [
+        "notebook"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ viết câu trong vở ghi."
+    },
+    {
+      "id": "classroom-notebook-q4",
+      "itemId": "classroom-notebook",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to buy a new _____ for English.",
+      "acceptedAnswers": [
+        "notebook"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định mua vở ghi mới học tiếng Anh."
+    },
+    {
+      "id": "classroom-pencil-q1",
+      "itemId": "classroom-pencil",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to draw a diagram with a _____.",
+      "acceptedAnswers": [
+        "pencil"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần vẽ sơ đồ bằng bút chì."
+    },
+    {
+      "id": "classroom-pencil-q2",
+      "itemId": "classroom-pencil",
+      "type": "cloze",
+      "prompt": "Could you show me how to sharpen my _____?",
+      "acceptedAnswers": [
+        "pencil"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách gọt bút chì không?"
+    },
+    {
+      "id": "classroom-pencil-q3",
+      "itemId": "classroom-pencil",
+      "type": "cloze",
+      "prompt": "During this study session, I will draw a diagram with a _____.",
+      "acceptedAnswers": [
+        "pencil"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ vẽ sơ đồ bằng bút chì."
+    },
+    {
+      "id": "classroom-pencil-q4",
+      "itemId": "classroom-pencil",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to sharpen my _____.",
+      "acceptedAnswers": [
+        "pencil"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định gọt bút chì."
+    },
+    {
+      "id": "classroom-eraser-q1",
+      "itemId": "classroom-eraser",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to use an _____ to correct the drawing.",
+      "acceptedAnswers": [
+        "eraser"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần dùng tẩy sửa hình vẽ."
+    },
+    {
+      "id": "classroom-eraser-q2",
+      "itemId": "classroom-eraser",
+      "type": "cloze",
+      "prompt": "Could you show me how to lend my _____ to a classmate?",
+      "acceptedAnswers": [
+        "eraser"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách cho bạn mượn tẩy không?"
+    },
+    {
+      "id": "classroom-eraser-q3",
+      "itemId": "classroom-eraser",
+      "type": "cloze",
+      "prompt": "During this study session, I will use an _____ to correct the drawing.",
+      "acceptedAnswers": [
+        "eraser"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ dùng tẩy sửa hình vẽ."
+    },
+    {
+      "id": "classroom-eraser-q4",
+      "itemId": "classroom-eraser",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to lend my _____ to a classmate.",
+      "acceptedAnswers": [
+        "eraser"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định cho bạn mượn tẩy."
+    },
+    {
+      "id": "classroom-ruler-q1",
+      "itemId": "classroom-ruler",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to measure a line with a _____.",
+      "acceptedAnswers": [
+        "ruler"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần đo đoạn bằng thước kẻ."
+    },
+    {
+      "id": "classroom-ruler-q2",
+      "itemId": "classroom-ruler",
+      "type": "cloze",
+      "prompt": "Could you show me how to draw a straight line with a _____?",
+      "acceptedAnswers": [
+        "ruler"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách kẻ đường thẳng bằng thước kẻ không?"
+    },
+    {
+      "id": "classroom-ruler-q3",
+      "itemId": "classroom-ruler",
+      "type": "cloze",
+      "prompt": "During this study session, I will measure a line with a _____.",
+      "acceptedAnswers": [
+        "ruler"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ đo đoạn bằng thước kẻ."
+    },
+    {
+      "id": "classroom-ruler-q4",
+      "itemId": "classroom-ruler",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to draw a straight line with a _____.",
+      "acceptedAnswers": [
+        "ruler"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định kẻ đường thẳng bằng thước kẻ."
+    }
+  ]
+}

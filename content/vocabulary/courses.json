@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "courses",
+  "topicId": "eating-out",
+  "title": "Choosing a meal",
+  "description": "Chọn bữa ăn",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "courses-starter",
+      "term": "starter",
+      "meaningVi": "món khai vị",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order soup as a starter.",
+          "translation": "Tôi muốn gọi súp làm món khai vị."
+        },
+        {
+          "text": "We can share a starter before dinner.",
+          "translation": "Chúng ta có thể chia sẻ món khai vị trước bữa tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order soup as a starter",
+          "translation": "gọi súp làm món khai vị"
+        },
+        {
+          "text": "share a starter before dinner",
+          "translation": "chia sẻ món khai vị trước bữa tối"
+        }
+      ]
+    },
+    {
+      "id": "courses-main-course",
+      "term": "main course",
+      "meaningVi": "món chính",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to choose fish for my main course.",
+          "translation": "Tôi muốn chọn cá làm món chính."
+        },
+        {
+          "text": "We can order a vegetarian main course.",
+          "translation": "Chúng ta có thể gọi món chính chay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose fish for my main course",
+          "translation": "chọn cá làm món chính"
+        },
+        {
+          "text": "order a vegetarian main course",
+          "translation": "gọi món chính chay"
+        }
+      ]
+    },
+    {
+      "id": "courses-side-dish",
+      "term": "side dish",
+      "meaningVi": "món ăn kèm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a side dish of vegetables.",
+          "translation": "Tôi muốn gọi món ăn kèm rau."
+        },
+        {
+          "text": "We can share a side dish with a friend.",
+          "translation": "Chúng ta có thể chia sẻ món ăn kèm với bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a side dish of vegetables",
+          "translation": "gọi món ăn kèm rau"
+        },
+        {
+          "text": "share a side dish with a friend",
+          "translation": "chia sẻ món ăn kèm với bạn"
+        }
+      ]
+    },
+    {
+      "id": "courses-dessert",
+      "term": "dessert",
+      "meaningVi": "món tráng miệng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to save room for dessert.",
+          "translation": "Tôi muốn để bụng ăn món tráng miệng."
+        },
+        {
+          "text": "We can order fruit for dessert.",
+          "translation": "Chúng ta có thể gọi trái cây làm món tráng miệng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "save room for dessert",
+          "translation": "để bụng ăn món tráng miệng"
+        },
+        {
+          "text": "order fruit for dessert",
+          "translation": "gọi trái cây làm món tráng miệng"
+        }
+      ]
+    },
+    {
+      "id": "courses-salad",
+      "term": "salad",
+      "meaningVi": "salad",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a fresh salad.",
+          "translation": "Tôi muốn gọi salad tươi."
+        },
+        {
+          "text": "We can ask for dressing on my salad.",
+          "translation": "Chúng ta có thể xin nước sốt cho salad."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a fresh salad",
+          "translation": "gọi salad tươi"
+        },
+        {
+          "text": "ask for dressing on my salad",
+          "translation": "xin nước sốt cho salad"
+        }
+      ]
+    },
+    {
+      "id": "courses-soup",
+      "term": "soup",
+      "meaningVi": "súp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a bowl of soup.",
+          "translation": "Tôi muốn gọi bát súp."
+        },
+        {
+          "text": "We can taste the soup before adding salt.",
+          "translation": "Chúng ta có thể nếm súp trước khi thêm muối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a bowl of soup",
+          "translation": "gọi bát súp"
+        },
+        {
+          "text": "taste the soup before adding salt",
+          "translation": "nếm súp trước khi thêm muối"
+        }
+      ]
+    },
+    {
+      "id": "courses-sandwich",
+      "term": "sandwich",
+      "meaningVi": "bánh mì kẹp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a cheese sandwich.",
+          "translation": "Tôi muốn gọi bánh mì kẹp phô mai."
+        },
+        {
+          "text": "We can cut the sandwich in half.",
+          "translation": "Chúng ta có thể cắt đôi bánh mì kẹp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a cheese sandwich",
+          "translation": "gọi bánh mì kẹp phô mai"
+        },
+        {
+          "text": "cut the sandwich in half",
+          "translation": "cắt đôi bánh mì kẹp"
+        }
+      ]
+    },
+    {
+      "id": "courses-steak",
+      "term": "steak",
+      "meaningVi": "bít tết",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order my steak well done.",
+          "translation": "Tôi muốn gọi bít tết chín kỹ."
+        },
+        {
+          "text": "We can ask how the steak is cooked.",
+          "translation": "Chúng ta có thể hỏi cách chế biến bít tết."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order my steak well done",
+          "translation": "gọi bít tết chín kỹ"
+        },
+        {
+          "text": "ask how the steak is cooked",
+          "translation": "hỏi cách chế biến bít tết"
+        }
+      ]
+    },
+    {
+      "id": "courses-pasta",
+      "term": "pasta",
+      "meaningVi": "mì Ý",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to choose pasta with tomato sauce.",
+          "translation": "Tôi muốn chọn mì Ý sốt cà chua."
+        },
+        {
+          "text": "We can order a small portion of pasta.",
+          "translation": "Chúng ta có thể gọi phần mì Ý nhỏ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose pasta with tomato sauce",
+          "translation": "chọn mì Ý sốt cà chua"
+        },
+        {
+          "text": "order a small portion of pasta",
+          "translation": "gọi phần mì Ý nhỏ"
+        }
+      ]
+    },
+    {
+      "id": "courses-seafood",
+      "term": "seafood",
+      "meaningVi": "hải sản",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order fresh seafood.",
+          "translation": "Tôi muốn gọi hải sản tươi."
+        },
+        {
+          "text": "We can ask whether the dish contains seafood.",
+          "translation": "Chúng ta có thể hỏi món ăn có hải sản không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order fresh seafood",
+          "translation": "gọi hải sản tươi"
+        },
+        {
+          "text": "ask whether the dish contains seafood",
+          "translation": "hỏi món ăn có hải sản không"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "courses-starter-q1",
+      "itemId": "courses-starter",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order soup as a _____.",
+      "acceptedAnswers": [
+        "starter"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi súp làm món khai vị."
+    },
+    {
+      "id": "courses-starter-q2",
+      "itemId": "courses-starter",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to share a _____ before dinner.",
+      "acceptedAnswers": [
+        "starter"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chia sẻ món khai vị trước bữa tối."
+    },
+    {
+      "id": "courses-starter-q3",
+      "itemId": "courses-starter",
+      "type": "cloze",
+      "prompt": "Could you help me order soup as a _____?",
+      "acceptedAnswers": [
+        "starter"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi súp làm món khai vị không?"
+    },
+    {
+      "id": "courses-starter-q4",
+      "itemId": "courses-starter",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should share a _____ before dinner.",
+      "acceptedAnswers": [
+        "starter"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chia sẻ món khai vị trước bữa tối."
+    },
+    {
+      "id": "courses-main-course-q1",
+      "itemId": "courses-main-course",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to choose fish for my _____.",
+      "acceptedAnswers": [
+        "main course"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn chọn cá làm món chính."
+    },
+    {
+      "id": "courses-main-course-q2",
+      "itemId": "courses-main-course",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order a vegetarian _____.",
+      "acceptedAnswers": [
+        "main course"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi món chính chay."
+    },
+    {
+      "id": "courses-main-course-q3",
+      "itemId": "courses-main-course",
+      "type": "cloze",
+      "prompt": "Could you help me choose fish for my _____?",
+      "acceptedAnswers": [
+        "main course"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn cá làm món chính không?"
+    },
+    {
+      "id": "courses-main-course-q4",
+      "itemId": "courses-main-course",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order a vegetarian _____.",
+      "acceptedAnswers": [
+        "main course"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi món chính chay."
+    },
+    {
+      "id": "courses-side-dish-q1",
+      "itemId": "courses-side-dish",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a _____ of vegetables.",
+      "acceptedAnswers": [
+        "side dish"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi món ăn kèm rau."
+    },
+    {
+      "id": "courses-side-dish-q2",
+      "itemId": "courses-side-dish",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to share a _____ with a friend.",
+      "acceptedAnswers": [
+        "side dish"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chia sẻ món ăn kèm với bạn."
+    },
+    {
+      "id": "courses-side-dish-q3",
+      "itemId": "courses-side-dish",
+      "type": "cloze",
+      "prompt": "Could you help me order a _____ of vegetables?",
+      "acceptedAnswers": [
+        "side dish"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi món ăn kèm rau không?"
+    },
+    {
+      "id": "courses-side-dish-q4",
+      "itemId": "courses-side-dish",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should share a _____ with a friend.",
+      "acceptedAnswers": [
+        "side dish"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chia sẻ món ăn kèm với bạn."
+    },
+    {
+      "id": "courses-dessert-q1",
+      "itemId": "courses-dessert",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to save room for _____.",
+      "acceptedAnswers": [
+        "dessert"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn để bụng ăn món tráng miệng."
+    },
+    {
+      "id": "courses-dessert-q2",
+      "itemId": "courses-dessert",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order fruit for _____.",
+      "acceptedAnswers": [
+        "dessert"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi trái cây làm món tráng miệng."
+    },
+    {
+      "id": "courses-dessert-q3",
+      "itemId": "courses-dessert",
+      "type": "cloze",
+      "prompt": "Could you help me save room for _____?",
+      "acceptedAnswers": [
+        "dessert"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi để bụng ăn món tráng miệng không?"
+    },
+    {
+      "id": "courses-dessert-q4",
+      "itemId": "courses-dessert",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order fruit for _____.",
+      "acceptedAnswers": [
+        "dessert"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi trái cây làm món tráng miệng."
+    },
+    {
+      "id": "courses-salad-q1",
+      "itemId": "courses-salad",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a fresh _____.",
+      "acceptedAnswers": [
+        "salad"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi salad tươi."
+    },
+    {
+      "id": "courses-salad-q2",
+      "itemId": "courses-salad",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for dressing on my _____.",
+      "acceptedAnswers": [
+        "salad"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin nước sốt cho salad."
+    },
+    {
+      "id": "courses-salad-q3",
+      "itemId": "courses-salad",
+      "type": "cloze",
+      "prompt": "Could you help me order a fresh _____?",
+      "acceptedAnswers": [
+        "salad"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi salad tươi không?"
+    },
+    {
+      "id": "courses-salad-q4",
+      "itemId": "courses-salad",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for dressing on my _____.",
+      "acceptedAnswers": [
+        "salad"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin nước sốt cho salad."
+    },
+    {
+      "id": "courses-soup-q1",
+      "itemId": "courses-soup",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a bowl of _____.",
+      "acceptedAnswers": [
+        "soup"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi bát súp."
+    },
+    {
+      "id": "courses-soup-q2",
+      "itemId": "courses-soup",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to taste the _____ before adding salt.",
+      "acceptedAnswers": [
+        "soup"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần nếm súp trước khi thêm muối."
+    },
+    {
+      "id": "courses-soup-q3",
+      "itemId": "courses-soup",
+      "type": "cloze",
+      "prompt": "Could you help me order a bowl of _____?",
+      "acceptedAnswers": [
+        "soup"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi bát súp không?"
+    },
+    {
+      "id": "courses-soup-q4",
+      "itemId": "courses-soup",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should taste the _____ before adding salt.",
+      "acceptedAnswers": [
+        "soup"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên nếm súp trước khi thêm muối."
+    },
+    {
+      "id": "courses-sandwich-q1",
+      "itemId": "courses-sandwich",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a cheese _____.",
+      "acceptedAnswers": [
+        "sandwich"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi bánh mì kẹp phô mai."
+    },
+    {
+      "id": "courses-sandwich-q2",
+      "itemId": "courses-sandwich",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to cut the _____ in half.",
+      "acceptedAnswers": [
+        "sandwich"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần cắt đôi bánh mì kẹp."
+    },
+    {
+      "id": "courses-sandwich-q3",
+      "itemId": "courses-sandwich",
+      "type": "cloze",
+      "prompt": "Could you help me order a cheese _____?",
+      "acceptedAnswers": [
+        "sandwich"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi bánh mì kẹp phô mai không?"
+    },
+    {
+      "id": "courses-sandwich-q4",
+      "itemId": "courses-sandwich",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should cut the _____ in half.",
+      "acceptedAnswers": [
+        "sandwich"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên cắt đôi bánh mì kẹp."
+    },
+    {
+      "id": "courses-steak-q1",
+      "itemId": "courses-steak",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order my _____ well done.",
+      "acceptedAnswers": [
+        "steak"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi bít tết chín kỹ."
+    },
+    {
+      "id": "courses-steak-q2",
+      "itemId": "courses-steak",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask how the _____ is cooked.",
+      "acceptedAnswers": [
+        "steak"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi cách chế biến bít tết."
+    },
+    {
+      "id": "courses-steak-q3",
+      "itemId": "courses-steak",
+      "type": "cloze",
+      "prompt": "Could you help me order my _____ well done?",
+      "acceptedAnswers": [
+        "steak"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi bít tết chín kỹ không?"
+    },
+    {
+      "id": "courses-steak-q4",
+      "itemId": "courses-steak",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask how the _____ is cooked.",
+      "acceptedAnswers": [
+        "steak"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi cách chế biến bít tết."
+    },
+    {
+      "id": "courses-pasta-q1",
+      "itemId": "courses-pasta",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to choose _____ with tomato sauce.",
+      "acceptedAnswers": [
+        "pasta"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn chọn mì Ý sốt cà chua."
+    },
+    {
+      "id": "courses-pasta-q2",
+      "itemId": "courses-pasta",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order a small portion of _____.",
+      "acceptedAnswers": [
+        "pasta"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi phần mì Ý nhỏ."
+    },
+    {
+      "id": "courses-pasta-q3",
+      "itemId": "courses-pasta",
+      "type": "cloze",
+      "prompt": "Could you help me choose _____ with tomato sauce?",
+      "acceptedAnswers": [
+        "pasta"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn mì Ý sốt cà chua không?"
+    },
+    {
+      "id": "courses-pasta-q4",
+      "itemId": "courses-pasta",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order a small portion of _____.",
+      "acceptedAnswers": [
+        "pasta"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi phần mì Ý nhỏ."
+    },
+    {
+      "id": "courses-seafood-q1",
+      "itemId": "courses-seafood",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order fresh _____.",
+      "acceptedAnswers": [
+        "seafood"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi hải sản tươi."
+    },
+    {
+      "id": "courses-seafood-q2",
+      "itemId": "courses-seafood",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask whether the dish contains _____.",
+      "acceptedAnswers": [
+        "seafood"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi món ăn có hải sản không."
+    },
+    {
+      "id": "courses-seafood-q3",
+      "itemId": "courses-seafood",
+      "type": "cloze",
+      "prompt": "Could you help me order fresh _____?",
+      "acceptedAnswers": [
+        "seafood"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi hải sản tươi không?"
+    },
+    {
+      "id": "courses-seafood-q4",
+      "itemId": "courses-seafood",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask whether the dish contains _____.",
+      "acceptedAnswers": [
+        "seafood"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi món ăn có hải sản không."
+    }
+  ]
+}

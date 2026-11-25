@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "chores",
+  "topicId": "home",
+  "title": "Housework",
+  "description": "Việc nhà",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "chores-sweep",
+      "term": "sweep",
+      "meaningVi": "quét",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to sweep the kitchen floor.",
+          "translation": "Tôi cần quét sàn bếp."
+        },
+        {
+          "text": "We plan to sweep the leaves off the path.",
+          "translation": "Chúng ta định quét lá khỏi lối đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "sweep the kitchen floor",
+          "translation": "quét sàn bếp"
+        },
+        {
+          "text": "sweep the leaves off the path",
+          "translation": "quét lá khỏi lối đi"
+        }
+      ]
+    },
+    {
+      "id": "chores-mop",
+      "term": "mop",
+      "meaningVi": "lau sàn",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to mop the bathroom floor.",
+          "translation": "Tôi cần lau sàn phòng tắm."
+        },
+        {
+          "text": "We plan to mop up the spilled water.",
+          "translation": "Chúng ta định lau sàn chỗ nước đổ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "mop the bathroom floor",
+          "translation": "lau sàn phòng tắm"
+        },
+        {
+          "text": "mop up the spilled water",
+          "translation": "lau sàn chỗ nước đổ"
+        }
+      ]
+    },
+    {
+      "id": "chores-dust",
+      "term": "dust",
+      "meaningVi": "phủi bụi",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to dust the shelves.",
+          "translation": "Tôi cần phủi bụi trên kệ."
+        },
+        {
+          "text": "We plan to dust the furniture with a cloth.",
+          "translation": "Chúng ta định phủi bụi đồ nội thất bằng khăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "dust the shelves",
+          "translation": "phủi bụi trên kệ"
+        },
+        {
+          "text": "dust the furniture with a cloth",
+          "translation": "phủi bụi đồ nội thất bằng khăn"
+        }
+      ]
+    },
+    {
+      "id": "chores-do-the-laundry",
+      "term": "do the laundry",
+      "meaningVi": "giặt giũ",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to do the laundry at the weekend.",
+          "translation": "Tôi cần giặt giũ vào cuối tuần."
+        },
+        {
+          "text": "We plan to do the laundry before the basket is full.",
+          "translation": "Chúng ta định giặt giũ trước khi giỏ đầy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "do the laundry at the weekend",
+          "translation": "giặt giũ vào cuối tuần"
+        },
+        {
+          "text": "do the laundry before the basket is full",
+          "translation": "giặt giũ trước khi giỏ đầy"
+        }
+      ]
+    },
+    {
+      "id": "chores-hang-out",
+      "term": "hang out",
+      "meaningVi": "phơi",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to hang out the washing in the sun.",
+          "translation": "Tôi cần phơi đồ giặt dưới nắng."
+        },
+        {
+          "text": "We plan to hang out wet clothes on the line.",
+          "translation": "Chúng ta định phơi đồ ướt lên dây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hang out the washing in the sun",
+          "translation": "phơi đồ giặt dưới nắng"
+        },
+        {
+          "text": "hang out wet clothes on the line",
+          "translation": "phơi đồ ướt lên dây"
+        }
+      ]
+    },
+    {
+      "id": "chores-fold",
+      "term": "fold",
+      "meaningVi": "gấp",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to fold the clean shirts.",
+          "translation": "Tôi cần gấp áo sạch."
+        },
+        {
+          "text": "We plan to fold the towels neatly.",
+          "translation": "Chúng ta định gấp khăn gọn gàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fold the clean shirts",
+          "translation": "gấp áo sạch"
+        },
+        {
+          "text": "fold the towels neatly",
+          "translation": "gấp khăn gọn gàng"
+        }
+      ]
+    },
+    {
+      "id": "chores-iron",
+      "term": "iron",
+      "meaningVi": "là, ủi",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to iron my shirt for work.",
+          "translation": "Tôi cần là, ủi áo để đi làm."
+        },
+        {
+          "text": "We plan to iron clothes on a low setting.",
+          "translation": "Chúng ta định là, ủi đồ ở nhiệt độ thấp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "iron my shirt for work",
+          "translation": "là, ủi áo để đi làm"
+        },
+        {
+          "text": "iron clothes on a low setting",
+          "translation": "là, ủi đồ ở nhiệt độ thấp"
+        }
+      ]
+    },
+    {
+      "id": "chores-take-out-the-rubbish",
+      "term": "take out the rubbish",
+      "meaningVi": "đổ rác",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to take out the rubbish after dinner.",
+          "translation": "Tôi cần đổ rác sau bữa tối."
+        },
+        {
+          "text": "We plan to take out the rubbish before the bin gets full.",
+          "translation": "Chúng ta định đổ rác trước khi thùng đầy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take out the rubbish after dinner",
+          "translation": "đổ rác sau bữa tối"
+        },
+        {
+          "text": "take out the rubbish before the bin gets full",
+          "translation": "đổ rác trước khi thùng đầy"
+        }
+      ]
+    },
+    {
+      "id": "chores-wash-up",
+      "term": "wash up",
+      "meaningVi": "rửa bát",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to wash up after lunch.",
+          "translation": "Tôi cần rửa bát sau bữa trưa."
+        },
+        {
+          "text": "We plan to wash up while someone dries the plates.",
+          "translation": "Chúng ta định rửa bát trong khi người khác lau đĩa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wash up after lunch",
+          "translation": "rửa bát sau bữa trưa"
+        },
+        {
+          "text": "wash up while someone dries the plates",
+          "translation": "rửa bát trong khi người khác lau đĩa"
+        }
+      ]
+    },
+    {
+      "id": "chores-tidy-up",
+      "term": "tidy up",
+      "meaningVi": "dọn gọn",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to tidy up the living room.",
+          "translation": "Tôi cần dọn gọn phòng khách."
+        },
+        {
+          "text": "We plan to tidy up before the guests arrive.",
+          "translation": "Chúng ta định dọn gọn trước khi khách đến."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "tidy up the living room",
+          "translation": "dọn gọn phòng khách"
+        },
+        {
+          "text": "tidy up before the guests arrive",
+          "translation": "dọn gọn trước khi khách đến"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "chores-sweep-q1",
+      "itemId": "chores-sweep",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the kitchen floor.",
+      "acceptedAnswers": [
+        "sweep"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần quét sàn bếp."
+    },
+    {
+      "id": "chores-sweep-q2",
+      "itemId": "chores-sweep",
+      "type": "cloze",
+      "prompt": "Could you _____ the leaves off the path?",
+      "acceptedAnswers": [
+        "sweep"
+      ],
+      "explanationVi": "Bạn có thể quét lá khỏi lối đi không?"
+    },
+    {
+      "id": "chores-sweep-q3",
+      "itemId": "chores-sweep",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the kitchen floor.",
+      "acceptedAnswers": [
+        "sweep"
+      ],
+      "explanationVi": "Xin nhớ quét sàn bếp."
+    },
+    {
+      "id": "chores-sweep-q4",
+      "itemId": "chores-sweep",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ the leaves off the path.",
+      "acceptedAnswers": [
+        "sweep"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian quét lá khỏi lối đi."
+    },
+    {
+      "id": "chores-mop-q1",
+      "itemId": "chores-mop",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the bathroom floor.",
+      "acceptedAnswers": [
+        "mop"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần lau sàn phòng tắm."
+    },
+    {
+      "id": "chores-mop-q2",
+      "itemId": "chores-mop",
+      "type": "cloze",
+      "prompt": "Could you _____ up the spilled water?",
+      "acceptedAnswers": [
+        "mop"
+      ],
+      "explanationVi": "Bạn có thể lau sàn chỗ nước đổ không?"
+    },
+    {
+      "id": "chores-mop-q3",
+      "itemId": "chores-mop",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the bathroom floor.",
+      "acceptedAnswers": [
+        "mop"
+      ],
+      "explanationVi": "Xin nhớ lau sàn phòng tắm."
+    },
+    {
+      "id": "chores-mop-q4",
+      "itemId": "chores-mop",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ up the spilled water.",
+      "acceptedAnswers": [
+        "mop"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lau sàn chỗ nước đổ."
+    },
+    {
+      "id": "chores-dust-q1",
+      "itemId": "chores-dust",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the shelves.",
+      "acceptedAnswers": [
+        "dust"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần phủi bụi trên kệ."
+    },
+    {
+      "id": "chores-dust-q2",
+      "itemId": "chores-dust",
+      "type": "cloze",
+      "prompt": "Could you _____ the furniture with a cloth?",
+      "acceptedAnswers": [
+        "dust"
+      ],
+      "explanationVi": "Bạn có thể phủi bụi đồ nội thất bằng khăn không?"
+    },
+    {
+      "id": "chores-dust-q3",
+      "itemId": "chores-dust",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the shelves.",
+      "acceptedAnswers": [
+        "dust"
+      ],
+      "explanationVi": "Xin nhớ phủi bụi trên kệ."
+    },
+    {
+      "id": "chores-dust-q4",
+      "itemId": "chores-dust",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ the furniture with a cloth.",
+      "acceptedAnswers": [
+        "dust"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian phủi bụi đồ nội thất bằng khăn."
+    },
+    {
+      "id": "chores-do-the-laundry-q1",
+      "itemId": "chores-do-the-laundry",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ at the weekend.",
+      "acceptedAnswers": [
+        "do the laundry"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần giặt giũ vào cuối tuần."
+    },
+    {
+      "id": "chores-do-the-laundry-q2",
+      "itemId": "chores-do-the-laundry",
+      "type": "cloze",
+      "prompt": "Could you _____ before the basket is full?",
+      "acceptedAnswers": [
+        "do the laundry"
+      ],
+      "explanationVi": "Bạn có thể giặt giũ trước khi giỏ đầy không?"
+    },
+    {
+      "id": "chores-do-the-laundry-q3",
+      "itemId": "chores-do-the-laundry",
+      "type": "cloze",
+      "prompt": "Please remember to _____ at the weekend.",
+      "acceptedAnswers": [
+        "do the laundry"
+      ],
+      "explanationVi": "Xin nhớ giặt giũ vào cuối tuần."
+    },
+    {
+      "id": "chores-do-the-laundry-q4",
+      "itemId": "chores-do-the-laundry",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ before the basket is full.",
+      "acceptedAnswers": [
+        "do the laundry"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian giặt giũ trước khi giỏ đầy."
+    },
+    {
+      "id": "chores-hang-out-q1",
+      "itemId": "chores-hang-out",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the washing in the sun.",
+      "acceptedAnswers": [
+        "hang out"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần phơi đồ giặt dưới nắng."
+    },
+    {
+      "id": "chores-hang-out-q2",
+      "itemId": "chores-hang-out",
+      "type": "cloze",
+      "prompt": "Could you _____ wet clothes on the line?",
+      "acceptedAnswers": [
+        "hang out"
+      ],
+      "explanationVi": "Bạn có thể phơi đồ ướt lên dây không?"
+    },
+    {
+      "id": "chores-hang-out-q3",
+      "itemId": "chores-hang-out",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the washing in the sun.",
+      "acceptedAnswers": [
+        "hang out"
+      ],
+      "explanationVi": "Xin nhớ phơi đồ giặt dưới nắng."
+    },
+    {
+      "id": "chores-hang-out-q4",
+      "itemId": "chores-hang-out",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ wet clothes on the line.",
+      "acceptedAnswers": [
+        "hang out"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian phơi đồ ướt lên dây."
+    },
+    {
+      "id": "chores-fold-q1",
+      "itemId": "chores-fold",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the clean shirts.",
+      "acceptedAnswers": [
+        "fold"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần gấp áo sạch."
+    },
+    {
+      "id": "chores-fold-q2",
+      "itemId": "chores-fold",
+      "type": "cloze",
+      "prompt": "Could you _____ the towels neatly?",
+      "acceptedAnswers": [
+        "fold"
+      ],
+      "explanationVi": "Bạn có thể gấp khăn gọn gàng không?"
+    },
+    {
+      "id": "chores-fold-q3",
+      "itemId": "chores-fold",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the clean shirts.",
+      "acceptedAnswers": [
+        "fold"
+      ],
+      "explanationVi": "Xin nhớ gấp áo sạch."
+    },
+    {
+      "id": "chores-fold-q4",
+      "itemId": "chores-fold",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ the towels neatly.",
+      "acceptedAnswers": [
+        "fold"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian gấp khăn gọn gàng."
+    },
+    {
+      "id": "chores-iron-q1",
+      "itemId": "chores-iron",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ my shirt for work.",
+      "acceptedAnswers": [
+        "iron"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần là, ủi áo để đi làm."
+    },
+    {
+      "id": "chores-iron-q2",
+      "itemId": "chores-iron",
+      "type": "cloze",
+      "prompt": "Could you _____ clothes on a low setting?",
+      "acceptedAnswers": [
+        "iron"
+      ],
+      "explanationVi": "Bạn có thể là, ủi đồ ở nhiệt độ thấp không?"
+    },
+    {
+      "id": "chores-iron-q3",
+      "itemId": "chores-iron",
+      "type": "cloze",
+      "prompt": "Please remember to _____ my shirt for work.",
+      "acceptedAnswers": [
+        "iron"
+      ],
+      "explanationVi": "Xin nhớ là, ủi áo để đi làm."
+    },
+    {
+      "id": "chores-iron-q4",
+      "itemId": "chores-iron",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ clothes on a low setting.",
+      "acceptedAnswers": [
+        "iron"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian là, ủi đồ ở nhiệt độ thấp."
+    },
+    {
+      "id": "chores-take-out-the-rubbish-q1",
+      "itemId": "chores-take-out-the-rubbish",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ after dinner.",
+      "acceptedAnswers": [
+        "take out the rubbish",
+        "take out the trash"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đổ rác sau bữa tối."
+    },
+    {
+      "id": "chores-take-out-the-rubbish-q2",
+      "itemId": "chores-take-out-the-rubbish",
+      "type": "cloze",
+      "prompt": "Could you _____ before the bin gets full?",
+      "acceptedAnswers": [
+        "take out the rubbish",
+        "take out the trash"
+      ],
+      "explanationVi": "Bạn có thể đổ rác trước khi thùng đầy không?"
+    },
+    {
+      "id": "chores-take-out-the-rubbish-q3",
+      "itemId": "chores-take-out-the-rubbish",
+      "type": "cloze",
+      "prompt": "Please remember to _____ after dinner.",
+      "acceptedAnswers": [
+        "take out the rubbish",
+        "take out the trash"
+      ],
+      "explanationVi": "Xin nhớ đổ rác sau bữa tối."
+    },
+    {
+      "id": "chores-take-out-the-rubbish-q4",
+      "itemId": "chores-take-out-the-rubbish",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ before the bin gets full.",
+      "acceptedAnswers": [
+        "take out the rubbish",
+        "take out the trash"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đổ rác trước khi thùng đầy."
+    },
+    {
+      "id": "chores-wash-up-q1",
+      "itemId": "chores-wash-up",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ after lunch.",
+      "acceptedAnswers": [
+        "wash up"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần rửa bát sau bữa trưa."
+    },
+    {
+      "id": "chores-wash-up-q2",
+      "itemId": "chores-wash-up",
+      "type": "cloze",
+      "prompt": "Could you _____ while someone dries the plates?",
+      "acceptedAnswers": [
+        "wash up"
+      ],
+      "explanationVi": "Bạn có thể rửa bát trong khi người khác lau đĩa không?"
+    },
+    {
+      "id": "chores-wash-up-q3",
+      "itemId": "chores-wash-up",
+      "type": "cloze",
+      "prompt": "Please remember to _____ after lunch.",
+      "acceptedAnswers": [
+        "wash up"
+      ],
+      "explanationVi": "Xin nhớ rửa bát sau bữa trưa."
+    },
+    {
+      "id": "chores-wash-up-q4",
+      "itemId": "chores-wash-up",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ while someone dries the plates.",
+      "acceptedAnswers": [
+        "wash up"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian rửa bát trong khi người khác lau đĩa."
+    },
+    {
+      "id": "chores-tidy-up-q1",
+      "itemId": "chores-tidy-up",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to _____ the living room.",
+      "acceptedAnswers": [
+        "tidy up"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dọn gọn phòng khách."
+    },
+    {
+      "id": "chores-tidy-up-q2",
+      "itemId": "chores-tidy-up",
+      "type": "cloze",
+      "prompt": "Could you _____ before the guests arrive?",
+      "acceptedAnswers": [
+        "tidy up"
+      ],
+      "explanationVi": "Bạn có thể dọn gọn trước khi khách đến không?"
+    },
+    {
+      "id": "chores-tidy-up-q3",
+      "itemId": "chores-tidy-up",
+      "type": "cloze",
+      "prompt": "Please remember to _____ the living room.",
+      "acceptedAnswers": [
+        "tidy up"
+      ],
+      "explanationVi": "Xin nhớ dọn gọn phòng khách."
+    },
+    {
+      "id": "chores-tidy-up-q4",
+      "itemId": "chores-tidy-up",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to _____ before the guests arrive.",
+      "acceptedAnswers": [
+        "tidy up"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian dọn gọn trước khi khách đến."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "pantry",
+  "topicId": "food",
+  "title": "Everyday ingredients",
+  "description": "Nguyên liệu quen thuộc",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "pantry-rice",
+      "term": "rice",
+      "meaningVi": "gạo, cơm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to cook rice for dinner.",
+          "translation": "Tôi muốn nấu cơm cho bữa tối."
+        },
+        {
+          "text": "We need to serve rice with vegetables.",
+          "translation": "Chúng ta cần dọn cơm cùng rau."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cook rice for dinner",
+          "translation": "nấu cơm cho bữa tối"
+        },
+        {
+          "text": "serve rice with vegetables",
+          "translation": "dọn cơm cùng rau"
+        }
+      ]
+    },
+    {
+      "id": "pantry-noodles",
+      "term": "noodles",
+      "meaningVi": "mì",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to boil the noodles.",
+          "translation": "Tôi muốn luộc mì."
+        },
+        {
+          "text": "We need to serve noodles in broth.",
+          "translation": "Chúng ta cần dọn mì trong nước dùng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "boil the noodles",
+          "translation": "luộc mì"
+        },
+        {
+          "text": "serve noodles in broth",
+          "translation": "dọn mì trong nước dùng"
+        }
+      ]
+    },
+    {
+      "id": "pantry-bread",
+      "term": "bread",
+      "meaningVi": "bánh mì",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to toast a slice of bread.",
+          "translation": "Tôi muốn nướng một lát bánh mì."
+        },
+        {
+          "text": "We need to buy fresh bread from the bakery.",
+          "translation": "Chúng ta cần mua bánh mì mới từ tiệm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "toast a slice of bread",
+          "translation": "nướng một lát bánh mì"
+        },
+        {
+          "text": "buy fresh bread from the bakery",
+          "translation": "mua bánh mì mới từ tiệm"
+        }
+      ]
+    },
+    {
+      "id": "pantry-flour",
+      "term": "flour",
+      "meaningVi": "bột mì",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to sift the flour into a bowl.",
+          "translation": "Tôi muốn rây bột mì vào bát."
+        },
+        {
+          "text": "We need to add flour to the dough.",
+          "translation": "Chúng ta cần thêm bột mì vào khối bột."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "sift the flour into a bowl",
+          "translation": "rây bột mì vào bát"
+        },
+        {
+          "text": "add flour to the dough",
+          "translation": "thêm bột mì vào khối bột"
+        }
+      ]
+    },
+    {
+      "id": "pantry-sugar",
+      "term": "sugar",
+      "meaningVi": "đường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to add sugar to my tea.",
+          "translation": "Tôi muốn thêm đường vào trà."
+        },
+        {
+          "text": "We need to reduce the sugar in this cake.",
+          "translation": "Chúng ta cần giảm đường trong bánh này."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "add sugar to my tea",
+          "translation": "thêm đường vào trà"
+        },
+        {
+          "text": "reduce the sugar in this cake",
+          "translation": "giảm đường trong bánh này"
+        }
+      ]
+    },
+    {
+      "id": "pantry-salt",
+      "term": "salt",
+      "meaningVi": "muối",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to season the soup with salt.",
+          "translation": "Tôi muốn nêm súp bằng muối."
+        },
+        {
+          "text": "We need to sprinkle salt on the potatoes.",
+          "translation": "Chúng ta cần rắc muối lên khoai tây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "season the soup with salt",
+          "translation": "nêm súp bằng muối"
+        },
+        {
+          "text": "sprinkle salt on the potatoes",
+          "translation": "rắc muối lên khoai tây"
+        }
+      ]
+    },
+    {
+      "id": "pantry-cooking-oil",
+      "term": "cooking oil",
+      "meaningVi": "dầu ăn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to heat the cooking oil in a pan.",
+          "translation": "Tôi muốn làm nóng dầu ăn trong chảo."
+        },
+        {
+          "text": "We need to buy a bottle of cooking oil.",
+          "translation": "Chúng ta cần mua một chai dầu ăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "heat the cooking oil in a pan",
+          "translation": "làm nóng dầu ăn trong chảo"
+        },
+        {
+          "text": "buy a bottle of cooking oil",
+          "translation": "mua một chai dầu ăn"
+        }
+      ]
+    },
+    {
+      "id": "pantry-butter",
+      "term": "butter",
+      "meaningVi": "bơ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to spread butter on toast.",
+          "translation": "Tôi muốn phết bơ lên bánh mì."
+        },
+        {
+          "text": "We need to melt the butter slowly.",
+          "translation": "Chúng ta cần làm chảy bơ từ từ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "spread butter on toast",
+          "translation": "phết bơ lên bánh mì"
+        },
+        {
+          "text": "melt the butter slowly",
+          "translation": "làm chảy bơ từ từ"
+        }
+      ]
+    },
+    {
+      "id": "pantry-egg",
+      "term": "egg",
+      "meaningVi": "trứng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to crack an egg into a bowl.",
+          "translation": "Tôi muốn đập trứng vào bát."
+        },
+        {
+          "text": "We need to boil an egg for breakfast.",
+          "translation": "Chúng ta cần luộc trứng ăn sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "crack an egg into a bowl",
+          "translation": "đập trứng vào bát"
+        },
+        {
+          "text": "boil an egg for breakfast",
+          "translation": "luộc trứng ăn sáng"
+        }
+      ]
+    },
+    {
+      "id": "pantry-cheese",
+      "term": "cheese",
+      "meaningVi": "phô mai",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to grate cheese over pasta.",
+          "translation": "Tôi muốn bào phô mai lên mì Ý."
+        },
+        {
+          "text": "We need to put cheese in a sandwich.",
+          "translation": "Chúng ta cần cho phô mai vào bánh mì kẹp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "grate cheese over pasta",
+          "translation": "bào phô mai lên mì Ý"
+        },
+        {
+          "text": "put cheese in a sandwich",
+          "translation": "cho phô mai vào bánh mì kẹp"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "pantry-rice-q1",
+      "itemId": "pantry-rice",
+      "type": "cloze",
+      "prompt": "For this meal, I need to cook _____ for dinner.",
+      "acceptedAnswers": [
+        "rice"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nấu cơm cho bữa tối."
+    },
+    {
+      "id": "pantry-rice-q2",
+      "itemId": "pantry-rice",
+      "type": "cloze",
+      "prompt": "The next step is to serve _____ with vegetables.",
+      "acceptedAnswers": [
+        "rice"
+      ],
+      "explanationVi": "Bước tiếp theo là dọn cơm cùng rau."
+    },
+    {
+      "id": "pantry-rice-q3",
+      "itemId": "pantry-rice",
+      "type": "cloze",
+      "prompt": "Could you help me cook _____ for dinner?",
+      "acceptedAnswers": [
+        "rice"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nấu cơm cho bữa tối không?"
+    },
+    {
+      "id": "pantry-rice-q4",
+      "itemId": "pantry-rice",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to serve _____ with vegetables.",
+      "acceptedAnswers": [
+        "rice"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ dọn cơm cùng rau."
+    },
+    {
+      "id": "pantry-noodles-q1",
+      "itemId": "pantry-noodles",
+      "type": "cloze",
+      "prompt": "For this meal, I need to boil the _____.",
+      "acceptedAnswers": [
+        "noodles"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần luộc mì."
+    },
+    {
+      "id": "pantry-noodles-q2",
+      "itemId": "pantry-noodles",
+      "type": "cloze",
+      "prompt": "The next step is to serve _____ in broth.",
+      "acceptedAnswers": [
+        "noodles"
+      ],
+      "explanationVi": "Bước tiếp theo là dọn mì trong nước dùng."
+    },
+    {
+      "id": "pantry-noodles-q3",
+      "itemId": "pantry-noodles",
+      "type": "cloze",
+      "prompt": "Could you help me boil the _____?",
+      "acceptedAnswers": [
+        "noodles"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi luộc mì không?"
+    },
+    {
+      "id": "pantry-noodles-q4",
+      "itemId": "pantry-noodles",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to serve _____ in broth.",
+      "acceptedAnswers": [
+        "noodles"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ dọn mì trong nước dùng."
+    },
+    {
+      "id": "pantry-bread-q1",
+      "itemId": "pantry-bread",
+      "type": "cloze",
+      "prompt": "For this meal, I need to toast a slice of _____.",
+      "acceptedAnswers": [
+        "bread"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nướng một lát bánh mì."
+    },
+    {
+      "id": "pantry-bread-q2",
+      "itemId": "pantry-bread",
+      "type": "cloze",
+      "prompt": "The next step is to buy fresh _____ from the bakery.",
+      "acceptedAnswers": [
+        "bread"
+      ],
+      "explanationVi": "Bước tiếp theo là mua bánh mì mới từ tiệm."
+    },
+    {
+      "id": "pantry-bread-q3",
+      "itemId": "pantry-bread",
+      "type": "cloze",
+      "prompt": "Could you help me toast a slice of _____?",
+      "acceptedAnswers": [
+        "bread"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nướng một lát bánh mì không?"
+    },
+    {
+      "id": "pantry-bread-q4",
+      "itemId": "pantry-bread",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to buy fresh _____ from the bakery.",
+      "acceptedAnswers": [
+        "bread"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ mua bánh mì mới từ tiệm."
+    },
+    {
+      "id": "pantry-flour-q1",
+      "itemId": "pantry-flour",
+      "type": "cloze",
+      "prompt": "For this meal, I need to sift the _____ into a bowl.",
+      "acceptedAnswers": [
+        "flour"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần rây bột mì vào bát."
+    },
+    {
+      "id": "pantry-flour-q2",
+      "itemId": "pantry-flour",
+      "type": "cloze",
+      "prompt": "The next step is to add _____ to the dough.",
+      "acceptedAnswers": [
+        "flour"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm bột mì vào khối bột."
+    },
+    {
+      "id": "pantry-flour-q3",
+      "itemId": "pantry-flour",
+      "type": "cloze",
+      "prompt": "Could you help me sift the _____ into a bowl?",
+      "acceptedAnswers": [
+        "flour"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rây bột mì vào bát không?"
+    },
+    {
+      "id": "pantry-flour-q4",
+      "itemId": "pantry-flour",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add _____ to the dough.",
+      "acceptedAnswers": [
+        "flour"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm bột mì vào khối bột."
+    },
+    {
+      "id": "pantry-sugar-q1",
+      "itemId": "pantry-sugar",
+      "type": "cloze",
+      "prompt": "For this meal, I need to add _____ to my tea.",
+      "acceptedAnswers": [
+        "sugar"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thêm đường vào trà."
+    },
+    {
+      "id": "pantry-sugar-q2",
+      "itemId": "pantry-sugar",
+      "type": "cloze",
+      "prompt": "The next step is to reduce the _____ in this cake.",
+      "acceptedAnswers": [
+        "sugar"
+      ],
+      "explanationVi": "Bước tiếp theo là giảm đường trong bánh này."
+    },
+    {
+      "id": "pantry-sugar-q3",
+      "itemId": "pantry-sugar",
+      "type": "cloze",
+      "prompt": "Could you help me add _____ to my tea?",
+      "acceptedAnswers": [
+        "sugar"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thêm đường vào trà không?"
+    },
+    {
+      "id": "pantry-sugar-q4",
+      "itemId": "pantry-sugar",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to reduce the _____ in this cake.",
+      "acceptedAnswers": [
+        "sugar"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ giảm đường trong bánh này."
+    },
+    {
+      "id": "pantry-salt-q1",
+      "itemId": "pantry-salt",
+      "type": "cloze",
+      "prompt": "For this meal, I need to season the soup with _____.",
+      "acceptedAnswers": [
+        "salt"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nêm súp bằng muối."
+    },
+    {
+      "id": "pantry-salt-q2",
+      "itemId": "pantry-salt",
+      "type": "cloze",
+      "prompt": "The next step is to sprinkle _____ on the potatoes.",
+      "acceptedAnswers": [
+        "salt"
+      ],
+      "explanationVi": "Bước tiếp theo là rắc muối lên khoai tây."
+    },
+    {
+      "id": "pantry-salt-q3",
+      "itemId": "pantry-salt",
+      "type": "cloze",
+      "prompt": "Could you help me season the soup with _____?",
+      "acceptedAnswers": [
+        "salt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nêm súp bằng muối không?"
+    },
+    {
+      "id": "pantry-salt-q4",
+      "itemId": "pantry-salt",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to sprinkle _____ on the potatoes.",
+      "acceptedAnswers": [
+        "salt"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ rắc muối lên khoai tây."
+    },
+    {
+      "id": "pantry-cooking-oil-q1",
+      "itemId": "pantry-cooking-oil",
+      "type": "cloze",
+      "prompt": "For this meal, I need to heat the _____ in a pan.",
+      "acceptedAnswers": [
+        "cooking oil"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần làm nóng dầu ăn trong chảo."
+    },
+    {
+      "id": "pantry-cooking-oil-q2",
+      "itemId": "pantry-cooking-oil",
+      "type": "cloze",
+      "prompt": "The next step is to buy a bottle of _____.",
+      "acceptedAnswers": [
+        "cooking oil"
+      ],
+      "explanationVi": "Bước tiếp theo là mua một chai dầu ăn."
+    },
+    {
+      "id": "pantry-cooking-oil-q3",
+      "itemId": "pantry-cooking-oil",
+      "type": "cloze",
+      "prompt": "Could you help me heat the _____ in a pan?",
+      "acceptedAnswers": [
+        "cooking oil"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi làm nóng dầu ăn trong chảo không?"
+    },
+    {
+      "id": "pantry-cooking-oil-q4",
+      "itemId": "pantry-cooking-oil",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to buy a bottle of _____.",
+      "acceptedAnswers": [
+        "cooking oil"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ mua một chai dầu ăn."
+    },
+    {
+      "id": "pantry-butter-q1",
+      "itemId": "pantry-butter",
+      "type": "cloze",
+      "prompt": "For this meal, I need to spread _____ on toast.",
+      "acceptedAnswers": [
+        "butter"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần phết bơ lên bánh mì."
+    },
+    {
+      "id": "pantry-butter-q2",
+      "itemId": "pantry-butter",
+      "type": "cloze",
+      "prompt": "The next step is to melt the _____ slowly.",
+      "acceptedAnswers": [
+        "butter"
+      ],
+      "explanationVi": "Bước tiếp theo là làm chảy bơ từ từ."
+    },
+    {
+      "id": "pantry-butter-q3",
+      "itemId": "pantry-butter",
+      "type": "cloze",
+      "prompt": "Could you help me spread _____ on toast?",
+      "acceptedAnswers": [
+        "butter"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi phết bơ lên bánh mì không?"
+    },
+    {
+      "id": "pantry-butter-q4",
+      "itemId": "pantry-butter",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to melt the _____ slowly.",
+      "acceptedAnswers": [
+        "butter"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ làm chảy bơ từ từ."
+    },
+    {
+      "id": "pantry-egg-q1",
+      "itemId": "pantry-egg",
+      "type": "cloze",
+      "prompt": "For this meal, I need to crack an _____ into a bowl.",
+      "acceptedAnswers": [
+        "egg"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần đập trứng vào bát."
+    },
+    {
+      "id": "pantry-egg-q2",
+      "itemId": "pantry-egg",
+      "type": "cloze",
+      "prompt": "The next step is to boil an _____ for breakfast.",
+      "acceptedAnswers": [
+        "egg"
+      ],
+      "explanationVi": "Bước tiếp theo là luộc trứng ăn sáng."
+    },
+    {
+      "id": "pantry-egg-q3",
+      "itemId": "pantry-egg",
+      "type": "cloze",
+      "prompt": "Could you help me crack an _____ into a bowl?",
+      "acceptedAnswers": [
+        "egg"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đập trứng vào bát không?"
+    },
+    {
+      "id": "pantry-egg-q4",
+      "itemId": "pantry-egg",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to boil an _____ for breakfast.",
+      "acceptedAnswers": [
+        "egg"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ luộc trứng ăn sáng."
+    },
+    {
+      "id": "pantry-cheese-q1",
+      "itemId": "pantry-cheese",
+      "type": "cloze",
+      "prompt": "For this meal, I need to grate _____ over pasta.",
+      "acceptedAnswers": [
+        "cheese"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần bào phô mai lên mì Ý."
+    },
+    {
+      "id": "pantry-cheese-q2",
+      "itemId": "pantry-cheese",
+      "type": "cloze",
+      "prompt": "The next step is to put _____ in a sandwich.",
+      "acceptedAnswers": [
+        "cheese"
+      ],
+      "explanationVi": "Bước tiếp theo là cho phô mai vào bánh mì kẹp."
+    },
+    {
+      "id": "pantry-cheese-q3",
+      "itemId": "pantry-cheese",
+      "type": "cloze",
+      "prompt": "Could you help me grate _____ over pasta?",
+      "acceptedAnswers": [
+        "cheese"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi bào phô mai lên mì Ý không?"
+    },
+    {
+      "id": "pantry-cheese-q4",
+      "itemId": "pantry-cheese",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to put _____ in a sandwich.",
+      "acceptedAnswers": [
+        "cheese"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ cho phô mai vào bánh mì kẹp."
+    }
+  ]
+}

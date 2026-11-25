@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "cooking-methods",
+  "topicId": "food",
+  "title": "In the kitchen",
+  "description": "Thao tác nấu ăn",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "cooking-methods-chop",
+      "term": "chop",
+      "meaningVi": "băm, thái nhỏ",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to chop the herbs.",
+          "translation": "Tôi muốn băm rau thơm."
+        },
+        {
+          "text": "We need to chop the vegetables into small pieces.",
+          "translation": "Chúng ta cần thái rau thành miếng nhỏ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "chop the herbs",
+          "translation": "băm rau thơm"
+        },
+        {
+          "text": "chop the vegetables into small pieces",
+          "translation": "thái rau thành miếng nhỏ"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-slice",
+      "term": "slice",
+      "meaningVi": "thái lát",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to slice the bread thinly.",
+          "translation": "Tôi muốn thái lát bánh mì mỏng."
+        },
+        {
+          "text": "We need to slice the tomatoes for a salad.",
+          "translation": "Chúng ta cần thái lát cà chua làm salad."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice the bread thinly",
+          "translation": "thái lát bánh mì mỏng"
+        },
+        {
+          "text": "slice the tomatoes for a salad",
+          "translation": "thái lát cà chua làm salad"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-peel",
+      "term": "peel",
+      "meaningVi": "gọt vỏ",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to peel the potatoes.",
+          "translation": "Tôi muốn gọt vỏ khoai tây."
+        },
+        {
+          "text": "We need to peel the apple with a knife.",
+          "translation": "Chúng ta cần gọt vỏ táo bằng dao."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "peel the potatoes",
+          "translation": "gọt vỏ khoai tây"
+        },
+        {
+          "text": "peel the apple with a knife",
+          "translation": "gọt vỏ táo bằng dao"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-boil",
+      "term": "boil",
+      "meaningVi": "luộc, đun sôi",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to boil water for tea.",
+          "translation": "Tôi muốn đun sôi nước pha trà."
+        },
+        {
+          "text": "We need to boil the eggs for breakfast.",
+          "translation": "Chúng ta cần luộc trứng cho bữa sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "boil water for tea",
+          "translation": "đun sôi nước pha trà"
+        },
+        {
+          "text": "boil the eggs for breakfast",
+          "translation": "luộc trứng cho bữa sáng"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-fry",
+      "term": "fry",
+      "meaningVi": "chiên, rán",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to fry an egg in butter.",
+          "translation": "Tôi muốn rán trứng bằng bơ."
+        },
+        {
+          "text": "We need to fry the onions until soft.",
+          "translation": "Chúng ta cần chiên hành đến khi mềm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fry an egg in butter",
+          "translation": "rán trứng bằng bơ"
+        },
+        {
+          "text": "fry the onions until soft",
+          "translation": "chiên hành đến khi mềm"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-bake",
+      "term": "bake",
+      "meaningVi": "nướng trong lò",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to bake a loaf of bread.",
+          "translation": "Tôi muốn nướng trong lò ổ bánh mì."
+        },
+        {
+          "text": "We need to bake cookies for the children.",
+          "translation": "Chúng ta cần nướng trong lò bánh quy cho trẻ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "bake a loaf of bread",
+          "translation": "nướng trong lò ổ bánh mì"
+        },
+        {
+          "text": "bake cookies for the children",
+          "translation": "nướng trong lò bánh quy cho trẻ"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-stir",
+      "term": "stir",
+      "meaningVi": "khuấy",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to stir the soup gently.",
+          "translation": "Tôi muốn khuấy súp nhẹ nhàng."
+        },
+        {
+          "text": "We need to stir the sauce to stop it sticking.",
+          "translation": "Chúng ta cần khuấy sốt để không dính."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stir the soup gently",
+          "translation": "khuấy súp nhẹ nhàng"
+        },
+        {
+          "text": "stir the sauce to stop it sticking",
+          "translation": "khuấy sốt để không dính"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-mix",
+      "term": "mix",
+      "meaningVi": "trộn",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to mix flour with water.",
+          "translation": "Tôi muốn trộn bột với nước."
+        },
+        {
+          "text": "We need to mix the ingredients in a bowl.",
+          "translation": "Chúng ta cần trộn nguyên liệu trong bát."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "mix flour with water",
+          "translation": "trộn bột với nước"
+        },
+        {
+          "text": "mix the ingredients in a bowl",
+          "translation": "trộn nguyên liệu trong bát"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-pour",
+      "term": "pour",
+      "meaningVi": "rót, đổ chất lỏng",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to pour the sauce over pasta.",
+          "translation": "Tôi muốn rưới sốt lên mì Ý."
+        },
+        {
+          "text": "We need to pour water into the pot.",
+          "translation": "Chúng ta cần đổ nước vào nồi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pour the sauce over pasta",
+          "translation": "rưới sốt lên mì Ý"
+        },
+        {
+          "text": "pour water into the pot",
+          "translation": "đổ nước vào nồi"
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods-season",
+      "term": "season",
+      "meaningVi": "nêm gia vị",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to season the soup with salt.",
+          "translation": "Tôi muốn nêm gia vị súp bằng muối."
+        },
+        {
+          "text": "We need to season the meat before cooking.",
+          "translation": "Chúng ta cần nêm gia vị thịt trước khi nấu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "season the soup with salt",
+          "translation": "nêm gia vị súp bằng muối"
+        },
+        {
+          "text": "season the meat before cooking",
+          "translation": "nêm gia vị thịt trước khi nấu"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "cooking-methods-chop-q1",
+      "itemId": "cooking-methods-chop",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the herbs.",
+      "acceptedAnswers": [
+        "chop"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần băm rau thơm."
+    },
+    {
+      "id": "cooking-methods-chop-q2",
+      "itemId": "cooking-methods-chop",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the vegetables into small pieces.",
+      "acceptedAnswers": [
+        "chop"
+      ],
+      "explanationVi": "Bước tiếp theo là thái rau thành miếng nhỏ."
+    },
+    {
+      "id": "cooking-methods-chop-q3",
+      "itemId": "cooking-methods-chop",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the herbs?",
+      "acceptedAnswers": [
+        "chop"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi băm rau thơm không?"
+    },
+    {
+      "id": "cooking-methods-chop-q4",
+      "itemId": "cooking-methods-chop",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the vegetables into small pieces.",
+      "acceptedAnswers": [
+        "chop"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thái rau thành miếng nhỏ."
+    },
+    {
+      "id": "cooking-methods-slice-q1",
+      "itemId": "cooking-methods-slice",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the bread thinly.",
+      "acceptedAnswers": [
+        "slice"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái lát bánh mì mỏng."
+    },
+    {
+      "id": "cooking-methods-slice-q2",
+      "itemId": "cooking-methods-slice",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the tomatoes for a salad.",
+      "acceptedAnswers": [
+        "slice"
+      ],
+      "explanationVi": "Bước tiếp theo là thái lát cà chua làm salad."
+    },
+    {
+      "id": "cooking-methods-slice-q3",
+      "itemId": "cooking-methods-slice",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the bread thinly?",
+      "acceptedAnswers": [
+        "slice"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái lát bánh mì mỏng không?"
+    },
+    {
+      "id": "cooking-methods-slice-q4",
+      "itemId": "cooking-methods-slice",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the tomatoes for a salad.",
+      "acceptedAnswers": [
+        "slice"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thái lát cà chua làm salad."
+    },
+    {
+      "id": "cooking-methods-peel-q1",
+      "itemId": "cooking-methods-peel",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the potatoes.",
+      "acceptedAnswers": [
+        "peel"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần gọt vỏ khoai tây."
+    },
+    {
+      "id": "cooking-methods-peel-q2",
+      "itemId": "cooking-methods-peel",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the apple with a knife.",
+      "acceptedAnswers": [
+        "peel"
+      ],
+      "explanationVi": "Bước tiếp theo là gọt vỏ táo bằng dao."
+    },
+    {
+      "id": "cooking-methods-peel-q3",
+      "itemId": "cooking-methods-peel",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the potatoes?",
+      "acceptedAnswers": [
+        "peel"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọt vỏ khoai tây không?"
+    },
+    {
+      "id": "cooking-methods-peel-q4",
+      "itemId": "cooking-methods-peel",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the apple with a knife.",
+      "acceptedAnswers": [
+        "peel"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ gọt vỏ táo bằng dao."
+    },
+    {
+      "id": "cooking-methods-boil-q1",
+      "itemId": "cooking-methods-boil",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ water for tea.",
+      "acceptedAnswers": [
+        "boil"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần đun sôi nước pha trà."
+    },
+    {
+      "id": "cooking-methods-boil-q2",
+      "itemId": "cooking-methods-boil",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the eggs for breakfast.",
+      "acceptedAnswers": [
+        "boil"
+      ],
+      "explanationVi": "Bước tiếp theo là luộc trứng cho bữa sáng."
+    },
+    {
+      "id": "cooking-methods-boil-q3",
+      "itemId": "cooking-methods-boil",
+      "type": "cloze",
+      "prompt": "Could you help me _____ water for tea?",
+      "acceptedAnswers": [
+        "boil"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đun sôi nước pha trà không?"
+    },
+    {
+      "id": "cooking-methods-boil-q4",
+      "itemId": "cooking-methods-boil",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the eggs for breakfast.",
+      "acceptedAnswers": [
+        "boil"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ luộc trứng cho bữa sáng."
+    },
+    {
+      "id": "cooking-methods-fry-q1",
+      "itemId": "cooking-methods-fry",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ an egg in butter.",
+      "acceptedAnswers": [
+        "fry"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần rán trứng bằng bơ."
+    },
+    {
+      "id": "cooking-methods-fry-q2",
+      "itemId": "cooking-methods-fry",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the onions until soft.",
+      "acceptedAnswers": [
+        "fry"
+      ],
+      "explanationVi": "Bước tiếp theo là chiên hành đến khi mềm."
+    },
+    {
+      "id": "cooking-methods-fry-q3",
+      "itemId": "cooking-methods-fry",
+      "type": "cloze",
+      "prompt": "Could you help me _____ an egg in butter?",
+      "acceptedAnswers": [
+        "fry"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rán trứng bằng bơ không?"
+    },
+    {
+      "id": "cooking-methods-fry-q4",
+      "itemId": "cooking-methods-fry",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the onions until soft.",
+      "acceptedAnswers": [
+        "fry"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ chiên hành đến khi mềm."
+    },
+    {
+      "id": "cooking-methods-bake-q1",
+      "itemId": "cooking-methods-bake",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ a loaf of bread.",
+      "acceptedAnswers": [
+        "bake"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nướng trong lò ổ bánh mì."
+    },
+    {
+      "id": "cooking-methods-bake-q2",
+      "itemId": "cooking-methods-bake",
+      "type": "cloze",
+      "prompt": "The next step is to _____ cookies for the children.",
+      "acceptedAnswers": [
+        "bake"
+      ],
+      "explanationVi": "Bước tiếp theo là nướng trong lò bánh quy cho trẻ."
+    },
+    {
+      "id": "cooking-methods-bake-q3",
+      "itemId": "cooking-methods-bake",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a loaf of bread?",
+      "acceptedAnswers": [
+        "bake"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nướng trong lò ổ bánh mì không?"
+    },
+    {
+      "id": "cooking-methods-bake-q4",
+      "itemId": "cooking-methods-bake",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ cookies for the children.",
+      "acceptedAnswers": [
+        "bake"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nướng trong lò bánh quy cho trẻ."
+    },
+    {
+      "id": "cooking-methods-stir-q1",
+      "itemId": "cooking-methods-stir",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the soup gently.",
+      "acceptedAnswers": [
+        "stir"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần khuấy súp nhẹ nhàng."
+    },
+    {
+      "id": "cooking-methods-stir-q2",
+      "itemId": "cooking-methods-stir",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the sauce to stop it sticking.",
+      "acceptedAnswers": [
+        "stir"
+      ],
+      "explanationVi": "Bước tiếp theo là khuấy sốt để không dính."
+    },
+    {
+      "id": "cooking-methods-stir-q3",
+      "itemId": "cooking-methods-stir",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the soup gently?",
+      "acceptedAnswers": [
+        "stir"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi khuấy súp nhẹ nhàng không?"
+    },
+    {
+      "id": "cooking-methods-stir-q4",
+      "itemId": "cooking-methods-stir",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the sauce to stop it sticking.",
+      "acceptedAnswers": [
+        "stir"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ khuấy sốt để không dính."
+    },
+    {
+      "id": "cooking-methods-mix-q1",
+      "itemId": "cooking-methods-mix",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ flour with water.",
+      "acceptedAnswers": [
+        "mix"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần trộn bột với nước."
+    },
+    {
+      "id": "cooking-methods-mix-q2",
+      "itemId": "cooking-methods-mix",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the ingredients in a bowl.",
+      "acceptedAnswers": [
+        "mix"
+      ],
+      "explanationVi": "Bước tiếp theo là trộn nguyên liệu trong bát."
+    },
+    {
+      "id": "cooking-methods-mix-q3",
+      "itemId": "cooking-methods-mix",
+      "type": "cloze",
+      "prompt": "Could you help me _____ flour with water?",
+      "acceptedAnswers": [
+        "mix"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trộn bột với nước không?"
+    },
+    {
+      "id": "cooking-methods-mix-q4",
+      "itemId": "cooking-methods-mix",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the ingredients in a bowl.",
+      "acceptedAnswers": [
+        "mix"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ trộn nguyên liệu trong bát."
+    },
+    {
+      "id": "cooking-methods-pour-q1",
+      "itemId": "cooking-methods-pour",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the sauce over pasta.",
+      "acceptedAnswers": [
+        "pour"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần rưới sốt lên mì Ý."
+    },
+    {
+      "id": "cooking-methods-pour-q2",
+      "itemId": "cooking-methods-pour",
+      "type": "cloze",
+      "prompt": "The next step is to _____ water into the pot.",
+      "acceptedAnswers": [
+        "pour"
+      ],
+      "explanationVi": "Bước tiếp theo là đổ nước vào nồi."
+    },
+    {
+      "id": "cooking-methods-pour-q3",
+      "itemId": "cooking-methods-pour",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the sauce over pasta?",
+      "acceptedAnswers": [
+        "pour"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rưới sốt lên mì Ý không?"
+    },
+    {
+      "id": "cooking-methods-pour-q4",
+      "itemId": "cooking-methods-pour",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ water into the pot.",
+      "acceptedAnswers": [
+        "pour"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ đổ nước vào nồi."
+    },
+    {
+      "id": "cooking-methods-season-q1",
+      "itemId": "cooking-methods-season",
+      "type": "cloze",
+      "prompt": "For this meal, I need to _____ the soup with salt.",
+      "acceptedAnswers": [
+        "season"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nêm gia vị súp bằng muối."
+    },
+    {
+      "id": "cooking-methods-season-q2",
+      "itemId": "cooking-methods-season",
+      "type": "cloze",
+      "prompt": "The next step is to _____ the meat before cooking.",
+      "acceptedAnswers": [
+        "season"
+      ],
+      "explanationVi": "Bước tiếp theo là nêm gia vị thịt trước khi nấu."
+    },
+    {
+      "id": "cooking-methods-season-q3",
+      "itemId": "cooking-methods-season",
+      "type": "cloze",
+      "prompt": "Could you help me _____ the soup with salt?",
+      "acceptedAnswers": [
+        "season"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nêm gia vị súp bằng muối không?"
+    },
+    {
+      "id": "cooking-methods-season-q4",
+      "itemId": "cooking-methods-season",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to _____ the meat before cooking.",
+      "acceptedAnswers": [
+        "season"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nêm gia vị thịt trước khi nấu."
+    }
+  ]
+}

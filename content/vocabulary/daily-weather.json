@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "daily-weather",
+  "topicId": "weather",
+  "title": "Today's weather",
+  "description": "Thời tiết hằng ngày",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "daily-weather-sunny",
+      "term": "sunny",
+      "meaningVi": "có nắng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to plan a walk on a sunny day.",
+          "translation": "Tôi muốn lên đi dạo ngày có nắng."
+        },
+        {
+          "text": "I need to enjoy a sunny afternoon.",
+          "translation": "Tôi cần tận hưởng chiều có nắng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan a walk on a sunny day",
+          "translation": "lên đi dạo ngày có nắng"
+        },
+        {
+          "text": "enjoy a sunny afternoon",
+          "translation": "tận hưởng chiều có nắng"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-cloudy",
+      "term": "cloudy",
+      "meaningVi": "nhiều mây",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to take photos on a cloudy day.",
+          "translation": "Tôi muốn chụp ảnh ngày nhiều mây."
+        },
+        {
+          "text": "I need to check whether tomorrow will be cloudy.",
+          "translation": "Tôi cần kiểm tra mai có nhiều mây không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take photos on a cloudy day",
+          "translation": "chụp ảnh ngày nhiều mây"
+        },
+        {
+          "text": "check whether tomorrow will be cloudy",
+          "translation": "kiểm tra mai có nhiều mây không"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-rainy",
+      "term": "rainy",
+      "meaningVi": "có mưa",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to wear boots on a rainy day.",
+          "translation": "Tôi muốn đi ủng ngày có mưa."
+        },
+        {
+          "text": "I need to stay indoors on a rainy afternoon.",
+          "translation": "Tôi cần ở nhà chiều có mưa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wear boots on a rainy day",
+          "translation": "đi ủng ngày có mưa"
+        },
+        {
+          "text": "stay indoors on a rainy afternoon",
+          "translation": "ở nhà chiều có mưa"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-windy",
+      "term": "windy",
+      "meaningVi": "có gió",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to fly a kite on a windy day.",
+          "translation": "Tôi muốn thả diều ngày có gió."
+        },
+        {
+          "text": "I need to avoid cycling when it is very windy.",
+          "translation": "Tôi cần tránh đạp xe khi rất có gió."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fly a kite on a windy day",
+          "translation": "thả diều ngày có gió"
+        },
+        {
+          "text": "avoid cycling when it is very windy",
+          "translation": "tránh đạp xe khi rất có gió"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-foggy",
+      "term": "foggy",
+      "meaningVi": "có sương mù",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to drive slowly on a foggy morning.",
+          "translation": "Tôi muốn lái chậm sáng có sương mù."
+        },
+        {
+          "text": "I need to wait until it is less foggy.",
+          "translation": "Tôi cần đợi bớt có sương mù."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drive slowly on a foggy morning",
+          "translation": "lái chậm sáng có sương mù"
+        },
+        {
+          "text": "wait until it is less foggy",
+          "translation": "đợi bớt có sương mù"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-snowy",
+      "term": "snowy",
+      "meaningVi": "có tuyết",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to walk carefully on a snowy day.",
+          "translation": "Tôi muốn đi cẩn thận ngày có tuyết."
+        },
+        {
+          "text": "I need to photograph a snowy landscape.",
+          "translation": "Tôi cần chụp cảnh có tuyết."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk carefully on a snowy day",
+          "translation": "đi cẩn thận ngày có tuyết"
+        },
+        {
+          "text": "photograph a snowy landscape",
+          "translation": "chụp cảnh có tuyết"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-stormy",
+      "term": "stormy",
+      "meaningVi": "có bão",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to stay indoors on a stormy night.",
+          "translation": "Tôi muốn ở nhà đêm có bão."
+        },
+        {
+          "text": "I need to check the forecast for stormy weather.",
+          "translation": "Tôi cần xem dự báo thời tiết có bão."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stay indoors on a stormy night",
+          "translation": "ở nhà đêm có bão"
+        },
+        {
+          "text": "check the forecast for stormy weather",
+          "translation": "xem dự báo thời tiết có bão"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-hot",
+      "term": "hot",
+      "meaningVi": "nóng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to drink water on a hot day.",
+          "translation": "Tôi muốn uống nước ngày nóng."
+        },
+        {
+          "text": "I need to wear light clothes when it is hot.",
+          "translation": "Tôi cần mặc đồ nhẹ khi nóng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drink water on a hot day",
+          "translation": "uống nước ngày nóng"
+        },
+        {
+          "text": "wear light clothes when it is hot",
+          "translation": "mặc đồ nhẹ khi nóng"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-chilly",
+      "term": "chilly",
+      "meaningVi": "se lạnh",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to take a jacket on a chilly evening.",
+          "translation": "Tôi muốn mang áo chiều se lạnh."
+        },
+        {
+          "text": "I need to close the window when it gets chilly.",
+          "translation": "Tôi cần đóng cửa khi se lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a jacket on a chilly evening",
+          "translation": "mang áo chiều se lạnh"
+        },
+        {
+          "text": "close the window when it gets chilly",
+          "translation": "đóng cửa khi se lạnh"
+        }
+      ]
+    },
+    {
+      "id": "daily-weather-warm",
+      "term": "warm",
+      "meaningVi": "ấm áp",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to enjoy a warm spring day.",
+          "translation": "Tôi muốn tận hưởng ngày xuân ấm áp."
+        },
+        {
+          "text": "I need to go outside when it is warm.",
+          "translation": "Tôi cần ra ngoài khi ấm áp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "enjoy a warm spring day",
+          "translation": "tận hưởng ngày xuân ấm áp"
+        },
+        {
+          "text": "go outside when it is warm",
+          "translation": "ra ngoài khi ấm áp"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "daily-weather-sunny-q1",
+      "itemId": "daily-weather-sunny",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to plan a walk on a _____ day.",
+      "acceptedAnswers": [
+        "sunny"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn lên đi dạo ngày có nắng."
+    },
+    {
+      "id": "daily-weather-sunny-q2",
+      "itemId": "daily-weather-sunny",
+      "type": "cloze",
+      "prompt": "Could you help me enjoy a _____ afternoon?",
+      "acceptedAnswers": [
+        "sunny"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tận hưởng chiều có nắng không?"
+    },
+    {
+      "id": "daily-weather-sunny-q3",
+      "itemId": "daily-weather-sunny",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to plan a walk on a _____ day.",
+      "acceptedAnswers": [
+        "sunny"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng lên đi dạo ngày có nắng."
+    },
+    {
+      "id": "daily-weather-sunny-q4",
+      "itemId": "daily-weather-sunny",
+      "type": "cloze",
+      "prompt": "This year, I plan to enjoy a _____ afternoon.",
+      "acceptedAnswers": [
+        "sunny"
+      ],
+      "explanationVi": "Năm nay tôi định tận hưởng chiều có nắng."
+    },
+    {
+      "id": "daily-weather-cloudy-q1",
+      "itemId": "daily-weather-cloudy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to take photos on a _____ day.",
+      "acceptedAnswers": [
+        "cloudy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn chụp ảnh ngày nhiều mây."
+    },
+    {
+      "id": "daily-weather-cloudy-q2",
+      "itemId": "daily-weather-cloudy",
+      "type": "cloze",
+      "prompt": "Could you help me check whether tomorrow will be _____?",
+      "acceptedAnswers": [
+        "cloudy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra mai có nhiều mây không không?"
+    },
+    {
+      "id": "daily-weather-cloudy-q3",
+      "itemId": "daily-weather-cloudy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to take photos on a _____ day.",
+      "acceptedAnswers": [
+        "cloudy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng chụp ảnh ngày nhiều mây."
+    },
+    {
+      "id": "daily-weather-cloudy-q4",
+      "itemId": "daily-weather-cloudy",
+      "type": "cloze",
+      "prompt": "This year, I plan to check whether tomorrow will be _____.",
+      "acceptedAnswers": [
+        "cloudy"
+      ],
+      "explanationVi": "Năm nay tôi định kiểm tra mai có nhiều mây không."
+    },
+    {
+      "id": "daily-weather-rainy-q1",
+      "itemId": "daily-weather-rainy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to wear boots on a _____ day.",
+      "acceptedAnswers": [
+        "rainy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn đi ủng ngày có mưa."
+    },
+    {
+      "id": "daily-weather-rainy-q2",
+      "itemId": "daily-weather-rainy",
+      "type": "cloze",
+      "prompt": "Could you help me stay indoors on a _____ afternoon?",
+      "acceptedAnswers": [
+        "rainy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ở nhà chiều có mưa không?"
+    },
+    {
+      "id": "daily-weather-rainy-q3",
+      "itemId": "daily-weather-rainy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to wear boots on a _____ day.",
+      "acceptedAnswers": [
+        "rainy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng đi ủng ngày có mưa."
+    },
+    {
+      "id": "daily-weather-rainy-q4",
+      "itemId": "daily-weather-rainy",
+      "type": "cloze",
+      "prompt": "This year, I plan to stay indoors on a _____ afternoon.",
+      "acceptedAnswers": [
+        "rainy"
+      ],
+      "explanationVi": "Năm nay tôi định ở nhà chiều có mưa."
+    },
+    {
+      "id": "daily-weather-windy-q1",
+      "itemId": "daily-weather-windy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to fly a kite on a _____ day.",
+      "acceptedAnswers": [
+        "windy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn thả diều ngày có gió."
+    },
+    {
+      "id": "daily-weather-windy-q2",
+      "itemId": "daily-weather-windy",
+      "type": "cloze",
+      "prompt": "Could you help me avoid cycling when it is very _____?",
+      "acceptedAnswers": [
+        "windy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh đạp xe khi rất có gió không?"
+    },
+    {
+      "id": "daily-weather-windy-q3",
+      "itemId": "daily-weather-windy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to fly a kite on a _____ day.",
+      "acceptedAnswers": [
+        "windy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng thả diều ngày có gió."
+    },
+    {
+      "id": "daily-weather-windy-q4",
+      "itemId": "daily-weather-windy",
+      "type": "cloze",
+      "prompt": "This year, I plan to avoid cycling when it is very _____.",
+      "acceptedAnswers": [
+        "windy"
+      ],
+      "explanationVi": "Năm nay tôi định tránh đạp xe khi rất có gió."
+    },
+    {
+      "id": "daily-weather-foggy-q1",
+      "itemId": "daily-weather-foggy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to drive slowly on a _____ morning.",
+      "acceptedAnswers": [
+        "foggy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn lái chậm sáng có sương mù."
+    },
+    {
+      "id": "daily-weather-foggy-q2",
+      "itemId": "daily-weather-foggy",
+      "type": "cloze",
+      "prompt": "Could you help me wait until it is less _____?",
+      "acceptedAnswers": [
+        "foggy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi bớt có sương mù không?"
+    },
+    {
+      "id": "daily-weather-foggy-q3",
+      "itemId": "daily-weather-foggy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to drive slowly on a _____ morning.",
+      "acceptedAnswers": [
+        "foggy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng lái chậm sáng có sương mù."
+    },
+    {
+      "id": "daily-weather-foggy-q4",
+      "itemId": "daily-weather-foggy",
+      "type": "cloze",
+      "prompt": "This year, I plan to wait until it is less _____.",
+      "acceptedAnswers": [
+        "foggy"
+      ],
+      "explanationVi": "Năm nay tôi định đợi bớt có sương mù."
+    },
+    {
+      "id": "daily-weather-snowy-q1",
+      "itemId": "daily-weather-snowy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to walk carefully on a _____ day.",
+      "acceptedAnswers": [
+        "snowy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn đi cẩn thận ngày có tuyết."
+    },
+    {
+      "id": "daily-weather-snowy-q2",
+      "itemId": "daily-weather-snowy",
+      "type": "cloze",
+      "prompt": "Could you help me photograph a _____ landscape?",
+      "acceptedAnswers": [
+        "snowy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chụp cảnh có tuyết không?"
+    },
+    {
+      "id": "daily-weather-snowy-q3",
+      "itemId": "daily-weather-snowy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to walk carefully on a _____ day.",
+      "acceptedAnswers": [
+        "snowy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng đi cẩn thận ngày có tuyết."
+    },
+    {
+      "id": "daily-weather-snowy-q4",
+      "itemId": "daily-weather-snowy",
+      "type": "cloze",
+      "prompt": "This year, I plan to photograph a _____ landscape.",
+      "acceptedAnswers": [
+        "snowy"
+      ],
+      "explanationVi": "Năm nay tôi định chụp cảnh có tuyết."
+    },
+    {
+      "id": "daily-weather-stormy-q1",
+      "itemId": "daily-weather-stormy",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to stay indoors on a _____ night.",
+      "acceptedAnswers": [
+        "stormy"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn ở nhà đêm có bão."
+    },
+    {
+      "id": "daily-weather-stormy-q2",
+      "itemId": "daily-weather-stormy",
+      "type": "cloze",
+      "prompt": "Could you help me check the forecast for _____ weather?",
+      "acceptedAnswers": [
+        "stormy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xem dự báo thời tiết có bão không?"
+    },
+    {
+      "id": "daily-weather-stormy-q3",
+      "itemId": "daily-weather-stormy",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to stay indoors on a _____ night.",
+      "acceptedAnswers": [
+        "stormy"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng ở nhà đêm có bão."
+    },
+    {
+      "id": "daily-weather-stormy-q4",
+      "itemId": "daily-weather-stormy",
+      "type": "cloze",
+      "prompt": "This year, I plan to check the forecast for _____ weather.",
+      "acceptedAnswers": [
+        "stormy"
+      ],
+      "explanationVi": "Năm nay tôi định xem dự báo thời tiết có bão."
+    },
+    {
+      "id": "daily-weather-hot-q1",
+      "itemId": "daily-weather-hot",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to drink water on a _____ day.",
+      "acceptedAnswers": [
+        "hot"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn uống nước ngày nóng."
+    },
+    {
+      "id": "daily-weather-hot-q2",
+      "itemId": "daily-weather-hot",
+      "type": "cloze",
+      "prompt": "Could you help me wear light clothes when it is _____?",
+      "acceptedAnswers": [
+        "hot"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mặc đồ nhẹ khi nóng không?"
+    },
+    {
+      "id": "daily-weather-hot-q3",
+      "itemId": "daily-weather-hot",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to drink water on a _____ day.",
+      "acceptedAnswers": [
+        "hot"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng uống nước ngày nóng."
+    },
+    {
+      "id": "daily-weather-hot-q4",
+      "itemId": "daily-weather-hot",
+      "type": "cloze",
+      "prompt": "This year, I plan to wear light clothes when it is _____.",
+      "acceptedAnswers": [
+        "hot"
+      ],
+      "explanationVi": "Năm nay tôi định mặc đồ nhẹ khi nóng."
+    },
+    {
+      "id": "daily-weather-chilly-q1",
+      "itemId": "daily-weather-chilly",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to take a jacket on a _____ evening.",
+      "acceptedAnswers": [
+        "chilly"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn mang áo chiều se lạnh."
+    },
+    {
+      "id": "daily-weather-chilly-q2",
+      "itemId": "daily-weather-chilly",
+      "type": "cloze",
+      "prompt": "Could you help me close the window when it gets _____?",
+      "acceptedAnswers": [
+        "chilly"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đóng cửa khi se lạnh không?"
+    },
+    {
+      "id": "daily-weather-chilly-q3",
+      "itemId": "daily-weather-chilly",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to take a jacket on a _____ evening.",
+      "acceptedAnswers": [
+        "chilly"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng mang áo chiều se lạnh."
+    },
+    {
+      "id": "daily-weather-chilly-q4",
+      "itemId": "daily-weather-chilly",
+      "type": "cloze",
+      "prompt": "This year, I plan to close the window when it gets _____.",
+      "acceptedAnswers": [
+        "chilly"
+      ],
+      "explanationVi": "Năm nay tôi định đóng cửa khi se lạnh."
+    },
+    {
+      "id": "daily-weather-warm-q1",
+      "itemId": "daily-weather-warm",
+      "type": "cloze",
+      "prompt": "Before making outdoor plans, I want to enjoy a _____ spring day.",
+      "acceptedAnswers": [
+        "warm"
+      ],
+      "explanationVi": "Trước khi lên kế hoạch ngoài trời, tôi muốn tận hưởng ngày xuân ấm áp."
+    },
+    {
+      "id": "daily-weather-warm-q2",
+      "itemId": "daily-weather-warm",
+      "type": "cloze",
+      "prompt": "Could you help me go outside when it is _____?",
+      "acceptedAnswers": [
+        "warm"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ra ngoài khi ấm áp không?"
+    },
+    {
+      "id": "daily-weather-warm-q3",
+      "itemId": "daily-weather-warm",
+      "type": "cloze",
+      "prompt": "When the weather changes, I try to enjoy a _____ spring day.",
+      "acceptedAnswers": [
+        "warm"
+      ],
+      "explanationVi": "Khi thời tiết đổi, tôi cố gắng tận hưởng ngày xuân ấm áp."
+    },
+    {
+      "id": "daily-weather-warm-q4",
+      "itemId": "daily-weather-warm",
+      "type": "cloze",
+      "prompt": "This year, I plan to go outside when it is _____.",
+      "acceptedAnswers": [
+        "warm"
+      ],
+      "explanationVi": "Năm nay tôi định ra ngoài khi ấm áp."
+    }
+  ]
+}

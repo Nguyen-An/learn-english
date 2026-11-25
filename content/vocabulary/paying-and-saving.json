@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "paying-and-saving",
+  "topicId": "shopping-money",
+  "title": "Paying & saving",
+  "description": "Thanh toán và tiết kiệm",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "paying-and-saving-credit-card",
+      "term": "credit card",
+      "meaningVi": "thẻ tín dụng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to pay by credit card.",
+          "translation": "Tôi muốn trả bằng thẻ tín dụng."
+        },
+        {
+          "text": "I need to check the statement for my credit card.",
+          "translation": "Tôi cần kiểm tra sao kê thẻ tín dụng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pay by credit card",
+          "translation": "trả bằng thẻ tín dụng"
+        },
+        {
+          "text": "check the statement for my credit card",
+          "translation": "kiểm tra sao kê thẻ tín dụng"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-debit-card",
+      "term": "debit card",
+      "meaningVi": "thẻ ghi nợ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to use my debit card at the shop.",
+          "translation": "Tôi muốn dùng thẻ ghi nợ ở cửa hàng."
+        },
+        {
+          "text": "I need to replace a lost debit card.",
+          "translation": "Tôi cần thay thẻ ghi nợ bị mất."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use my debit card at the shop",
+          "translation": "dùng thẻ ghi nợ ở cửa hàng"
+        },
+        {
+          "text": "replace a lost debit card",
+          "translation": "thay thẻ ghi nợ bị mất"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-change",
+      "term": "change",
+      "meaningVi": "tiền thừa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to count my change after paying.",
+          "translation": "Tôi muốn đếm tiền thừa sau thanh toán."
+        },
+        {
+          "text": "I need to ask for the correct change.",
+          "translation": "Tôi cần xin đúng tiền thừa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "count my change after paying",
+          "translation": "đếm tiền thừa sau thanh toán"
+        },
+        {
+          "text": "ask for the correct change",
+          "translation": "xin đúng tiền thừa"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-coin",
+      "term": "coin",
+      "meaningVi": "đồng xu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to put a coin in the machine.",
+          "translation": "Tôi muốn bỏ đồng xu vào máy."
+        },
+        {
+          "text": "I need to find a coin in my pocket.",
+          "translation": "Tôi cần tìm đồng xu trong túi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put a coin in the machine",
+          "translation": "bỏ đồng xu vào máy"
+        },
+        {
+          "text": "find a coin in my pocket",
+          "translation": "tìm đồng xu trong túi"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-banknote",
+      "term": "banknote",
+      "meaningVi": "tiền giấy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check a banknote carefully.",
+          "translation": "Tôi muốn kiểm tra tiền giấy cẩn thận."
+        },
+        {
+          "text": "I need to exchange a large banknote.",
+          "translation": "Tôi cần đổi tờ tiền giấy mệnh giá lớn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check a banknote carefully",
+          "translation": "kiểm tra tiền giấy cẩn thận"
+        },
+        {
+          "text": "exchange a large banknote",
+          "translation": "đổi tờ tiền giấy mệnh giá lớn"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-budget",
+      "term": "budget",
+      "meaningVi": "ngân sách",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to set a monthly budget.",
+          "translation": "Tôi muốn đặt ngân sách hằng tháng."
+        },
+        {
+          "text": "I need to stay within my budget.",
+          "translation": "Tôi cần chi tiêu trong ngân sách."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "set a monthly budget",
+          "translation": "đặt ngân sách hằng tháng"
+        },
+        {
+          "text": "stay within my budget",
+          "translation": "chi tiêu trong ngân sách"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-save-up",
+      "term": "save up",
+      "meaningVi": "tiết kiệm dần",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to save up for a bicycle.",
+          "translation": "Tôi muốn tiết kiệm dần mua xe đạp."
+        },
+        {
+          "text": "I need to save up to buy a laptop.",
+          "translation": "Tôi cần tiết kiệm dần mua máy tính."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "save up for a bicycle",
+          "translation": "tiết kiệm dần mua xe đạp"
+        },
+        {
+          "text": "save up to buy a laptop",
+          "translation": "tiết kiệm dần mua máy tính"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-spend",
+      "term": "spend",
+      "meaningVi": "tiêu tiền",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to spend less on clothes.",
+          "translation": "Tôi muốn tiêu ít tiền hơn cho quần áo."
+        },
+        {
+          "text": "I need to spend money on useful things.",
+          "translation": "Tôi cần tiêu tiền vào đồ hữu ích."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "spend less on clothes",
+          "translation": "tiêu ít tiền hơn cho quần áo"
+        },
+        {
+          "text": "spend money on useful things",
+          "translation": "tiêu tiền vào đồ hữu ích"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-afford",
+      "term": "afford",
+      "meaningVi": "có đủ khả năng chi trả",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to afford a new phone.",
+          "translation": "Tôi muốn có đủ khả năng chi trả điện thoại mới."
+        },
+        {
+          "text": "I need to afford the monthly rent.",
+          "translation": "Tôi cần có đủ khả năng chi trả tiền thuê hằng tháng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "afford a new phone",
+          "translation": "có đủ khả năng chi trả điện thoại mới"
+        },
+        {
+          "text": "afford the monthly rent",
+          "translation": "có đủ khả năng chi trả tiền thuê hằng tháng"
+        }
+      ]
+    },
+    {
+      "id": "paying-and-saving-refund",
+      "term": "refund",
+      "meaningVi": "tiền hoàn lại",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask for a refund on a faulty item.",
+          "translation": "Tôi muốn xin tiền hoàn lại cho hàng lỗi."
+        },
+        {
+          "text": "I need to receive a full refund.",
+          "translation": "Tôi cần nhận tiền hoàn lại toàn bộ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a refund on a faulty item",
+          "translation": "xin tiền hoàn lại cho hàng lỗi"
+        },
+        {
+          "text": "receive a full refund",
+          "translation": "nhận tiền hoàn lại toàn bộ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "paying-and-saving-credit-card-q1",
+      "itemId": "paying-and-saving-credit-card",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to pay by _____.",
+      "acceptedAnswers": [
+        "credit card"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định trả bằng thẻ tín dụng."
+    },
+    {
+      "id": "paying-and-saving-credit-card-q2",
+      "itemId": "paying-and-saving-credit-card",
+      "type": "cloze",
+      "prompt": "Before paying, I should check the statement for my _____.",
+      "acceptedAnswers": [
+        "credit card"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra sao kê thẻ tín dụng."
+    },
+    {
+      "id": "paying-and-saving-credit-card-q3",
+      "itemId": "paying-and-saving-credit-card",
+      "type": "cloze",
+      "prompt": "Could you help me pay by _____?",
+      "acceptedAnswers": [
+        "credit card"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả bằng thẻ tín dụng không?"
+    },
+    {
+      "id": "paying-and-saving-credit-card-q4",
+      "itemId": "paying-and-saving-credit-card",
+      "type": "cloze",
+      "prompt": "Next time, I will check the statement for my _____.",
+      "acceptedAnswers": [
+        "credit card"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra sao kê thẻ tín dụng."
+    },
+    {
+      "id": "paying-and-saving-debit-card-q1",
+      "itemId": "paying-and-saving-debit-card",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to use my _____ at the shop.",
+      "acceptedAnswers": [
+        "debit card"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định dùng thẻ ghi nợ ở cửa hàng."
+    },
+    {
+      "id": "paying-and-saving-debit-card-q2",
+      "itemId": "paying-and-saving-debit-card",
+      "type": "cloze",
+      "prompt": "Before paying, I should replace a lost _____.",
+      "acceptedAnswers": [
+        "debit card"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thay thẻ ghi nợ bị mất."
+    },
+    {
+      "id": "paying-and-saving-debit-card-q3",
+      "itemId": "paying-and-saving-debit-card",
+      "type": "cloze",
+      "prompt": "Could you help me use my _____ at the shop?",
+      "acceptedAnswers": [
+        "debit card"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dùng thẻ ghi nợ ở cửa hàng không?"
+    },
+    {
+      "id": "paying-and-saving-debit-card-q4",
+      "itemId": "paying-and-saving-debit-card",
+      "type": "cloze",
+      "prompt": "Next time, I will replace a lost _____.",
+      "acceptedAnswers": [
+        "debit card"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thay thẻ ghi nợ bị mất."
+    },
+    {
+      "id": "paying-and-saving-change-q1",
+      "itemId": "paying-and-saving-change",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to count my _____ after paying.",
+      "acceptedAnswers": [
+        "change"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định đếm tiền thừa sau thanh toán."
+    },
+    {
+      "id": "paying-and-saving-change-q2",
+      "itemId": "paying-and-saving-change",
+      "type": "cloze",
+      "prompt": "Before paying, I should ask for the correct _____.",
+      "acceptedAnswers": [
+        "change"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên xin đúng tiền thừa."
+    },
+    {
+      "id": "paying-and-saving-change-q3",
+      "itemId": "paying-and-saving-change",
+      "type": "cloze",
+      "prompt": "Could you help me count my _____ after paying?",
+      "acceptedAnswers": [
+        "change"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đếm tiền thừa sau thanh toán không?"
+    },
+    {
+      "id": "paying-and-saving-change-q4",
+      "itemId": "paying-and-saving-change",
+      "type": "cloze",
+      "prompt": "Next time, I will ask for the correct _____.",
+      "acceptedAnswers": [
+        "change"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xin đúng tiền thừa."
+    },
+    {
+      "id": "paying-and-saving-coin-q1",
+      "itemId": "paying-and-saving-coin",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to put a _____ in the machine.",
+      "acceptedAnswers": [
+        "coin"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định bỏ đồng xu vào máy."
+    },
+    {
+      "id": "paying-and-saving-coin-q2",
+      "itemId": "paying-and-saving-coin",
+      "type": "cloze",
+      "prompt": "Before paying, I should find a _____ in my pocket.",
+      "acceptedAnswers": [
+        "coin"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên tìm đồng xu trong túi."
+    },
+    {
+      "id": "paying-and-saving-coin-q3",
+      "itemId": "paying-and-saving-coin",
+      "type": "cloze",
+      "prompt": "Could you help me put a _____ in the machine?",
+      "acceptedAnswers": [
+        "coin"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi bỏ đồng xu vào máy không?"
+    },
+    {
+      "id": "paying-and-saving-coin-q4",
+      "itemId": "paying-and-saving-coin",
+      "type": "cloze",
+      "prompt": "Next time, I will find a _____ in my pocket.",
+      "acceptedAnswers": [
+        "coin"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm đồng xu trong túi."
+    },
+    {
+      "id": "paying-and-saving-banknote-q1",
+      "itemId": "paying-and-saving-banknote",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to check a _____ carefully.",
+      "acceptedAnswers": [
+        "banknote"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định kiểm tra tiền giấy cẩn thận."
+    },
+    {
+      "id": "paying-and-saving-banknote-q2",
+      "itemId": "paying-and-saving-banknote",
+      "type": "cloze",
+      "prompt": "Before paying, I should exchange a large _____.",
+      "acceptedAnswers": [
+        "banknote"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên đổi tờ tiền giấy mệnh giá lớn."
+    },
+    {
+      "id": "paying-and-saving-banknote-q3",
+      "itemId": "paying-and-saving-banknote",
+      "type": "cloze",
+      "prompt": "Could you help me check a _____ carefully?",
+      "acceptedAnswers": [
+        "banknote"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra tiền giấy cẩn thận không?"
+    },
+    {
+      "id": "paying-and-saving-banknote-q4",
+      "itemId": "paying-and-saving-banknote",
+      "type": "cloze",
+      "prompt": "Next time, I will exchange a large _____.",
+      "acceptedAnswers": [
+        "banknote"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đổi tờ tiền giấy mệnh giá lớn."
+    },
+    {
+      "id": "paying-and-saving-budget-q1",
+      "itemId": "paying-and-saving-budget",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to set a monthly _____.",
+      "acceptedAnswers": [
+        "budget"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định đặt ngân sách hằng tháng."
+    },
+    {
+      "id": "paying-and-saving-budget-q2",
+      "itemId": "paying-and-saving-budget",
+      "type": "cloze",
+      "prompt": "Before paying, I should stay within my _____.",
+      "acceptedAnswers": [
+        "budget"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên chi tiêu trong ngân sách."
+    },
+    {
+      "id": "paying-and-saving-budget-q3",
+      "itemId": "paying-and-saving-budget",
+      "type": "cloze",
+      "prompt": "Could you help me set a monthly _____?",
+      "acceptedAnswers": [
+        "budget"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đặt ngân sách hằng tháng không?"
+    },
+    {
+      "id": "paying-and-saving-budget-q4",
+      "itemId": "paying-and-saving-budget",
+      "type": "cloze",
+      "prompt": "Next time, I will stay within my _____.",
+      "acceptedAnswers": [
+        "budget"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chi tiêu trong ngân sách."
+    },
+    {
+      "id": "paying-and-saving-save-up-q1",
+      "itemId": "paying-and-saving-save-up",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to _____ for a bicycle.",
+      "acceptedAnswers": [
+        "save up"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tiết kiệm dần mua xe đạp."
+    },
+    {
+      "id": "paying-and-saving-save-up-q2",
+      "itemId": "paying-and-saving-save-up",
+      "type": "cloze",
+      "prompt": "Before paying, I should _____ to buy a laptop.",
+      "acceptedAnswers": [
+        "save up"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên tiết kiệm dần mua máy tính."
+    },
+    {
+      "id": "paying-and-saving-save-up-q3",
+      "itemId": "paying-and-saving-save-up",
+      "type": "cloze",
+      "prompt": "Could you help me _____ for a bicycle?",
+      "acceptedAnswers": [
+        "save up"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tiết kiệm dần mua xe đạp không?"
+    },
+    {
+      "id": "paying-and-saving-save-up-q4",
+      "itemId": "paying-and-saving-save-up",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ to buy a laptop.",
+      "acceptedAnswers": [
+        "save up"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tiết kiệm dần mua máy tính."
+    },
+    {
+      "id": "paying-and-saving-spend-q1",
+      "itemId": "paying-and-saving-spend",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to _____ less on clothes.",
+      "acceptedAnswers": [
+        "spend"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tiêu ít tiền hơn cho quần áo."
+    },
+    {
+      "id": "paying-and-saving-spend-q2",
+      "itemId": "paying-and-saving-spend",
+      "type": "cloze",
+      "prompt": "Before paying, I should _____ money on useful things.",
+      "acceptedAnswers": [
+        "spend"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên tiêu tiền vào đồ hữu ích."
+    },
+    {
+      "id": "paying-and-saving-spend-q3",
+      "itemId": "paying-and-saving-spend",
+      "type": "cloze",
+      "prompt": "Could you help me _____ less on clothes?",
+      "acceptedAnswers": [
+        "spend"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tiêu ít tiền hơn cho quần áo không?"
+    },
+    {
+      "id": "paying-and-saving-spend-q4",
+      "itemId": "paying-and-saving-spend",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ money on useful things.",
+      "acceptedAnswers": [
+        "spend"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tiêu tiền vào đồ hữu ích."
+    },
+    {
+      "id": "paying-and-saving-afford-q1",
+      "itemId": "paying-and-saving-afford",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to _____ a new phone.",
+      "acceptedAnswers": [
+        "afford"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định có đủ khả năng chi trả điện thoại mới."
+    },
+    {
+      "id": "paying-and-saving-afford-q2",
+      "itemId": "paying-and-saving-afford",
+      "type": "cloze",
+      "prompt": "Before paying, I should _____ the monthly rent.",
+      "acceptedAnswers": [
+        "afford"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên có đủ khả năng chi trả tiền thuê hằng tháng."
+    },
+    {
+      "id": "paying-and-saving-afford-q3",
+      "itemId": "paying-and-saving-afford",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a new phone?",
+      "acceptedAnswers": [
+        "afford"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi có đủ khả năng chi trả điện thoại mới không?"
+    },
+    {
+      "id": "paying-and-saving-afford-q4",
+      "itemId": "paying-and-saving-afford",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ the monthly rent.",
+      "acceptedAnswers": [
+        "afford"
+      ],
+      "explanationVi": "Lần sau tôi sẽ có đủ khả năng chi trả tiền thuê hằng tháng."
+    },
+    {
+      "id": "paying-and-saving-refund-q1",
+      "itemId": "paying-and-saving-refund",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to ask for a _____ on a faulty item.",
+      "acceptedAnswers": [
+        "refund"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định xin tiền hoàn lại cho hàng lỗi."
+    },
+    {
+      "id": "paying-and-saving-refund-q2",
+      "itemId": "paying-and-saving-refund",
+      "type": "cloze",
+      "prompt": "Before paying, I should receive a full _____.",
+      "acceptedAnswers": [
+        "refund"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên nhận tiền hoàn lại toàn bộ."
+    },
+    {
+      "id": "paying-and-saving-refund-q3",
+      "itemId": "paying-and-saving-refund",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a _____ on a faulty item?",
+      "acceptedAnswers": [
+        "refund"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin tiền hoàn lại cho hàng lỗi không?"
+    },
+    {
+      "id": "paying-and-saving-refund-q4",
+      "itemId": "paying-and-saving-refund",
+      "type": "cloze",
+      "prompt": "Next time, I will receive a full _____.",
+      "acceptedAnswers": [
+        "refund"
+      ],
+      "explanationVi": "Lần sau tôi sẽ nhận tiền hoàn lại toàn bộ."
+    }
+  ]
+}

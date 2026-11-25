@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "taste-and-texture",
+  "topicId": "eating-out",
+  "title": "Taste & texture",
+  "description": "Hương vị và kết cấu",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "taste-and-texture-sweet",
+      "term": "sweet",
+      "meaningVi": "ngọt",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to ask for something less sweet.",
+          "translation": "Tôi muốn xin món bớt ngọt."
+        },
+        {
+          "text": "We can choose a sweet dessert.",
+          "translation": "Chúng ta có thể chọn tráng miệng ngọt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for something less sweet",
+          "translation": "xin món bớt ngọt"
+        },
+        {
+          "text": "choose a sweet dessert",
+          "translation": "chọn tráng miệng ngọt"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-sour",
+      "term": "sour",
+      "meaningVi": "chua",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to taste a sour sauce.",
+          "translation": "Tôi muốn nếm sốt chua."
+        },
+        {
+          "text": "We can describe a sour lemon drink.",
+          "translation": "Chúng ta có thể miêu tả nước chanh chua."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "taste a sour sauce",
+          "translation": "nếm sốt chua"
+        },
+        {
+          "text": "describe a sour lemon drink",
+          "translation": "miêu tả nước chanh chua"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-salty",
+      "term": "salty",
+      "meaningVi": "mặn",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to avoid food that is too salty.",
+          "translation": "Tôi muốn tránh đồ ăn quá mặn."
+        },
+        {
+          "text": "We can ask for a less salty soup.",
+          "translation": "Chúng ta có thể xin súp bớt mặn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid food that is too salty",
+          "translation": "tránh đồ ăn quá mặn"
+        },
+        {
+          "text": "ask for a less salty soup",
+          "translation": "xin súp bớt mặn"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-bitter",
+      "term": "bitter",
+      "meaningVi": "đắng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to try a bitter coffee.",
+          "translation": "Tôi muốn thử cà phê đắng."
+        },
+        {
+          "text": "We can balance a bitter flavour with milk.",
+          "translation": "Chúng ta có thể cân bằng vị đắng bằng sữa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try a bitter coffee",
+          "translation": "thử cà phê đắng"
+        },
+        {
+          "text": "balance a bitter flavour with milk",
+          "translation": "cân bằng vị đắng bằng sữa"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-spicy",
+      "term": "spicy",
+      "meaningVi": "cay",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to order a mildly spicy curry.",
+          "translation": "Tôi muốn gọi cà ri hơi cay."
+        },
+        {
+          "text": "We can ask whether the sauce is spicy.",
+          "translation": "Chúng ta có thể hỏi sốt có cay không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a mildly spicy curry",
+          "translation": "gọi cà ri hơi cay"
+        },
+        {
+          "text": "ask whether the sauce is spicy",
+          "translation": "hỏi sốt có cay không"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-crispy",
+      "term": "crispy",
+      "meaningVi": "giòn",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to order crispy fried chicken.",
+          "translation": "Tôi muốn gọi gà rán giòn."
+        },
+        {
+          "text": "We can keep the chips crispy.",
+          "translation": "Chúng ta có thể giữ khoai chiên giòn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order crispy fried chicken",
+          "translation": "gọi gà rán giòn"
+        },
+        {
+          "text": "keep the chips crispy",
+          "translation": "giữ khoai chiên giòn"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-fresh",
+      "term": "fresh",
+      "meaningVi": "tươi",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to choose fresh ingredients.",
+          "translation": "Tôi muốn chọn nguyên liệu tươi."
+        },
+        {
+          "text": "We can ask for fresh bread.",
+          "translation": "Chúng ta có thể xin bánh mì tươi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose fresh ingredients",
+          "translation": "chọn nguyên liệu tươi"
+        },
+        {
+          "text": "ask for fresh bread",
+          "translation": "xin bánh mì tươi"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-tender",
+      "term": "tender",
+      "meaningVi": "mềm",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to cook the meat until it is tender.",
+          "translation": "Tôi muốn nấu thịt đến khi mềm."
+        },
+        {
+          "text": "We can order a tender steak.",
+          "translation": "Chúng ta có thể gọi bít tết mềm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cook the meat until it is tender",
+          "translation": "nấu thịt đến khi mềm"
+        },
+        {
+          "text": "order a tender steak",
+          "translation": "gọi bít tết mềm"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-raw",
+      "term": "raw",
+      "meaningVi": "sống, chưa nấu chín",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to avoid raw fish.",
+          "translation": "Tôi muốn tránh cá sống."
+        },
+        {
+          "text": "We can ask whether the egg is raw.",
+          "translation": "Chúng ta có thể hỏi trứng có sống không."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid raw fish",
+          "translation": "tránh cá sống"
+        },
+        {
+          "text": "ask whether the egg is raw",
+          "translation": "hỏi trứng có sống không"
+        }
+      ]
+    },
+    {
+      "id": "taste-and-texture-well-done",
+      "term": "well done",
+      "meaningVi": "chín kỹ",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to ask for a steak that is well done.",
+          "translation": "Tôi muốn xin bít tết chín kỹ."
+        },
+        {
+          "text": "We can order my burger well done.",
+          "translation": "Chúng ta có thể gọi bánh kẹp thịt chín kỹ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a steak that is well done",
+          "translation": "xin bít tết chín kỹ"
+        },
+        {
+          "text": "order my burger well done",
+          "translation": "gọi bánh kẹp thịt chín kỹ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "taste-and-texture-sweet-q1",
+      "itemId": "taste-and-texture-sweet",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for something less _____.",
+      "acceptedAnswers": [
+        "sweet"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin món bớt ngọt."
+    },
+    {
+      "id": "taste-and-texture-sweet-q2",
+      "itemId": "taste-and-texture-sweet",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to choose a _____ dessert.",
+      "acceptedAnswers": [
+        "sweet"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chọn tráng miệng ngọt."
+    },
+    {
+      "id": "taste-and-texture-sweet-q3",
+      "itemId": "taste-and-texture-sweet",
+      "type": "cloze",
+      "prompt": "Could you help me ask for something less _____?",
+      "acceptedAnswers": [
+        "sweet"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin món bớt ngọt không?"
+    },
+    {
+      "id": "taste-and-texture-sweet-q4",
+      "itemId": "taste-and-texture-sweet",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should choose a _____ dessert.",
+      "acceptedAnswers": [
+        "sweet"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chọn tráng miệng ngọt."
+    },
+    {
+      "id": "taste-and-texture-sour-q1",
+      "itemId": "taste-and-texture-sour",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to taste a _____ sauce.",
+      "acceptedAnswers": [
+        "sour"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn nếm sốt chua."
+    },
+    {
+      "id": "taste-and-texture-sour-q2",
+      "itemId": "taste-and-texture-sour",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to describe a _____ lemon drink.",
+      "acceptedAnswers": [
+        "sour"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần miêu tả nước chanh chua."
+    },
+    {
+      "id": "taste-and-texture-sour-q3",
+      "itemId": "taste-and-texture-sour",
+      "type": "cloze",
+      "prompt": "Could you help me taste a _____ sauce?",
+      "acceptedAnswers": [
+        "sour"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nếm sốt chua không?"
+    },
+    {
+      "id": "taste-and-texture-sour-q4",
+      "itemId": "taste-and-texture-sour",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should describe a _____ lemon drink.",
+      "acceptedAnswers": [
+        "sour"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên miêu tả nước chanh chua."
+    },
+    {
+      "id": "taste-and-texture-salty-q1",
+      "itemId": "taste-and-texture-salty",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to avoid food that is too _____.",
+      "acceptedAnswers": [
+        "salty"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn tránh đồ ăn quá mặn."
+    },
+    {
+      "id": "taste-and-texture-salty-q2",
+      "itemId": "taste-and-texture-salty",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for a less _____ soup.",
+      "acceptedAnswers": [
+        "salty"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin súp bớt mặn."
+    },
+    {
+      "id": "taste-and-texture-salty-q3",
+      "itemId": "taste-and-texture-salty",
+      "type": "cloze",
+      "prompt": "Could you help me avoid food that is too _____?",
+      "acceptedAnswers": [
+        "salty"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh đồ ăn quá mặn không?"
+    },
+    {
+      "id": "taste-and-texture-salty-q4",
+      "itemId": "taste-and-texture-salty",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for a less _____ soup.",
+      "acceptedAnswers": [
+        "salty"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin súp bớt mặn."
+    },
+    {
+      "id": "taste-and-texture-bitter-q1",
+      "itemId": "taste-and-texture-bitter",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to try a _____ coffee.",
+      "acceptedAnswers": [
+        "bitter"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn thử cà phê đắng."
+    },
+    {
+      "id": "taste-and-texture-bitter-q2",
+      "itemId": "taste-and-texture-bitter",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to balance a _____ flavour with milk.",
+      "acceptedAnswers": [
+        "bitter"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần cân bằng vị đắng bằng sữa."
+    },
+    {
+      "id": "taste-and-texture-bitter-q3",
+      "itemId": "taste-and-texture-bitter",
+      "type": "cloze",
+      "prompt": "Could you help me try a _____ coffee?",
+      "acceptedAnswers": [
+        "bitter"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử cà phê đắng không?"
+    },
+    {
+      "id": "taste-and-texture-bitter-q4",
+      "itemId": "taste-and-texture-bitter",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should balance a _____ flavour with milk.",
+      "acceptedAnswers": [
+        "bitter"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên cân bằng vị đắng bằng sữa."
+    },
+    {
+      "id": "taste-and-texture-spicy-q1",
+      "itemId": "taste-and-texture-spicy",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a mildly _____ curry.",
+      "acceptedAnswers": [
+        "spicy"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi cà ri hơi cay."
+    },
+    {
+      "id": "taste-and-texture-spicy-q2",
+      "itemId": "taste-and-texture-spicy",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask whether the sauce is _____.",
+      "acceptedAnswers": [
+        "spicy"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi sốt có cay không."
+    },
+    {
+      "id": "taste-and-texture-spicy-q3",
+      "itemId": "taste-and-texture-spicy",
+      "type": "cloze",
+      "prompt": "Could you help me order a mildly _____ curry?",
+      "acceptedAnswers": [
+        "spicy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi cà ri hơi cay không?"
+    },
+    {
+      "id": "taste-and-texture-spicy-q4",
+      "itemId": "taste-and-texture-spicy",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask whether the sauce is _____.",
+      "acceptedAnswers": [
+        "spicy"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi sốt có cay không."
+    },
+    {
+      "id": "taste-and-texture-crispy-q1",
+      "itemId": "taste-and-texture-crispy",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order _____ fried chicken.",
+      "acceptedAnswers": [
+        "crispy"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi gà rán giòn."
+    },
+    {
+      "id": "taste-and-texture-crispy-q2",
+      "itemId": "taste-and-texture-crispy",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to keep the chips _____.",
+      "acceptedAnswers": [
+        "crispy"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần giữ khoai chiên giòn."
+    },
+    {
+      "id": "taste-and-texture-crispy-q3",
+      "itemId": "taste-and-texture-crispy",
+      "type": "cloze",
+      "prompt": "Could you help me order _____ fried chicken?",
+      "acceptedAnswers": [
+        "crispy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi gà rán giòn không?"
+    },
+    {
+      "id": "taste-and-texture-crispy-q4",
+      "itemId": "taste-and-texture-crispy",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should keep the chips _____.",
+      "acceptedAnswers": [
+        "crispy"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên giữ khoai chiên giòn."
+    },
+    {
+      "id": "taste-and-texture-fresh-q1",
+      "itemId": "taste-and-texture-fresh",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to choose _____ ingredients.",
+      "acceptedAnswers": [
+        "fresh"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn chọn nguyên liệu tươi."
+    },
+    {
+      "id": "taste-and-texture-fresh-q2",
+      "itemId": "taste-and-texture-fresh",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for _____ bread.",
+      "acceptedAnswers": [
+        "fresh"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin bánh mì tươi."
+    },
+    {
+      "id": "taste-and-texture-fresh-q3",
+      "itemId": "taste-and-texture-fresh",
+      "type": "cloze",
+      "prompt": "Could you help me choose _____ ingredients?",
+      "acceptedAnswers": [
+        "fresh"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn nguyên liệu tươi không?"
+    },
+    {
+      "id": "taste-and-texture-fresh-q4",
+      "itemId": "taste-and-texture-fresh",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for _____ bread.",
+      "acceptedAnswers": [
+        "fresh"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin bánh mì tươi."
+    },
+    {
+      "id": "taste-and-texture-tender-q1",
+      "itemId": "taste-and-texture-tender",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to cook the meat until it is _____.",
+      "acceptedAnswers": [
+        "tender"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn nấu thịt đến khi mềm."
+    },
+    {
+      "id": "taste-and-texture-tender-q2",
+      "itemId": "taste-and-texture-tender",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order a _____ steak.",
+      "acceptedAnswers": [
+        "tender"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi bít tết mềm."
+    },
+    {
+      "id": "taste-and-texture-tender-q3",
+      "itemId": "taste-and-texture-tender",
+      "type": "cloze",
+      "prompt": "Could you help me cook the meat until it is _____?",
+      "acceptedAnswers": [
+        "tender"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nấu thịt đến khi mềm không?"
+    },
+    {
+      "id": "taste-and-texture-tender-q4",
+      "itemId": "taste-and-texture-tender",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order a _____ steak.",
+      "acceptedAnswers": [
+        "tender"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi bít tết mềm."
+    },
+    {
+      "id": "taste-and-texture-raw-q1",
+      "itemId": "taste-and-texture-raw",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to avoid _____ fish.",
+      "acceptedAnswers": [
+        "raw"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn tránh cá sống."
+    },
+    {
+      "id": "taste-and-texture-raw-q2",
+      "itemId": "taste-and-texture-raw",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask whether the egg is _____.",
+      "acceptedAnswers": [
+        "raw"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi trứng có sống không."
+    },
+    {
+      "id": "taste-and-texture-raw-q3",
+      "itemId": "taste-and-texture-raw",
+      "type": "cloze",
+      "prompt": "Could you help me avoid _____ fish?",
+      "acceptedAnswers": [
+        "raw"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh cá sống không?"
+    },
+    {
+      "id": "taste-and-texture-raw-q4",
+      "itemId": "taste-and-texture-raw",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask whether the egg is _____.",
+      "acceptedAnswers": [
+        "raw"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi trứng có sống không."
+    },
+    {
+      "id": "taste-and-texture-well-done-q1",
+      "itemId": "taste-and-texture-well-done",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for a steak that is _____.",
+      "acceptedAnswers": [
+        "well done"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin bít tết chín kỹ."
+    },
+    {
+      "id": "taste-and-texture-well-done-q2",
+      "itemId": "taste-and-texture-well-done",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order my burger _____.",
+      "acceptedAnswers": [
+        "well done"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi bánh kẹp thịt chín kỹ."
+    },
+    {
+      "id": "taste-and-texture-well-done-q3",
+      "itemId": "taste-and-texture-well-done",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a steak that is _____?",
+      "acceptedAnswers": [
+        "well done"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin bít tết chín kỹ không?"
+    },
+    {
+      "id": "taste-and-texture-well-done-q4",
+      "itemId": "taste-and-texture-well-done",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order my burger _____.",
+      "acceptedAnswers": [
+        "well done"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi bánh kẹp thịt chín kỹ."
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "traffic",
+  "topicId": "transport",
+  "title": "Traffic & safety",
+  "description": "Giao thông và an toàn",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "traffic-traffic-jam",
+      "term": "traffic jam",
+      "meaningVi": "tắc đường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to avoid a traffic jam in the morning.",
+          "translation": "Tôi cần tránh tắc đường buổi sáng."
+        },
+        {
+          "text": "I plan to wait in a long traffic jam.",
+          "translation": "Tôi định đợi trong tắc đường dài."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid a traffic jam in the morning",
+          "translation": "tránh tắc đường buổi sáng"
+        },
+        {
+          "text": "wait in a long traffic jam",
+          "translation": "đợi trong tắc đường dài"
+        }
+      ]
+    },
+    {
+      "id": "traffic-traffic-lights",
+      "term": "traffic lights",
+      "meaningVi": "đèn giao thông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stop at the traffic lights.",
+          "translation": "Tôi cần dừng ở đèn giao thông."
+        },
+        {
+          "text": "I plan to wait for the traffic lights to change.",
+          "translation": "Tôi định đợi đèn giao thông chuyển màu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stop at the traffic lights",
+          "translation": "dừng ở đèn giao thông"
+        },
+        {
+          "text": "wait for the traffic lights to change",
+          "translation": "đợi đèn giao thông chuyển màu"
+        }
+      ]
+    },
+    {
+      "id": "traffic-pedestrian-crossing",
+      "term": "pedestrian crossing",
+      "meaningVi": "vạch qua đường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to use the pedestrian crossing near the school.",
+          "translation": "Tôi cần dùng vạch qua đường gần trường."
+        },
+        {
+          "text": "I plan to stop before the pedestrian crossing.",
+          "translation": "Tôi định dừng trước vạch qua đường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "use the pedestrian crossing near the school",
+          "translation": "dùng vạch qua đường gần trường"
+        },
+        {
+          "text": "stop before the pedestrian crossing",
+          "translation": "dừng trước vạch qua đường"
+        }
+      ]
+    },
+    {
+      "id": "traffic-speed-limit",
+      "term": "speed limit",
+      "meaningVi": "giới hạn tốc độ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the speed limit on this road.",
+          "translation": "Tôi cần kiểm tra giới hạn tốc độ đường này."
+        },
+        {
+          "text": "I plan to stay below the speed limit.",
+          "translation": "Tôi định giữ dưới giới hạn tốc độ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the speed limit on this road",
+          "translation": "kiểm tra giới hạn tốc độ đường này"
+        },
+        {
+          "text": "stay below the speed limit",
+          "translation": "giữ dưới giới hạn tốc độ"
+        }
+      ]
+    },
+    {
+      "id": "traffic-helmet",
+      "term": "helmet",
+      "meaningVi": "mũ bảo hiểm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to wear a helmet on my bike.",
+          "translation": "Tôi cần đội mũ bảo hiểm khi đi xe."
+        },
+        {
+          "text": "I plan to fasten my helmet before riding.",
+          "translation": "Tôi định cài mũ bảo hiểm trước khi đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wear a helmet on my bike",
+          "translation": "đội mũ bảo hiểm khi đi xe"
+        },
+        {
+          "text": "fasten my helmet before riding",
+          "translation": "cài mũ bảo hiểm trước khi đi"
+        }
+      ]
+    },
+    {
+      "id": "traffic-parking-space",
+      "term": "parking space",
+      "meaningVi": "chỗ đỗ xe",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to find a parking space near the office.",
+          "translation": "Tôi cần tìm chỗ đỗ xe gần văn phòng."
+        },
+        {
+          "text": "I plan to leave enough room in the parking space.",
+          "translation": "Tôi định chừa đủ khoảng trong chỗ đỗ xe."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find a parking space near the office",
+          "translation": "tìm chỗ đỗ xe gần văn phòng"
+        },
+        {
+          "text": "leave enough room in the parking space",
+          "translation": "chừa đủ khoảng trong chỗ đỗ xe"
+        }
+      ]
+    },
+    {
+      "id": "traffic-petrol",
+      "term": "petrol",
+      "meaningVi": "xăng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to fill the car with petrol.",
+          "translation": "Tôi cần đổ xăng cho xe."
+        },
+        {
+          "text": "I plan to check the price of petrol.",
+          "translation": "Tôi định kiểm tra giá xăng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fill the car with petrol",
+          "translation": "đổ xăng cho xe"
+        },
+        {
+          "text": "check the price of petrol",
+          "translation": "kiểm tra giá xăng"
+        }
+      ]
+    },
+    {
+      "id": "traffic-petrol-station",
+      "term": "petrol station",
+      "meaningVi": "trạm xăng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to stop at a petrol station.",
+          "translation": "Tôi cần dừng ở trạm xăng."
+        },
+        {
+          "text": "I plan to find a petrol station on the map.",
+          "translation": "Tôi định tìm trạm xăng trên bản đồ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "stop at a petrol station",
+          "translation": "dừng ở trạm xăng"
+        },
+        {
+          "text": "find a petrol station on the map",
+          "translation": "tìm trạm xăng trên bản đồ"
+        }
+      ]
+    },
+    {
+      "id": "traffic-accident",
+      "term": "accident",
+      "meaningVi": "tai nạn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to report an accident to the police.",
+          "translation": "Tôi cần báo tai nạn cho cảnh sát."
+        },
+        {
+          "text": "I plan to slow down near an accident.",
+          "translation": "Tôi định giảm tốc gần tai nạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "report an accident to the police",
+          "translation": "báo tai nạn cho cảnh sát"
+        },
+        {
+          "text": "slow down near an accident",
+          "translation": "giảm tốc gần tai nạn"
+        }
+      ]
+    },
+    {
+      "id": "traffic-driver",
+      "term": "driver",
+      "meaningVi": "tài xế",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask the driver to stop.",
+          "translation": "Tôi cần nhờ tài xế dừng."
+        },
+        {
+          "text": "I plan to show the driver my ticket.",
+          "translation": "Tôi định đưa tài xế xem vé."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask the driver to stop",
+          "translation": "nhờ tài xế dừng"
+        },
+        {
+          "text": "show the driver my ticket",
+          "translation": "đưa tài xế xem vé"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "traffic-traffic-jam-q1",
+      "itemId": "traffic-traffic-jam",
+      "type": "cloze",
+      "prompt": "For this journey, I need to avoid a _____ in the morning.",
+      "acceptedAnswers": [
+        "traffic jam"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tránh tắc đường buổi sáng."
+    },
+    {
+      "id": "traffic-traffic-jam-q2",
+      "itemId": "traffic-traffic-jam",
+      "type": "cloze",
+      "prompt": "Could you help me wait in a long _____?",
+      "acceptedAnswers": [
+        "traffic jam"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi trong tắc đường dài không?"
+    },
+    {
+      "id": "traffic-traffic-jam-q3",
+      "itemId": "traffic-traffic-jam",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to avoid a _____ in the morning.",
+      "acceptedAnswers": [
+        "traffic jam"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tránh tắc đường buổi sáng."
+    },
+    {
+      "id": "traffic-traffic-jam-q4",
+      "itemId": "traffic-traffic-jam",
+      "type": "cloze",
+      "prompt": "Next time, I will wait in a long _____.",
+      "acceptedAnswers": [
+        "traffic jam"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi trong tắc đường dài."
+    },
+    {
+      "id": "traffic-traffic-lights-q1",
+      "itemId": "traffic-traffic-lights",
+      "type": "cloze",
+      "prompt": "For this journey, I need to stop at the _____.",
+      "acceptedAnswers": [
+        "traffic lights"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần dừng ở đèn giao thông."
+    },
+    {
+      "id": "traffic-traffic-lights-q2",
+      "itemId": "traffic-traffic-lights",
+      "type": "cloze",
+      "prompt": "Could you help me wait for the _____ to change?",
+      "acceptedAnswers": [
+        "traffic lights"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi đèn giao thông chuyển màu không?"
+    },
+    {
+      "id": "traffic-traffic-lights-q3",
+      "itemId": "traffic-traffic-lights",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to stop at the _____.",
+      "acceptedAnswers": [
+        "traffic lights"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn dừng ở đèn giao thông."
+    },
+    {
+      "id": "traffic-traffic-lights-q4",
+      "itemId": "traffic-traffic-lights",
+      "type": "cloze",
+      "prompt": "Next time, I will wait for the _____ to change.",
+      "acceptedAnswers": [
+        "traffic lights"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi đèn giao thông chuyển màu."
+    },
+    {
+      "id": "traffic-pedestrian-crossing-q1",
+      "itemId": "traffic-pedestrian-crossing",
+      "type": "cloze",
+      "prompt": "For this journey, I need to use the _____ near the school.",
+      "acceptedAnswers": [
+        "pedestrian crossing"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần dùng vạch qua đường gần trường."
+    },
+    {
+      "id": "traffic-pedestrian-crossing-q2",
+      "itemId": "traffic-pedestrian-crossing",
+      "type": "cloze",
+      "prompt": "Could you help me stop before the _____?",
+      "acceptedAnswers": [
+        "pedestrian crossing"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dừng trước vạch qua đường không?"
+    },
+    {
+      "id": "traffic-pedestrian-crossing-q3",
+      "itemId": "traffic-pedestrian-crossing",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to use the _____ near the school.",
+      "acceptedAnswers": [
+        "pedestrian crossing"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn dùng vạch qua đường gần trường."
+    },
+    {
+      "id": "traffic-pedestrian-crossing-q4",
+      "itemId": "traffic-pedestrian-crossing",
+      "type": "cloze",
+      "prompt": "Next time, I will stop before the _____.",
+      "acceptedAnswers": [
+        "pedestrian crossing"
+      ],
+      "explanationVi": "Lần sau tôi sẽ dừng trước vạch qua đường."
+    },
+    {
+      "id": "traffic-speed-limit-q1",
+      "itemId": "traffic-speed-limit",
+      "type": "cloze",
+      "prompt": "For this journey, I need to check the _____ on this road.",
+      "acceptedAnswers": [
+        "speed limit"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần kiểm tra giới hạn tốc độ đường này."
+    },
+    {
+      "id": "traffic-speed-limit-q2",
+      "itemId": "traffic-speed-limit",
+      "type": "cloze",
+      "prompt": "Could you help me stay below the _____?",
+      "acceptedAnswers": [
+        "speed limit"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ dưới giới hạn tốc độ không?"
+    },
+    {
+      "id": "traffic-speed-limit-q3",
+      "itemId": "traffic-speed-limit",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to check the _____ on this road.",
+      "acceptedAnswers": [
+        "speed limit"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn kiểm tra giới hạn tốc độ đường này."
+    },
+    {
+      "id": "traffic-speed-limit-q4",
+      "itemId": "traffic-speed-limit",
+      "type": "cloze",
+      "prompt": "Next time, I will stay below the _____.",
+      "acceptedAnswers": [
+        "speed limit"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giữ dưới giới hạn tốc độ."
+    },
+    {
+      "id": "traffic-helmet-q1",
+      "itemId": "traffic-helmet",
+      "type": "cloze",
+      "prompt": "For this journey, I need to wear a _____ on my bike.",
+      "acceptedAnswers": [
+        "helmet"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đội mũ bảo hiểm khi đi xe."
+    },
+    {
+      "id": "traffic-helmet-q2",
+      "itemId": "traffic-helmet",
+      "type": "cloze",
+      "prompt": "Could you help me fasten my _____ before riding?",
+      "acceptedAnswers": [
+        "helmet"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cài mũ bảo hiểm trước khi đi không?"
+    },
+    {
+      "id": "traffic-helmet-q3",
+      "itemId": "traffic-helmet",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to wear a _____ on my bike.",
+      "acceptedAnswers": [
+        "helmet"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đội mũ bảo hiểm khi đi xe."
+    },
+    {
+      "id": "traffic-helmet-q4",
+      "itemId": "traffic-helmet",
+      "type": "cloze",
+      "prompt": "Next time, I will fasten my _____ before riding.",
+      "acceptedAnswers": [
+        "helmet"
+      ],
+      "explanationVi": "Lần sau tôi sẽ cài mũ bảo hiểm trước khi đi."
+    },
+    {
+      "id": "traffic-parking-space-q1",
+      "itemId": "traffic-parking-space",
+      "type": "cloze",
+      "prompt": "For this journey, I need to find a _____ near the office.",
+      "acceptedAnswers": [
+        "parking space"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần tìm chỗ đỗ xe gần văn phòng."
+    },
+    {
+      "id": "traffic-parking-space-q2",
+      "itemId": "traffic-parking-space",
+      "type": "cloze",
+      "prompt": "Could you help me leave enough room in the _____?",
+      "acceptedAnswers": [
+        "parking space"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chừa đủ khoảng trong chỗ đỗ xe không?"
+    },
+    {
+      "id": "traffic-parking-space-q3",
+      "itemId": "traffic-parking-space",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to find a _____ near the office.",
+      "acceptedAnswers": [
+        "parking space"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn tìm chỗ đỗ xe gần văn phòng."
+    },
+    {
+      "id": "traffic-parking-space-q4",
+      "itemId": "traffic-parking-space",
+      "type": "cloze",
+      "prompt": "Next time, I will leave enough room in the _____.",
+      "acceptedAnswers": [
+        "parking space"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chừa đủ khoảng trong chỗ đỗ xe."
+    },
+    {
+      "id": "traffic-petrol-q1",
+      "itemId": "traffic-petrol",
+      "type": "cloze",
+      "prompt": "For this journey, I need to fill the car with _____.",
+      "acceptedAnswers": [
+        "petrol",
+        "gasoline"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đổ xăng cho xe."
+    },
+    {
+      "id": "traffic-petrol-q2",
+      "itemId": "traffic-petrol",
+      "type": "cloze",
+      "prompt": "Could you help me check the price of _____?",
+      "acceptedAnswers": [
+        "petrol",
+        "gasoline"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra giá xăng không?"
+    },
+    {
+      "id": "traffic-petrol-q3",
+      "itemId": "traffic-petrol",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to fill the car with _____.",
+      "acceptedAnswers": [
+        "petrol",
+        "gasoline"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đổ xăng cho xe."
+    },
+    {
+      "id": "traffic-petrol-q4",
+      "itemId": "traffic-petrol",
+      "type": "cloze",
+      "prompt": "Next time, I will check the price of _____.",
+      "acceptedAnswers": [
+        "petrol",
+        "gasoline"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra giá xăng."
+    },
+    {
+      "id": "traffic-petrol-station-q1",
+      "itemId": "traffic-petrol-station",
+      "type": "cloze",
+      "prompt": "For this journey, I need to stop at a _____.",
+      "acceptedAnswers": [
+        "petrol station"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần dừng ở trạm xăng."
+    },
+    {
+      "id": "traffic-petrol-station-q2",
+      "itemId": "traffic-petrol-station",
+      "type": "cloze",
+      "prompt": "Could you help me find a _____ on the map?",
+      "acceptedAnswers": [
+        "petrol station"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm trạm xăng trên bản đồ không?"
+    },
+    {
+      "id": "traffic-petrol-station-q3",
+      "itemId": "traffic-petrol-station",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to stop at a _____.",
+      "acceptedAnswers": [
+        "petrol station"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn dừng ở trạm xăng."
+    },
+    {
+      "id": "traffic-petrol-station-q4",
+      "itemId": "traffic-petrol-station",
+      "type": "cloze",
+      "prompt": "Next time, I will find a _____ on the map.",
+      "acceptedAnswers": [
+        "petrol station"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm trạm xăng trên bản đồ."
+    },
+    {
+      "id": "traffic-accident-q1",
+      "itemId": "traffic-accident",
+      "type": "cloze",
+      "prompt": "For this journey, I need to report an _____ to the police.",
+      "acceptedAnswers": [
+        "accident"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần báo tai nạn cho cảnh sát."
+    },
+    {
+      "id": "traffic-accident-q2",
+      "itemId": "traffic-accident",
+      "type": "cloze",
+      "prompt": "Could you help me slow down near an _____?",
+      "acceptedAnswers": [
+        "accident"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giảm tốc gần tai nạn không?"
+    },
+    {
+      "id": "traffic-accident-q3",
+      "itemId": "traffic-accident",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to report an _____ to the police.",
+      "acceptedAnswers": [
+        "accident"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn báo tai nạn cho cảnh sát."
+    },
+    {
+      "id": "traffic-accident-q4",
+      "itemId": "traffic-accident",
+      "type": "cloze",
+      "prompt": "Next time, I will slow down near an _____.",
+      "acceptedAnswers": [
+        "accident"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giảm tốc gần tai nạn."
+    },
+    {
+      "id": "traffic-driver-q1",
+      "itemId": "traffic-driver",
+      "type": "cloze",
+      "prompt": "For this journey, I need to ask the _____ to stop.",
+      "acceptedAnswers": [
+        "driver"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần nhờ tài xế dừng."
+    },
+    {
+      "id": "traffic-driver-q2",
+      "itemId": "traffic-driver",
+      "type": "cloze",
+      "prompt": "Could you help me show the _____ my ticket?",
+      "acceptedAnswers": [
+        "driver"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đưa tài xế xem vé không?"
+    },
+    {
+      "id": "traffic-driver-q3",
+      "itemId": "traffic-driver",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to ask the _____ to stop.",
+      "acceptedAnswers": [
+        "driver"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn nhờ tài xế dừng."
+    },
+    {
+      "id": "traffic-driver-q4",
+      "itemId": "traffic-driver",
+      "type": "cloze",
+      "prompt": "Next time, I will show the _____ my ticket.",
+      "acceptedAnswers": [
+        "driver"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đưa tài xế xem vé."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "plants-and-animals",
+  "topicId": "weather",
+  "title": "Plants & animals",
+  "description": "Cây cối và động vật",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "plants-and-animals-tree",
+      "term": "tree",
+      "meaningVi": "cây thân gỗ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to plant a tree in the garden.",
+          "translation": "Tôi thích trồng cây trong vườn."
+        },
+        {
+          "text": "We need to sit in the shade of a tree.",
+          "translation": "Chúng ta cần ngồi dưới bóng cây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plant a tree in the garden",
+          "translation": "trồng cây trong vườn"
+        },
+        {
+          "text": "sit in the shade of a tree",
+          "translation": "ngồi dưới bóng cây"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-flower",
+      "term": "flower",
+      "meaningVi": "hoa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to pick a flower from the garden.",
+          "translation": "Tôi thích hái hoa trong vườn."
+        },
+        {
+          "text": "We need to draw a colourful flower.",
+          "translation": "Chúng ta cần vẽ hoa nhiều màu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pick a flower from the garden",
+          "translation": "hái hoa trong vườn"
+        },
+        {
+          "text": "draw a colourful flower",
+          "translation": "vẽ hoa nhiều màu"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-leaf",
+      "term": "leaf",
+      "meaningVi": "lá cây",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to pick up a fallen leaf.",
+          "translation": "Tôi thích nhặt lá cây rụng."
+        },
+        {
+          "text": "We need to look at the shape of a leaf.",
+          "translation": "Chúng ta cần xem hình dạng lá cây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pick up a fallen leaf",
+          "translation": "nhặt lá cây rụng"
+        },
+        {
+          "text": "look at the shape of a leaf",
+          "translation": "xem hình dạng lá cây"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-grass",
+      "term": "grass",
+      "meaningVi": "cỏ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to walk on the grass.",
+          "translation": "Tôi thích đi trên cỏ."
+        },
+        {
+          "text": "We need to sit on the grass for a picnic.",
+          "translation": "Chúng ta cần ngồi trên cỏ dã ngoại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk on the grass",
+          "translation": "đi trên cỏ"
+        },
+        {
+          "text": "sit on the grass for a picnic",
+          "translation": "ngồi trên cỏ dã ngoại"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-root",
+      "term": "root",
+      "meaningVi": "rễ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to look at the root of a plant.",
+          "translation": "Tôi thích xem rễ cây."
+        },
+        {
+          "text": "We need to protect the root when planting.",
+          "translation": "Chúng ta cần bảo vệ rễ khi trồng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look at the root of a plant",
+          "translation": "xem rễ cây"
+        },
+        {
+          "text": "protect the root when planting",
+          "translation": "bảo vệ rễ khi trồng"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-bird",
+      "term": "bird",
+      "meaningVi": "chim",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a bird build a nest.",
+          "translation": "Tôi thích xem chim làm tổ."
+        },
+        {
+          "text": "We need to listen to a bird singing.",
+          "translation": "Chúng ta cần nghe chim hót."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a bird build a nest",
+          "translation": "xem chim làm tổ"
+        },
+        {
+          "text": "listen to a bird singing",
+          "translation": "nghe chim hót"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-insect",
+      "term": "insect",
+      "meaningVi": "côn trùng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to identify an insect in the garden.",
+          "translation": "Tôi thích nhận diện côn trùng trong vườn."
+        },
+        {
+          "text": "We need to photograph a small insect.",
+          "translation": "Chúng ta cần chụp côn trùng nhỏ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "identify an insect in the garden",
+          "translation": "nhận diện côn trùng trong vườn"
+        },
+        {
+          "text": "photograph a small insect",
+          "translation": "chụp côn trùng nhỏ"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-butterfly",
+      "term": "butterfly",
+      "meaningVi": "bướm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a butterfly land on a flower.",
+          "translation": "Tôi thích xem bướm đậu hoa."
+        },
+        {
+          "text": "We need to draw a colourful butterfly with open wings.",
+          "translation": "Chúng ta cần vẽ bướm sặc sỡ đang dang cánh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a butterfly land on a flower",
+          "translation": "xem bướm đậu hoa"
+        },
+        {
+          "text": "draw a colourful butterfly with open wings",
+          "translation": "vẽ bướm sặc sỡ đang dang cánh"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-wildlife",
+      "term": "wildlife",
+      "meaningVi": "động vật hoang dã",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to protect local wildlife.",
+          "translation": "Tôi thích bảo vệ động vật hoang dã địa phương."
+        },
+        {
+          "text": "We need to watch wildlife from a safe distance.",
+          "translation": "Chúng ta cần xem động vật hoang dã từ xa an toàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "protect local wildlife",
+          "translation": "bảo vệ động vật hoang dã địa phương"
+        },
+        {
+          "text": "watch wildlife from a safe distance",
+          "translation": "xem động vật hoang dã từ xa an toàn"
+        }
+      ]
+    },
+    {
+      "id": "plants-and-animals-habitat",
+      "term": "habitat",
+      "meaningVi": "môi trường sống",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to protect a natural habitat.",
+          "translation": "Tôi thích bảo vệ môi trường sống tự nhiên."
+        },
+        {
+          "text": "We need to learn about an animal's habitat.",
+          "translation": "Chúng ta cần tìm hiểu môi trường sống động vật."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "protect a natural habitat",
+          "translation": "bảo vệ môi trường sống tự nhiên"
+        },
+        {
+          "text": "learn about an animal's habitat",
+          "translation": "tìm hiểu môi trường sống động vật"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "plants-and-animals-tree-q1",
+      "itemId": "plants-and-animals-tree",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to plant a _____ in the garden.",
+      "acceptedAnswers": [
+        "tree"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn trồng cây trong vườn."
+    },
+    {
+      "id": "plants-and-animals-tree-q2",
+      "itemId": "plants-and-animals-tree",
+      "type": "cloze",
+      "prompt": "Our guide explained how to sit in the shade of a _____.",
+      "acceptedAnswers": [
+        "tree"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách ngồi dưới bóng cây."
+    },
+    {
+      "id": "plants-and-animals-tree-q3",
+      "itemId": "plants-and-animals-tree",
+      "type": "cloze",
+      "prompt": "With my family, I plan to plant a _____ in the garden.",
+      "acceptedAnswers": [
+        "tree"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định trồng cây trong vườn."
+    },
+    {
+      "id": "plants-and-animals-tree-q4",
+      "itemId": "plants-and-animals-tree",
+      "type": "cloze",
+      "prompt": "In the future, we hope to sit in the shade of a _____.",
+      "acceptedAnswers": [
+        "tree"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng ngồi dưới bóng cây."
+    },
+    {
+      "id": "plants-and-animals-flower-q1",
+      "itemId": "plants-and-animals-flower",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to pick a _____ from the garden.",
+      "acceptedAnswers": [
+        "flower"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn hái hoa trong vườn."
+    },
+    {
+      "id": "plants-and-animals-flower-q2",
+      "itemId": "plants-and-animals-flower",
+      "type": "cloze",
+      "prompt": "Our guide explained how to draw a colourful _____.",
+      "acceptedAnswers": [
+        "flower"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách vẽ hoa nhiều màu."
+    },
+    {
+      "id": "plants-and-animals-flower-q3",
+      "itemId": "plants-and-animals-flower",
+      "type": "cloze",
+      "prompt": "With my family, I plan to pick a _____ from the garden.",
+      "acceptedAnswers": [
+        "flower"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định hái hoa trong vườn."
+    },
+    {
+      "id": "plants-and-animals-flower-q4",
+      "itemId": "plants-and-animals-flower",
+      "type": "cloze",
+      "prompt": "In the future, we hope to draw a colourful _____.",
+      "acceptedAnswers": [
+        "flower"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng vẽ hoa nhiều màu."
+    },
+    {
+      "id": "plants-and-animals-leaf-q1",
+      "itemId": "plants-and-animals-leaf",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to pick up a fallen _____.",
+      "acceptedAnswers": [
+        "leaf"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn nhặt lá cây rụng."
+    },
+    {
+      "id": "plants-and-animals-leaf-q2",
+      "itemId": "plants-and-animals-leaf",
+      "type": "cloze",
+      "prompt": "Our guide explained how to look at the shape of a _____.",
+      "acceptedAnswers": [
+        "leaf"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách xem hình dạng lá cây."
+    },
+    {
+      "id": "plants-and-animals-leaf-q3",
+      "itemId": "plants-and-animals-leaf",
+      "type": "cloze",
+      "prompt": "With my family, I plan to pick up a fallen _____.",
+      "acceptedAnswers": [
+        "leaf"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định nhặt lá cây rụng."
+    },
+    {
+      "id": "plants-and-animals-leaf-q4",
+      "itemId": "plants-and-animals-leaf",
+      "type": "cloze",
+      "prompt": "In the future, we hope to look at the shape of a _____.",
+      "acceptedAnswers": [
+        "leaf"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng xem hình dạng lá cây."
+    },
+    {
+      "id": "plants-and-animals-grass-q1",
+      "itemId": "plants-and-animals-grass",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to walk on the _____.",
+      "acceptedAnswers": [
+        "grass"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn đi trên cỏ."
+    },
+    {
+      "id": "plants-and-animals-grass-q2",
+      "itemId": "plants-and-animals-grass",
+      "type": "cloze",
+      "prompt": "Our guide explained how to sit on the _____ for a picnic.",
+      "acceptedAnswers": [
+        "grass"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách ngồi trên cỏ dã ngoại."
+    },
+    {
+      "id": "plants-and-animals-grass-q3",
+      "itemId": "plants-and-animals-grass",
+      "type": "cloze",
+      "prompt": "With my family, I plan to walk on the _____.",
+      "acceptedAnswers": [
+        "grass"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định đi trên cỏ."
+    },
+    {
+      "id": "plants-and-animals-grass-q4",
+      "itemId": "plants-and-animals-grass",
+      "type": "cloze",
+      "prompt": "In the future, we hope to sit on the _____ for a picnic.",
+      "acceptedAnswers": [
+        "grass"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng ngồi trên cỏ dã ngoại."
+    },
+    {
+      "id": "plants-and-animals-root-q1",
+      "itemId": "plants-and-animals-root",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to look at the _____ of a plant.",
+      "acceptedAnswers": [
+        "root"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn xem rễ cây."
+    },
+    {
+      "id": "plants-and-animals-root-q2",
+      "itemId": "plants-and-animals-root",
+      "type": "cloze",
+      "prompt": "Our guide explained how to protect the _____ when planting.",
+      "acceptedAnswers": [
+        "root"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách bảo vệ rễ khi trồng."
+    },
+    {
+      "id": "plants-and-animals-root-q3",
+      "itemId": "plants-and-animals-root",
+      "type": "cloze",
+      "prompt": "With my family, I plan to look at the _____ of a plant.",
+      "acceptedAnswers": [
+        "root"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định xem rễ cây."
+    },
+    {
+      "id": "plants-and-animals-root-q4",
+      "itemId": "plants-and-animals-root",
+      "type": "cloze",
+      "prompt": "In the future, we hope to protect the _____ when planting.",
+      "acceptedAnswers": [
+        "root"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng bảo vệ rễ khi trồng."
+    },
+    {
+      "id": "plants-and-animals-bird-q1",
+      "itemId": "plants-and-animals-bird",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to watch a _____ build a nest.",
+      "acceptedAnswers": [
+        "bird"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn xem chim làm tổ."
+    },
+    {
+      "id": "plants-and-animals-bird-q2",
+      "itemId": "plants-and-animals-bird",
+      "type": "cloze",
+      "prompt": "Our guide explained how to listen to a _____ singing.",
+      "acceptedAnswers": [
+        "bird"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách nghe chim hót."
+    },
+    {
+      "id": "plants-and-animals-bird-q3",
+      "itemId": "plants-and-animals-bird",
+      "type": "cloze",
+      "prompt": "With my family, I plan to watch a _____ build a nest.",
+      "acceptedAnswers": [
+        "bird"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định xem chim làm tổ."
+    },
+    {
+      "id": "plants-and-animals-bird-q4",
+      "itemId": "plants-and-animals-bird",
+      "type": "cloze",
+      "prompt": "In the future, we hope to listen to a _____ singing.",
+      "acceptedAnswers": [
+        "bird"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng nghe chim hót."
+    },
+    {
+      "id": "plants-and-animals-insect-q1",
+      "itemId": "plants-and-animals-insect",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to identify an _____ in the garden.",
+      "acceptedAnswers": [
+        "insect"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn nhận diện côn trùng trong vườn."
+    },
+    {
+      "id": "plants-and-animals-insect-q2",
+      "itemId": "plants-and-animals-insect",
+      "type": "cloze",
+      "prompt": "Our guide explained how to photograph a small _____.",
+      "acceptedAnswers": [
+        "insect"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách chụp côn trùng nhỏ."
+    },
+    {
+      "id": "plants-and-animals-insect-q3",
+      "itemId": "plants-and-animals-insect",
+      "type": "cloze",
+      "prompt": "With my family, I plan to identify an _____ in the garden.",
+      "acceptedAnswers": [
+        "insect"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định nhận diện côn trùng trong vườn."
+    },
+    {
+      "id": "plants-and-animals-insect-q4",
+      "itemId": "plants-and-animals-insect",
+      "type": "cloze",
+      "prompt": "In the future, we hope to photograph a small _____.",
+      "acceptedAnswers": [
+        "insect"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng chụp côn trùng nhỏ."
+    },
+    {
+      "id": "plants-and-animals-butterfly-q1",
+      "itemId": "plants-and-animals-butterfly",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to watch a _____ land on a flower.",
+      "acceptedAnswers": [
+        "butterfly"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn xem bướm đậu hoa."
+    },
+    {
+      "id": "plants-and-animals-butterfly-q2",
+      "itemId": "plants-and-animals-butterfly",
+      "type": "cloze",
+      "prompt": "Our guide explained how to draw a colourful _____ with open wings.",
+      "acceptedAnswers": [
+        "butterfly"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách vẽ bướm sặc sỡ đang dang cánh."
+    },
+    {
+      "id": "plants-and-animals-butterfly-q3",
+      "itemId": "plants-and-animals-butterfly",
+      "type": "cloze",
+      "prompt": "With my family, I plan to watch a _____ land on a flower.",
+      "acceptedAnswers": [
+        "butterfly"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định xem bướm đậu hoa."
+    },
+    {
+      "id": "plants-and-animals-butterfly-q4",
+      "itemId": "plants-and-animals-butterfly",
+      "type": "cloze",
+      "prompt": "In the future, we hope to draw a colourful _____ with open wings.",
+      "acceptedAnswers": [
+        "butterfly"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng vẽ bướm sặc sỡ đang dang cánh."
+    },
+    {
+      "id": "plants-and-animals-wildlife-q1",
+      "itemId": "plants-and-animals-wildlife",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to protect local _____.",
+      "acceptedAnswers": [
+        "wildlife"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn bảo vệ động vật hoang dã địa phương."
+    },
+    {
+      "id": "plants-and-animals-wildlife-q2",
+      "itemId": "plants-and-animals-wildlife",
+      "type": "cloze",
+      "prompt": "Our guide explained how to watch _____ from a safe distance.",
+      "acceptedAnswers": [
+        "wildlife"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách xem động vật hoang dã từ xa an toàn."
+    },
+    {
+      "id": "plants-and-animals-wildlife-q3",
+      "itemId": "plants-and-animals-wildlife",
+      "type": "cloze",
+      "prompt": "With my family, I plan to protect local _____.",
+      "acceptedAnswers": [
+        "wildlife"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định bảo vệ động vật hoang dã địa phương."
+    },
+    {
+      "id": "plants-and-animals-wildlife-q4",
+      "itemId": "plants-and-animals-wildlife",
+      "type": "cloze",
+      "prompt": "In the future, we hope to watch _____ from a safe distance.",
+      "acceptedAnswers": [
+        "wildlife"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng xem động vật hoang dã từ xa an toàn."
+    },
+    {
+      "id": "plants-and-animals-habitat-q1",
+      "itemId": "plants-and-animals-habitat",
+      "type": "cloze",
+      "prompt": "When spending time outdoors, I want to protect a natural _____.",
+      "acceptedAnswers": [
+        "habitat"
+      ],
+      "explanationVi": "Khi ở ngoài trời, tôi muốn bảo vệ môi trường sống tự nhiên."
+    },
+    {
+      "id": "plants-and-animals-habitat-q2",
+      "itemId": "plants-and-animals-habitat",
+      "type": "cloze",
+      "prompt": "Our guide explained how to learn about an animal's _____.",
+      "acceptedAnswers": [
+        "habitat"
+      ],
+      "explanationVi": "Hướng dẫn viên giải thích cách tìm hiểu môi trường sống động vật."
+    },
+    {
+      "id": "plants-and-animals-habitat-q3",
+      "itemId": "plants-and-animals-habitat",
+      "type": "cloze",
+      "prompt": "With my family, I plan to protect a natural _____.",
+      "acceptedAnswers": [
+        "habitat"
+      ],
+      "explanationVi": "Cùng gia đình, tôi định bảo vệ môi trường sống tự nhiên."
+    },
+    {
+      "id": "plants-and-animals-habitat-q4",
+      "itemId": "plants-and-animals-habitat",
+      "type": "cloze",
+      "prompt": "In the future, we hope to learn about an animal's _____.",
+      "acceptedAnswers": [
+        "habitat"
+      ],
+      "explanationVi": "Trong tương lai, chúng tôi hy vọng tìm hiểu môi trường sống động vật."
+    }
+  ]
+}

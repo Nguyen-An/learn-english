@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "flight",
+  "topicId": "travel",
+  "title": "Flying",
+  "description": "Trên chuyến bay",
+  "level": "A2",
+  "order": 1,
+  "items": [
+    {
+      "id": "flight-flight",
+      "term": "flight",
+      "meaningVi": "chuyến bay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a direct flight.",
+          "translation": "Tôi cần đặt chuyến bay thẳng."
+        },
+        {
+          "text": "I would like to check the status of my flight.",
+          "translation": "Tôi muốn kiểm tra trạng thái chuyến bay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a direct flight",
+          "translation": "đặt chuyến bay thẳng"
+        },
+        {
+          "text": "check the status of my flight",
+          "translation": "kiểm tra trạng thái chuyến bay"
+        }
+      ]
+    },
+    {
+      "id": "flight-airline",
+      "term": "airline",
+      "meaningVi": "hãng hàng không",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to contact the airline about baggage.",
+          "translation": "Tôi cần liên hệ hãng hàng không về hành lý."
+        },
+        {
+          "text": "I would like to choose an airline for my trip.",
+          "translation": "Tôi muốn chọn hãng hàng không cho chuyến đi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "contact the airline about baggage",
+          "translation": "liên hệ hãng hàng không về hành lý"
+        },
+        {
+          "text": "choose an airline for my trip",
+          "translation": "chọn hãng hàng không cho chuyến đi"
+        }
+      ]
+    },
+    {
+      "id": "flight-seat",
+      "term": "seat",
+      "meaningVi": "chỗ ngồi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to choose a window seat.",
+          "translation": "Tôi cần chọn chỗ ngồi gần cửa sổ."
+        },
+        {
+          "text": "I would like to find my seat on the plane.",
+          "translation": "Tôi muốn tìm chỗ ngồi trên máy bay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a window seat",
+          "translation": "chọn chỗ ngồi gần cửa sổ"
+        },
+        {
+          "text": "find my seat on the plane",
+          "translation": "tìm chỗ ngồi trên máy bay"
+        }
+      ]
+    },
+    {
+      "id": "flight-aisle",
+      "term": "aisle",
+      "meaningVi": "lối đi giữa các hàng ghế",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to keep the aisle clear.",
+          "translation": "Tôi cần giữ lối đi giữa các hàng ghế thông thoáng."
+        },
+        {
+          "text": "I would like to walk down the aisle carefully.",
+          "translation": "Tôi muốn đi cẩn thận dọc lối đi giữa các hàng ghế."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "keep the aisle clear",
+          "translation": "giữ lối đi giữa các hàng ghế thông thoáng"
+        },
+        {
+          "text": "walk down the aisle carefully",
+          "translation": "đi cẩn thận dọc lối đi giữa các hàng ghế"
+        }
+      ]
+    },
+    {
+      "id": "flight-seat-belt",
+      "term": "seat belt",
+      "meaningVi": "dây an toàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to fasten my seat belt before take-off.",
+          "translation": "Tôi cần cài dây an toàn trước cất cánh."
+        },
+        {
+          "text": "I would like to keep my seat belt on during turbulence.",
+          "translation": "Tôi muốn giữ dây an toàn khi nhiễu động."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "fasten my seat belt before take-off",
+          "translation": "cài dây an toàn trước cất cánh"
+        },
+        {
+          "text": "keep my seat belt on during turbulence",
+          "translation": "giữ dây an toàn khi nhiễu động"
+        }
+      ]
+    },
+    {
+      "id": "flight-flight-attendant",
+      "term": "flight attendant",
+      "meaningVi": "tiếp viên hàng không",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask a flight attendant for water.",
+          "translation": "Tôi cần xin tiếp viên hàng không nước."
+        },
+        {
+          "text": "I would like to listen to the flight attendant carefully.",
+          "translation": "Tôi muốn nghe tiếp viên hàng không cẩn thận."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a flight attendant for water",
+          "translation": "xin tiếp viên hàng không nước"
+        },
+        {
+          "text": "listen to the flight attendant carefully",
+          "translation": "nghe tiếp viên hàng không cẩn thận"
+        }
+      ]
+    },
+    {
+      "id": "flight-take-off",
+      "term": "take-off",
+      "meaningVi": "sự cất cánh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to prepare for take-off.",
+          "translation": "Tôi cần chuẩn bị sự cất cánh."
+        },
+        {
+          "text": "I would like to switch my phone off before take-off.",
+          "translation": "Tôi muốn tắt điện thoại trước sự cất cánh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "prepare for take-off",
+          "translation": "chuẩn bị sự cất cánh"
+        },
+        {
+          "text": "switch my phone off before take-off",
+          "translation": "tắt điện thoại trước sự cất cánh"
+        }
+      ]
+    },
+    {
+      "id": "flight-landing",
+      "term": "landing",
+      "meaningVi": "sự hạ cánh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to prepare the cabin for landing.",
+          "translation": "Tôi cần chuẩn bị khoang cho sự hạ cánh."
+        },
+        {
+          "text": "I would like to stay seated during landing.",
+          "translation": "Tôi muốn ngồi yên trong sự hạ cánh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "prepare the cabin for landing",
+          "translation": "chuẩn bị khoang cho sự hạ cánh"
+        },
+        {
+          "text": "stay seated during landing",
+          "translation": "ngồi yên trong sự hạ cánh"
+        }
+      ]
+    },
+    {
+      "id": "flight-connecting-flight",
+      "term": "connecting flight",
+      "meaningVi": "chuyến bay nối chuyến",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the time of my connecting flight.",
+          "translation": "Tôi cần kiểm tra giờ chuyến bay nối chuyến."
+        },
+        {
+          "text": "I would like to ask about a missed connecting flight.",
+          "translation": "Tôi muốn hỏi về chuyến bay nối chuyến bị lỡ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the time of my connecting flight",
+          "translation": "kiểm tra giờ chuyến bay nối chuyến"
+        },
+        {
+          "text": "ask about a missed connecting flight",
+          "translation": "hỏi về chuyến bay nối chuyến bị lỡ"
+        }
+      ]
+    },
+    {
+      "id": "flight-customs",
+      "term": "customs",
+      "meaningVi": "hải quan",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to declare goods at customs.",
+          "translation": "Tôi cần khai hàng ở hải quan."
+        },
+        {
+          "text": "I would like to show my bag to a customs officer.",
+          "translation": "Tôi muốn đưa túi cho nhân viên hải quan."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "declare goods at customs",
+          "translation": "khai hàng ở hải quan"
+        },
+        {
+          "text": "show my bag to a customs officer",
+          "translation": "đưa túi cho nhân viên hải quan"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "flight-flight-q1",
+      "itemId": "flight-flight",
+      "type": "cloze",
+      "prompt": "On this trip, I need to book a direct _____.",
+      "acceptedAnswers": [
+        "flight"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần đặt chuyến bay thẳng."
+    },
+    {
+      "id": "flight-flight-q2",
+      "itemId": "flight-flight",
+      "type": "cloze",
+      "prompt": "Could you help me check the status of my _____?",
+      "acceptedAnswers": [
+        "flight"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra trạng thái chuyến bay không?"
+    },
+    {
+      "id": "flight-flight-q3",
+      "itemId": "flight-flight",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to book a direct _____.",
+      "acceptedAnswers": [
+        "flight"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn đặt chuyến bay thẳng."
+    },
+    {
+      "id": "flight-flight-q4",
+      "itemId": "flight-flight",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will check the status of my _____.",
+      "acceptedAnswers": [
+        "flight"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ kiểm tra trạng thái chuyến bay."
+    },
+    {
+      "id": "flight-airline-q1",
+      "itemId": "flight-airline",
+      "type": "cloze",
+      "prompt": "On this trip, I need to contact the _____ about baggage.",
+      "acceptedAnswers": [
+        "airline"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần liên hệ hãng hàng không về hành lý."
+    },
+    {
+      "id": "flight-airline-q2",
+      "itemId": "flight-airline",
+      "type": "cloze",
+      "prompt": "Could you help me choose an _____ for my trip?",
+      "acceptedAnswers": [
+        "airline"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn hãng hàng không cho chuyến đi không?"
+    },
+    {
+      "id": "flight-airline-q3",
+      "itemId": "flight-airline",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to contact the _____ about baggage.",
+      "acceptedAnswers": [
+        "airline"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn liên hệ hãng hàng không về hành lý."
+    },
+    {
+      "id": "flight-airline-q4",
+      "itemId": "flight-airline",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will choose an _____ for my trip.",
+      "acceptedAnswers": [
+        "airline"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ chọn hãng hàng không cho chuyến đi."
+    },
+    {
+      "id": "flight-seat-q1",
+      "itemId": "flight-seat",
+      "type": "cloze",
+      "prompt": "On this trip, I need to choose a window _____.",
+      "acceptedAnswers": [
+        "seat"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần chọn chỗ ngồi gần cửa sổ."
+    },
+    {
+      "id": "flight-seat-q2",
+      "itemId": "flight-seat",
+      "type": "cloze",
+      "prompt": "Could you help me find my _____ on the plane?",
+      "acceptedAnswers": [
+        "seat"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm chỗ ngồi trên máy bay không?"
+    },
+    {
+      "id": "flight-seat-q3",
+      "itemId": "flight-seat",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to choose a window _____.",
+      "acceptedAnswers": [
+        "seat"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn chọn chỗ ngồi gần cửa sổ."
+    },
+    {
+      "id": "flight-seat-q4",
+      "itemId": "flight-seat",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will find my _____ on the plane.",
+      "acceptedAnswers": [
+        "seat"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tìm chỗ ngồi trên máy bay."
+    },
+    {
+      "id": "flight-aisle-q1",
+      "itemId": "flight-aisle",
+      "type": "cloze",
+      "prompt": "On this trip, I need to keep the _____ clear.",
+      "acceptedAnswers": [
+        "aisle"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần giữ lối đi giữa các hàng ghế thông thoáng."
+    },
+    {
+      "id": "flight-aisle-q2",
+      "itemId": "flight-aisle",
+      "type": "cloze",
+      "prompt": "Could you help me walk down the _____ carefully?",
+      "acceptedAnswers": [
+        "aisle"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi cẩn thận dọc lối đi giữa các hàng ghế không?"
+    },
+    {
+      "id": "flight-aisle-q3",
+      "itemId": "flight-aisle",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to keep the _____ clear.",
+      "acceptedAnswers": [
+        "aisle"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn giữ lối đi giữa các hàng ghế thông thoáng."
+    },
+    {
+      "id": "flight-aisle-q4",
+      "itemId": "flight-aisle",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will walk down the _____ carefully.",
+      "acceptedAnswers": [
+        "aisle"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đi cẩn thận dọc lối đi giữa các hàng ghế."
+    },
+    {
+      "id": "flight-seat-belt-q1",
+      "itemId": "flight-seat-belt",
+      "type": "cloze",
+      "prompt": "On this trip, I need to fasten my _____ before take-off.",
+      "acceptedAnswers": [
+        "seat belt"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần cài dây an toàn trước cất cánh."
+    },
+    {
+      "id": "flight-seat-belt-q2",
+      "itemId": "flight-seat-belt",
+      "type": "cloze",
+      "prompt": "Could you help me keep my _____ on during turbulence?",
+      "acceptedAnswers": [
+        "seat belt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ dây an toàn khi nhiễu động không?"
+    },
+    {
+      "id": "flight-seat-belt-q3",
+      "itemId": "flight-seat-belt",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to fasten my _____ before take-off.",
+      "acceptedAnswers": [
+        "seat belt"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn cài dây an toàn trước cất cánh."
+    },
+    {
+      "id": "flight-seat-belt-q4",
+      "itemId": "flight-seat-belt",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will keep my _____ on during turbulence.",
+      "acceptedAnswers": [
+        "seat belt"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ giữ dây an toàn khi nhiễu động."
+    },
+    {
+      "id": "flight-flight-attendant-q1",
+      "itemId": "flight-flight-attendant",
+      "type": "cloze",
+      "prompt": "On this trip, I need to ask a _____ for water.",
+      "acceptedAnswers": [
+        "flight attendant"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xin tiếp viên hàng không nước."
+    },
+    {
+      "id": "flight-flight-attendant-q2",
+      "itemId": "flight-flight-attendant",
+      "type": "cloze",
+      "prompt": "Could you help me listen to the _____ carefully?",
+      "acceptedAnswers": [
+        "flight attendant"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghe tiếp viên hàng không cẩn thận không?"
+    },
+    {
+      "id": "flight-flight-attendant-q3",
+      "itemId": "flight-flight-attendant",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to ask a _____ for water.",
+      "acceptedAnswers": [
+        "flight attendant"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xin tiếp viên hàng không nước."
+    },
+    {
+      "id": "flight-flight-attendant-q4",
+      "itemId": "flight-flight-attendant",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will listen to the _____ carefully.",
+      "acceptedAnswers": [
+        "flight attendant"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ nghe tiếp viên hàng không cẩn thận."
+    },
+    {
+      "id": "flight-take-off-q1",
+      "itemId": "flight-take-off",
+      "type": "cloze",
+      "prompt": "On this trip, I need to prepare for _____.",
+      "acceptedAnswers": [
+        "take-off"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần chuẩn bị sự cất cánh."
+    },
+    {
+      "id": "flight-take-off-q2",
+      "itemId": "flight-take-off",
+      "type": "cloze",
+      "prompt": "Could you help me switch my phone off before _____?",
+      "acceptedAnswers": [
+        "take-off"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tắt điện thoại trước sự cất cánh không?"
+    },
+    {
+      "id": "flight-take-off-q3",
+      "itemId": "flight-take-off",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to prepare for _____.",
+      "acceptedAnswers": [
+        "take-off"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn chuẩn bị sự cất cánh."
+    },
+    {
+      "id": "flight-take-off-q4",
+      "itemId": "flight-take-off",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will switch my phone off before _____.",
+      "acceptedAnswers": [
+        "take-off"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tắt điện thoại trước sự cất cánh."
+    },
+    {
+      "id": "flight-landing-q1",
+      "itemId": "flight-landing",
+      "type": "cloze",
+      "prompt": "On this trip, I need to prepare the cabin for _____.",
+      "acceptedAnswers": [
+        "landing"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần chuẩn bị khoang cho sự hạ cánh."
+    },
+    {
+      "id": "flight-landing-q2",
+      "itemId": "flight-landing",
+      "type": "cloze",
+      "prompt": "Could you help me stay seated during _____?",
+      "acceptedAnswers": [
+        "landing"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ngồi yên trong sự hạ cánh không?"
+    },
+    {
+      "id": "flight-landing-q3",
+      "itemId": "flight-landing",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to prepare the cabin for _____.",
+      "acceptedAnswers": [
+        "landing"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn chuẩn bị khoang cho sự hạ cánh."
+    },
+    {
+      "id": "flight-landing-q4",
+      "itemId": "flight-landing",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will stay seated during _____.",
+      "acceptedAnswers": [
+        "landing"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ ngồi yên trong sự hạ cánh."
+    },
+    {
+      "id": "flight-connecting-flight-q1",
+      "itemId": "flight-connecting-flight",
+      "type": "cloze",
+      "prompt": "On this trip, I need to check the time of my _____.",
+      "acceptedAnswers": [
+        "connecting flight",
+        "connection"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần kiểm tra giờ chuyến bay nối chuyến."
+    },
+    {
+      "id": "flight-connecting-flight-q2",
+      "itemId": "flight-connecting-flight",
+      "type": "cloze",
+      "prompt": "Could you help me ask about a missed _____?",
+      "acceptedAnswers": [
+        "connecting flight",
+        "connection"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi về chuyến bay nối chuyến bị lỡ không?"
+    },
+    {
+      "id": "flight-connecting-flight-q3",
+      "itemId": "flight-connecting-flight",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to check the time of my _____.",
+      "acceptedAnswers": [
+        "connecting flight",
+        "connection"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn kiểm tra giờ chuyến bay nối chuyến."
+    },
+    {
+      "id": "flight-connecting-flight-q4",
+      "itemId": "flight-connecting-flight",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask about a missed _____.",
+      "acceptedAnswers": [
+        "connecting flight",
+        "connection"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi về chuyến bay nối chuyến bị lỡ."
+    },
+    {
+      "id": "flight-customs-q1",
+      "itemId": "flight-customs",
+      "type": "cloze",
+      "prompt": "On this trip, I need to declare goods at _____.",
+      "acceptedAnswers": [
+        "customs"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần khai hàng ở hải quan."
+    },
+    {
+      "id": "flight-customs-q2",
+      "itemId": "flight-customs",
+      "type": "cloze",
+      "prompt": "Could you help me show my bag to a _____ officer?",
+      "acceptedAnswers": [
+        "customs"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đưa túi cho nhân viên hải quan không?"
+    },
+    {
+      "id": "flight-customs-q3",
+      "itemId": "flight-customs",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to declare goods at _____.",
+      "acceptedAnswers": [
+        "customs"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn khai hàng ở hải quan."
+    },
+    {
+      "id": "flight-customs-q4",
+      "itemId": "flight-customs",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will show my bag to a _____ officer.",
+      "acceptedAnswers": [
+        "customs"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đưa túi cho nhân viên hải quan."
+    }
+  ]
+}

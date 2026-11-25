@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "restaurant-basics",
+  "topicId": "eating-out",
+  "title": "At a restaurant",
+  "description": "Ở nhà hàng",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "restaurant-basics-menu",
+      "term": "menu",
+      "meaningVi": "thực đơn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for the menu.",
+          "translation": "Tôi muốn xin thực đơn."
+        },
+        {
+          "text": "We can read the menu before ordering.",
+          "translation": "Chúng ta có thể đọc thực đơn trước khi gọi món."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for the menu",
+          "translation": "xin thực đơn"
+        },
+        {
+          "text": "read the menu before ordering",
+          "translation": "đọc thực đơn trước khi gọi món"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-waiter",
+      "term": "waiter",
+      "meaningVi": "nam phục vụ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to call the waiter politely.",
+          "translation": "Tôi muốn gọi nam phục vụ lịch sự."
+        },
+        {
+          "text": "We can ask the waiter for water.",
+          "translation": "Chúng ta có thể xin nam phục vụ nước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "call the waiter politely",
+          "translation": "gọi nam phục vụ lịch sự"
+        },
+        {
+          "text": "ask the waiter for water",
+          "translation": "xin nam phục vụ nước"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-waitress",
+      "term": "waitress",
+      "meaningVi": "nữ phục vụ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to thank the waitress for her help.",
+          "translation": "Tôi muốn cảm ơn nữ phục vụ đã giúp."
+        },
+        {
+          "text": "We can ask the waitress about the soup.",
+          "translation": "Chúng ta có thể hỏi nữ phục vụ về súp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "thank the waitress for her help",
+          "translation": "cảm ơn nữ phục vụ đã giúp"
+        },
+        {
+          "text": "ask the waitress about the soup",
+          "translation": "hỏi nữ phục vụ về súp"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-customer",
+      "term": "customer",
+      "meaningVi": "khách hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to help a customer choose a dish.",
+          "translation": "Tôi muốn giúp khách hàng chọn món."
+        },
+        {
+          "text": "We can greet a customer at the entrance.",
+          "translation": "Chúng ta có thể chào khách hàng ở lối vào."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help a customer choose a dish",
+          "translation": "giúp khách hàng chọn món"
+        },
+        {
+          "text": "greet a customer at the entrance",
+          "translation": "chào khách hàng ở lối vào"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-chef",
+      "term": "chef",
+      "meaningVi": "đầu bếp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to thank the chef for the meal.",
+          "translation": "Tôi muốn cảm ơn đầu bếp về bữa ăn."
+        },
+        {
+          "text": "We can ask the chef about an ingredient.",
+          "translation": "Chúng ta có thể hỏi đầu bếp về nguyên liệu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "thank the chef for the meal",
+          "translation": "cảm ơn đầu bếp về bữa ăn"
+        },
+        {
+          "text": "ask the chef about an ingredient",
+          "translation": "hỏi đầu bếp về nguyên liệu"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-reservation",
+      "term": "reservation",
+      "meaningVi": "đặt chỗ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to make a reservation for two.",
+          "translation": "Tôi muốn thực hiện đặt chỗ cho hai người."
+        },
+        {
+          "text": "We can confirm my reservation by phone.",
+          "translation": "Chúng ta có thể xác nhận đặt chỗ qua điện thoại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make a reservation for two",
+          "translation": "thực hiện đặt chỗ cho hai người"
+        },
+        {
+          "text": "confirm my reservation by phone",
+          "translation": "xác nhận đặt chỗ qua điện thoại"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-table",
+      "term": "table",
+      "meaningVi": "bàn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to book a table by the window.",
+          "translation": "Tôi muốn đặt bàn gần cửa sổ."
+        },
+        {
+          "text": "We can ask for a table outside.",
+          "translation": "Chúng ta có thể xin bàn ngoài trời."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a table by the window",
+          "translation": "đặt bàn gần cửa sổ"
+        },
+        {
+          "text": "ask for a table outside",
+          "translation": "xin bàn ngoài trời"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-bill",
+      "term": "bill",
+      "meaningVi": "hóa đơn thanh toán",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for the bill after dinner.",
+          "translation": "Tôi muốn xin hóa đơn thanh toán sau bữa tối."
+        },
+        {
+          "text": "We can split the bill with friends.",
+          "translation": "Chúng ta có thể chia hóa đơn thanh toán với bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for the bill after dinner",
+          "translation": "xin hóa đơn thanh toán sau bữa tối"
+        },
+        {
+          "text": "split the bill with friends",
+          "translation": "chia hóa đơn thanh toán với bạn"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-service-charge",
+      "term": "service charge",
+      "meaningVi": "phí phục vụ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to check the service charge on the bill.",
+          "translation": "Tôi muốn kiểm tra phí phục vụ trên hóa đơn."
+        },
+        {
+          "text": "We can ask whether the service charge is included.",
+          "translation": "Chúng ta có thể hỏi phí phục vụ đã bao gồm chưa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the service charge on the bill",
+          "translation": "kiểm tra phí phục vụ trên hóa đơn"
+        },
+        {
+          "text": "ask whether the service charge is included",
+          "translation": "hỏi phí phục vụ đã bao gồm chưa"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-basics-tip",
+      "term": "tip",
+      "meaningVi": "tiền boa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to leave a tip for good service.",
+          "translation": "Tôi muốn để lại tiền boa vì phục vụ tốt."
+        },
+        {
+          "text": "We can add a tip to the payment.",
+          "translation": "Chúng ta có thể thêm tiền boa vào thanh toán."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "leave a tip for good service",
+          "translation": "để lại tiền boa vì phục vụ tốt"
+        },
+        {
+          "text": "add a tip to the payment",
+          "translation": "thêm tiền boa vào thanh toán"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "restaurant-basics-menu-q1",
+      "itemId": "restaurant-basics-menu",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for the _____.",
+      "acceptedAnswers": [
+        "menu"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin thực đơn."
+    },
+    {
+      "id": "restaurant-basics-menu-q2",
+      "itemId": "restaurant-basics-menu",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to read the _____ before ordering.",
+      "acceptedAnswers": [
+        "menu"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần đọc thực đơn trước khi gọi món."
+    },
+    {
+      "id": "restaurant-basics-menu-q3",
+      "itemId": "restaurant-basics-menu",
+      "type": "cloze",
+      "prompt": "Could you help me ask for the _____?",
+      "acceptedAnswers": [
+        "menu"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin thực đơn không?"
+    },
+    {
+      "id": "restaurant-basics-menu-q4",
+      "itemId": "restaurant-basics-menu",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should read the _____ before ordering.",
+      "acceptedAnswers": [
+        "menu"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên đọc thực đơn trước khi gọi món."
+    },
+    {
+      "id": "restaurant-basics-waiter-q1",
+      "itemId": "restaurant-basics-waiter",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to call the _____ politely.",
+      "acceptedAnswers": [
+        "waiter"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi nam phục vụ lịch sự."
+    },
+    {
+      "id": "restaurant-basics-waiter-q2",
+      "itemId": "restaurant-basics-waiter",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask the _____ for water.",
+      "acceptedAnswers": [
+        "waiter"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin nam phục vụ nước."
+    },
+    {
+      "id": "restaurant-basics-waiter-q3",
+      "itemId": "restaurant-basics-waiter",
+      "type": "cloze",
+      "prompt": "Could you help me call the _____ politely?",
+      "acceptedAnswers": [
+        "waiter"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi nam phục vụ lịch sự không?"
+    },
+    {
+      "id": "restaurant-basics-waiter-q4",
+      "itemId": "restaurant-basics-waiter",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask the _____ for water.",
+      "acceptedAnswers": [
+        "waiter"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin nam phục vụ nước."
+    },
+    {
+      "id": "restaurant-basics-waitress-q1",
+      "itemId": "restaurant-basics-waitress",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to thank the _____ for her help.",
+      "acceptedAnswers": [
+        "waitress"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn cảm ơn nữ phục vụ đã giúp."
+    },
+    {
+      "id": "restaurant-basics-waitress-q2",
+      "itemId": "restaurant-basics-waitress",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask the _____ about the soup.",
+      "acceptedAnswers": [
+        "waitress"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi nữ phục vụ về súp."
+    },
+    {
+      "id": "restaurant-basics-waitress-q3",
+      "itemId": "restaurant-basics-waitress",
+      "type": "cloze",
+      "prompt": "Could you help me thank the _____ for her help?",
+      "acceptedAnswers": [
+        "waitress"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn nữ phục vụ đã giúp không?"
+    },
+    {
+      "id": "restaurant-basics-waitress-q4",
+      "itemId": "restaurant-basics-waitress",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask the _____ about the soup.",
+      "acceptedAnswers": [
+        "waitress"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi nữ phục vụ về súp."
+    },
+    {
+      "id": "restaurant-basics-customer-q1",
+      "itemId": "restaurant-basics-customer",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to help a _____ choose a dish.",
+      "acceptedAnswers": [
+        "customer"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn giúp khách hàng chọn món."
+    },
+    {
+      "id": "restaurant-basics-customer-q2",
+      "itemId": "restaurant-basics-customer",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to greet a _____ at the entrance.",
+      "acceptedAnswers": [
+        "customer"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chào khách hàng ở lối vào."
+    },
+    {
+      "id": "restaurant-basics-customer-q3",
+      "itemId": "restaurant-basics-customer",
+      "type": "cloze",
+      "prompt": "Could you help me help a _____ choose a dish?",
+      "acceptedAnswers": [
+        "customer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giúp khách hàng chọn món không?"
+    },
+    {
+      "id": "restaurant-basics-customer-q4",
+      "itemId": "restaurant-basics-customer",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should greet a _____ at the entrance.",
+      "acceptedAnswers": [
+        "customer"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chào khách hàng ở lối vào."
+    },
+    {
+      "id": "restaurant-basics-chef-q1",
+      "itemId": "restaurant-basics-chef",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to thank the _____ for the meal.",
+      "acceptedAnswers": [
+        "chef"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn cảm ơn đầu bếp về bữa ăn."
+    },
+    {
+      "id": "restaurant-basics-chef-q2",
+      "itemId": "restaurant-basics-chef",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask the _____ about an ingredient.",
+      "acceptedAnswers": [
+        "chef"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi đầu bếp về nguyên liệu."
+    },
+    {
+      "id": "restaurant-basics-chef-q3",
+      "itemId": "restaurant-basics-chef",
+      "type": "cloze",
+      "prompt": "Could you help me thank the _____ for the meal?",
+      "acceptedAnswers": [
+        "chef"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn đầu bếp về bữa ăn không?"
+    },
+    {
+      "id": "restaurant-basics-chef-q4",
+      "itemId": "restaurant-basics-chef",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask the _____ about an ingredient.",
+      "acceptedAnswers": [
+        "chef"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi đầu bếp về nguyên liệu."
+    },
+    {
+      "id": "restaurant-basics-reservation-q1",
+      "itemId": "restaurant-basics-reservation",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to make a _____ for two.",
+      "acceptedAnswers": [
+        "reservation"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn thực hiện đặt chỗ cho hai người."
+    },
+    {
+      "id": "restaurant-basics-reservation-q2",
+      "itemId": "restaurant-basics-reservation",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to confirm my _____ by phone.",
+      "acceptedAnswers": [
+        "reservation"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xác nhận đặt chỗ qua điện thoại."
+    },
+    {
+      "id": "restaurant-basics-reservation-q3",
+      "itemId": "restaurant-basics-reservation",
+      "type": "cloze",
+      "prompt": "Could you help me make a _____ for two?",
+      "acceptedAnswers": [
+        "reservation"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thực hiện đặt chỗ cho hai người không?"
+    },
+    {
+      "id": "restaurant-basics-reservation-q4",
+      "itemId": "restaurant-basics-reservation",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should confirm my _____ by phone.",
+      "acceptedAnswers": [
+        "reservation"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xác nhận đặt chỗ qua điện thoại."
+    },
+    {
+      "id": "restaurant-basics-table-q1",
+      "itemId": "restaurant-basics-table",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to book a _____ by the window.",
+      "acceptedAnswers": [
+        "table"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn đặt bàn gần cửa sổ."
+    },
+    {
+      "id": "restaurant-basics-table-q2",
+      "itemId": "restaurant-basics-table",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for a _____ outside.",
+      "acceptedAnswers": [
+        "table"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin bàn ngoài trời."
+    },
+    {
+      "id": "restaurant-basics-table-q3",
+      "itemId": "restaurant-basics-table",
+      "type": "cloze",
+      "prompt": "Could you help me book a _____ by the window?",
+      "acceptedAnswers": [
+        "table"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đặt bàn gần cửa sổ không?"
+    },
+    {
+      "id": "restaurant-basics-table-q4",
+      "itemId": "restaurant-basics-table",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for a _____ outside.",
+      "acceptedAnswers": [
+        "table"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin bàn ngoài trời."
+    },
+    {
+      "id": "restaurant-basics-bill-q1",
+      "itemId": "restaurant-basics-bill",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for the _____ after dinner.",
+      "acceptedAnswers": [
+        "bill"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin hóa đơn thanh toán sau bữa tối."
+    },
+    {
+      "id": "restaurant-basics-bill-q2",
+      "itemId": "restaurant-basics-bill",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to split the _____ with friends.",
+      "acceptedAnswers": [
+        "bill"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chia hóa đơn thanh toán với bạn."
+    },
+    {
+      "id": "restaurant-basics-bill-q3",
+      "itemId": "restaurant-basics-bill",
+      "type": "cloze",
+      "prompt": "Could you help me ask for the _____ after dinner?",
+      "acceptedAnswers": [
+        "bill"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin hóa đơn thanh toán sau bữa tối không?"
+    },
+    {
+      "id": "restaurant-basics-bill-q4",
+      "itemId": "restaurant-basics-bill",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should split the _____ with friends.",
+      "acceptedAnswers": [
+        "bill"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chia hóa đơn thanh toán với bạn."
+    },
+    {
+      "id": "restaurant-basics-service-charge-q1",
+      "itemId": "restaurant-basics-service-charge",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to check the _____ on the bill.",
+      "acceptedAnswers": [
+        "service charge"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn kiểm tra phí phục vụ trên hóa đơn."
+    },
+    {
+      "id": "restaurant-basics-service-charge-q2",
+      "itemId": "restaurant-basics-service-charge",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask whether the _____ is included.",
+      "acceptedAnswers": [
+        "service charge"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần hỏi phí phục vụ đã bao gồm chưa."
+    },
+    {
+      "id": "restaurant-basics-service-charge-q3",
+      "itemId": "restaurant-basics-service-charge",
+      "type": "cloze",
+      "prompt": "Could you help me check the _____ on the bill?",
+      "acceptedAnswers": [
+        "service charge"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra phí phục vụ trên hóa đơn không?"
+    },
+    {
+      "id": "restaurant-basics-service-charge-q4",
+      "itemId": "restaurant-basics-service-charge",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask whether the _____ is included.",
+      "acceptedAnswers": [
+        "service charge"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên hỏi phí phục vụ đã bao gồm chưa."
+    },
+    {
+      "id": "restaurant-basics-tip-q1",
+      "itemId": "restaurant-basics-tip",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to leave a _____ for good service.",
+      "acceptedAnswers": [
+        "tip"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn để lại tiền boa vì phục vụ tốt."
+    },
+    {
+      "id": "restaurant-basics-tip-q2",
+      "itemId": "restaurant-basics-tip",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to add a _____ to the payment.",
+      "acceptedAnswers": [
+        "tip"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần thêm tiền boa vào thanh toán."
+    },
+    {
+      "id": "restaurant-basics-tip-q3",
+      "itemId": "restaurant-basics-tip",
+      "type": "cloze",
+      "prompt": "Could you help me leave a _____ for good service?",
+      "acceptedAnswers": [
+        "tip"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi để lại tiền boa vì phục vụ tốt không?"
+    },
+    {
+      "id": "restaurant-basics-tip-q4",
+      "itemId": "restaurant-basics-tip",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should add a _____ to the payment.",
+      "acceptedAnswers": [
+        "tip"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên thêm tiền boa vào thanh toán."
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "friends-and-neighbours",
+  "topicId": "people",
+  "title": "People around us",
+  "description": "Những người quanh ta",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "friends-and-neighbours-friend",
+      "term": "friend",
+      "meaningVi": "bạn bè",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to meet a friend after class.",
+          "translation": "Tôi muốn gặp bạn bè sau giờ học."
+        },
+        {
+          "text": "I plan to make a new friend at work.",
+          "translation": "Tôi định kết bạn bè mới ở chỗ làm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet a friend after class",
+          "translation": "gặp bạn bè sau giờ học"
+        },
+        {
+          "text": "make a new friend at work",
+          "translation": "kết bạn bè mới ở chỗ làm"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-neighbour",
+      "term": "neighbour",
+      "meaningVi": "hàng xóm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to help my neighbour carry groceries.",
+          "translation": "Tôi muốn giúp hàng xóm mang đồ."
+        },
+        {
+          "text": "I plan to greet my neighbour in the morning.",
+          "translation": "Tôi định chào hàng xóm buổi sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help my neighbour carry groceries",
+          "translation": "giúp hàng xóm mang đồ"
+        },
+        {
+          "text": "greet my neighbour in the morning",
+          "translation": "chào hàng xóm buổi sáng"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-colleague",
+      "term": "colleague",
+      "meaningVi": "đồng nghiệp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to have lunch with a colleague.",
+          "translation": "Tôi muốn ăn trưa cùng đồng nghiệp."
+        },
+        {
+          "text": "I plan to ask a colleague about the project.",
+          "translation": "Tôi định hỏi đồng nghiệp về dự án."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "have lunch with a colleague",
+          "translation": "ăn trưa cùng đồng nghiệp"
+        },
+        {
+          "text": "ask a colleague about the project",
+          "translation": "hỏi đồng nghiệp về dự án"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-classmate",
+      "term": "classmate",
+      "meaningVi": "bạn cùng lớp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to study with a classmate.",
+          "translation": "Tôi muốn học cùng bạn cùng lớp."
+        },
+        {
+          "text": "I plan to share notes with a classmate.",
+          "translation": "Tôi định chia sẻ ghi chép với bạn cùng lớp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "study with a classmate",
+          "translation": "học cùng bạn cùng lớp"
+        },
+        {
+          "text": "share notes with a classmate",
+          "translation": "chia sẻ ghi chép với bạn cùng lớp"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-roommate",
+      "term": "roommate",
+      "meaningVi": "bạn cùng phòng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to split the rent with my roommate.",
+          "translation": "Tôi muốn chia tiền thuê với bạn cùng phòng."
+        },
+        {
+          "text": "I plan to clean the kitchen with my roommate.",
+          "translation": "Tôi định dọn bếp cùng bạn cùng phòng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "split the rent with my roommate",
+          "translation": "chia tiền thuê với bạn cùng phòng"
+        },
+        {
+          "text": "clean the kitchen with my roommate",
+          "translation": "dọn bếp cùng bạn cùng phòng"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-partner",
+      "term": "partner",
+      "meaningVi": "bạn đời hoặc người yêu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to discuss plans with my partner.",
+          "translation": "Tôi muốn bàn kế hoạch với bạn đời hoặc người yêu."
+        },
+        {
+          "text": "I plan to spend the evening with my partner.",
+          "translation": "Tôi định dành buổi tối cùng bạn đời hoặc người yêu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "discuss plans with my partner",
+          "translation": "bàn kế hoạch với bạn đời hoặc người yêu"
+        },
+        {
+          "text": "spend the evening with my partner",
+          "translation": "dành buổi tối cùng bạn đời hoặc người yêu"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-relative",
+      "term": "relative",
+      "meaningVi": "họ hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to visit a relative during the holidays.",
+          "translation": "Tôi muốn thăm họ hàng vào kỳ nghỉ."
+        },
+        {
+          "text": "I plan to invite a relative to the wedding.",
+          "translation": "Tôi định mời họ hàng đến đám cưới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit a relative during the holidays",
+          "translation": "thăm họ hàng vào kỳ nghỉ"
+        },
+        {
+          "text": "invite a relative to the wedding",
+          "translation": "mời họ hàng đến đám cưới"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-stranger",
+      "term": "stranger",
+      "meaningVi": "người lạ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask a stranger for directions.",
+          "translation": "Tôi muốn hỏi người lạ đường đi."
+        },
+        {
+          "text": "I plan to avoid sharing passwords with a stranger.",
+          "translation": "Tôi định tránh chia sẻ mật khẩu với người lạ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a stranger for directions",
+          "translation": "hỏi người lạ đường đi"
+        },
+        {
+          "text": "avoid sharing passwords with a stranger",
+          "translation": "tránh chia sẻ mật khẩu với người lạ"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-guest",
+      "term": "guest",
+      "meaningVi": "khách được mời",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to welcome a guest at the door.",
+          "translation": "Tôi muốn đón khách được mời ở cửa."
+        },
+        {
+          "text": "I plan to prepare a room for a guest.",
+          "translation": "Tôi định chuẩn bị phòng cho khách được mời."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "welcome a guest at the door",
+          "translation": "đón khách được mời ở cửa"
+        },
+        {
+          "text": "prepare a room for a guest",
+          "translation": "chuẩn bị phòng cho khách được mời"
+        }
+      ]
+    },
+    {
+      "id": "friends-and-neighbours-host",
+      "term": "host",
+      "meaningVi": "chủ nhà tiếp khách",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to thank the host for dinner.",
+          "translation": "Tôi muốn cảm ơn chủ nhà tiếp khách vì bữa tối."
+        },
+        {
+          "text": "I plan to bring flowers for the host.",
+          "translation": "Tôi định mang hoa tặng chủ nhà tiếp khách."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "thank the host for dinner",
+          "translation": "cảm ơn chủ nhà tiếp khách vì bữa tối"
+        },
+        {
+          "text": "bring flowers for the host",
+          "translation": "mang hoa tặng chủ nhà tiếp khách"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "friends-and-neighbours-friend-q1",
+      "itemId": "friends-and-neighbours-friend",
+      "type": "cloze",
+      "prompt": "This week, I want to meet a _____ after class.",
+      "acceptedAnswers": [
+        "friend"
+      ],
+      "explanationVi": "Tuần này tôi muốn gặp bạn bè sau giờ học."
+    },
+    {
+      "id": "friends-and-neighbours-friend-q2",
+      "itemId": "friends-and-neighbours-friend",
+      "type": "cloze",
+      "prompt": "It would be nice to make a new _____ at work.",
+      "acceptedAnswers": [
+        "friend"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu kết bạn bè mới ở chỗ làm."
+    },
+    {
+      "id": "friends-and-neighbours-friend-q3",
+      "itemId": "friends-and-neighbours-friend",
+      "type": "cloze",
+      "prompt": "Can you help me meet a _____ after class?",
+      "acceptedAnswers": [
+        "friend"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp bạn bè sau giờ học không?"
+    },
+    {
+      "id": "friends-and-neighbours-friend-q4",
+      "itemId": "friends-and-neighbours-friend",
+      "type": "cloze",
+      "prompt": "We have decided to make a new _____ at work.",
+      "acceptedAnswers": [
+        "friend"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định kết bạn bè mới ở chỗ làm."
+    },
+    {
+      "id": "friends-and-neighbours-neighbour-q1",
+      "itemId": "friends-and-neighbours-neighbour",
+      "type": "cloze",
+      "prompt": "This week, I want to help my _____ carry groceries.",
+      "acceptedAnswers": [
+        "neighbour",
+        "neighbor"
+      ],
+      "explanationVi": "Tuần này tôi muốn giúp hàng xóm mang đồ."
+    },
+    {
+      "id": "friends-and-neighbours-neighbour-q2",
+      "itemId": "friends-and-neighbours-neighbour",
+      "type": "cloze",
+      "prompt": "It would be nice to greet my _____ in the morning.",
+      "acceptedAnswers": [
+        "neighbour",
+        "neighbor"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu chào hàng xóm buổi sáng."
+    },
+    {
+      "id": "friends-and-neighbours-neighbour-q3",
+      "itemId": "friends-and-neighbours-neighbour",
+      "type": "cloze",
+      "prompt": "Can you help me help my _____ carry groceries?",
+      "acceptedAnswers": [
+        "neighbour",
+        "neighbor"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giúp hàng xóm mang đồ không?"
+    },
+    {
+      "id": "friends-and-neighbours-neighbour-q4",
+      "itemId": "friends-and-neighbours-neighbour",
+      "type": "cloze",
+      "prompt": "We have decided to greet my _____ in the morning.",
+      "acceptedAnswers": [
+        "neighbour",
+        "neighbor"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định chào hàng xóm buổi sáng."
+    },
+    {
+      "id": "friends-and-neighbours-colleague-q1",
+      "itemId": "friends-and-neighbours-colleague",
+      "type": "cloze",
+      "prompt": "This week, I want to have lunch with a _____.",
+      "acceptedAnswers": [
+        "colleague"
+      ],
+      "explanationVi": "Tuần này tôi muốn ăn trưa cùng đồng nghiệp."
+    },
+    {
+      "id": "friends-and-neighbours-colleague-q2",
+      "itemId": "friends-and-neighbours-colleague",
+      "type": "cloze",
+      "prompt": "It would be nice to ask a _____ about the project.",
+      "acceptedAnswers": [
+        "colleague"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu hỏi đồng nghiệp về dự án."
+    },
+    {
+      "id": "friends-and-neighbours-colleague-q3",
+      "itemId": "friends-and-neighbours-colleague",
+      "type": "cloze",
+      "prompt": "Can you help me have lunch with a _____?",
+      "acceptedAnswers": [
+        "colleague"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ăn trưa cùng đồng nghiệp không?"
+    },
+    {
+      "id": "friends-and-neighbours-colleague-q4",
+      "itemId": "friends-and-neighbours-colleague",
+      "type": "cloze",
+      "prompt": "We have decided to ask a _____ about the project.",
+      "acceptedAnswers": [
+        "colleague"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định hỏi đồng nghiệp về dự án."
+    },
+    {
+      "id": "friends-and-neighbours-classmate-q1",
+      "itemId": "friends-and-neighbours-classmate",
+      "type": "cloze",
+      "prompt": "This week, I want to study with a _____.",
+      "acceptedAnswers": [
+        "classmate"
+      ],
+      "explanationVi": "Tuần này tôi muốn học cùng bạn cùng lớp."
+    },
+    {
+      "id": "friends-and-neighbours-classmate-q2",
+      "itemId": "friends-and-neighbours-classmate",
+      "type": "cloze",
+      "prompt": "It would be nice to share notes with a _____.",
+      "acceptedAnswers": [
+        "classmate"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu chia sẻ ghi chép với bạn cùng lớp."
+    },
+    {
+      "id": "friends-and-neighbours-classmate-q3",
+      "itemId": "friends-and-neighbours-classmate",
+      "type": "cloze",
+      "prompt": "Can you help me study with a _____?",
+      "acceptedAnswers": [
+        "classmate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi học cùng bạn cùng lớp không?"
+    },
+    {
+      "id": "friends-and-neighbours-classmate-q4",
+      "itemId": "friends-and-neighbours-classmate",
+      "type": "cloze",
+      "prompt": "We have decided to share notes with a _____.",
+      "acceptedAnswers": [
+        "classmate"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định chia sẻ ghi chép với bạn cùng lớp."
+    },
+    {
+      "id": "friends-and-neighbours-roommate-q1",
+      "itemId": "friends-and-neighbours-roommate",
+      "type": "cloze",
+      "prompt": "This week, I want to split the rent with my _____.",
+      "acceptedAnswers": [
+        "roommate"
+      ],
+      "explanationVi": "Tuần này tôi muốn chia tiền thuê với bạn cùng phòng."
+    },
+    {
+      "id": "friends-and-neighbours-roommate-q2",
+      "itemId": "friends-and-neighbours-roommate",
+      "type": "cloze",
+      "prompt": "It would be nice to clean the kitchen with my _____.",
+      "acceptedAnswers": [
+        "roommate"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu dọn bếp cùng bạn cùng phòng."
+    },
+    {
+      "id": "friends-and-neighbours-roommate-q3",
+      "itemId": "friends-and-neighbours-roommate",
+      "type": "cloze",
+      "prompt": "Can you help me split the rent with my _____?",
+      "acceptedAnswers": [
+        "roommate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chia tiền thuê với bạn cùng phòng không?"
+    },
+    {
+      "id": "friends-and-neighbours-roommate-q4",
+      "itemId": "friends-and-neighbours-roommate",
+      "type": "cloze",
+      "prompt": "We have decided to clean the kitchen with my _____.",
+      "acceptedAnswers": [
+        "roommate"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định dọn bếp cùng bạn cùng phòng."
+    },
+    {
+      "id": "friends-and-neighbours-partner-q1",
+      "itemId": "friends-and-neighbours-partner",
+      "type": "cloze",
+      "prompt": "This week, I want to discuss plans with my _____.",
+      "acceptedAnswers": [
+        "partner"
+      ],
+      "explanationVi": "Tuần này tôi muốn bàn kế hoạch với bạn đời hoặc người yêu."
+    },
+    {
+      "id": "friends-and-neighbours-partner-q2",
+      "itemId": "friends-and-neighbours-partner",
+      "type": "cloze",
+      "prompt": "It would be nice to spend the evening with my _____.",
+      "acceptedAnswers": [
+        "partner"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu dành buổi tối cùng bạn đời hoặc người yêu."
+    },
+    {
+      "id": "friends-and-neighbours-partner-q3",
+      "itemId": "friends-and-neighbours-partner",
+      "type": "cloze",
+      "prompt": "Can you help me discuss plans with my _____?",
+      "acceptedAnswers": [
+        "partner"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi bàn kế hoạch với bạn đời hoặc người yêu không?"
+    },
+    {
+      "id": "friends-and-neighbours-partner-q4",
+      "itemId": "friends-and-neighbours-partner",
+      "type": "cloze",
+      "prompt": "We have decided to spend the evening with my _____.",
+      "acceptedAnswers": [
+        "partner"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định dành buổi tối cùng bạn đời hoặc người yêu."
+    },
+    {
+      "id": "friends-and-neighbours-relative-q1",
+      "itemId": "friends-and-neighbours-relative",
+      "type": "cloze",
+      "prompt": "This week, I want to visit a _____ during the holidays.",
+      "acceptedAnswers": [
+        "relative"
+      ],
+      "explanationVi": "Tuần này tôi muốn thăm họ hàng vào kỳ nghỉ."
+    },
+    {
+      "id": "friends-and-neighbours-relative-q2",
+      "itemId": "friends-and-neighbours-relative",
+      "type": "cloze",
+      "prompt": "It would be nice to invite a _____ to the wedding.",
+      "acceptedAnswers": [
+        "relative"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mời họ hàng đến đám cưới."
+    },
+    {
+      "id": "friends-and-neighbours-relative-q3",
+      "itemId": "friends-and-neighbours-relative",
+      "type": "cloze",
+      "prompt": "Can you help me visit a _____ during the holidays?",
+      "acceptedAnswers": [
+        "relative"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm họ hàng vào kỳ nghỉ không?"
+    },
+    {
+      "id": "friends-and-neighbours-relative-q4",
+      "itemId": "friends-and-neighbours-relative",
+      "type": "cloze",
+      "prompt": "We have decided to invite a _____ to the wedding.",
+      "acceptedAnswers": [
+        "relative"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mời họ hàng đến đám cưới."
+    },
+    {
+      "id": "friends-and-neighbours-stranger-q1",
+      "itemId": "friends-and-neighbours-stranger",
+      "type": "cloze",
+      "prompt": "This week, I want to ask a _____ for directions.",
+      "acceptedAnswers": [
+        "stranger"
+      ],
+      "explanationVi": "Tuần này tôi muốn hỏi người lạ đường đi."
+    },
+    {
+      "id": "friends-and-neighbours-stranger-q2",
+      "itemId": "friends-and-neighbours-stranger",
+      "type": "cloze",
+      "prompt": "It would be nice to avoid sharing passwords with a _____.",
+      "acceptedAnswers": [
+        "stranger"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu tránh chia sẻ mật khẩu với người lạ."
+    },
+    {
+      "id": "friends-and-neighbours-stranger-q3",
+      "itemId": "friends-and-neighbours-stranger",
+      "type": "cloze",
+      "prompt": "Can you help me ask a _____ for directions?",
+      "acceptedAnswers": [
+        "stranger"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi người lạ đường đi không?"
+    },
+    {
+      "id": "friends-and-neighbours-stranger-q4",
+      "itemId": "friends-and-neighbours-stranger",
+      "type": "cloze",
+      "prompt": "We have decided to avoid sharing passwords with a _____.",
+      "acceptedAnswers": [
+        "stranger"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định tránh chia sẻ mật khẩu với người lạ."
+    },
+    {
+      "id": "friends-and-neighbours-guest-q1",
+      "itemId": "friends-and-neighbours-guest",
+      "type": "cloze",
+      "prompt": "This week, I want to welcome a _____ at the door.",
+      "acceptedAnswers": [
+        "guest"
+      ],
+      "explanationVi": "Tuần này tôi muốn đón khách được mời ở cửa."
+    },
+    {
+      "id": "friends-and-neighbours-guest-q2",
+      "itemId": "friends-and-neighbours-guest",
+      "type": "cloze",
+      "prompt": "It would be nice to prepare a room for a _____.",
+      "acceptedAnswers": [
+        "guest"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu chuẩn bị phòng cho khách được mời."
+    },
+    {
+      "id": "friends-and-neighbours-guest-q3",
+      "itemId": "friends-and-neighbours-guest",
+      "type": "cloze",
+      "prompt": "Can you help me welcome a _____ at the door?",
+      "acceptedAnswers": [
+        "guest"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đón khách được mời ở cửa không?"
+    },
+    {
+      "id": "friends-and-neighbours-guest-q4",
+      "itemId": "friends-and-neighbours-guest",
+      "type": "cloze",
+      "prompt": "We have decided to prepare a room for a _____.",
+      "acceptedAnswers": [
+        "guest"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định chuẩn bị phòng cho khách được mời."
+    },
+    {
+      "id": "friends-and-neighbours-host-q1",
+      "itemId": "friends-and-neighbours-host",
+      "type": "cloze",
+      "prompt": "This week, I want to thank the _____ for dinner.",
+      "acceptedAnswers": [
+        "host"
+      ],
+      "explanationVi": "Tuần này tôi muốn cảm ơn chủ nhà tiếp khách vì bữa tối."
+    },
+    {
+      "id": "friends-and-neighbours-host-q2",
+      "itemId": "friends-and-neighbours-host",
+      "type": "cloze",
+      "prompt": "It would be nice to bring flowers for the _____.",
+      "acceptedAnswers": [
+        "host"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mang hoa tặng chủ nhà tiếp khách."
+    },
+    {
+      "id": "friends-and-neighbours-host-q3",
+      "itemId": "friends-and-neighbours-host",
+      "type": "cloze",
+      "prompt": "Can you help me thank the _____ for dinner?",
+      "acceptedAnswers": [
+        "host"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn chủ nhà tiếp khách vì bữa tối không?"
+    },
+    {
+      "id": "friends-and-neighbours-host-q4",
+      "itemId": "friends-and-neighbours-host",
+      "type": "cloze",
+      "prompt": "We have decided to bring flowers for the _____.",
+      "acceptedAnswers": [
+        "host"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mang hoa tặng chủ nhà tiếp khách."
+    }
+  ]
+}

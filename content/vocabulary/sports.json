@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "sports",
+  "topicId": "sports-outdoors",
+  "title": "Popular sports",
+  "description": "Các môn thể thao",
+  "level": "A2",
+  "order": 0,
+  "items": [
+    {
+      "id": "sports-football",
+      "term": "football",
+      "meaningVi": "bóng đá",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to play football with friends.",
+          "translation": "Tôi muốn chơi bóng đá với bạn."
+        },
+        {
+          "text": "I am learning to watch a football match.",
+          "translation": "Tôi đang học cách xem trận bóng đá."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play football with friends",
+          "translation": "chơi bóng đá với bạn"
+        },
+        {
+          "text": "watch a football match",
+          "translation": "xem trận bóng đá"
+        }
+      ]
+    },
+    {
+      "id": "sports-basketball",
+      "term": "basketball",
+      "meaningVi": "bóng rổ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to play basketball after school.",
+          "translation": "Tôi muốn chơi bóng rổ sau giờ học."
+        },
+        {
+          "text": "I am learning to join a basketball team.",
+          "translation": "Tôi đang học cách vào đội bóng rổ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play basketball after school",
+          "translation": "chơi bóng rổ sau giờ học"
+        },
+        {
+          "text": "join a basketball team",
+          "translation": "vào đội bóng rổ"
+        }
+      ]
+    },
+    {
+      "id": "sports-volleyball",
+      "term": "volleyball",
+      "meaningVi": "bóng chuyền",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to play volleyball on the beach.",
+          "translation": "Tôi muốn chơi bóng chuyền trên biển."
+        },
+        {
+          "text": "I am learning to practise volleyball at school.",
+          "translation": "Tôi đang học cách tập bóng chuyền ở trường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play volleyball on the beach",
+          "translation": "chơi bóng chuyền trên biển"
+        },
+        {
+          "text": "practise volleyball at school",
+          "translation": "tập bóng chuyền ở trường"
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "term": "tennis",
+      "meaningVi": "quần vợt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to play tennis at the club.",
+          "translation": "Tôi muốn chơi quần vợt ở câu lạc bộ."
+        },
+        {
+          "text": "I am learning to take a tennis lesson.",
+          "translation": "Tôi đang học cách học buổi quần vợt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play tennis at the club",
+          "translation": "chơi quần vợt ở câu lạc bộ"
+        },
+        {
+          "text": "take a tennis lesson",
+          "translation": "học buổi quần vợt"
+        }
+      ]
+    },
+    {
+      "id": "sports-badminton",
+      "term": "badminton",
+      "meaningVi": "cầu lông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to play badminton indoors.",
+          "translation": "Tôi muốn chơi cầu lông trong nhà."
+        },
+        {
+          "text": "I am learning to buy a racket for badminton.",
+          "translation": "Tôi đang học cách mua vợt cầu lông."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play badminton indoors",
+          "translation": "chơi cầu lông trong nhà"
+        },
+        {
+          "text": "buy a racket for badminton",
+          "translation": "mua vợt cầu lông"
+        }
+      ]
+    },
+    {
+      "id": "sports-swimming",
+      "term": "swimming",
+      "meaningVi": "bơi lội",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go swimming at the pool.",
+          "translation": "Tôi muốn đi bơi lội ở hồ."
+        },
+        {
+          "text": "I am learning to learn safe swimming techniques.",
+          "translation": "Tôi đang học cách học kỹ thuật bơi lội an toàn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go swimming at the pool",
+          "translation": "đi bơi lội ở hồ"
+        },
+        {
+          "text": "learn safe swimming techniques",
+          "translation": "học kỹ thuật bơi lội an toàn"
+        }
+      ]
+    },
+    {
+      "id": "sports-cycling",
+      "term": "cycling",
+      "meaningVi": "đạp xe",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go cycling in the countryside.",
+          "translation": "Tôi muốn đi đạp xe ở vùng quê."
+        },
+        {
+          "text": "I am learning to wear a helmet when cycling.",
+          "translation": "Tôi đang học cách đội mũ khi đạp xe."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go cycling in the countryside",
+          "translation": "đi đạp xe ở vùng quê"
+        },
+        {
+          "text": "wear a helmet when cycling",
+          "translation": "đội mũ khi đạp xe"
+        }
+      ]
+    },
+    {
+      "id": "sports-running",
+      "term": "running",
+      "meaningVi": "chạy bộ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to go running before work.",
+          "translation": "Tôi muốn đi chạy bộ trước giờ làm."
+        },
+        {
+          "text": "I am learning to choose shoes for running.",
+          "translation": "Tôi đang học cách chọn giày chạy bộ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go running before work",
+          "translation": "đi chạy bộ trước giờ làm"
+        },
+        {
+          "text": "choose shoes for running",
+          "translation": "chọn giày chạy bộ"
+        }
+      ]
+    },
+    {
+      "id": "sports-yoga",
+      "term": "yoga",
+      "meaningVi": "yoga",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to practise yoga at home.",
+          "translation": "Tôi muốn tập yoga ở nhà."
+        },
+        {
+          "text": "I am learning to join a beginner yoga class.",
+          "translation": "Tôi đang học cách vào lớp yoga cơ bản."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "practise yoga at home",
+          "translation": "tập yoga ở nhà"
+        },
+        {
+          "text": "join a beginner yoga class",
+          "translation": "vào lớp yoga cơ bản"
+        }
+      ]
+    },
+    {
+      "id": "sports-boxing",
+      "term": "boxing",
+      "meaningVi": "quyền anh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to learn boxing at the gym.",
+          "translation": "Tôi muốn học quyền anh tại phòng tập."
+        },
+        {
+          "text": "I am learning to watch a live boxing match.",
+          "translation": "Tôi đang học cách xem trực tiếp trận quyền anh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "learn boxing at the gym",
+          "translation": "học quyền anh tại phòng tập"
+        },
+        {
+          "text": "watch a live boxing match",
+          "translation": "xem trực tiếp trận quyền anh"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "sports-football-q1",
+      "itemId": "sports-football",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to play _____ with friends.",
+      "acceptedAnswers": [
+        "football"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn chơi bóng đá với bạn."
+    },
+    {
+      "id": "sports-football-q2",
+      "itemId": "sports-football",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a _____ match?",
+      "acceptedAnswers": [
+        "football"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem trận bóng đá không?"
+    },
+    {
+      "id": "sports-football-q3",
+      "itemId": "sports-football",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we play _____ with friends.",
+      "acceptedAnswers": [
+        "football"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta chơi bóng đá với bạn."
+    },
+    {
+      "id": "sports-football-q4",
+      "itemId": "sports-football",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to watch a _____ match.",
+      "acceptedAnswers": [
+        "football"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định xem trận bóng đá."
+    },
+    {
+      "id": "sports-basketball-q1",
+      "itemId": "sports-basketball",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to play _____ after school.",
+      "acceptedAnswers": [
+        "basketball"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn chơi bóng rổ sau giờ học."
+    },
+    {
+      "id": "sports-basketball-q2",
+      "itemId": "sports-basketball",
+      "type": "cloze",
+      "prompt": "Could you show me how to join a _____ team?",
+      "acceptedAnswers": [
+        "basketball"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách vào đội bóng rổ không?"
+    },
+    {
+      "id": "sports-basketball-q3",
+      "itemId": "sports-basketball",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we play _____ after school.",
+      "acceptedAnswers": [
+        "basketball"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta chơi bóng rổ sau giờ học."
+    },
+    {
+      "id": "sports-basketball-q4",
+      "itemId": "sports-basketball",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to join a _____ team.",
+      "acceptedAnswers": [
+        "basketball"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định vào đội bóng rổ."
+    },
+    {
+      "id": "sports-volleyball-q1",
+      "itemId": "sports-volleyball",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to play _____ on the beach.",
+      "acceptedAnswers": [
+        "volleyball"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn chơi bóng chuyền trên biển."
+    },
+    {
+      "id": "sports-volleyball-q2",
+      "itemId": "sports-volleyball",
+      "type": "cloze",
+      "prompt": "Could you show me how to practise _____ at school?",
+      "acceptedAnswers": [
+        "volleyball"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách tập bóng chuyền ở trường không?"
+    },
+    {
+      "id": "sports-volleyball-q3",
+      "itemId": "sports-volleyball",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we play _____ on the beach.",
+      "acceptedAnswers": [
+        "volleyball"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta chơi bóng chuyền trên biển."
+    },
+    {
+      "id": "sports-volleyball-q4",
+      "itemId": "sports-volleyball",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to practise _____ at school.",
+      "acceptedAnswers": [
+        "volleyball"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định tập bóng chuyền ở trường."
+    },
+    {
+      "id": "sports-tennis-q1",
+      "itemId": "sports-tennis",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to play _____ at the club.",
+      "acceptedAnswers": [
+        "tennis"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn chơi quần vợt ở câu lạc bộ."
+    },
+    {
+      "id": "sports-tennis-q2",
+      "itemId": "sports-tennis",
+      "type": "cloze",
+      "prompt": "Could you show me how to take a _____ lesson?",
+      "acceptedAnswers": [
+        "tennis"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học buổi quần vợt không?"
+    },
+    {
+      "id": "sports-tennis-q3",
+      "itemId": "sports-tennis",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we play _____ at the club.",
+      "acceptedAnswers": [
+        "tennis"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta chơi quần vợt ở câu lạc bộ."
+    },
+    {
+      "id": "sports-tennis-q4",
+      "itemId": "sports-tennis",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to take a _____ lesson.",
+      "acceptedAnswers": [
+        "tennis"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định học buổi quần vợt."
+    },
+    {
+      "id": "sports-badminton-q1",
+      "itemId": "sports-badminton",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to play _____ indoors.",
+      "acceptedAnswers": [
+        "badminton"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn chơi cầu lông trong nhà."
+    },
+    {
+      "id": "sports-badminton-q2",
+      "itemId": "sports-badminton",
+      "type": "cloze",
+      "prompt": "Could you show me how to buy a racket for _____?",
+      "acceptedAnswers": [
+        "badminton"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mua vợt cầu lông không?"
+    },
+    {
+      "id": "sports-badminton-q3",
+      "itemId": "sports-badminton",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we play _____ indoors.",
+      "acceptedAnswers": [
+        "badminton"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta chơi cầu lông trong nhà."
+    },
+    {
+      "id": "sports-badminton-q4",
+      "itemId": "sports-badminton",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to buy a racket for _____.",
+      "acceptedAnswers": [
+        "badminton"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định mua vợt cầu lông."
+    },
+    {
+      "id": "sports-swimming-q1",
+      "itemId": "sports-swimming",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ at the pool.",
+      "acceptedAnswers": [
+        "swimming"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi bơi lội ở hồ."
+    },
+    {
+      "id": "sports-swimming-q2",
+      "itemId": "sports-swimming",
+      "type": "cloze",
+      "prompt": "Could you show me how to learn safe _____ techniques?",
+      "acceptedAnswers": [
+        "swimming"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học kỹ thuật bơi lội an toàn không?"
+    },
+    {
+      "id": "sports-swimming-q3",
+      "itemId": "sports-swimming",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ at the pool.",
+      "acceptedAnswers": [
+        "swimming"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi bơi lội ở hồ."
+    },
+    {
+      "id": "sports-swimming-q4",
+      "itemId": "sports-swimming",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to learn safe _____ techniques.",
+      "acceptedAnswers": [
+        "swimming"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định học kỹ thuật bơi lội an toàn."
+    },
+    {
+      "id": "sports-cycling-q1",
+      "itemId": "sports-cycling",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ in the countryside.",
+      "acceptedAnswers": [
+        "cycling"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi đạp xe ở vùng quê."
+    },
+    {
+      "id": "sports-cycling-q2",
+      "itemId": "sports-cycling",
+      "type": "cloze",
+      "prompt": "Could you show me how to wear a helmet when _____?",
+      "acceptedAnswers": [
+        "cycling"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đội mũ khi đạp xe không?"
+    },
+    {
+      "id": "sports-cycling-q3",
+      "itemId": "sports-cycling",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ in the countryside.",
+      "acceptedAnswers": [
+        "cycling"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi đạp xe ở vùng quê."
+    },
+    {
+      "id": "sports-cycling-q4",
+      "itemId": "sports-cycling",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to wear a helmet when _____.",
+      "acceptedAnswers": [
+        "cycling"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định đội mũ khi đạp xe."
+    },
+    {
+      "id": "sports-running-q1",
+      "itemId": "sports-running",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to go _____ before work.",
+      "acceptedAnswers": [
+        "running"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn đi chạy bộ trước giờ làm."
+    },
+    {
+      "id": "sports-running-q2",
+      "itemId": "sports-running",
+      "type": "cloze",
+      "prompt": "Could you show me how to choose shoes for _____?",
+      "acceptedAnswers": [
+        "running"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chọn giày chạy bộ không?"
+    },
+    {
+      "id": "sports-running-q3",
+      "itemId": "sports-running",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we go _____ before work.",
+      "acceptedAnswers": [
+        "running"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta đi chạy bộ trước giờ làm."
+    },
+    {
+      "id": "sports-running-q4",
+      "itemId": "sports-running",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to choose shoes for _____.",
+      "acceptedAnswers": [
+        "running"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định chọn giày chạy bộ."
+    },
+    {
+      "id": "sports-yoga-q1",
+      "itemId": "sports-yoga",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to practise _____ at home.",
+      "acceptedAnswers": [
+        "yoga"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn tập yoga ở nhà."
+    },
+    {
+      "id": "sports-yoga-q2",
+      "itemId": "sports-yoga",
+      "type": "cloze",
+      "prompt": "Could you show me how to join a beginner _____ class?",
+      "acceptedAnswers": [
+        "yoga"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách vào lớp yoga cơ bản không?"
+    },
+    {
+      "id": "sports-yoga-q3",
+      "itemId": "sports-yoga",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we practise _____ at home.",
+      "acceptedAnswers": [
+        "yoga"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta tập yoga ở nhà."
+    },
+    {
+      "id": "sports-yoga-q4",
+      "itemId": "sports-yoga",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to join a beginner _____ class.",
+      "acceptedAnswers": [
+        "yoga"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định vào lớp yoga cơ bản."
+    },
+    {
+      "id": "sports-boxing-q1",
+      "itemId": "sports-boxing",
+      "type": "cloze",
+      "prompt": "At our next practice, I want to learn _____ at the gym.",
+      "acceptedAnswers": [
+        "boxing"
+      ],
+      "explanationVi": "Ở buổi tập tới, tôi muốn học quyền anh tại phòng tập."
+    },
+    {
+      "id": "sports-boxing-q2",
+      "itemId": "sports-boxing",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a live _____ match?",
+      "acceptedAnswers": [
+        "boxing"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem trực tiếp trận quyền anh không?"
+    },
+    {
+      "id": "sports-boxing-q3",
+      "itemId": "sports-boxing",
+      "type": "cloze",
+      "prompt": "Our instructor suggested that we learn _____ at the gym.",
+      "acceptedAnswers": [
+        "boxing"
+      ],
+      "explanationVi": "Người hướng dẫn gợi ý chúng ta học quyền anh tại phòng tập."
+    },
+    {
+      "id": "sports-boxing-q4",
+      "itemId": "sports-boxing",
+      "type": "cloze",
+      "prompt": "This weekend, we plan to watch a live _____ match.",
+      "acceptedAnswers": [
+        "boxing"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta định xem trực tiếp trận quyền anh."
+    }
+  ]
+}

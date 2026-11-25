@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 2,
+  "id": "public-transport",
+  "topicId": "transport",
+  "title": "Public transport",
+  "description": "Phương tiện công cộng",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "public-transport-bus",
+      "term": "bus",
+      "meaningVi": "xe buýt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to catch a bus to work.",
+          "translation": "Tôi cần đón xe buýt đi làm."
+        },
+        {
+          "text": "I plan to wait for the last bus.",
+          "translation": "Tôi định đợi xe buýt cuối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "catch a bus to work",
+          "translation": "đón xe buýt đi làm"
+        },
+        {
+          "text": "wait for the last bus",
+          "translation": "đợi xe buýt cuối"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-train",
+      "term": "train",
+      "meaningVi": "tàu hỏa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take a train to the city.",
+          "translation": "Tôi cần đi tàu hỏa đến thành phố."
+        },
+        {
+          "text": "I plan to check when the next train leaves.",
+          "translation": "Tôi định kiểm tra giờ tàu hỏa tiếp theo."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a train to the city",
+          "translation": "đi tàu hỏa đến thành phố"
+        },
+        {
+          "text": "check when the next train leaves",
+          "translation": "kiểm tra giờ tàu hỏa tiếp theo"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-tram",
+      "term": "tram",
+      "meaningVi": "tàu điện mặt đất",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take a tram across town.",
+          "translation": "Tôi cần đi tàu điện mặt đất qua thị trấn."
+        },
+        {
+          "text": "I plan to wait for the tram at the stop.",
+          "translation": "Tôi định đợi tàu điện mặt đất tại trạm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a tram across town",
+          "translation": "đi tàu điện mặt đất qua thị trấn"
+        },
+        {
+          "text": "wait for the tram at the stop",
+          "translation": "đợi tàu điện mặt đất tại trạm"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-underground",
+      "term": "underground",
+      "meaningVi": "tàu điện ngầm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take the underground to the museum.",
+          "translation": "Tôi cần đi tàu điện ngầm đến bảo tàng."
+        },
+        {
+          "text": "I plan to find the nearest underground station.",
+          "translation": "Tôi định tìm ga tàu điện ngầm gần nhất."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take the underground to the museum",
+          "translation": "đi tàu điện ngầm đến bảo tàng"
+        },
+        {
+          "text": "find the nearest underground station",
+          "translation": "tìm ga tàu điện ngầm gần nhất"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-ferry",
+      "term": "ferry",
+      "meaningVi": "phà",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to catch a ferry to the island.",
+          "translation": "Tôi cần đón phà ra đảo."
+        },
+        {
+          "text": "I plan to buy a ticket for the morning ferry.",
+          "translation": "Tôi định mua vé phà buổi sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "catch a ferry to the island",
+          "translation": "đón phà ra đảo"
+        },
+        {
+          "text": "buy a ticket for the morning ferry",
+          "translation": "mua vé phà buổi sáng"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-taxi",
+      "term": "taxi",
+      "meaningVi": "taxi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to book a taxi to the hotel.",
+          "translation": "Tôi cần đặt taxi về khách sạn."
+        },
+        {
+          "text": "I plan to share a taxi with a friend.",
+          "translation": "Tôi định đi chung taxi với bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a taxi to the hotel",
+          "translation": "đặt taxi về khách sạn"
+        },
+        {
+          "text": "share a taxi with a friend",
+          "translation": "đi chung taxi với bạn"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-bus-stop",
+      "term": "bus stop",
+      "meaningVi": "trạm xe buýt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to walk to the nearest bus stop.",
+          "translation": "Tôi cần đi đến trạm xe buýt gần nhất."
+        },
+        {
+          "text": "I plan to check the timetable at the bus stop.",
+          "translation": "Tôi định xem lịch ở trạm xe buýt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk to the nearest bus stop",
+          "translation": "đi đến trạm xe buýt gần nhất"
+        },
+        {
+          "text": "check the timetable at the bus stop",
+          "translation": "xem lịch ở trạm xe buýt"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-platform",
+      "term": "platform",
+      "meaningVi": "sân ga",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to wait on the correct platform.",
+          "translation": "Tôi cần đợi đúng sân ga."
+        },
+        {
+          "text": "I plan to check the number of the platform.",
+          "translation": "Tôi định kiểm tra số sân ga."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wait on the correct platform",
+          "translation": "đợi đúng sân ga"
+        },
+        {
+          "text": "check the number of the platform",
+          "translation": "kiểm tra số sân ga"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-ticket",
+      "term": "ticket",
+      "meaningVi": "vé",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to buy a return ticket.",
+          "translation": "Tôi cần mua vé khứ hồi."
+        },
+        {
+          "text": "I plan to show my ticket to the driver.",
+          "translation": "Tôi định đưa vé cho tài xế."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a return ticket",
+          "translation": "mua vé khứ hồi"
+        },
+        {
+          "text": "show my ticket to the driver",
+          "translation": "đưa vé cho tài xế"
+        }
+      ]
+    },
+    {
+      "id": "public-transport-fare",
+      "term": "fare",
+      "meaningVi": "giá vé",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the bus fare.",
+          "translation": "Tôi cần kiểm tra giá vé xe buýt."
+        },
+        {
+          "text": "I plan to pay the correct fare.",
+          "translation": "Tôi định trả đúng giá vé."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the bus fare",
+          "translation": "kiểm tra giá vé xe buýt"
+        },
+        {
+          "text": "pay the correct fare",
+          "translation": "trả đúng giá vé"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "public-transport-bus-q1",
+      "itemId": "public-transport-bus",
+      "type": "cloze",
+      "prompt": "For this journey, I need to catch a _____ to work.",
+      "acceptedAnswers": [
+        "bus"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đón xe buýt đi làm."
+    },
+    {
+      "id": "public-transport-bus-q2",
+      "itemId": "public-transport-bus",
+      "type": "cloze",
+      "prompt": "Could you help me wait for the last _____?",
+      "acceptedAnswers": [
+        "bus"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi xe buýt cuối không?"
+    },
+    {
+      "id": "public-transport-bus-q3",
+      "itemId": "public-transport-bus",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to catch a _____ to work.",
+      "acceptedAnswers": [
+        "bus"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đón xe buýt đi làm."
+    },
+    {
+      "id": "public-transport-bus-q4",
+      "itemId": "public-transport-bus",
+      "type": "cloze",
+      "prompt": "Next time, I will wait for the last _____.",
+      "acceptedAnswers": [
+        "bus"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi xe buýt cuối."
+    },
+    {
+      "id": "public-transport-train-q1",
+      "itemId": "public-transport-train",
+      "type": "cloze",
+      "prompt": "For this journey, I need to take a _____ to the city.",
+      "acceptedAnswers": [
+        "train"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi tàu hỏa đến thành phố."
+    },
+    {
+      "id": "public-transport-train-q2",
+      "itemId": "public-transport-train",
+      "type": "cloze",
+      "prompt": "Could you help me check when the next _____ leaves?",
+      "acceptedAnswers": [
+        "train"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra giờ tàu hỏa tiếp theo không?"
+    },
+    {
+      "id": "public-transport-train-q3",
+      "itemId": "public-transport-train",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to take a _____ to the city.",
+      "acceptedAnswers": [
+        "train"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi tàu hỏa đến thành phố."
+    },
+    {
+      "id": "public-transport-train-q4",
+      "itemId": "public-transport-train",
+      "type": "cloze",
+      "prompt": "Next time, I will check when the next _____ leaves.",
+      "acceptedAnswers": [
+        "train"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra giờ tàu hỏa tiếp theo."
+    },
+    {
+      "id": "public-transport-tram-q1",
+      "itemId": "public-transport-tram",
+      "type": "cloze",
+      "prompt": "For this journey, I need to take a _____ across town.",
+      "acceptedAnswers": [
+        "tram"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi tàu điện mặt đất qua thị trấn."
+    },
+    {
+      "id": "public-transport-tram-q2",
+      "itemId": "public-transport-tram",
+      "type": "cloze",
+      "prompt": "Could you help me wait for the _____ at the stop?",
+      "acceptedAnswers": [
+        "tram"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi tàu điện mặt đất tại trạm không?"
+    },
+    {
+      "id": "public-transport-tram-q3",
+      "itemId": "public-transport-tram",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to take a _____ across town.",
+      "acceptedAnswers": [
+        "tram"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi tàu điện mặt đất qua thị trấn."
+    },
+    {
+      "id": "public-transport-tram-q4",
+      "itemId": "public-transport-tram",
+      "type": "cloze",
+      "prompt": "Next time, I will wait for the _____ at the stop.",
+      "acceptedAnswers": [
+        "tram"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi tàu điện mặt đất tại trạm."
+    },
+    {
+      "id": "public-transport-underground-q1",
+      "itemId": "public-transport-underground",
+      "type": "cloze",
+      "prompt": "For this journey, I need to take the _____ to the museum.",
+      "acceptedAnswers": [
+        "underground",
+        "subway"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi tàu điện ngầm đến bảo tàng."
+    },
+    {
+      "id": "public-transport-underground-q2",
+      "itemId": "public-transport-underground",
+      "type": "cloze",
+      "prompt": "Could you help me find the nearest _____ station?",
+      "acceptedAnswers": [
+        "underground",
+        "subway"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm ga tàu điện ngầm gần nhất không?"
+    },
+    {
+      "id": "public-transport-underground-q3",
+      "itemId": "public-transport-underground",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to take the _____ to the museum.",
+      "acceptedAnswers": [
+        "underground",
+        "subway"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi tàu điện ngầm đến bảo tàng."
+    },
+    {
+      "id": "public-transport-underground-q4",
+      "itemId": "public-transport-underground",
+      "type": "cloze",
+      "prompt": "Next time, I will find the nearest _____ station.",
+      "acceptedAnswers": [
+        "underground",
+        "subway"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm ga tàu điện ngầm gần nhất."
+    },
+    {
+      "id": "public-transport-ferry-q1",
+      "itemId": "public-transport-ferry",
+      "type": "cloze",
+      "prompt": "For this journey, I need to catch a _____ to the island.",
+      "acceptedAnswers": [
+        "ferry"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đón phà ra đảo."
+    },
+    {
+      "id": "public-transport-ferry-q2",
+      "itemId": "public-transport-ferry",
+      "type": "cloze",
+      "prompt": "Could you help me buy a ticket for the morning _____?",
+      "acceptedAnswers": [
+        "ferry"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua vé phà buổi sáng không?"
+    },
+    {
+      "id": "public-transport-ferry-q3",
+      "itemId": "public-transport-ferry",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to catch a _____ to the island.",
+      "acceptedAnswers": [
+        "ferry"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đón phà ra đảo."
+    },
+    {
+      "id": "public-transport-ferry-q4",
+      "itemId": "public-transport-ferry",
+      "type": "cloze",
+      "prompt": "Next time, I will buy a ticket for the morning _____.",
+      "acceptedAnswers": [
+        "ferry"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mua vé phà buổi sáng."
+    },
+    {
+      "id": "public-transport-taxi-q1",
+      "itemId": "public-transport-taxi",
+      "type": "cloze",
+      "prompt": "For this journey, I need to book a _____ to the hotel.",
+      "acceptedAnswers": [
+        "taxi"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đặt taxi về khách sạn."
+    },
+    {
+      "id": "public-transport-taxi-q2",
+      "itemId": "public-transport-taxi",
+      "type": "cloze",
+      "prompt": "Could you help me share a _____ with a friend?",
+      "acceptedAnswers": [
+        "taxi"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi chung taxi với bạn không?"
+    },
+    {
+      "id": "public-transport-taxi-q3",
+      "itemId": "public-transport-taxi",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to book a _____ to the hotel.",
+      "acceptedAnswers": [
+        "taxi"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đặt taxi về khách sạn."
+    },
+    {
+      "id": "public-transport-taxi-q4",
+      "itemId": "public-transport-taxi",
+      "type": "cloze",
+      "prompt": "Next time, I will share a _____ with a friend.",
+      "acceptedAnswers": [
+        "taxi"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi chung taxi với bạn."
+    },
+    {
+      "id": "public-transport-bus-stop-q1",
+      "itemId": "public-transport-bus-stop",
+      "type": "cloze",
+      "prompt": "For this journey, I need to walk to the nearest _____.",
+      "acceptedAnswers": [
+        "bus stop"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi đến trạm xe buýt gần nhất."
+    },
+    {
+      "id": "public-transport-bus-stop-q2",
+      "itemId": "public-transport-bus-stop",
+      "type": "cloze",
+      "prompt": "Could you help me check the timetable at the _____?",
+      "acceptedAnswers": [
+        "bus stop"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xem lịch ở trạm xe buýt không?"
+    },
+    {
+      "id": "public-transport-bus-stop-q3",
+      "itemId": "public-transport-bus-stop",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to walk to the nearest _____.",
+      "acceptedAnswers": [
+        "bus stop"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi đến trạm xe buýt gần nhất."
+    },
+    {
+      "id": "public-transport-bus-stop-q4",
+      "itemId": "public-transport-bus-stop",
+      "type": "cloze",
+      "prompt": "Next time, I will check the timetable at the _____.",
+      "acceptedAnswers": [
+        "bus stop"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xem lịch ở trạm xe buýt."
+    },
+    {
+      "id": "public-transport-platform-q1",
+      "itemId": "public-transport-platform",
+      "type": "cloze",
+      "prompt": "For this journey, I need to wait on the correct _____.",
+      "acceptedAnswers": [
+        "platform"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đợi đúng sân ga."
+    },
+    {
+      "id": "public-transport-platform-q2",
+      "itemId": "public-transport-platform",
+      "type": "cloze",
+      "prompt": "Could you help me check the number of the _____?",
+      "acceptedAnswers": [
+        "platform"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra số sân ga không?"
+    },
+    {
+      "id": "public-transport-platform-q3",
+      "itemId": "public-transport-platform",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to wait on the correct _____.",
+      "acceptedAnswers": [
+        "platform"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đợi đúng sân ga."
+    },
+    {
+      "id": "public-transport-platform-q4",
+      "itemId": "public-transport-platform",
+      "type": "cloze",
+      "prompt": "Next time, I will check the number of the _____.",
+      "acceptedAnswers": [
+        "platform"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra số sân ga."
+    },
+    {
+      "id": "public-transport-ticket-q1",
+      "itemId": "public-transport-ticket",
+      "type": "cloze",
+      "prompt": "For this journey, I need to buy a return _____.",
+      "acceptedAnswers": [
+        "ticket"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần mua vé khứ hồi."
+    },
+    {
+      "id": "public-transport-ticket-q2",
+      "itemId": "public-transport-ticket",
+      "type": "cloze",
+      "prompt": "Could you help me show my _____ to the driver?",
+      "acceptedAnswers": [
+        "ticket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đưa vé cho tài xế không?"
+    },
+    {
+      "id": "public-transport-ticket-q3",
+      "itemId": "public-transport-ticket",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to buy a return _____.",
+      "acceptedAnswers": [
+        "ticket"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn mua vé khứ hồi."
+    },
+    {
+      "id": "public-transport-ticket-q4",
+      "itemId": "public-transport-ticket",
+      "type": "cloze",
+      "prompt": "Next time, I will show my _____ to the driver.",
+      "acceptedAnswers": [
+        "ticket"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đưa vé cho tài xế."
+    },
+    {
+      "id": "public-transport-fare-q1",
+      "itemId": "public-transport-fare",
+      "type": "cloze",
+      "prompt": "For this journey, I need to check the bus _____.",
+      "acceptedAnswers": [
+        "fare"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần kiểm tra giá vé xe buýt."
+    },
+    {
+      "id": "public-transport-fare-q2",
+      "itemId": "public-transport-fare",
+      "type": "cloze",
+      "prompt": "Could you help me pay the correct _____?",
+      "acceptedAnswers": [
+        "fare"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả đúng giá vé không?"
+    },
+    {
+      "id": "public-transport-fare-q3",
+      "itemId": "public-transport-fare",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to check the bus _____.",
+      "acceptedAnswers": [
+        "fare"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn kiểm tra giá vé xe buýt."
+    },
+    {
+      "id": "public-transport-fare-q4",
+      "itemId": "public-transport-fare",
+      "type": "cloze",
+      "prompt": "Next time, I will pay the correct _____.",
+      "acceptedAnswers": [
+        "fare"
+      ],
+      "explanationVi": "Lần sau tôi sẽ trả đúng giá vé."
+    }
+  ]
+}

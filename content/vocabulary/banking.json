@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "banking",
+  "topicId": "places",
+  "title": "At the bank",
+  "description": "Ở ngân hàng",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "banking-bank",
+      "term": "bank",
+      "meaningVi": "ngân hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to open an account at the bank.",
+          "translation": "Tôi muốn mở tài khoản tại ngân hàng."
+        },
+        {
+          "text": "I need to visit the bank before it closes.",
+          "translation": "Tôi cần ghé ngân hàng trước khi đóng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "open an account at the bank",
+          "translation": "mở tài khoản tại ngân hàng"
+        },
+        {
+          "text": "visit the bank before it closes",
+          "translation": "ghé ngân hàng trước khi đóng"
+        }
+      ]
+    },
+    {
+      "id": "banking-bank-account",
+      "term": "bank account",
+      "meaningVi": "tài khoản ngân hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to open a bank account online.",
+          "translation": "Tôi muốn mở tài khoản ngân hàng trực tuyến."
+        },
+        {
+          "text": "I need to check my bank account balance.",
+          "translation": "Tôi cần kiểm tra số dư tài khoản ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "open a bank account online",
+          "translation": "mở tài khoản ngân hàng trực tuyến"
+        },
+        {
+          "text": "check my bank account balance",
+          "translation": "kiểm tra số dư tài khoản ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "banking-savings-account",
+      "term": "savings account",
+      "meaningVi": "tài khoản tiết kiệm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to put money in a savings account.",
+          "translation": "Tôi muốn gửi tiền vào tài khoản tiết kiệm."
+        },
+        {
+          "text": "I need to compare interest on a savings account.",
+          "translation": "Tôi cần so sánh lãi tài khoản tiết kiệm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put money in a savings account",
+          "translation": "gửi tiền vào tài khoản tiết kiệm"
+        },
+        {
+          "text": "compare interest on a savings account",
+          "translation": "so sánh lãi tài khoản tiết kiệm"
+        }
+      ]
+    },
+    {
+      "id": "banking-atm",
+      "term": "ATM",
+      "meaningVi": "máy rút tiền tự động",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to find an ATM nearby.",
+          "translation": "Tôi muốn tìm máy rút tiền tự động gần đây."
+        },
+        {
+          "text": "I need to withdraw money from an ATM.",
+          "translation": "Tôi cần rút tiền từ máy rút tiền tự động."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find an ATM nearby",
+          "translation": "tìm máy rút tiền tự động gần đây"
+        },
+        {
+          "text": "withdraw money from an ATM",
+          "translation": "rút tiền từ máy rút tiền tự động"
+        }
+      ]
+    },
+    {
+      "id": "banking-balance",
+      "term": "balance",
+      "meaningVi": "số dư",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check my account balance.",
+          "translation": "Tôi muốn kiểm tra số dư tài khoản."
+        },
+        {
+          "text": "I need to keep enough money in my balance.",
+          "translation": "Tôi cần giữ đủ tiền trong số dư."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check my account balance",
+          "translation": "kiểm tra số dư tài khoản"
+        },
+        {
+          "text": "keep enough money in my balance",
+          "translation": "giữ đủ tiền trong số dư"
+        }
+      ]
+    },
+    {
+      "id": "banking-bank-transfer",
+      "term": "bank transfer",
+      "meaningVi": "chuyển khoản ngân hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to make a bank transfer to my landlord.",
+          "translation": "Tôi muốn thực hiện chuyển khoản ngân hàng cho chủ nhà."
+        },
+        {
+          "text": "I need to check the details of a bank transfer.",
+          "translation": "Tôi cần kiểm tra chi tiết chuyển khoản ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make a bank transfer to my landlord",
+          "translation": "thực hiện chuyển khoản ngân hàng cho chủ nhà"
+        },
+        {
+          "text": "check the details of a bank transfer",
+          "translation": "kiểm tra chi tiết chuyển khoản ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "banking-withdrawal",
+      "term": "withdrawal",
+      "meaningVi": "lần rút tiền",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to make a cash withdrawal.",
+          "translation": "Tôi muốn thực hiện lần rút tiền mặt."
+        },
+        {
+          "text": "I need to check the fee for a withdrawal.",
+          "translation": "Tôi cần kiểm tra phí lần rút tiền."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "make a cash withdrawal",
+          "translation": "thực hiện lần rút tiền mặt"
+        },
+        {
+          "text": "check the fee for a withdrawal",
+          "translation": "kiểm tra phí lần rút tiền"
+        }
+      ]
+    },
+    {
+      "id": "banking-transaction",
+      "term": "transaction",
+      "meaningVi": "giao dịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check a recent transaction.",
+          "translation": "Tôi muốn kiểm tra giao dịch gần đây."
+        },
+        {
+          "text": "I need to report an unknown transaction.",
+          "translation": "Tôi cần báo giao dịch không rõ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check a recent transaction",
+          "translation": "kiểm tra giao dịch gần đây"
+        },
+        {
+          "text": "report an unknown transaction",
+          "translation": "báo giao dịch không rõ"
+        }
+      ]
+    },
+    {
+      "id": "banking-pin",
+      "term": "PIN",
+      "meaningVi": "mã PIN",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to enter my PIN privately.",
+          "translation": "Tôi muốn nhập mã PIN riêng tư."
+        },
+        {
+          "text": "I need to change my PIN at the bank.",
+          "translation": "Tôi cần đổi mã PIN tại ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "enter my PIN privately",
+          "translation": "nhập mã PIN riêng tư"
+        },
+        {
+          "text": "change my PIN at the bank",
+          "translation": "đổi mã PIN tại ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "banking-fee",
+      "term": "fee",
+      "meaningVi": "phí",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask about the monthly fee.",
+          "translation": "Tôi muốn hỏi phí hằng tháng."
+        },
+        {
+          "text": "I need to pay the service fee.",
+          "translation": "Tôi cần trả phí dịch vụ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask about the monthly fee",
+          "translation": "hỏi phí hằng tháng"
+        },
+        {
+          "text": "pay the service fee",
+          "translation": "trả phí dịch vụ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "banking-bank-q1",
+      "itemId": "banking-bank",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to open an account at the _____.",
+      "acceptedAnswers": [
+        "bank"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mở tài khoản tại ngân hàng."
+    },
+    {
+      "id": "banking-bank-q2",
+      "itemId": "banking-bank",
+      "type": "cloze",
+      "prompt": "Could you help me visit the _____ before it closes?",
+      "acceptedAnswers": [
+        "bank"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ghé ngân hàng trước khi đóng không?"
+    },
+    {
+      "id": "banking-bank-q3",
+      "itemId": "banking-bank",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to open an account at the _____.",
+      "acceptedAnswers": [
+        "bank"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mở tài khoản tại ngân hàng."
+    },
+    {
+      "id": "banking-bank-q4",
+      "itemId": "banking-bank",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will visit the _____ before it closes.",
+      "acceptedAnswers": [
+        "bank"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ ghé ngân hàng trước khi đóng."
+    },
+    {
+      "id": "banking-bank-account-q1",
+      "itemId": "banking-bank-account",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to open a _____ online.",
+      "acceptedAnswers": [
+        "bank account"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mở tài khoản ngân hàng trực tuyến."
+    },
+    {
+      "id": "banking-bank-account-q2",
+      "itemId": "banking-bank-account",
+      "type": "cloze",
+      "prompt": "Could you help me check my _____ balance?",
+      "acceptedAnswers": [
+        "bank account"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra số dư tài khoản ngân hàng không?"
+    },
+    {
+      "id": "banking-bank-account-q3",
+      "itemId": "banking-bank-account",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to open a _____ online.",
+      "acceptedAnswers": [
+        "bank account"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mở tài khoản ngân hàng trực tuyến."
+    },
+    {
+      "id": "banking-bank-account-q4",
+      "itemId": "banking-bank-account",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check my _____ balance.",
+      "acceptedAnswers": [
+        "bank account"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra số dư tài khoản ngân hàng."
+    },
+    {
+      "id": "banking-savings-account-q1",
+      "itemId": "banking-savings-account",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to put money in a _____.",
+      "acceptedAnswers": [
+        "savings account"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định gửi tiền vào tài khoản tiết kiệm."
+    },
+    {
+      "id": "banking-savings-account-q2",
+      "itemId": "banking-savings-account",
+      "type": "cloze",
+      "prompt": "Could you help me compare interest on a _____?",
+      "acceptedAnswers": [
+        "savings account"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi so sánh lãi tài khoản tiết kiệm không?"
+    },
+    {
+      "id": "banking-savings-account-q3",
+      "itemId": "banking-savings-account",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to put money in a _____.",
+      "acceptedAnswers": [
+        "savings account"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn gửi tiền vào tài khoản tiết kiệm."
+    },
+    {
+      "id": "banking-savings-account-q4",
+      "itemId": "banking-savings-account",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will compare interest on a _____.",
+      "acceptedAnswers": [
+        "savings account"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ so sánh lãi tài khoản tiết kiệm."
+    },
+    {
+      "id": "banking-atm-q1",
+      "itemId": "banking-atm",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to find an _____ nearby.",
+      "acceptedAnswers": [
+        "ATM"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định tìm máy rút tiền tự động gần đây."
+    },
+    {
+      "id": "banking-atm-q2",
+      "itemId": "banking-atm",
+      "type": "cloze",
+      "prompt": "Could you help me withdraw money from an _____?",
+      "acceptedAnswers": [
+        "ATM"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rút tiền từ máy rút tiền tự động không?"
+    },
+    {
+      "id": "banking-atm-q3",
+      "itemId": "banking-atm",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to find an _____ nearby.",
+      "acceptedAnswers": [
+        "ATM"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn tìm máy rút tiền tự động gần đây."
+    },
+    {
+      "id": "banking-atm-q4",
+      "itemId": "banking-atm",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will withdraw money from an _____.",
+      "acceptedAnswers": [
+        "ATM"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ rút tiền từ máy rút tiền tự động."
+    },
+    {
+      "id": "banking-balance-q1",
+      "itemId": "banking-balance",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check my account _____.",
+      "acceptedAnswers": [
+        "balance"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra số dư tài khoản."
+    },
+    {
+      "id": "banking-balance-q2",
+      "itemId": "banking-balance",
+      "type": "cloze",
+      "prompt": "Could you help me keep enough money in my _____?",
+      "acceptedAnswers": [
+        "balance"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ đủ tiền trong số dư không?"
+    },
+    {
+      "id": "banking-balance-q3",
+      "itemId": "banking-balance",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check my account _____.",
+      "acceptedAnswers": [
+        "balance"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra số dư tài khoản."
+    },
+    {
+      "id": "banking-balance-q4",
+      "itemId": "banking-balance",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will keep enough money in my _____.",
+      "acceptedAnswers": [
+        "balance"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ giữ đủ tiền trong số dư."
+    },
+    {
+      "id": "banking-bank-transfer-q1",
+      "itemId": "banking-bank-transfer",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to make a _____ to my landlord.",
+      "acceptedAnswers": [
+        "bank transfer"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thực hiện chuyển khoản ngân hàng cho chủ nhà."
+    },
+    {
+      "id": "banking-bank-transfer-q2",
+      "itemId": "banking-bank-transfer",
+      "type": "cloze",
+      "prompt": "Could you help me check the details of a _____?",
+      "acceptedAnswers": [
+        "bank transfer"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra chi tiết chuyển khoản ngân hàng không?"
+    },
+    {
+      "id": "banking-bank-transfer-q3",
+      "itemId": "banking-bank-transfer",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to make a _____ to my landlord.",
+      "acceptedAnswers": [
+        "bank transfer"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thực hiện chuyển khoản ngân hàng cho chủ nhà."
+    },
+    {
+      "id": "banking-bank-transfer-q4",
+      "itemId": "banking-bank-transfer",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check the details of a _____.",
+      "acceptedAnswers": [
+        "bank transfer"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra chi tiết chuyển khoản ngân hàng."
+    },
+    {
+      "id": "banking-withdrawal-q1",
+      "itemId": "banking-withdrawal",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to make a cash _____.",
+      "acceptedAnswers": [
+        "withdrawal"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thực hiện lần rút tiền mặt."
+    },
+    {
+      "id": "banking-withdrawal-q2",
+      "itemId": "banking-withdrawal",
+      "type": "cloze",
+      "prompt": "Could you help me check the fee for a _____?",
+      "acceptedAnswers": [
+        "withdrawal"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra phí lần rút tiền không?"
+    },
+    {
+      "id": "banking-withdrawal-q3",
+      "itemId": "banking-withdrawal",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to make a cash _____.",
+      "acceptedAnswers": [
+        "withdrawal"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thực hiện lần rút tiền mặt."
+    },
+    {
+      "id": "banking-withdrawal-q4",
+      "itemId": "banking-withdrawal",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check the fee for a _____.",
+      "acceptedAnswers": [
+        "withdrawal"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra phí lần rút tiền."
+    },
+    {
+      "id": "banking-transaction-q1",
+      "itemId": "banking-transaction",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check a recent _____.",
+      "acceptedAnswers": [
+        "transaction"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra giao dịch gần đây."
+    },
+    {
+      "id": "banking-transaction-q2",
+      "itemId": "banking-transaction",
+      "type": "cloze",
+      "prompt": "Could you help me report an unknown _____?",
+      "acceptedAnswers": [
+        "transaction"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi báo giao dịch không rõ không?"
+    },
+    {
+      "id": "banking-transaction-q3",
+      "itemId": "banking-transaction",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check a recent _____.",
+      "acceptedAnswers": [
+        "transaction"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra giao dịch gần đây."
+    },
+    {
+      "id": "banking-transaction-q4",
+      "itemId": "banking-transaction",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will report an unknown _____.",
+      "acceptedAnswers": [
+        "transaction"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ báo giao dịch không rõ."
+    },
+    {
+      "id": "banking-pin-q1",
+      "itemId": "banking-pin",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to enter my _____ privately.",
+      "acceptedAnswers": [
+        "PIN"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định nhập mã PIN riêng tư."
+    },
+    {
+      "id": "banking-pin-q2",
+      "itemId": "banking-pin",
+      "type": "cloze",
+      "prompt": "Could you help me change my _____ at the bank?",
+      "acceptedAnswers": [
+        "PIN"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đổi mã PIN tại ngân hàng không?"
+    },
+    {
+      "id": "banking-pin-q3",
+      "itemId": "banking-pin",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to enter my _____ privately.",
+      "acceptedAnswers": [
+        "PIN"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn nhập mã PIN riêng tư."
+    },
+    {
+      "id": "banking-pin-q4",
+      "itemId": "banking-pin",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will change my _____ at the bank.",
+      "acceptedAnswers": [
+        "PIN"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ đổi mã PIN tại ngân hàng."
+    },
+    {
+      "id": "banking-fee-q1",
+      "itemId": "banking-fee",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to ask about the monthly _____.",
+      "acceptedAnswers": [
+        "fee"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định hỏi phí hằng tháng."
+    },
+    {
+      "id": "banking-fee-q2",
+      "itemId": "banking-fee",
+      "type": "cloze",
+      "prompt": "Could you help me pay the service _____?",
+      "acceptedAnswers": [
+        "fee"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả phí dịch vụ không?"
+    },
+    {
+      "id": "banking-fee-q3",
+      "itemId": "banking-fee",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to ask about the monthly _____.",
+      "acceptedAnswers": [
+        "fee"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn hỏi phí hằng tháng."
+    },
+    {
+      "id": "banking-fee-q4",
+      "itemId": "banking-fee",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will pay the service _____.",
+      "acceptedAnswers": [
+        "fee"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ trả phí dịch vụ."
+    }
+  ]
+}

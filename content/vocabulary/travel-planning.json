@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "travel-planning",
+  "topicId": "travel",
+  "title": "Planning a trip",
+  "description": "Chuẩn bị chuyến đi",
+  "level": "A2",
+  "order": 4,
+  "items": [
+    {
+      "id": "travel-planning-itinerary",
+      "term": "itinerary",
+      "meaningVi": "lịch trình chuyến đi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to plan a simple itinerary.",
+          "translation": "Tôi cần lập lịch trình chuyến đi đơn giản."
+        },
+        {
+          "text": "I would like to share my itinerary with family.",
+          "translation": "Tôi muốn chia sẻ lịch trình chuyến đi với gia đình."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan a simple itinerary",
+          "translation": "lập lịch trình chuyến đi đơn giản"
+        },
+        {
+          "text": "share my itinerary with family",
+          "translation": "chia sẻ lịch trình chuyến đi với gia đình"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-suitcase",
+      "term": "suitcase",
+      "meaningVi": "va li",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to pack my suitcase before the trip.",
+          "translation": "Tôi cần xếp va li trước chuyến đi."
+        },
+        {
+          "text": "I would like to put a label on my suitcase.",
+          "translation": "Tôi muốn dán nhãn va li."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pack my suitcase before the trip",
+          "translation": "xếp va li trước chuyến đi"
+        },
+        {
+          "text": "put a label on my suitcase",
+          "translation": "dán nhãn va li"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-backpack",
+      "term": "backpack",
+      "meaningVi": "ba lô",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to carry a light backpack.",
+          "translation": "Tôi cần mang ba lô nhẹ."
+        },
+        {
+          "text": "I would like to put a water bottle in my backpack.",
+          "translation": "Tôi muốn cho chai nước vào ba lô."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "carry a light backpack",
+          "translation": "mang ba lô nhẹ"
+        },
+        {
+          "text": "put a water bottle in my backpack",
+          "translation": "cho chai nước vào ba lô"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-souvenir",
+      "term": "souvenir",
+      "meaningVi": "quà lưu niệm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to buy a souvenir for a friend.",
+          "translation": "Tôi cần mua quà lưu niệm cho bạn."
+        },
+        {
+          "text": "I would like to choose a local souvenir.",
+          "translation": "Tôi muốn chọn quà lưu niệm địa phương."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a souvenir for a friend",
+          "translation": "mua quà lưu niệm cho bạn"
+        },
+        {
+          "text": "choose a local souvenir",
+          "translation": "chọn quà lưu niệm địa phương"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-tour-guide",
+      "term": "tour guide",
+      "meaningVi": "hướng dẫn viên du lịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to meet the tour guide at the entrance.",
+          "translation": "Tôi cần gặp hướng dẫn viên du lịch ở cửa."
+        },
+        {
+          "text": "I would like to ask the tour guide about local customs.",
+          "translation": "Tôi muốn hỏi hướng dẫn viên du lịch về phong tục."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet the tour guide at the entrance",
+          "translation": "gặp hướng dẫn viên du lịch ở cửa"
+        },
+        {
+          "text": "ask the tour guide about local customs",
+          "translation": "hỏi hướng dẫn viên du lịch về phong tục"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-tourist",
+      "term": "tourist",
+      "meaningVi": "khách du lịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to help a tourist read a map.",
+          "translation": "Tôi cần giúp khách du lịch đọc bản đồ."
+        },
+        {
+          "text": "I would like to give advice to a tourist.",
+          "translation": "Tôi muốn tư vấn khách du lịch."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help a tourist read a map",
+          "translation": "giúp khách du lịch đọc bản đồ"
+        },
+        {
+          "text": "give advice to a tourist",
+          "translation": "tư vấn khách du lịch"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-visa",
+      "term": "visa",
+      "meaningVi": "thị thực",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to apply for a visa.",
+          "translation": "Tôi cần xin thị thực."
+        },
+        {
+          "text": "I would like to check the conditions of my visa.",
+          "translation": "Tôi muốn kiểm tra điều kiện thị thực."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "apply for a visa",
+          "translation": "xin thị thực"
+        },
+        {
+          "text": "check the conditions of my visa",
+          "translation": "kiểm tra điều kiện thị thực"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-travel-insurance",
+      "term": "travel insurance",
+      "meaningVi": "bảo hiểm du lịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to buy travel insurance before leaving.",
+          "translation": "Tôi cần mua bảo hiểm du lịch trước khi đi."
+        },
+        {
+          "text": "I would like to read my travel insurance policy.",
+          "translation": "Tôi muốn đọc hợp đồng bảo hiểm du lịch."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy travel insurance before leaving",
+          "translation": "mua bảo hiểm du lịch trước khi đi"
+        },
+        {
+          "text": "read my travel insurance policy",
+          "translation": "đọc hợp đồng bảo hiểm du lịch"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-exchange-rate",
+      "term": "exchange rate",
+      "meaningVi": "tỷ giá",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the exchange rate before changing money.",
+          "translation": "Tôi cần kiểm tra tỷ giá trước đổi tiền."
+        },
+        {
+          "text": "I would like to compare the exchange rate at two banks.",
+          "translation": "Tôi muốn so tỷ giá hai ngân hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the exchange rate before changing money",
+          "translation": "kiểm tra tỷ giá trước đổi tiền"
+        },
+        {
+          "text": "compare the exchange rate at two banks",
+          "translation": "so tỷ giá hai ngân hàng"
+        }
+      ]
+    },
+    {
+      "id": "travel-planning-destination",
+      "term": "destination",
+      "meaningVi": "điểm đến",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to choose a holiday destination.",
+          "translation": "Tôi cần chọn điểm đến nghỉ dưỡng."
+        },
+        {
+          "text": "I would like to learn about my destination.",
+          "translation": "Tôi muốn tìm hiểu điểm đến."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a holiday destination",
+          "translation": "chọn điểm đến nghỉ dưỡng"
+        },
+        {
+          "text": "learn about my destination",
+          "translation": "tìm hiểu điểm đến"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "travel-planning-itinerary-q1",
+      "itemId": "travel-planning-itinerary",
+      "type": "cloze",
+      "prompt": "On this trip, I need to plan a simple _____.",
+      "acceptedAnswers": [
+        "itinerary"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần lập lịch trình chuyến đi đơn giản."
+    },
+    {
+      "id": "travel-planning-itinerary-q2",
+      "itemId": "travel-planning-itinerary",
+      "type": "cloze",
+      "prompt": "Could you help me share my _____ with family?",
+      "acceptedAnswers": [
+        "itinerary"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chia sẻ lịch trình chuyến đi với gia đình không?"
+    },
+    {
+      "id": "travel-planning-itinerary-q3",
+      "itemId": "travel-planning-itinerary",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to plan a simple _____.",
+      "acceptedAnswers": [
+        "itinerary"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn lập lịch trình chuyến đi đơn giản."
+    },
+    {
+      "id": "travel-planning-itinerary-q4",
+      "itemId": "travel-planning-itinerary",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will share my _____ with family.",
+      "acceptedAnswers": [
+        "itinerary"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ chia sẻ lịch trình chuyến đi với gia đình."
+    },
+    {
+      "id": "travel-planning-suitcase-q1",
+      "itemId": "travel-planning-suitcase",
+      "type": "cloze",
+      "prompt": "On this trip, I need to pack my _____ before the trip.",
+      "acceptedAnswers": [
+        "suitcase"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xếp va li trước chuyến đi."
+    },
+    {
+      "id": "travel-planning-suitcase-q2",
+      "itemId": "travel-planning-suitcase",
+      "type": "cloze",
+      "prompt": "Could you help me put a label on my _____?",
+      "acceptedAnswers": [
+        "suitcase"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dán nhãn va li không?"
+    },
+    {
+      "id": "travel-planning-suitcase-q3",
+      "itemId": "travel-planning-suitcase",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to pack my _____ before the trip.",
+      "acceptedAnswers": [
+        "suitcase"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xếp va li trước chuyến đi."
+    },
+    {
+      "id": "travel-planning-suitcase-q4",
+      "itemId": "travel-planning-suitcase",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will put a label on my _____.",
+      "acceptedAnswers": [
+        "suitcase"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ dán nhãn va li."
+    },
+    {
+      "id": "travel-planning-backpack-q1",
+      "itemId": "travel-planning-backpack",
+      "type": "cloze",
+      "prompt": "On this trip, I need to carry a light _____.",
+      "acceptedAnswers": [
+        "backpack"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần mang ba lô nhẹ."
+    },
+    {
+      "id": "travel-planning-backpack-q2",
+      "itemId": "travel-planning-backpack",
+      "type": "cloze",
+      "prompt": "Could you help me put a water bottle in my _____?",
+      "acceptedAnswers": [
+        "backpack"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cho chai nước vào ba lô không?"
+    },
+    {
+      "id": "travel-planning-backpack-q3",
+      "itemId": "travel-planning-backpack",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to carry a light _____.",
+      "acceptedAnswers": [
+        "backpack"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn mang ba lô nhẹ."
+    },
+    {
+      "id": "travel-planning-backpack-q4",
+      "itemId": "travel-planning-backpack",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will put a water bottle in my _____.",
+      "acceptedAnswers": [
+        "backpack"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ cho chai nước vào ba lô."
+    },
+    {
+      "id": "travel-planning-souvenir-q1",
+      "itemId": "travel-planning-souvenir",
+      "type": "cloze",
+      "prompt": "On this trip, I need to buy a _____ for a friend.",
+      "acceptedAnswers": [
+        "souvenir"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần mua quà lưu niệm cho bạn."
+    },
+    {
+      "id": "travel-planning-souvenir-q2",
+      "itemId": "travel-planning-souvenir",
+      "type": "cloze",
+      "prompt": "Could you help me choose a local _____?",
+      "acceptedAnswers": [
+        "souvenir"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn quà lưu niệm địa phương không?"
+    },
+    {
+      "id": "travel-planning-souvenir-q3",
+      "itemId": "travel-planning-souvenir",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to buy a _____ for a friend.",
+      "acceptedAnswers": [
+        "souvenir"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn mua quà lưu niệm cho bạn."
+    },
+    {
+      "id": "travel-planning-souvenir-q4",
+      "itemId": "travel-planning-souvenir",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will choose a local _____.",
+      "acceptedAnswers": [
+        "souvenir"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ chọn quà lưu niệm địa phương."
+    },
+    {
+      "id": "travel-planning-tour-guide-q1",
+      "itemId": "travel-planning-tour-guide",
+      "type": "cloze",
+      "prompt": "On this trip, I need to meet the _____ at the entrance.",
+      "acceptedAnswers": [
+        "tour guide"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần gặp hướng dẫn viên du lịch ở cửa."
+    },
+    {
+      "id": "travel-planning-tour-guide-q2",
+      "itemId": "travel-planning-tour-guide",
+      "type": "cloze",
+      "prompt": "Could you help me ask the _____ about local customs?",
+      "acceptedAnswers": [
+        "tour guide"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi hướng dẫn viên du lịch về phong tục không?"
+    },
+    {
+      "id": "travel-planning-tour-guide-q3",
+      "itemId": "travel-planning-tour-guide",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to meet the _____ at the entrance.",
+      "acceptedAnswers": [
+        "tour guide"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn gặp hướng dẫn viên du lịch ở cửa."
+    },
+    {
+      "id": "travel-planning-tour-guide-q4",
+      "itemId": "travel-planning-tour-guide",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask the _____ about local customs.",
+      "acceptedAnswers": [
+        "tour guide"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi hướng dẫn viên du lịch về phong tục."
+    },
+    {
+      "id": "travel-planning-tourist-q1",
+      "itemId": "travel-planning-tourist",
+      "type": "cloze",
+      "prompt": "On this trip, I need to help a _____ read a map.",
+      "acceptedAnswers": [
+        "tourist"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần giúp khách du lịch đọc bản đồ."
+    },
+    {
+      "id": "travel-planning-tourist-q2",
+      "itemId": "travel-planning-tourist",
+      "type": "cloze",
+      "prompt": "Could you help me give advice to a _____?",
+      "acceptedAnswers": [
+        "tourist"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tư vấn khách du lịch không?"
+    },
+    {
+      "id": "travel-planning-tourist-q3",
+      "itemId": "travel-planning-tourist",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to help a _____ read a map.",
+      "acceptedAnswers": [
+        "tourist"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn giúp khách du lịch đọc bản đồ."
+    },
+    {
+      "id": "travel-planning-tourist-q4",
+      "itemId": "travel-planning-tourist",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will give advice to a _____.",
+      "acceptedAnswers": [
+        "tourist"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tư vấn khách du lịch."
+    },
+    {
+      "id": "travel-planning-visa-q1",
+      "itemId": "travel-planning-visa",
+      "type": "cloze",
+      "prompt": "On this trip, I need to apply for a _____.",
+      "acceptedAnswers": [
+        "visa"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xin thị thực."
+    },
+    {
+      "id": "travel-planning-visa-q2",
+      "itemId": "travel-planning-visa",
+      "type": "cloze",
+      "prompt": "Could you help me check the conditions of my _____?",
+      "acceptedAnswers": [
+        "visa"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra điều kiện thị thực không?"
+    },
+    {
+      "id": "travel-planning-visa-q3",
+      "itemId": "travel-planning-visa",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to apply for a _____.",
+      "acceptedAnswers": [
+        "visa"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xin thị thực."
+    },
+    {
+      "id": "travel-planning-visa-q4",
+      "itemId": "travel-planning-visa",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will check the conditions of my _____.",
+      "acceptedAnswers": [
+        "visa"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ kiểm tra điều kiện thị thực."
+    },
+    {
+      "id": "travel-planning-travel-insurance-q1",
+      "itemId": "travel-planning-travel-insurance",
+      "type": "cloze",
+      "prompt": "On this trip, I need to buy _____ before leaving.",
+      "acceptedAnswers": [
+        "travel insurance"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần mua bảo hiểm du lịch trước khi đi."
+    },
+    {
+      "id": "travel-planning-travel-insurance-q2",
+      "itemId": "travel-planning-travel-insurance",
+      "type": "cloze",
+      "prompt": "Could you help me read my _____ policy?",
+      "acceptedAnswers": [
+        "travel insurance"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc hợp đồng bảo hiểm du lịch không?"
+    },
+    {
+      "id": "travel-planning-travel-insurance-q3",
+      "itemId": "travel-planning-travel-insurance",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to buy _____ before leaving.",
+      "acceptedAnswers": [
+        "travel insurance"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn mua bảo hiểm du lịch trước khi đi."
+    },
+    {
+      "id": "travel-planning-travel-insurance-q4",
+      "itemId": "travel-planning-travel-insurance",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will read my _____ policy.",
+      "acceptedAnswers": [
+        "travel insurance"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đọc hợp đồng bảo hiểm du lịch."
+    },
+    {
+      "id": "travel-planning-exchange-rate-q1",
+      "itemId": "travel-planning-exchange-rate",
+      "type": "cloze",
+      "prompt": "On this trip, I need to check the _____ before changing money.",
+      "acceptedAnswers": [
+        "exchange rate"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần kiểm tra tỷ giá trước đổi tiền."
+    },
+    {
+      "id": "travel-planning-exchange-rate-q2",
+      "itemId": "travel-planning-exchange-rate",
+      "type": "cloze",
+      "prompt": "Could you help me compare the _____ at two banks?",
+      "acceptedAnswers": [
+        "exchange rate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi so tỷ giá hai ngân hàng không?"
+    },
+    {
+      "id": "travel-planning-exchange-rate-q3",
+      "itemId": "travel-planning-exchange-rate",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to check the _____ before changing money.",
+      "acceptedAnswers": [
+        "exchange rate"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn kiểm tra tỷ giá trước đổi tiền."
+    },
+    {
+      "id": "travel-planning-exchange-rate-q4",
+      "itemId": "travel-planning-exchange-rate",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will compare the _____ at two banks.",
+      "acceptedAnswers": [
+        "exchange rate"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ so tỷ giá hai ngân hàng."
+    },
+    {
+      "id": "travel-planning-destination-q1",
+      "itemId": "travel-planning-destination",
+      "type": "cloze",
+      "prompt": "On this trip, I need to choose a holiday _____.",
+      "acceptedAnswers": [
+        "destination"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần chọn điểm đến nghỉ dưỡng."
+    },
+    {
+      "id": "travel-planning-destination-q2",
+      "itemId": "travel-planning-destination",
+      "type": "cloze",
+      "prompt": "Could you help me learn about my _____?",
+      "acceptedAnswers": [
+        "destination"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm hiểu điểm đến không?"
+    },
+    {
+      "id": "travel-planning-destination-q3",
+      "itemId": "travel-planning-destination",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to choose a holiday _____.",
+      "acceptedAnswers": [
+        "destination"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn chọn điểm đến nghỉ dưỡng."
+    },
+    {
+      "id": "travel-planning-destination-q4",
+      "itemId": "travel-planning-destination",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will learn about my _____.",
+      "acceptedAnswers": [
+        "destination"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tìm hiểu điểm đến."
+    }
+  ]
+}

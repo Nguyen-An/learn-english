@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "assignments",
+  "topicId": "study",
+  "title": "Tasks & assessment",
+  "description": "Bài tập và đánh giá",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "assignments-homework",
+      "term": "homework",
+      "meaningVi": "bài tập về nhà",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to finish my homework before dinner.",
+          "translation": "Tôi muốn hoàn thành bài tập về nhà trước bữa tối."
+        },
+        {
+          "text": "I am learning to check my homework for mistakes.",
+          "translation": "Tôi đang học cách kiểm tra lỗi trong bài tập về nhà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "finish my homework before dinner",
+          "translation": "hoàn thành bài tập về nhà trước bữa tối"
+        },
+        {
+          "text": "check my homework for mistakes",
+          "translation": "kiểm tra lỗi trong bài tập về nhà"
+        }
+      ]
+    },
+    {
+      "id": "assignments-assignment",
+      "term": "assignment",
+      "meaningVi": "bài tập được giao",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to submit an assignment online.",
+          "translation": "Tôi muốn nộp bài tập được giao trực tuyến."
+        },
+        {
+          "text": "I am learning to start a new assignment early.",
+          "translation": "Tôi đang học cách bắt đầu bài tập được giao mới sớm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "submit an assignment online",
+          "translation": "nộp bài tập được giao trực tuyến"
+        },
+        {
+          "text": "start a new assignment early",
+          "translation": "bắt đầu bài tập được giao mới sớm"
+        }
+      ]
+    },
+    {
+      "id": "assignments-exercise",
+      "term": "exercise",
+      "meaningVi": "bài luyện tập",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to complete a grammar exercise.",
+          "translation": "Tôi muốn hoàn thành bài luyện tập ngữ pháp."
+        },
+        {
+          "text": "I am learning to try a vocabulary exercise.",
+          "translation": "Tôi đang học cách làm bài luyện tập từ vựng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "complete a grammar exercise",
+          "translation": "hoàn thành bài luyện tập ngữ pháp"
+        },
+        {
+          "text": "try a vocabulary exercise",
+          "translation": "làm bài luyện tập từ vựng"
+        }
+      ]
+    },
+    {
+      "id": "assignments-exam",
+      "term": "exam",
+      "meaningVi": "kỳ thi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to prepare for an English exam.",
+          "translation": "Tôi muốn chuẩn bị kỳ thi tiếng Anh."
+        },
+        {
+          "text": "I am learning to read the exam questions carefully.",
+          "translation": "Tôi đang học cách đọc kỹ câu hỏi kỳ thi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "prepare for an English exam",
+          "translation": "chuẩn bị kỳ thi tiếng Anh"
+        },
+        {
+          "text": "read the exam questions carefully",
+          "translation": "đọc kỹ câu hỏi kỳ thi"
+        }
+      ]
+    },
+    {
+      "id": "assignments-quiz",
+      "term": "quiz",
+      "meaningVi": "bài kiểm tra ngắn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to take a vocabulary quiz.",
+          "translation": "Tôi muốn làm bài kiểm tra ngắn từ vựng."
+        },
+        {
+          "text": "I am learning to check my answers after the quiz.",
+          "translation": "Tôi đang học cách kiểm tra đáp án sau bài kiểm tra ngắn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a vocabulary quiz",
+          "translation": "làm bài kiểm tra ngắn từ vựng"
+        },
+        {
+          "text": "check my answers after the quiz",
+          "translation": "kiểm tra đáp án sau bài kiểm tra ngắn"
+        }
+      ]
+    },
+    {
+      "id": "assignments-grade",
+      "term": "grade",
+      "meaningVi": "điểm số",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check my grade online.",
+          "translation": "Tôi muốn kiểm tra điểm số trực tuyến."
+        },
+        {
+          "text": "I am learning to ask how to improve my grade.",
+          "translation": "Tôi đang học cách hỏi cách cải thiện điểm số."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check my grade online",
+          "translation": "kiểm tra điểm số trực tuyến"
+        },
+        {
+          "text": "ask how to improve my grade",
+          "translation": "hỏi cách cải thiện điểm số"
+        }
+      ]
+    },
+    {
+      "id": "assignments-result",
+      "term": "result",
+      "meaningVi": "kết quả",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to wait for the test result.",
+          "translation": "Tôi muốn đợi kết quả kiểm tra."
+        },
+        {
+          "text": "I am learning to compare my result with last time.",
+          "translation": "Tôi đang học cách so kết quả với lần trước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wait for the test result",
+          "translation": "đợi kết quả kiểm tra"
+        },
+        {
+          "text": "compare my result with last time",
+          "translation": "so kết quả với lần trước"
+        }
+      ]
+    },
+    {
+      "id": "assignments-mistake",
+      "term": "mistake",
+      "meaningVi": "lỗi sai",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to correct a spelling mistake.",
+          "translation": "Tôi muốn sửa lỗi sai chính tả."
+        },
+        {
+          "text": "I am learning to learn from a mistake.",
+          "translation": "Tôi đang học cách học từ lỗi sai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "correct a spelling mistake",
+          "translation": "sửa lỗi sai chính tả"
+        },
+        {
+          "text": "learn from a mistake",
+          "translation": "học từ lỗi sai"
+        }
+      ]
+    },
+    {
+      "id": "assignments-answer",
+      "term": "answer",
+      "meaningVi": "câu trả lời",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check my answer carefully.",
+          "translation": "Tôi muốn kiểm tra câu trả lời kỹ."
+        },
+        {
+          "text": "I am learning to explain the answer to a friend.",
+          "translation": "Tôi đang học cách giải thích câu trả lời cho bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check my answer carefully",
+          "translation": "kiểm tra câu trả lời kỹ"
+        },
+        {
+          "text": "explain the answer to a friend",
+          "translation": "giải thích câu trả lời cho bạn"
+        }
+      ]
+    },
+    {
+      "id": "assignments-question",
+      "term": "question",
+      "meaningVi": "câu hỏi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask a clear question.",
+          "translation": "Tôi muốn đặt câu hỏi rõ ràng."
+        },
+        {
+          "text": "I am learning to read the question twice.",
+          "translation": "Tôi đang học cách đọc câu hỏi hai lần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask a clear question",
+          "translation": "đặt câu hỏi rõ ràng"
+        },
+        {
+          "text": "read the question twice",
+          "translation": "đọc câu hỏi hai lần"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "assignments-homework-q1",
+      "itemId": "assignments-homework",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to finish my _____ before dinner.",
+      "acceptedAnswers": [
+        "homework"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần hoàn thành bài tập về nhà trước bữa tối."
+    },
+    {
+      "id": "assignments-homework-q2",
+      "itemId": "assignments-homework",
+      "type": "cloze",
+      "prompt": "Could you show me how to check my _____ for mistakes?",
+      "acceptedAnswers": [
+        "homework"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách kiểm tra lỗi trong bài tập về nhà không?"
+    },
+    {
+      "id": "assignments-homework-q3",
+      "itemId": "assignments-homework",
+      "type": "cloze",
+      "prompt": "During this study session, I will finish my _____ before dinner.",
+      "acceptedAnswers": [
+        "homework"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ hoàn thành bài tập về nhà trước bữa tối."
+    },
+    {
+      "id": "assignments-homework-q4",
+      "itemId": "assignments-homework",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to check my _____ for mistakes.",
+      "acceptedAnswers": [
+        "homework"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định kiểm tra lỗi trong bài tập về nhà."
+    },
+    {
+      "id": "assignments-assignment-q1",
+      "itemId": "assignments-assignment",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to submit an _____ online.",
+      "acceptedAnswers": [
+        "assignment"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần nộp bài tập được giao trực tuyến."
+    },
+    {
+      "id": "assignments-assignment-q2",
+      "itemId": "assignments-assignment",
+      "type": "cloze",
+      "prompt": "Could you show me how to start a new _____ early?",
+      "acceptedAnswers": [
+        "assignment"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách bắt đầu bài tập được giao mới sớm không?"
+    },
+    {
+      "id": "assignments-assignment-q3",
+      "itemId": "assignments-assignment",
+      "type": "cloze",
+      "prompt": "During this study session, I will submit an _____ online.",
+      "acceptedAnswers": [
+        "assignment"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ nộp bài tập được giao trực tuyến."
+    },
+    {
+      "id": "assignments-assignment-q4",
+      "itemId": "assignments-assignment",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to start a new _____ early.",
+      "acceptedAnswers": [
+        "assignment"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định bắt đầu bài tập được giao mới sớm."
+    },
+    {
+      "id": "assignments-exercise-q1",
+      "itemId": "assignments-exercise",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to complete a grammar _____.",
+      "acceptedAnswers": [
+        "exercise"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần hoàn thành bài luyện tập ngữ pháp."
+    },
+    {
+      "id": "assignments-exercise-q2",
+      "itemId": "assignments-exercise",
+      "type": "cloze",
+      "prompt": "Could you show me how to try a vocabulary _____?",
+      "acceptedAnswers": [
+        "exercise"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách làm bài luyện tập từ vựng không?"
+    },
+    {
+      "id": "assignments-exercise-q3",
+      "itemId": "assignments-exercise",
+      "type": "cloze",
+      "prompt": "During this study session, I will complete a grammar _____.",
+      "acceptedAnswers": [
+        "exercise"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ hoàn thành bài luyện tập ngữ pháp."
+    },
+    {
+      "id": "assignments-exercise-q4",
+      "itemId": "assignments-exercise",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to try a vocabulary _____.",
+      "acceptedAnswers": [
+        "exercise"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định làm bài luyện tập từ vựng."
+    },
+    {
+      "id": "assignments-exam-q1",
+      "itemId": "assignments-exam",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to prepare for an English _____.",
+      "acceptedAnswers": [
+        "exam"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần chuẩn bị kỳ thi tiếng Anh."
+    },
+    {
+      "id": "assignments-exam-q2",
+      "itemId": "assignments-exam",
+      "type": "cloze",
+      "prompt": "Could you show me how to read the _____ questions carefully?",
+      "acceptedAnswers": [
+        "exam"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc kỹ câu hỏi kỳ thi không?"
+    },
+    {
+      "id": "assignments-exam-q3",
+      "itemId": "assignments-exam",
+      "type": "cloze",
+      "prompt": "During this study session, I will prepare for an English _____.",
+      "acceptedAnswers": [
+        "exam"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ chuẩn bị kỳ thi tiếng Anh."
+    },
+    {
+      "id": "assignments-exam-q4",
+      "itemId": "assignments-exam",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to read the _____ questions carefully.",
+      "acceptedAnswers": [
+        "exam"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định đọc kỹ câu hỏi kỳ thi."
+    },
+    {
+      "id": "assignments-quiz-q1",
+      "itemId": "assignments-quiz",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to take a vocabulary _____.",
+      "acceptedAnswers": [
+        "quiz"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần làm bài kiểm tra ngắn từ vựng."
+    },
+    {
+      "id": "assignments-quiz-q2",
+      "itemId": "assignments-quiz",
+      "type": "cloze",
+      "prompt": "Could you show me how to check my answers after the _____?",
+      "acceptedAnswers": [
+        "quiz"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách kiểm tra đáp án sau bài kiểm tra ngắn không?"
+    },
+    {
+      "id": "assignments-quiz-q3",
+      "itemId": "assignments-quiz",
+      "type": "cloze",
+      "prompt": "During this study session, I will take a vocabulary _____.",
+      "acceptedAnswers": [
+        "quiz"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ làm bài kiểm tra ngắn từ vựng."
+    },
+    {
+      "id": "assignments-quiz-q4",
+      "itemId": "assignments-quiz",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to check my answers after the _____.",
+      "acceptedAnswers": [
+        "quiz"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định kiểm tra đáp án sau bài kiểm tra ngắn."
+    },
+    {
+      "id": "assignments-grade-q1",
+      "itemId": "assignments-grade",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to check my _____ online.",
+      "acceptedAnswers": [
+        "grade"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần kiểm tra điểm số trực tuyến."
+    },
+    {
+      "id": "assignments-grade-q2",
+      "itemId": "assignments-grade",
+      "type": "cloze",
+      "prompt": "Could you show me how to ask how to improve my _____?",
+      "acceptedAnswers": [
+        "grade"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách hỏi cách cải thiện điểm số không?"
+    },
+    {
+      "id": "assignments-grade-q3",
+      "itemId": "assignments-grade",
+      "type": "cloze",
+      "prompt": "During this study session, I will check my _____ online.",
+      "acceptedAnswers": [
+        "grade"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ kiểm tra điểm số trực tuyến."
+    },
+    {
+      "id": "assignments-grade-q4",
+      "itemId": "assignments-grade",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to ask how to improve my _____.",
+      "acceptedAnswers": [
+        "grade"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định hỏi cách cải thiện điểm số."
+    },
+    {
+      "id": "assignments-result-q1",
+      "itemId": "assignments-result",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to wait for the test _____.",
+      "acceptedAnswers": [
+        "result"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần đợi kết quả kiểm tra."
+    },
+    {
+      "id": "assignments-result-q2",
+      "itemId": "assignments-result",
+      "type": "cloze",
+      "prompt": "Could you show me how to compare my _____ with last time?",
+      "acceptedAnswers": [
+        "result"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách so kết quả với lần trước không?"
+    },
+    {
+      "id": "assignments-result-q3",
+      "itemId": "assignments-result",
+      "type": "cloze",
+      "prompt": "During this study session, I will wait for the test _____.",
+      "acceptedAnswers": [
+        "result"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ đợi kết quả kiểm tra."
+    },
+    {
+      "id": "assignments-result-q4",
+      "itemId": "assignments-result",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to compare my _____ with last time.",
+      "acceptedAnswers": [
+        "result"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định so kết quả với lần trước."
+    },
+    {
+      "id": "assignments-mistake-q1",
+      "itemId": "assignments-mistake",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to correct a spelling _____.",
+      "acceptedAnswers": [
+        "mistake"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần sửa lỗi sai chính tả."
+    },
+    {
+      "id": "assignments-mistake-q2",
+      "itemId": "assignments-mistake",
+      "type": "cloze",
+      "prompt": "Could you show me how to learn from a _____?",
+      "acceptedAnswers": [
+        "mistake"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học từ lỗi sai không?"
+    },
+    {
+      "id": "assignments-mistake-q3",
+      "itemId": "assignments-mistake",
+      "type": "cloze",
+      "prompt": "During this study session, I will correct a spelling _____.",
+      "acceptedAnswers": [
+        "mistake"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ sửa lỗi sai chính tả."
+    },
+    {
+      "id": "assignments-mistake-q4",
+      "itemId": "assignments-mistake",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to learn from a _____.",
+      "acceptedAnswers": [
+        "mistake"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định học từ lỗi sai."
+    },
+    {
+      "id": "assignments-answer-q1",
+      "itemId": "assignments-answer",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to check my _____ carefully.",
+      "acceptedAnswers": [
+        "answer"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần kiểm tra câu trả lời kỹ."
+    },
+    {
+      "id": "assignments-answer-q2",
+      "itemId": "assignments-answer",
+      "type": "cloze",
+      "prompt": "Could you show me how to explain the _____ to a friend?",
+      "acceptedAnswers": [
+        "answer"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách giải thích câu trả lời cho bạn không?"
+    },
+    {
+      "id": "assignments-answer-q3",
+      "itemId": "assignments-answer",
+      "type": "cloze",
+      "prompt": "During this study session, I will check my _____ carefully.",
+      "acceptedAnswers": [
+        "answer"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ kiểm tra câu trả lời kỹ."
+    },
+    {
+      "id": "assignments-answer-q4",
+      "itemId": "assignments-answer",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to explain the _____ to a friend.",
+      "acceptedAnswers": [
+        "answer"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định giải thích câu trả lời cho bạn."
+    },
+    {
+      "id": "assignments-question-q1",
+      "itemId": "assignments-question",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to ask a clear _____.",
+      "acceptedAnswers": [
+        "question"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần đặt câu hỏi rõ ràng."
+    },
+    {
+      "id": "assignments-question-q2",
+      "itemId": "assignments-question",
+      "type": "cloze",
+      "prompt": "Could you show me how to read the _____ twice?",
+      "acceptedAnswers": [
+        "question"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc câu hỏi hai lần không?"
+    },
+    {
+      "id": "assignments-question-q3",
+      "itemId": "assignments-question",
+      "type": "cloze",
+      "prompt": "During this study session, I will ask a clear _____.",
+      "acceptedAnswers": [
+        "question"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ đặt câu hỏi rõ ràng."
+    },
+    {
+      "id": "assignments-question-q4",
+      "itemId": "assignments-question",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to read the _____ twice.",
+      "acceptedAnswers": [
+        "question"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định đọc câu hỏi hai lần."
+    }
+  ]
+}

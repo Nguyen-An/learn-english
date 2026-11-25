@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "music",
+  "topicId": "hobbies",
+  "title": "Music",
+  "description": "Âm nhạc",
+  "level": "A2",
+  "order": 1,
+  "items": [
+    {
+      "id": "music-song",
+      "term": "song",
+      "meaningVi": "bài hát",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to learn the words of a song.",
+          "translation": "Tôi thích học lời bài hát."
+        },
+        {
+          "text": "I want to listen to my favourite song.",
+          "translation": "Tôi muốn nghe bài hát yêu thích."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "learn the words of a song",
+          "translation": "học lời bài hát"
+        },
+        {
+          "text": "listen to my favourite song",
+          "translation": "nghe bài hát yêu thích"
+        }
+      ]
+    },
+    {
+      "id": "music-singer",
+      "term": "singer",
+      "meaningVi": "ca sĩ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a singer perform live.",
+          "translation": "Tôi thích xem ca sĩ diễn trực tiếp."
+        },
+        {
+          "text": "I want to listen to a local singer.",
+          "translation": "Tôi muốn nghe ca sĩ địa phương."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a singer perform live",
+          "translation": "xem ca sĩ diễn trực tiếp"
+        },
+        {
+          "text": "listen to a local singer",
+          "translation": "nghe ca sĩ địa phương"
+        }
+      ]
+    },
+    {
+      "id": "music-band",
+      "term": "band",
+      "meaningVi": "ban nhạc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to see a band at a festival.",
+          "translation": "Tôi thích xem ban nhạc ở lễ hội."
+        },
+        {
+          "text": "I want to join a school band.",
+          "translation": "Tôi muốn tham gia ban nhạc trường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "see a band at a festival",
+          "translation": "xem ban nhạc ở lễ hội"
+        },
+        {
+          "text": "join a school band",
+          "translation": "tham gia ban nhạc trường"
+        }
+      ]
+    },
+    {
+      "id": "music-concert",
+      "term": "concert",
+      "meaningVi": "buổi hòa nhạc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to buy a ticket for a concert.",
+          "translation": "Tôi thích mua vé buổi hòa nhạc."
+        },
+        {
+          "text": "I want to attend an outdoor concert.",
+          "translation": "Tôi muốn tham dự buổi hòa nhạc ngoài trời."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "buy a ticket for a concert",
+          "translation": "mua vé buổi hòa nhạc"
+        },
+        {
+          "text": "attend an outdoor concert",
+          "translation": "tham dự buổi hòa nhạc ngoài trời"
+        }
+      ]
+    },
+    {
+      "id": "music-instrument",
+      "term": "instrument",
+      "meaningVi": "nhạc cụ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to learn to play an instrument.",
+          "translation": "Tôi thích học chơi nhạc cụ."
+        },
+        {
+          "text": "I want to choose a first instrument.",
+          "translation": "Tôi muốn chọn nhạc cụ đầu tiên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "learn to play an instrument",
+          "translation": "học chơi nhạc cụ"
+        },
+        {
+          "text": "choose a first instrument",
+          "translation": "chọn nhạc cụ đầu tiên"
+        }
+      ]
+    },
+    {
+      "id": "music-guitar",
+      "term": "guitar",
+      "meaningVi": "đàn ghi ta",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to play the guitar after school.",
+          "translation": "Tôi thích chơi đàn ghi ta sau giờ học."
+        },
+        {
+          "text": "I want to tune my guitar before practice.",
+          "translation": "Tôi muốn lên dây đàn ghi ta trước tập."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play the guitar after school",
+          "translation": "chơi đàn ghi ta sau giờ học"
+        },
+        {
+          "text": "tune my guitar before practice",
+          "translation": "lên dây đàn ghi ta trước tập"
+        }
+      ]
+    },
+    {
+      "id": "music-piano",
+      "term": "piano",
+      "meaningVi": "đàn piano",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to practise the piano daily.",
+          "translation": "Tôi thích tập đàn piano hằng ngày."
+        },
+        {
+          "text": "I want to learn a song on the piano.",
+          "translation": "Tôi muốn học bài hát trên đàn piano."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "practise the piano daily",
+          "translation": "tập đàn piano hằng ngày"
+        },
+        {
+          "text": "learn a song on the piano",
+          "translation": "học bài hát trên đàn piano"
+        }
+      ]
+    },
+    {
+      "id": "music-drums",
+      "term": "drums",
+      "meaningVi": "trống",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to play the drums in a band.",
+          "translation": "Tôi thích chơi trống trong ban nhạc."
+        },
+        {
+          "text": "I want to practise the drums quietly.",
+          "translation": "Tôi muốn tập trống nhẹ tiếng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "play the drums in a band",
+          "translation": "chơi trống trong ban nhạc"
+        },
+        {
+          "text": "practise the drums quietly",
+          "translation": "tập trống nhẹ tiếng"
+        }
+      ]
+    },
+    {
+      "id": "music-lyrics",
+      "term": "lyrics",
+      "meaningVi": "lời bài hát",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to read the lyrics while listening.",
+          "translation": "Tôi thích đọc lời bài hát khi nghe."
+        },
+        {
+          "text": "I want to write the lyrics for a song.",
+          "translation": "Tôi muốn viết lời bài hát cho bài hát."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read the lyrics while listening",
+          "translation": "đọc lời bài hát khi nghe"
+        },
+        {
+          "text": "write the lyrics for a song",
+          "translation": "viết lời bài hát cho bài hát"
+        }
+      ]
+    },
+    {
+      "id": "music-melody",
+      "term": "melody",
+      "meaningVi": "giai điệu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to hum a familiar melody.",
+          "translation": "Tôi thích ngâm giai điệu quen."
+        },
+        {
+          "text": "I want to learn a simple melody.",
+          "translation": "Tôi muốn học giai điệu đơn giản."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "hum a familiar melody",
+          "translation": "ngâm giai điệu quen"
+        },
+        {
+          "text": "learn a simple melody",
+          "translation": "học giai điệu đơn giản"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "music-song-q1",
+      "itemId": "music-song",
+      "type": "cloze",
+      "prompt": "In my free time, I like to learn the words of a _____.",
+      "acceptedAnswers": [
+        "song"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích học lời bài hát."
+    },
+    {
+      "id": "music-song-q2",
+      "itemId": "music-song",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to listen to my favourite _____.",
+      "acceptedAnswers": [
+        "song"
+      ],
+      "explanationVi": "Cuối tuần này tôi định nghe bài hát yêu thích."
+    },
+    {
+      "id": "music-song-q3",
+      "itemId": "music-song",
+      "type": "cloze",
+      "prompt": "Could you show me how to learn the words of a _____?",
+      "acceptedAnswers": [
+        "song"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học lời bài hát không?"
+    },
+    {
+      "id": "music-song-q4",
+      "itemId": "music-song",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to listen to my favourite _____.",
+      "acceptedAnswers": [
+        "song"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn nghe bài hát yêu thích."
+    },
+    {
+      "id": "music-singer-q1",
+      "itemId": "music-singer",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a _____ perform live.",
+      "acceptedAnswers": [
+        "singer"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem ca sĩ diễn trực tiếp."
+    },
+    {
+      "id": "music-singer-q2",
+      "itemId": "music-singer",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to listen to a local _____.",
+      "acceptedAnswers": [
+        "singer"
+      ],
+      "explanationVi": "Cuối tuần này tôi định nghe ca sĩ địa phương."
+    },
+    {
+      "id": "music-singer-q3",
+      "itemId": "music-singer",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a _____ perform live?",
+      "acceptedAnswers": [
+        "singer"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem ca sĩ diễn trực tiếp không?"
+    },
+    {
+      "id": "music-singer-q4",
+      "itemId": "music-singer",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to listen to a local _____.",
+      "acceptedAnswers": [
+        "singer"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn nghe ca sĩ địa phương."
+    },
+    {
+      "id": "music-band-q1",
+      "itemId": "music-band",
+      "type": "cloze",
+      "prompt": "In my free time, I like to see a _____ at a festival.",
+      "acceptedAnswers": [
+        "band"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem ban nhạc ở lễ hội."
+    },
+    {
+      "id": "music-band-q2",
+      "itemId": "music-band",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to join a school _____.",
+      "acceptedAnswers": [
+        "band"
+      ],
+      "explanationVi": "Cuối tuần này tôi định tham gia ban nhạc trường."
+    },
+    {
+      "id": "music-band-q3",
+      "itemId": "music-band",
+      "type": "cloze",
+      "prompt": "Could you show me how to see a _____ at a festival?",
+      "acceptedAnswers": [
+        "band"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem ban nhạc ở lễ hội không?"
+    },
+    {
+      "id": "music-band-q4",
+      "itemId": "music-band",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to join a school _____.",
+      "acceptedAnswers": [
+        "band"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn tham gia ban nhạc trường."
+    },
+    {
+      "id": "music-concert-q1",
+      "itemId": "music-concert",
+      "type": "cloze",
+      "prompt": "In my free time, I like to buy a ticket for a _____.",
+      "acceptedAnswers": [
+        "concert"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích mua vé buổi hòa nhạc."
+    },
+    {
+      "id": "music-concert-q2",
+      "itemId": "music-concert",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to attend an outdoor _____.",
+      "acceptedAnswers": [
+        "concert"
+      ],
+      "explanationVi": "Cuối tuần này tôi định tham dự buổi hòa nhạc ngoài trời."
+    },
+    {
+      "id": "music-concert-q3",
+      "itemId": "music-concert",
+      "type": "cloze",
+      "prompt": "Could you show me how to buy a ticket for a _____?",
+      "acceptedAnswers": [
+        "concert"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách mua vé buổi hòa nhạc không?"
+    },
+    {
+      "id": "music-concert-q4",
+      "itemId": "music-concert",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to attend an outdoor _____.",
+      "acceptedAnswers": [
+        "concert"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn tham dự buổi hòa nhạc ngoài trời."
+    },
+    {
+      "id": "music-instrument-q1",
+      "itemId": "music-instrument",
+      "type": "cloze",
+      "prompt": "In my free time, I like to learn to play an _____.",
+      "acceptedAnswers": [
+        "instrument"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích học chơi nhạc cụ."
+    },
+    {
+      "id": "music-instrument-q2",
+      "itemId": "music-instrument",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to choose a first _____.",
+      "acceptedAnswers": [
+        "instrument"
+      ],
+      "explanationVi": "Cuối tuần này tôi định chọn nhạc cụ đầu tiên."
+    },
+    {
+      "id": "music-instrument-q3",
+      "itemId": "music-instrument",
+      "type": "cloze",
+      "prompt": "Could you show me how to learn to play an _____?",
+      "acceptedAnswers": [
+        "instrument"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách học chơi nhạc cụ không?"
+    },
+    {
+      "id": "music-instrument-q4",
+      "itemId": "music-instrument",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to choose a first _____.",
+      "acceptedAnswers": [
+        "instrument"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn chọn nhạc cụ đầu tiên."
+    },
+    {
+      "id": "music-guitar-q1",
+      "itemId": "music-guitar",
+      "type": "cloze",
+      "prompt": "In my free time, I like to play the _____ after school.",
+      "acceptedAnswers": [
+        "guitar"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích chơi đàn ghi ta sau giờ học."
+    },
+    {
+      "id": "music-guitar-q2",
+      "itemId": "music-guitar",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to tune my _____ before practice.",
+      "acceptedAnswers": [
+        "guitar"
+      ],
+      "explanationVi": "Cuối tuần này tôi định lên dây đàn ghi ta trước tập."
+    },
+    {
+      "id": "music-guitar-q3",
+      "itemId": "music-guitar",
+      "type": "cloze",
+      "prompt": "Could you show me how to play the _____ after school?",
+      "acceptedAnswers": [
+        "guitar"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chơi đàn ghi ta sau giờ học không?"
+    },
+    {
+      "id": "music-guitar-q4",
+      "itemId": "music-guitar",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to tune my _____ before practice.",
+      "acceptedAnswers": [
+        "guitar"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn lên dây đàn ghi ta trước tập."
+    },
+    {
+      "id": "music-piano-q1",
+      "itemId": "music-piano",
+      "type": "cloze",
+      "prompt": "In my free time, I like to practise the _____ daily.",
+      "acceptedAnswers": [
+        "piano"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích tập đàn piano hằng ngày."
+    },
+    {
+      "id": "music-piano-q2",
+      "itemId": "music-piano",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to learn a song on the _____.",
+      "acceptedAnswers": [
+        "piano"
+      ],
+      "explanationVi": "Cuối tuần này tôi định học bài hát trên đàn piano."
+    },
+    {
+      "id": "music-piano-q3",
+      "itemId": "music-piano",
+      "type": "cloze",
+      "prompt": "Could you show me how to practise the _____ daily?",
+      "acceptedAnswers": [
+        "piano"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách tập đàn piano hằng ngày không?"
+    },
+    {
+      "id": "music-piano-q4",
+      "itemId": "music-piano",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to learn a song on the _____.",
+      "acceptedAnswers": [
+        "piano"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn học bài hát trên đàn piano."
+    },
+    {
+      "id": "music-drums-q1",
+      "itemId": "music-drums",
+      "type": "cloze",
+      "prompt": "In my free time, I like to play the _____ in a band.",
+      "acceptedAnswers": [
+        "drums"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích chơi trống trong ban nhạc."
+    },
+    {
+      "id": "music-drums-q2",
+      "itemId": "music-drums",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to practise the _____ quietly.",
+      "acceptedAnswers": [
+        "drums"
+      ],
+      "explanationVi": "Cuối tuần này tôi định tập trống nhẹ tiếng."
+    },
+    {
+      "id": "music-drums-q3",
+      "itemId": "music-drums",
+      "type": "cloze",
+      "prompt": "Could you show me how to play the _____ in a band?",
+      "acceptedAnswers": [
+        "drums"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách chơi trống trong ban nhạc không?"
+    },
+    {
+      "id": "music-drums-q4",
+      "itemId": "music-drums",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to practise the _____ quietly.",
+      "acceptedAnswers": [
+        "drums"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn tập trống nhẹ tiếng."
+    },
+    {
+      "id": "music-lyrics-q1",
+      "itemId": "music-lyrics",
+      "type": "cloze",
+      "prompt": "In my free time, I like to read the _____ while listening.",
+      "acceptedAnswers": [
+        "lyrics"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích đọc lời bài hát khi nghe."
+    },
+    {
+      "id": "music-lyrics-q2",
+      "itemId": "music-lyrics",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to write the _____ for a song.",
+      "acceptedAnswers": [
+        "lyrics"
+      ],
+      "explanationVi": "Cuối tuần này tôi định viết lời bài hát cho bài hát."
+    },
+    {
+      "id": "music-lyrics-q3",
+      "itemId": "music-lyrics",
+      "type": "cloze",
+      "prompt": "Could you show me how to read the _____ while listening?",
+      "acceptedAnswers": [
+        "lyrics"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc lời bài hát khi nghe không?"
+    },
+    {
+      "id": "music-lyrics-q4",
+      "itemId": "music-lyrics",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to write the _____ for a song.",
+      "acceptedAnswers": [
+        "lyrics"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn viết lời bài hát cho bài hát."
+    },
+    {
+      "id": "music-melody-q1",
+      "itemId": "music-melody",
+      "type": "cloze",
+      "prompt": "In my free time, I like to hum a familiar _____.",
+      "acceptedAnswers": [
+        "melody"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích ngâm giai điệu quen."
+    },
+    {
+      "id": "music-melody-q2",
+      "itemId": "music-melody",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to learn a simple _____.",
+      "acceptedAnswers": [
+        "melody"
+      ],
+      "explanationVi": "Cuối tuần này tôi định học giai điệu đơn giản."
+    },
+    {
+      "id": "music-melody-q3",
+      "itemId": "music-melody",
+      "type": "cloze",
+      "prompt": "Could you show me how to hum a familiar _____?",
+      "acceptedAnswers": [
+        "melody"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách ngâm giai điệu quen không?"
+    },
+    {
+      "id": "music-melody-q4",
+      "itemId": "music-melody",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to learn a simple _____.",
+      "acceptedAnswers": [
+        "melody"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn học giai điệu đơn giản."
+    }
+  ]
+}

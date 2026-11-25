@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "id": "public-services",
+  "topicId": "places",
+  "title": "Public services",
+  "description": "Dịch vụ công cộng",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "public-services-post-office",
+      "term": "post office",
+      "meaningVi": "bưu điện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to send a parcel at the post office.",
+          "translation": "Tôi muốn gửi bưu kiện ở bưu điện."
+        },
+        {
+          "text": "I need to buy stamps at the post office.",
+          "translation": "Tôi cần mua tem ở bưu điện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "send a parcel at the post office",
+          "translation": "gửi bưu kiện ở bưu điện"
+        },
+        {
+          "text": "buy stamps at the post office",
+          "translation": "mua tem ở bưu điện"
+        }
+      ]
+    },
+    {
+      "id": "public-services-police-station",
+      "term": "police station",
+      "meaningVi": "đồn cảnh sát",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to report a lost bag at the police station.",
+          "translation": "Tôi muốn báo mất túi ở đồn cảnh sát."
+        },
+        {
+          "text": "I need to ask for help at the police station.",
+          "translation": "Tôi cần xin giúp ở đồn cảnh sát."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "report a lost bag at the police station",
+          "translation": "báo mất túi ở đồn cảnh sát"
+        },
+        {
+          "text": "ask for help at the police station",
+          "translation": "xin giúp ở đồn cảnh sát"
+        }
+      ]
+    },
+    {
+      "id": "public-services-fire-station",
+      "term": "fire station",
+      "meaningVi": "trạm cứu hỏa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to visit the fire station on an open day.",
+          "translation": "Tôi muốn thăm trạm cứu hỏa ngày mở cửa."
+        },
+        {
+          "text": "I need to find the fire station on the map.",
+          "translation": "Tôi cần tìm trạm cứu hỏa trên bản đồ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit the fire station on an open day",
+          "translation": "thăm trạm cứu hỏa ngày mở cửa"
+        },
+        {
+          "text": "find the fire station on the map",
+          "translation": "tìm trạm cứu hỏa trên bản đồ"
+        }
+      ]
+    },
+    {
+      "id": "public-services-hospital",
+      "term": "hospital",
+      "meaningVi": "bệnh viện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to visit a friend in hospital.",
+          "translation": "Tôi muốn thăm bạn trong bệnh viện."
+        },
+        {
+          "text": "I need to find the emergency entrance to the hospital.",
+          "translation": "Tôi cần tìm lối cấp cứu vào bệnh viện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit a friend in hospital",
+          "translation": "thăm bạn trong bệnh viện"
+        },
+        {
+          "text": "find the emergency entrance to the hospital",
+          "translation": "tìm lối cấp cứu vào bệnh viện"
+        }
+      ]
+    },
+    {
+      "id": "public-services-clinic",
+      "term": "clinic",
+      "meaningVi": "phòng khám",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to book a visit at the clinic.",
+          "translation": "Tôi muốn đặt buổi khám tại phòng khám."
+        },
+        {
+          "text": "I need to wait outside the clinic.",
+          "translation": "Tôi cần đợi ngoài phòng khám."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "book a visit at the clinic",
+          "translation": "đặt buổi khám tại phòng khám"
+        },
+        {
+          "text": "wait outside the clinic",
+          "translation": "đợi ngoài phòng khám"
+        }
+      ]
+    },
+    {
+      "id": "public-services-town-hall",
+      "term": "town hall",
+      "meaningVi": "tòa thị chính",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to attend a meeting at the town hall.",
+          "translation": "Tôi muốn dự họp ở tòa thị chính."
+        },
+        {
+          "text": "I need to ask for information at the town hall.",
+          "translation": "Tôi cần xin thông tin tại tòa thị chính."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "attend a meeting at the town hall",
+          "translation": "dự họp ở tòa thị chính"
+        },
+        {
+          "text": "ask for information at the town hall",
+          "translation": "xin thông tin tại tòa thị chính"
+        }
+      ]
+    },
+    {
+      "id": "public-services-community-centre",
+      "term": "community centre",
+      "meaningVi": "trung tâm cộng đồng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to join a class at the community centre.",
+          "translation": "Tôi muốn tham gia lớp ở trung tâm cộng đồng."
+        },
+        {
+          "text": "I need to meet neighbours at the community centre.",
+          "translation": "Tôi cần gặp hàng xóm ở trung tâm cộng đồng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "join a class at the community centre",
+          "translation": "tham gia lớp ở trung tâm cộng đồng"
+        },
+        {
+          "text": "meet neighbours at the community centre",
+          "translation": "gặp hàng xóm ở trung tâm cộng đồng"
+        }
+      ]
+    },
+    {
+      "id": "public-services-public-toilet",
+      "term": "public toilet",
+      "meaningVi": "nhà vệ sinh công cộng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to look for a public toilet.",
+          "translation": "Tôi muốn tìm nhà vệ sinh công cộng."
+        },
+        {
+          "text": "I need to ask where the nearest public toilet is.",
+          "translation": "Tôi cần hỏi nhà vệ sinh công cộng gần nhất ở đâu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look for a public toilet",
+          "translation": "tìm nhà vệ sinh công cộng"
+        },
+        {
+          "text": "ask where the nearest public toilet is",
+          "translation": "hỏi nhà vệ sinh công cộng gần nhất ở đâu"
+        }
+      ]
+    },
+    {
+      "id": "public-services-information-desk",
+      "term": "information desk",
+      "meaningVi": "quầy thông tin",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask at the information desk for a map.",
+          "translation": "Tôi muốn xin bản đồ tại quầy thông tin."
+        },
+        {
+          "text": "I need to report a lost item at the information desk.",
+          "translation": "Tôi cần báo mất đồ ở quầy thông tin."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask at the information desk for a map",
+          "translation": "xin bản đồ tại quầy thông tin"
+        },
+        {
+          "text": "report a lost item at the information desk",
+          "translation": "báo mất đồ ở quầy thông tin"
+        }
+      ]
+    },
+    {
+      "id": "public-services-recycling-centre",
+      "term": "recycling centre",
+      "meaningVi": "trung tâm tái chế",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to take old electronics to the recycling centre.",
+          "translation": "Tôi muốn mang đồ điện tử cũ đến trung tâm tái chế."
+        },
+        {
+          "text": "I need to check the hours of the recycling centre.",
+          "translation": "Tôi cần kiểm tra giờ trung tâm tái chế."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take old electronics to the recycling centre",
+          "translation": "mang đồ điện tử cũ đến trung tâm tái chế"
+        },
+        {
+          "text": "check the hours of the recycling centre",
+          "translation": "kiểm tra giờ trung tâm tái chế"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "public-services-post-office-q1",
+      "itemId": "public-services-post-office",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to send a parcel at the _____.",
+      "acceptedAnswers": [
+        "post office"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định gửi bưu kiện ở bưu điện."
+    },
+    {
+      "id": "public-services-post-office-q2",
+      "itemId": "public-services-post-office",
+      "type": "cloze",
+      "prompt": "Could you help me buy stamps at the _____?",
+      "acceptedAnswers": [
+        "post office"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua tem ở bưu điện không?"
+    },
+    {
+      "id": "public-services-post-office-q3",
+      "itemId": "public-services-post-office",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to send a parcel at the _____.",
+      "acceptedAnswers": [
+        "post office"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn gửi bưu kiện ở bưu điện."
+    },
+    {
+      "id": "public-services-post-office-q4",
+      "itemId": "public-services-post-office",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will buy stamps at the _____.",
+      "acceptedAnswers": [
+        "post office"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ mua tem ở bưu điện."
+    },
+    {
+      "id": "public-services-police-station-q1",
+      "itemId": "public-services-police-station",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to report a lost bag at the _____.",
+      "acceptedAnswers": [
+        "police station"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định báo mất túi ở đồn cảnh sát."
+    },
+    {
+      "id": "public-services-police-station-q2",
+      "itemId": "public-services-police-station",
+      "type": "cloze",
+      "prompt": "Could you help me ask for help at the _____?",
+      "acceptedAnswers": [
+        "police station"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin giúp ở đồn cảnh sát không?"
+    },
+    {
+      "id": "public-services-police-station-q3",
+      "itemId": "public-services-police-station",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to report a lost bag at the _____.",
+      "acceptedAnswers": [
+        "police station"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn báo mất túi ở đồn cảnh sát."
+    },
+    {
+      "id": "public-services-police-station-q4",
+      "itemId": "public-services-police-station",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask for help at the _____.",
+      "acceptedAnswers": [
+        "police station"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ xin giúp ở đồn cảnh sát."
+    },
+    {
+      "id": "public-services-fire-station-q1",
+      "itemId": "public-services-fire-station",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to visit the _____ on an open day.",
+      "acceptedAnswers": [
+        "fire station"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thăm trạm cứu hỏa ngày mở cửa."
+    },
+    {
+      "id": "public-services-fire-station-q2",
+      "itemId": "public-services-fire-station",
+      "type": "cloze",
+      "prompt": "Could you help me find the _____ on the map?",
+      "acceptedAnswers": [
+        "fire station"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm trạm cứu hỏa trên bản đồ không?"
+    },
+    {
+      "id": "public-services-fire-station-q3",
+      "itemId": "public-services-fire-station",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to visit the _____ on an open day.",
+      "acceptedAnswers": [
+        "fire station"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thăm trạm cứu hỏa ngày mở cửa."
+    },
+    {
+      "id": "public-services-fire-station-q4",
+      "itemId": "public-services-fire-station",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find the _____ on the map.",
+      "acceptedAnswers": [
+        "fire station"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm trạm cứu hỏa trên bản đồ."
+    },
+    {
+      "id": "public-services-hospital-q1",
+      "itemId": "public-services-hospital",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to visit a friend in _____.",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định thăm bạn trong bệnh viện."
+    },
+    {
+      "id": "public-services-hospital-q2",
+      "itemId": "public-services-hospital",
+      "type": "cloze",
+      "prompt": "Could you help me find the emergency entrance to the _____?",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm lối cấp cứu vào bệnh viện không?"
+    },
+    {
+      "id": "public-services-hospital-q3",
+      "itemId": "public-services-hospital",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to visit a friend in _____.",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn thăm bạn trong bệnh viện."
+    },
+    {
+      "id": "public-services-hospital-q4",
+      "itemId": "public-services-hospital",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find the emergency entrance to the _____.",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm lối cấp cứu vào bệnh viện."
+    },
+    {
+      "id": "public-services-clinic-q1",
+      "itemId": "public-services-clinic",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to book a visit at the _____.",
+      "acceptedAnswers": [
+        "clinic"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định đặt buổi khám tại phòng khám."
+    },
+    {
+      "id": "public-services-clinic-q2",
+      "itemId": "public-services-clinic",
+      "type": "cloze",
+      "prompt": "Could you help me wait outside the _____?",
+      "acceptedAnswers": [
+        "clinic"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi ngoài phòng khám không?"
+    },
+    {
+      "id": "public-services-clinic-q3",
+      "itemId": "public-services-clinic",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to book a visit at the _____.",
+      "acceptedAnswers": [
+        "clinic"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn đặt buổi khám tại phòng khám."
+    },
+    {
+      "id": "public-services-clinic-q4",
+      "itemId": "public-services-clinic",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will wait outside the _____.",
+      "acceptedAnswers": [
+        "clinic"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ đợi ngoài phòng khám."
+    },
+    {
+      "id": "public-services-town-hall-q1",
+      "itemId": "public-services-town-hall",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to attend a meeting at the _____.",
+      "acceptedAnswers": [
+        "town hall"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định dự họp ở tòa thị chính."
+    },
+    {
+      "id": "public-services-town-hall-q2",
+      "itemId": "public-services-town-hall",
+      "type": "cloze",
+      "prompt": "Could you help me ask for information at the _____?",
+      "acceptedAnswers": [
+        "town hall"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin thông tin tại tòa thị chính không?"
+    },
+    {
+      "id": "public-services-town-hall-q3",
+      "itemId": "public-services-town-hall",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to attend a meeting at the _____.",
+      "acceptedAnswers": [
+        "town hall"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn dự họp ở tòa thị chính."
+    },
+    {
+      "id": "public-services-town-hall-q4",
+      "itemId": "public-services-town-hall",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask for information at the _____.",
+      "acceptedAnswers": [
+        "town hall"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ xin thông tin tại tòa thị chính."
+    },
+    {
+      "id": "public-services-community-centre-q1",
+      "itemId": "public-services-community-centre",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to join a class at the _____.",
+      "acceptedAnswers": [
+        "community centre",
+        "community center"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định tham gia lớp ở trung tâm cộng đồng."
+    },
+    {
+      "id": "public-services-community-centre-q2",
+      "itemId": "public-services-community-centre",
+      "type": "cloze",
+      "prompt": "Could you help me meet neighbours at the _____?",
+      "acceptedAnswers": [
+        "community centre",
+        "community center"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp hàng xóm ở trung tâm cộng đồng không?"
+    },
+    {
+      "id": "public-services-community-centre-q3",
+      "itemId": "public-services-community-centre",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to join a class at the _____.",
+      "acceptedAnswers": [
+        "community centre",
+        "community center"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn tham gia lớp ở trung tâm cộng đồng."
+    },
+    {
+      "id": "public-services-community-centre-q4",
+      "itemId": "public-services-community-centre",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will meet neighbours at the _____.",
+      "acceptedAnswers": [
+        "community centre",
+        "community center"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ gặp hàng xóm ở trung tâm cộng đồng."
+    },
+    {
+      "id": "public-services-public-toilet-q1",
+      "itemId": "public-services-public-toilet",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to look for a _____.",
+      "acceptedAnswers": [
+        "public toilet"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định tìm nhà vệ sinh công cộng."
+    },
+    {
+      "id": "public-services-public-toilet-q2",
+      "itemId": "public-services-public-toilet",
+      "type": "cloze",
+      "prompt": "Could you help me ask where the nearest _____ is?",
+      "acceptedAnswers": [
+        "public toilet"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi nhà vệ sinh công cộng gần nhất ở đâu không?"
+    },
+    {
+      "id": "public-services-public-toilet-q3",
+      "itemId": "public-services-public-toilet",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to look for a _____.",
+      "acceptedAnswers": [
+        "public toilet"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn tìm nhà vệ sinh công cộng."
+    },
+    {
+      "id": "public-services-public-toilet-q4",
+      "itemId": "public-services-public-toilet",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will ask where the nearest _____ is.",
+      "acceptedAnswers": [
+        "public toilet"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ hỏi nhà vệ sinh công cộng gần nhất ở đâu."
+    },
+    {
+      "id": "public-services-information-desk-q1",
+      "itemId": "public-services-information-desk",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to ask at the _____ for a map.",
+      "acceptedAnswers": [
+        "information desk"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định xin bản đồ tại quầy thông tin."
+    },
+    {
+      "id": "public-services-information-desk-q2",
+      "itemId": "public-services-information-desk",
+      "type": "cloze",
+      "prompt": "Could you help me report a lost item at the _____?",
+      "acceptedAnswers": [
+        "information desk"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi báo mất đồ ở quầy thông tin không?"
+    },
+    {
+      "id": "public-services-information-desk-q3",
+      "itemId": "public-services-information-desk",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to ask at the _____ for a map.",
+      "acceptedAnswers": [
+        "information desk"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn xin bản đồ tại quầy thông tin."
+    },
+    {
+      "id": "public-services-information-desk-q4",
+      "itemId": "public-services-information-desk",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will report a lost item at the _____.",
+      "acceptedAnswers": [
+        "information desk"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ báo mất đồ ở quầy thông tin."
+    },
+    {
+      "id": "public-services-recycling-centre-q1",
+      "itemId": "public-services-recycling-centre",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to take old electronics to the _____.",
+      "acceptedAnswers": [
+        "recycling centre",
+        "recycling center"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định mang đồ điện tử cũ đến trung tâm tái chế."
+    },
+    {
+      "id": "public-services-recycling-centre-q2",
+      "itemId": "public-services-recycling-centre",
+      "type": "cloze",
+      "prompt": "Could you help me check the hours of the _____?",
+      "acceptedAnswers": [
+        "recycling centre",
+        "recycling center"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra giờ trung tâm tái chế không?"
+    },
+    {
+      "id": "public-services-recycling-centre-q3",
+      "itemId": "public-services-recycling-centre",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to take old electronics to the _____.",
+      "acceptedAnswers": [
+        "recycling centre",
+        "recycling center"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn mang đồ điện tử cũ đến trung tâm tái chế."
+    },
+    {
+      "id": "public-services-recycling-centre-q4",
+      "itemId": "public-services-recycling-centre",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will check the hours of the _____.",
+      "acceptedAnswers": [
+        "recycling centre",
+        "recycling center"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiểm tra giờ trung tâm tái chế."
+    }
+  ]
+}

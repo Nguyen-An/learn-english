@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "products-and-returns",
+  "topicId": "shopping-money",
+  "title": "Choosing & returning",
+  "description": "Chọn hàng và đổi trả",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "products-and-returns-quality",
+      "term": "quality",
+      "meaningVi": "chất lượng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the quality of the fabric.",
+          "translation": "Tôi muốn kiểm tra chất lượng vải."
+        },
+        {
+          "text": "I need to compare the quality of two bags.",
+          "translation": "Tôi cần so sánh chất lượng hai túi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the quality of the fabric",
+          "translation": "kiểm tra chất lượng vải"
+        },
+        {
+          "text": "compare the quality of two bags",
+          "translation": "so sánh chất lượng hai túi"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-brand",
+      "term": "brand",
+      "meaningVi": "thương hiệu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to choose a familiar brand.",
+          "translation": "Tôi muốn chọn thương hiệu quen thuộc."
+        },
+        {
+          "text": "I need to try a different brand.",
+          "translation": "Tôi cần thử thương hiệu khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a familiar brand",
+          "translation": "chọn thương hiệu quen thuộc"
+        },
+        {
+          "text": "try a different brand",
+          "translation": "thử thương hiệu khác"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-label",
+      "term": "label",
+      "meaningVi": "nhãn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to read the care label.",
+          "translation": "Tôi muốn đọc nhãn hướng dẫn bảo quản."
+        },
+        {
+          "text": "I need to check the price label.",
+          "translation": "Tôi cần kiểm tra nhãn giá."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read the care label",
+          "translation": "đọc nhãn hướng dẫn bảo quản"
+        },
+        {
+          "text": "check the price label",
+          "translation": "kiểm tra nhãn giá"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-fitting-room",
+      "term": "fitting room",
+      "meaningVi": "phòng thử đồ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask where the fitting room is.",
+          "translation": "Tôi muốn hỏi phòng thử đồ ở đâu."
+        },
+        {
+          "text": "I need to take two shirts into the fitting room.",
+          "translation": "Tôi cần mang hai áo vào phòng thử đồ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask where the fitting room is",
+          "translation": "hỏi phòng thử đồ ở đâu"
+        },
+        {
+          "text": "take two shirts into the fitting room",
+          "translation": "mang hai áo vào phòng thử đồ"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-tight",
+      "term": "tight",
+      "meaningVi": "chật",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to avoid shoes that feel tight.",
+          "translation": "Tôi muốn tránh giày cảm thấy chật."
+        },
+        {
+          "text": "I need to return trousers that are too tight.",
+          "translation": "Tôi cần trả quần quá chật."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid shoes that feel tight",
+          "translation": "tránh giày cảm thấy chật"
+        },
+        {
+          "text": "return trousers that are too tight",
+          "translation": "trả quần quá chật"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-loose",
+      "term": "loose",
+      "meaningVi": "rộng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to choose a loose shirt.",
+          "translation": "Tôi muốn chọn áo rộng."
+        },
+        {
+          "text": "I need to exchange a jacket that is too loose.",
+          "translation": "Tôi cần đổi áo khoác quá rộng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a loose shirt",
+          "translation": "chọn áo rộng"
+        },
+        {
+          "text": "exchange a jacket that is too loose",
+          "translation": "đổi áo khoác quá rộng"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-faulty",
+      "term": "faulty",
+      "meaningVi": "bị lỗi",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to return a faulty charger.",
+          "translation": "Tôi muốn trả sạc bị lỗi."
+        },
+        {
+          "text": "I need to report a faulty product.",
+          "translation": "Tôi cần báo sản phẩm bị lỗi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "return a faulty charger",
+          "translation": "trả sạc bị lỗi"
+        },
+        {
+          "text": "report a faulty product",
+          "translation": "báo sản phẩm bị lỗi"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-exchange",
+      "term": "exchange",
+      "meaningVi": "đổi hàng",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I want to exchange a shirt for a larger size.",
+          "translation": "Tôi muốn đổi hàng áo lấy cỡ lớn hơn."
+        },
+        {
+          "text": "I need to exchange a gift with the receipt.",
+          "translation": "Tôi cần đổi hàng quà với hóa đơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "exchange a shirt for a larger size",
+          "translation": "đổi hàng áo lấy cỡ lớn hơn"
+        },
+        {
+          "text": "exchange a gift with the receipt",
+          "translation": "đổi hàng quà với hóa đơn"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-warranty",
+      "term": "warranty",
+      "meaningVi": "bảo hành",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the manufacturer's warranty before buying.",
+          "translation": "Tôi muốn kiểm tra bảo hành nhà sản xuất trước khi mua."
+        },
+        {
+          "text": "I need to keep the warranty document.",
+          "translation": "Tôi cần giữ giấy bảo hành."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the manufacturer's warranty before buying",
+          "translation": "kiểm tra bảo hành nhà sản xuất trước khi mua"
+        },
+        {
+          "text": "keep the warranty document",
+          "translation": "giữ giấy bảo hành"
+        }
+      ]
+    },
+    {
+      "id": "products-and-returns-in-stock",
+      "term": "in stock",
+      "meaningVi": "còn hàng",
+      "partOfSpeech": "phrase",
+      "examples": [
+        {
+          "text": "I want to ask whether the shoes are in stock.",
+          "translation": "Tôi muốn hỏi giày có còn hàng không."
+        },
+        {
+          "text": "I need to check which colours are in stock.",
+          "translation": "Tôi cần kiểm tra màu nào còn hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask whether the shoes are in stock",
+          "translation": "hỏi giày có còn hàng không"
+        },
+        {
+          "text": "check which colours are in stock",
+          "translation": "kiểm tra màu nào còn hàng"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "products-and-returns-quality-q1",
+      "itemId": "products-and-returns-quality",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to check the _____ of the fabric.",
+      "acceptedAnswers": [
+        "quality"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định kiểm tra chất lượng vải."
+    },
+    {
+      "id": "products-and-returns-quality-q2",
+      "itemId": "products-and-returns-quality",
+      "type": "cloze",
+      "prompt": "Before paying, I should compare the _____ of two bags.",
+      "acceptedAnswers": [
+        "quality"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên so sánh chất lượng hai túi."
+    },
+    {
+      "id": "products-and-returns-quality-q3",
+      "itemId": "products-and-returns-quality",
+      "type": "cloze",
+      "prompt": "Could you help me check the _____ of the fabric?",
+      "acceptedAnswers": [
+        "quality"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra chất lượng vải không?"
+    },
+    {
+      "id": "products-and-returns-quality-q4",
+      "itemId": "products-and-returns-quality",
+      "type": "cloze",
+      "prompt": "Next time, I will compare the _____ of two bags.",
+      "acceptedAnswers": [
+        "quality"
+      ],
+      "explanationVi": "Lần sau tôi sẽ so sánh chất lượng hai túi."
+    },
+    {
+      "id": "products-and-returns-brand-q1",
+      "itemId": "products-and-returns-brand",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to choose a familiar _____.",
+      "acceptedAnswers": [
+        "brand"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định chọn thương hiệu quen thuộc."
+    },
+    {
+      "id": "products-and-returns-brand-q2",
+      "itemId": "products-and-returns-brand",
+      "type": "cloze",
+      "prompt": "Before paying, I should try a different _____.",
+      "acceptedAnswers": [
+        "brand"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thử thương hiệu khác."
+    },
+    {
+      "id": "products-and-returns-brand-q3",
+      "itemId": "products-and-returns-brand",
+      "type": "cloze",
+      "prompt": "Could you help me choose a familiar _____?",
+      "acceptedAnswers": [
+        "brand"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn thương hiệu quen thuộc không?"
+    },
+    {
+      "id": "products-and-returns-brand-q4",
+      "itemId": "products-and-returns-brand",
+      "type": "cloze",
+      "prompt": "Next time, I will try a different _____.",
+      "acceptedAnswers": [
+        "brand"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thử thương hiệu khác."
+    },
+    {
+      "id": "products-and-returns-label-q1",
+      "itemId": "products-and-returns-label",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to read the care _____.",
+      "acceptedAnswers": [
+        "label"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định đọc nhãn hướng dẫn bảo quản."
+    },
+    {
+      "id": "products-and-returns-label-q2",
+      "itemId": "products-and-returns-label",
+      "type": "cloze",
+      "prompt": "Before paying, I should check the price _____.",
+      "acceptedAnswers": [
+        "label"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra nhãn giá."
+    },
+    {
+      "id": "products-and-returns-label-q3",
+      "itemId": "products-and-returns-label",
+      "type": "cloze",
+      "prompt": "Could you help me read the care _____?",
+      "acceptedAnswers": [
+        "label"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc nhãn hướng dẫn bảo quản không?"
+    },
+    {
+      "id": "products-and-returns-label-q4",
+      "itemId": "products-and-returns-label",
+      "type": "cloze",
+      "prompt": "Next time, I will check the price _____.",
+      "acceptedAnswers": [
+        "label"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra nhãn giá."
+    },
+    {
+      "id": "products-and-returns-fitting-room-q1",
+      "itemId": "products-and-returns-fitting-room",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to ask where the _____ is.",
+      "acceptedAnswers": [
+        "fitting room"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định hỏi phòng thử đồ ở đâu."
+    },
+    {
+      "id": "products-and-returns-fitting-room-q2",
+      "itemId": "products-and-returns-fitting-room",
+      "type": "cloze",
+      "prompt": "Before paying, I should take two shirts into the _____.",
+      "acceptedAnswers": [
+        "fitting room"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mang hai áo vào phòng thử đồ."
+    },
+    {
+      "id": "products-and-returns-fitting-room-q3",
+      "itemId": "products-and-returns-fitting-room",
+      "type": "cloze",
+      "prompt": "Could you help me ask where the _____ is?",
+      "acceptedAnswers": [
+        "fitting room"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi phòng thử đồ ở đâu không?"
+    },
+    {
+      "id": "products-and-returns-fitting-room-q4",
+      "itemId": "products-and-returns-fitting-room",
+      "type": "cloze",
+      "prompt": "Next time, I will take two shirts into the _____.",
+      "acceptedAnswers": [
+        "fitting room"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mang hai áo vào phòng thử đồ."
+    },
+    {
+      "id": "products-and-returns-tight-q1",
+      "itemId": "products-and-returns-tight",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to avoid shoes that feel _____.",
+      "acceptedAnswers": [
+        "tight"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tránh giày cảm thấy chật."
+    },
+    {
+      "id": "products-and-returns-tight-q2",
+      "itemId": "products-and-returns-tight",
+      "type": "cloze",
+      "prompt": "Before paying, I should return trousers that are too _____.",
+      "acceptedAnswers": [
+        "tight"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên trả quần quá chật."
+    },
+    {
+      "id": "products-and-returns-tight-q3",
+      "itemId": "products-and-returns-tight",
+      "type": "cloze",
+      "prompt": "Could you help me avoid shoes that feel _____?",
+      "acceptedAnswers": [
+        "tight"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh giày cảm thấy chật không?"
+    },
+    {
+      "id": "products-and-returns-tight-q4",
+      "itemId": "products-and-returns-tight",
+      "type": "cloze",
+      "prompt": "Next time, I will return trousers that are too _____.",
+      "acceptedAnswers": [
+        "tight"
+      ],
+      "explanationVi": "Lần sau tôi sẽ trả quần quá chật."
+    },
+    {
+      "id": "products-and-returns-loose-q1",
+      "itemId": "products-and-returns-loose",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to choose a _____ shirt.",
+      "acceptedAnswers": [
+        "loose"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định chọn áo rộng."
+    },
+    {
+      "id": "products-and-returns-loose-q2",
+      "itemId": "products-and-returns-loose",
+      "type": "cloze",
+      "prompt": "Before paying, I should exchange a jacket that is too _____.",
+      "acceptedAnswers": [
+        "loose"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên đổi áo khoác quá rộng."
+    },
+    {
+      "id": "products-and-returns-loose-q3",
+      "itemId": "products-and-returns-loose",
+      "type": "cloze",
+      "prompt": "Could you help me choose a _____ shirt?",
+      "acceptedAnswers": [
+        "loose"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn áo rộng không?"
+    },
+    {
+      "id": "products-and-returns-loose-q4",
+      "itemId": "products-and-returns-loose",
+      "type": "cloze",
+      "prompt": "Next time, I will exchange a jacket that is too _____.",
+      "acceptedAnswers": [
+        "loose"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đổi áo khoác quá rộng."
+    },
+    {
+      "id": "products-and-returns-faulty-q1",
+      "itemId": "products-and-returns-faulty",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to return a _____ charger.",
+      "acceptedAnswers": [
+        "faulty"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định trả sạc bị lỗi."
+    },
+    {
+      "id": "products-and-returns-faulty-q2",
+      "itemId": "products-and-returns-faulty",
+      "type": "cloze",
+      "prompt": "Before paying, I should report a _____ product.",
+      "acceptedAnswers": [
+        "faulty"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên báo sản phẩm bị lỗi."
+    },
+    {
+      "id": "products-and-returns-faulty-q3",
+      "itemId": "products-and-returns-faulty",
+      "type": "cloze",
+      "prompt": "Could you help me return a _____ charger?",
+      "acceptedAnswers": [
+        "faulty"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả sạc bị lỗi không?"
+    },
+    {
+      "id": "products-and-returns-faulty-q4",
+      "itemId": "products-and-returns-faulty",
+      "type": "cloze",
+      "prompt": "Next time, I will report a _____ product.",
+      "acceptedAnswers": [
+        "faulty"
+      ],
+      "explanationVi": "Lần sau tôi sẽ báo sản phẩm bị lỗi."
+    },
+    {
+      "id": "products-and-returns-exchange-q1",
+      "itemId": "products-and-returns-exchange",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to _____ a shirt for a larger size.",
+      "acceptedAnswers": [
+        "exchange"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định đổi hàng áo lấy cỡ lớn hơn."
+    },
+    {
+      "id": "products-and-returns-exchange-q2",
+      "itemId": "products-and-returns-exchange",
+      "type": "cloze",
+      "prompt": "Before paying, I should _____ a gift with the receipt.",
+      "acceptedAnswers": [
+        "exchange"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên đổi hàng quà với hóa đơn."
+    },
+    {
+      "id": "products-and-returns-exchange-q3",
+      "itemId": "products-and-returns-exchange",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a shirt for a larger size?",
+      "acceptedAnswers": [
+        "exchange"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đổi hàng áo lấy cỡ lớn hơn không?"
+    },
+    {
+      "id": "products-and-returns-exchange-q4",
+      "itemId": "products-and-returns-exchange",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ a gift with the receipt.",
+      "acceptedAnswers": [
+        "exchange"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đổi hàng quà với hóa đơn."
+    },
+    {
+      "id": "products-and-returns-warranty-q1",
+      "itemId": "products-and-returns-warranty",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to check the manufacturer's _____ before buying.",
+      "acceptedAnswers": [
+        "warranty"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định kiểm tra bảo hành nhà sản xuất trước khi mua."
+    },
+    {
+      "id": "products-and-returns-warranty-q2",
+      "itemId": "products-and-returns-warranty",
+      "type": "cloze",
+      "prompt": "Before paying, I should keep the _____ document.",
+      "acceptedAnswers": [
+        "warranty"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên giữ giấy bảo hành."
+    },
+    {
+      "id": "products-and-returns-warranty-q3",
+      "itemId": "products-and-returns-warranty",
+      "type": "cloze",
+      "prompt": "Could you help me check the manufacturer's _____ before buying?",
+      "acceptedAnswers": [
+        "warranty"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra bảo hành nhà sản xuất trước khi mua không?"
+    },
+    {
+      "id": "products-and-returns-warranty-q4",
+      "itemId": "products-and-returns-warranty",
+      "type": "cloze",
+      "prompt": "Next time, I will keep the _____ document.",
+      "acceptedAnswers": [
+        "warranty"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giữ giấy bảo hành."
+    },
+    {
+      "id": "products-and-returns-in-stock-q1",
+      "itemId": "products-and-returns-in-stock",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to ask whether the shoes are _____.",
+      "acceptedAnswers": [
+        "in stock"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định hỏi giày có còn hàng không."
+    },
+    {
+      "id": "products-and-returns-in-stock-q2",
+      "itemId": "products-and-returns-in-stock",
+      "type": "cloze",
+      "prompt": "Before paying, I should check which colours are _____.",
+      "acceptedAnswers": [
+        "in stock"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra màu nào còn hàng."
+    },
+    {
+      "id": "products-and-returns-in-stock-q3",
+      "itemId": "products-and-returns-in-stock",
+      "type": "cloze",
+      "prompt": "Could you help me ask whether the shoes are _____?",
+      "acceptedAnswers": [
+        "in stock"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi giày có còn hàng không không?"
+    },
+    {
+      "id": "products-and-returns-in-stock-q4",
+      "itemId": "products-and-returns-in-stock",
+      "type": "cloze",
+      "prompt": "Next time, I will check which colours are _____.",
+      "acceptedAnswers": [
+        "in stock"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra màu nào còn hàng."
+    }
+  ]
+}

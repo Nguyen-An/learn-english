@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "id": "learning-activities",
+  "topicId": "study",
+  "title": "Learning activities",
+  "description": "Hoạt động học",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "learning-activities-read",
+      "term": "read",
+      "meaningVi": "đọc",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to read a short story.",
+          "translation": "Tôi muốn đọc truyện ngắn."
+        },
+        {
+          "text": "I am learning to read the instructions carefully.",
+          "translation": "Tôi đang học cách đọc hướng dẫn kỹ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read a short story",
+          "translation": "đọc truyện ngắn"
+        },
+        {
+          "text": "read the instructions carefully",
+          "translation": "đọc hướng dẫn kỹ"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-write",
+      "term": "write",
+      "meaningVi": "viết",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to write a paragraph in English.",
+          "translation": "Tôi muốn viết đoạn tiếng Anh."
+        },
+        {
+          "text": "I am learning to write down a new word.",
+          "translation": "Tôi đang học cách viết từ mới ra giấy."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write a paragraph in English",
+          "translation": "viết đoạn tiếng Anh"
+        },
+        {
+          "text": "write down a new word",
+          "translation": "viết từ mới ra giấy"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-listen",
+      "term": "listen",
+      "meaningVi": "nghe",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to listen to a short dialogue.",
+          "translation": "Tôi muốn nghe hội thoại ngắn."
+        },
+        {
+          "text": "I am learning to listen for the main idea.",
+          "translation": "Tôi đang học cách nghe để nắm ý chính."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "listen to a short dialogue",
+          "translation": "nghe hội thoại ngắn"
+        },
+        {
+          "text": "listen for the main idea",
+          "translation": "nghe để nắm ý chính"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-speak",
+      "term": "speak",
+      "meaningVi": "nói",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to speak English with a friend.",
+          "translation": "Tôi muốn nói tiếng Anh với bạn."
+        },
+        {
+          "text": "I am learning to speak clearly during practice.",
+          "translation": "Tôi đang học cách nói rõ khi luyện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "speak English with a friend",
+          "translation": "nói tiếng Anh với bạn"
+        },
+        {
+          "text": "speak clearly during practice",
+          "translation": "nói rõ khi luyện"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-repeat",
+      "term": "repeat",
+      "meaningVi": "lặp lại",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to repeat a useful phrase.",
+          "translation": "Tôi muốn lặp lại cụm hữu ích."
+        },
+        {
+          "text": "I am learning to repeat the sentence after the teacher.",
+          "translation": "Tôi đang học cách lặp lại câu theo giáo viên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "repeat a useful phrase",
+          "translation": "lặp lại cụm hữu ích"
+        },
+        {
+          "text": "repeat the sentence after the teacher",
+          "translation": "lặp lại câu theo giáo viên"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-practise",
+      "term": "practise",
+      "meaningVi": "luyện tập",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to practise speaking every day.",
+          "translation": "Tôi muốn luyện tập nói mỗi ngày."
+        },
+        {
+          "text": "I am learning to practise the new vocabulary.",
+          "translation": "Tôi đang học cách luyện tập từ mới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "practise speaking every day",
+          "translation": "luyện tập nói mỗi ngày"
+        },
+        {
+          "text": "practise the new vocabulary",
+          "translation": "luyện tập từ mới"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-memorize",
+      "term": "memorize",
+      "meaningVi": "ghi nhớ",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to memorize a short poem.",
+          "translation": "Tôi muốn ghi nhớ bài thơ ngắn."
+        },
+        {
+          "text": "I am learning to memorize useful expressions.",
+          "translation": "Tôi đang học cách ghi nhớ cách diễn đạt hữu ích."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "memorize a short poem",
+          "translation": "ghi nhớ bài thơ ngắn"
+        },
+        {
+          "text": "memorize useful expressions",
+          "translation": "ghi nhớ cách diễn đạt hữu ích"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-review",
+      "term": "review",
+      "meaningVi": "ôn lại",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to review yesterday's lesson.",
+          "translation": "Tôi muốn ôn lại bài hôm qua."
+        },
+        {
+          "text": "I am learning to review my notes before a test.",
+          "translation": "Tôi đang học cách ôn lại ghi chép trước kiểm tra."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "review yesterday's lesson",
+          "translation": "ôn lại bài hôm qua"
+        },
+        {
+          "text": "review my notes before a test",
+          "translation": "ôn lại ghi chép trước kiểm tra"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-underline",
+      "term": "underline",
+      "meaningVi": "gạch chân",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to underline the key words.",
+          "translation": "Tôi muốn gạch chân từ khóa."
+        },
+        {
+          "text": "I am learning to underline the correct answer.",
+          "translation": "Tôi đang học cách gạch chân đáp án đúng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "underline the key words",
+          "translation": "gạch chân từ khóa"
+        },
+        {
+          "text": "underline the correct answer",
+          "translation": "gạch chân đáp án đúng"
+        }
+      ]
+    },
+    {
+      "id": "learning-activities-look-up",
+      "term": "look up",
+      "meaningVi": "tra cứu",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I want to look up a word in a dictionary.",
+          "translation": "Tôi muốn tra cứu từ trong từ điển."
+        },
+        {
+          "text": "I am learning to look up the meaning of a phrase.",
+          "translation": "Tôi đang học cách tra cứu nghĩa cụm từ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "look up a word in a dictionary",
+          "translation": "tra cứu từ trong từ điển"
+        },
+        {
+          "text": "look up the meaning of a phrase",
+          "translation": "tra cứu nghĩa cụm từ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "learning-activities-read-q1",
+      "itemId": "learning-activities-read",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ a short story.",
+      "acceptedAnswers": [
+        "read"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần đọc truyện ngắn."
+    },
+    {
+      "id": "learning-activities-read-q2",
+      "itemId": "learning-activities-read",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ the instructions carefully?",
+      "acceptedAnswers": [
+        "read"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc hướng dẫn kỹ không?"
+    },
+    {
+      "id": "learning-activities-read-q3",
+      "itemId": "learning-activities-read",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ a short story.",
+      "acceptedAnswers": [
+        "read"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ đọc truyện ngắn."
+    },
+    {
+      "id": "learning-activities-read-q4",
+      "itemId": "learning-activities-read",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ the instructions carefully.",
+      "acceptedAnswers": [
+        "read"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định đọc hướng dẫn kỹ."
+    },
+    {
+      "id": "learning-activities-write-q1",
+      "itemId": "learning-activities-write",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ a paragraph in English.",
+      "acceptedAnswers": [
+        "write"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần viết đoạn tiếng Anh."
+    },
+    {
+      "id": "learning-activities-write-q2",
+      "itemId": "learning-activities-write",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ down a new word?",
+      "acceptedAnswers": [
+        "write"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách viết từ mới ra giấy không?"
+    },
+    {
+      "id": "learning-activities-write-q3",
+      "itemId": "learning-activities-write",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ a paragraph in English.",
+      "acceptedAnswers": [
+        "write"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ viết đoạn tiếng Anh."
+    },
+    {
+      "id": "learning-activities-write-q4",
+      "itemId": "learning-activities-write",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ down a new word.",
+      "acceptedAnswers": [
+        "write"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định viết từ mới ra giấy."
+    },
+    {
+      "id": "learning-activities-listen-q1",
+      "itemId": "learning-activities-listen",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ to a short dialogue.",
+      "acceptedAnswers": [
+        "listen"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần nghe hội thoại ngắn."
+    },
+    {
+      "id": "learning-activities-listen-q2",
+      "itemId": "learning-activities-listen",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ for the main idea?",
+      "acceptedAnswers": [
+        "listen"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách nghe để nắm ý chính không?"
+    },
+    {
+      "id": "learning-activities-listen-q3",
+      "itemId": "learning-activities-listen",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ to a short dialogue.",
+      "acceptedAnswers": [
+        "listen"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ nghe hội thoại ngắn."
+    },
+    {
+      "id": "learning-activities-listen-q4",
+      "itemId": "learning-activities-listen",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ for the main idea.",
+      "acceptedAnswers": [
+        "listen"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định nghe để nắm ý chính."
+    },
+    {
+      "id": "learning-activities-speak-q1",
+      "itemId": "learning-activities-speak",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ English with a friend.",
+      "acceptedAnswers": [
+        "speak"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần nói tiếng Anh với bạn."
+    },
+    {
+      "id": "learning-activities-speak-q2",
+      "itemId": "learning-activities-speak",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ clearly during practice?",
+      "acceptedAnswers": [
+        "speak"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách nói rõ khi luyện không?"
+    },
+    {
+      "id": "learning-activities-speak-q3",
+      "itemId": "learning-activities-speak",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ English with a friend.",
+      "acceptedAnswers": [
+        "speak"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ nói tiếng Anh với bạn."
+    },
+    {
+      "id": "learning-activities-speak-q4",
+      "itemId": "learning-activities-speak",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ clearly during practice.",
+      "acceptedAnswers": [
+        "speak"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định nói rõ khi luyện."
+    },
+    {
+      "id": "learning-activities-repeat-q1",
+      "itemId": "learning-activities-repeat",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ a useful phrase.",
+      "acceptedAnswers": [
+        "repeat"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần lặp lại cụm hữu ích."
+    },
+    {
+      "id": "learning-activities-repeat-q2",
+      "itemId": "learning-activities-repeat",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ the sentence after the teacher?",
+      "acceptedAnswers": [
+        "repeat"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách lặp lại câu theo giáo viên không?"
+    },
+    {
+      "id": "learning-activities-repeat-q3",
+      "itemId": "learning-activities-repeat",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ a useful phrase.",
+      "acceptedAnswers": [
+        "repeat"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ lặp lại cụm hữu ích."
+    },
+    {
+      "id": "learning-activities-repeat-q4",
+      "itemId": "learning-activities-repeat",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ the sentence after the teacher.",
+      "acceptedAnswers": [
+        "repeat"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định lặp lại câu theo giáo viên."
+    },
+    {
+      "id": "learning-activities-practise-q1",
+      "itemId": "learning-activities-practise",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ speaking every day.",
+      "acceptedAnswers": [
+        "practise",
+        "practice"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần luyện tập nói mỗi ngày."
+    },
+    {
+      "id": "learning-activities-practise-q2",
+      "itemId": "learning-activities-practise",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ the new vocabulary?",
+      "acceptedAnswers": [
+        "practise",
+        "practice"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách luyện tập từ mới không?"
+    },
+    {
+      "id": "learning-activities-practise-q3",
+      "itemId": "learning-activities-practise",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ speaking every day.",
+      "acceptedAnswers": [
+        "practise",
+        "practice"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ luyện tập nói mỗi ngày."
+    },
+    {
+      "id": "learning-activities-practise-q4",
+      "itemId": "learning-activities-practise",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ the new vocabulary.",
+      "acceptedAnswers": [
+        "practise",
+        "practice"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định luyện tập từ mới."
+    },
+    {
+      "id": "learning-activities-memorize-q1",
+      "itemId": "learning-activities-memorize",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ a short poem.",
+      "acceptedAnswers": [
+        "memorize",
+        "memorise"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần ghi nhớ bài thơ ngắn."
+    },
+    {
+      "id": "learning-activities-memorize-q2",
+      "itemId": "learning-activities-memorize",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ useful expressions?",
+      "acceptedAnswers": [
+        "memorize",
+        "memorise"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách ghi nhớ cách diễn đạt hữu ích không?"
+    },
+    {
+      "id": "learning-activities-memorize-q3",
+      "itemId": "learning-activities-memorize",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ a short poem.",
+      "acceptedAnswers": [
+        "memorize",
+        "memorise"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ ghi nhớ bài thơ ngắn."
+    },
+    {
+      "id": "learning-activities-memorize-q4",
+      "itemId": "learning-activities-memorize",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ useful expressions.",
+      "acceptedAnswers": [
+        "memorize",
+        "memorise"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định ghi nhớ cách diễn đạt hữu ích."
+    },
+    {
+      "id": "learning-activities-review-q1",
+      "itemId": "learning-activities-review",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ yesterday's lesson.",
+      "acceptedAnswers": [
+        "review"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần ôn lại bài hôm qua."
+    },
+    {
+      "id": "learning-activities-review-q2",
+      "itemId": "learning-activities-review",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ my notes before a test?",
+      "acceptedAnswers": [
+        "review"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách ôn lại ghi chép trước kiểm tra không?"
+    },
+    {
+      "id": "learning-activities-review-q3",
+      "itemId": "learning-activities-review",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ yesterday's lesson.",
+      "acceptedAnswers": [
+        "review"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ ôn lại bài hôm qua."
+    },
+    {
+      "id": "learning-activities-review-q4",
+      "itemId": "learning-activities-review",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ my notes before a test.",
+      "acceptedAnswers": [
+        "review"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định ôn lại ghi chép trước kiểm tra."
+    },
+    {
+      "id": "learning-activities-underline-q1",
+      "itemId": "learning-activities-underline",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ the key words.",
+      "acceptedAnswers": [
+        "underline"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần gạch chân từ khóa."
+    },
+    {
+      "id": "learning-activities-underline-q2",
+      "itemId": "learning-activities-underline",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ the correct answer?",
+      "acceptedAnswers": [
+        "underline"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách gạch chân đáp án đúng không?"
+    },
+    {
+      "id": "learning-activities-underline-q3",
+      "itemId": "learning-activities-underline",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ the key words.",
+      "acceptedAnswers": [
+        "underline"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ gạch chân từ khóa."
+    },
+    {
+      "id": "learning-activities-underline-q4",
+      "itemId": "learning-activities-underline",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ the correct answer.",
+      "acceptedAnswers": [
+        "underline"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định gạch chân đáp án đúng."
+    },
+    {
+      "id": "learning-activities-look-up-q1",
+      "itemId": "learning-activities-look-up",
+      "type": "cloze",
+      "prompt": "To prepare for class, I need to _____ a word in a dictionary.",
+      "acceptedAnswers": [
+        "look up"
+      ],
+      "explanationVi": "Để chuẩn bị cho lớp, tôi cần tra cứu từ trong từ điển."
+    },
+    {
+      "id": "learning-activities-look-up-q2",
+      "itemId": "learning-activities-look-up",
+      "type": "cloze",
+      "prompt": "Could you show me how to _____ the meaning of a phrase?",
+      "acceptedAnswers": [
+        "look up"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách tra cứu nghĩa cụm từ không?"
+    },
+    {
+      "id": "learning-activities-look-up-q3",
+      "itemId": "learning-activities-look-up",
+      "type": "cloze",
+      "prompt": "During this study session, I will _____ a word in a dictionary.",
+      "acceptedAnswers": [
+        "look up"
+      ],
+      "explanationVi": "Trong buổi học này, tôi sẽ tra cứu từ trong từ điển."
+    },
+    {
+      "id": "learning-activities-look-up-q4",
+      "itemId": "learning-activities-look-up",
+      "type": "cloze",
+      "prompt": "Before studying again, I plan to _____ the meaning of a phrase.",
+      "acceptedAnswers": [
+        "look up"
+      ],
+      "explanationVi": "Trước lần học tới, tôi định tra cứu nghĩa cụm từ."
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "fruit",
+  "topicId": "food",
+  "title": "Fruit",
+  "description": "Trái cây",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "fruit-apple",
+      "term": "apple",
+      "meaningVi": "táo",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to peel an apple for a snack.",
+          "translation": "Tôi muốn gọt táo ăn nhẹ."
+        },
+        {
+          "text": "We need to cut an apple into wedges.",
+          "translation": "Chúng ta cần bổ táo thành múi."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "peel an apple for a snack",
+          "translation": "gọt táo ăn nhẹ"
+        },
+        {
+          "text": "cut an apple into wedges",
+          "translation": "bổ táo thành múi"
+        }
+      ]
+    },
+    {
+      "id": "fruit-banana",
+      "term": "banana",
+      "meaningVi": "chuối",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to slice a banana over cereal.",
+          "translation": "Tôi muốn thái chuối lên ngũ cốc."
+        },
+        {
+          "text": "We need to peel a banana for breakfast.",
+          "translation": "Chúng ta cần bóc chuối ăn sáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice a banana over cereal",
+          "translation": "thái chuối lên ngũ cốc"
+        },
+        {
+          "text": "peel a banana for breakfast",
+          "translation": "bóc chuối ăn sáng"
+        }
+      ]
+    },
+    {
+      "id": "fruit-orange",
+      "term": "orange",
+      "meaningVi": "cam",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to squeeze an orange for juice.",
+          "translation": "Tôi muốn vắt cam lấy nước."
+        },
+        {
+          "text": "We need to peel an orange after lunch.",
+          "translation": "Chúng ta cần bóc cam sau bữa trưa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "squeeze an orange for juice",
+          "translation": "vắt cam lấy nước"
+        },
+        {
+          "text": "peel an orange after lunch",
+          "translation": "bóc cam sau bữa trưa"
+        }
+      ]
+    },
+    {
+      "id": "fruit-lemon",
+      "term": "lemon",
+      "meaningVi": "chanh vàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to squeeze a lemon over fish.",
+          "translation": "Tôi muốn vắt chanh vàng lên cá."
+        },
+        {
+          "text": "We need to add a lemon slice to tea.",
+          "translation": "Chúng ta cần thêm lát chanh vàng vào trà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "squeeze a lemon over fish",
+          "translation": "vắt chanh vàng lên cá"
+        },
+        {
+          "text": "add a lemon slice to tea",
+          "translation": "thêm lát chanh vàng vào trà"
+        }
+      ]
+    },
+    {
+      "id": "fruit-mango",
+      "term": "mango",
+      "meaningVi": "xoài",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to cut a ripe mango.",
+          "translation": "Tôi muốn cắt xoài chín."
+        },
+        {
+          "text": "We need to blend mango into a smoothie.",
+          "translation": "Chúng ta cần xay xoài làm sinh tố."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cut a ripe mango",
+          "translation": "cắt xoài chín"
+        },
+        {
+          "text": "blend mango into a smoothie",
+          "translation": "xay xoài làm sinh tố"
+        }
+      ]
+    },
+    {
+      "id": "fruit-pineapple",
+      "term": "pineapple",
+      "meaningVi": "dứa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to cut a pineapple into chunks.",
+          "translation": "Tôi muốn cắt dứa thành miếng."
+        },
+        {
+          "text": "We need to grill pineapple for dessert.",
+          "translation": "Chúng ta cần nướng dứa làm tráng miệng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cut a pineapple into chunks",
+          "translation": "cắt dứa thành miếng"
+        },
+        {
+          "text": "grill pineapple for dessert",
+          "translation": "nướng dứa làm tráng miệng"
+        }
+      ]
+    },
+    {
+      "id": "fruit-watermelon",
+      "term": "watermelon",
+      "meaningVi": "dưa hấu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to share a watermelon at a picnic.",
+          "translation": "Tôi muốn chia dưa hấu trong buổi dã ngoại."
+        },
+        {
+          "text": "We need to chill the watermelon before serving.",
+          "translation": "Chúng ta cần làm lạnh dưa hấu trước khi dọn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "share a watermelon at a picnic",
+          "translation": "chia dưa hấu trong buổi dã ngoại"
+        },
+        {
+          "text": "chill the watermelon before serving",
+          "translation": "làm lạnh dưa hấu trước khi dọn"
+        }
+      ]
+    },
+    {
+      "id": "fruit-strawberry",
+      "term": "strawberry",
+      "meaningVi": "dâu tây",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to put a strawberry on the cake.",
+          "translation": "Tôi muốn đặt dâu tây lên bánh."
+        },
+        {
+          "text": "We need to dip a strawberry in chocolate.",
+          "translation": "Chúng ta cần nhúng dâu tây vào sô cô la."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "put a strawberry on the cake",
+          "translation": "đặt dâu tây lên bánh"
+        },
+        {
+          "text": "dip a strawberry in chocolate",
+          "translation": "nhúng dâu tây vào sô cô la"
+        }
+      ]
+    },
+    {
+      "id": "fruit-grape",
+      "term": "grape",
+      "meaningVi": "quả nho",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to taste a grape before buying.",
+          "translation": "Tôi muốn nếm quả nho trước khi mua."
+        },
+        {
+          "text": "We need to remove a grape from the bunch.",
+          "translation": "Chúng ta cần tách quả nho khỏi chùm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "taste a grape before buying",
+          "translation": "nếm quả nho trước khi mua"
+        },
+        {
+          "text": "remove a grape from the bunch",
+          "translation": "tách quả nho khỏi chùm"
+        }
+      ]
+    },
+    {
+      "id": "fruit-peach",
+      "term": "peach",
+      "meaningVi": "quả đào",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to slice a peach into yoghurt.",
+          "translation": "Tôi muốn thái quả đào vào sữa chua."
+        },
+        {
+          "text": "We need to bake a peach in a pie.",
+          "translation": "Chúng ta cần nướng quả đào trong bánh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice a peach into yoghurt",
+          "translation": "thái quả đào vào sữa chua"
+        },
+        {
+          "text": "bake a peach in a pie",
+          "translation": "nướng quả đào trong bánh"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "fruit-apple-q1",
+      "itemId": "fruit-apple",
+      "type": "cloze",
+      "prompt": "For this meal, I need to peel an _____ for a snack.",
+      "acceptedAnswers": [
+        "apple"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần gọt táo ăn nhẹ."
+    },
+    {
+      "id": "fruit-apple-q2",
+      "itemId": "fruit-apple",
+      "type": "cloze",
+      "prompt": "The next step is to cut an _____ into wedges.",
+      "acceptedAnswers": [
+        "apple"
+      ],
+      "explanationVi": "Bước tiếp theo là bổ táo thành múi."
+    },
+    {
+      "id": "fruit-apple-q3",
+      "itemId": "fruit-apple",
+      "type": "cloze",
+      "prompt": "Could you help me peel an _____ for a snack?",
+      "acceptedAnswers": [
+        "apple"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọt táo ăn nhẹ không?"
+    },
+    {
+      "id": "fruit-apple-q4",
+      "itemId": "fruit-apple",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to cut an _____ into wedges.",
+      "acceptedAnswers": [
+        "apple"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ bổ táo thành múi."
+    },
+    {
+      "id": "fruit-banana-q1",
+      "itemId": "fruit-banana",
+      "type": "cloze",
+      "prompt": "For this meal, I need to slice a _____ over cereal.",
+      "acceptedAnswers": [
+        "banana"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái chuối lên ngũ cốc."
+    },
+    {
+      "id": "fruit-banana-q2",
+      "itemId": "fruit-banana",
+      "type": "cloze",
+      "prompt": "The next step is to peel a _____ for breakfast.",
+      "acceptedAnswers": [
+        "banana"
+      ],
+      "explanationVi": "Bước tiếp theo là bóc chuối ăn sáng."
+    },
+    {
+      "id": "fruit-banana-q3",
+      "itemId": "fruit-banana",
+      "type": "cloze",
+      "prompt": "Could you help me slice a _____ over cereal?",
+      "acceptedAnswers": [
+        "banana"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái chuối lên ngũ cốc không?"
+    },
+    {
+      "id": "fruit-banana-q4",
+      "itemId": "fruit-banana",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to peel a _____ for breakfast.",
+      "acceptedAnswers": [
+        "banana"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ bóc chuối ăn sáng."
+    },
+    {
+      "id": "fruit-orange-q1",
+      "itemId": "fruit-orange",
+      "type": "cloze",
+      "prompt": "For this meal, I need to squeeze an _____ for juice.",
+      "acceptedAnswers": [
+        "orange"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần vắt cam lấy nước."
+    },
+    {
+      "id": "fruit-orange-q2",
+      "itemId": "fruit-orange",
+      "type": "cloze",
+      "prompt": "The next step is to peel an _____ after lunch.",
+      "acceptedAnswers": [
+        "orange"
+      ],
+      "explanationVi": "Bước tiếp theo là bóc cam sau bữa trưa."
+    },
+    {
+      "id": "fruit-orange-q3",
+      "itemId": "fruit-orange",
+      "type": "cloze",
+      "prompt": "Could you help me squeeze an _____ for juice?",
+      "acceptedAnswers": [
+        "orange"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi vắt cam lấy nước không?"
+    },
+    {
+      "id": "fruit-orange-q4",
+      "itemId": "fruit-orange",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to peel an _____ after lunch.",
+      "acceptedAnswers": [
+        "orange"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ bóc cam sau bữa trưa."
+    },
+    {
+      "id": "fruit-lemon-q1",
+      "itemId": "fruit-lemon",
+      "type": "cloze",
+      "prompt": "For this meal, I need to squeeze a _____ over fish.",
+      "acceptedAnswers": [
+        "lemon"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần vắt chanh vàng lên cá."
+    },
+    {
+      "id": "fruit-lemon-q2",
+      "itemId": "fruit-lemon",
+      "type": "cloze",
+      "prompt": "The next step is to add a _____ slice to tea.",
+      "acceptedAnswers": [
+        "lemon"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm lát chanh vàng vào trà."
+    },
+    {
+      "id": "fruit-lemon-q3",
+      "itemId": "fruit-lemon",
+      "type": "cloze",
+      "prompt": "Could you help me squeeze a _____ over fish?",
+      "acceptedAnswers": [
+        "lemon"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi vắt chanh vàng lên cá không?"
+    },
+    {
+      "id": "fruit-lemon-q4",
+      "itemId": "fruit-lemon",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add a _____ slice to tea.",
+      "acceptedAnswers": [
+        "lemon"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm lát chanh vàng vào trà."
+    },
+    {
+      "id": "fruit-mango-q1",
+      "itemId": "fruit-mango",
+      "type": "cloze",
+      "prompt": "For this meal, I need to cut a ripe _____.",
+      "acceptedAnswers": [
+        "mango"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần cắt xoài chín."
+    },
+    {
+      "id": "fruit-mango-q2",
+      "itemId": "fruit-mango",
+      "type": "cloze",
+      "prompt": "The next step is to blend _____ into a smoothie.",
+      "acceptedAnswers": [
+        "mango"
+      ],
+      "explanationVi": "Bước tiếp theo là xay xoài làm sinh tố."
+    },
+    {
+      "id": "fruit-mango-q3",
+      "itemId": "fruit-mango",
+      "type": "cloze",
+      "prompt": "Could you help me cut a ripe _____?",
+      "acceptedAnswers": [
+        "mango"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cắt xoài chín không?"
+    },
+    {
+      "id": "fruit-mango-q4",
+      "itemId": "fruit-mango",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to blend _____ into a smoothie.",
+      "acceptedAnswers": [
+        "mango"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ xay xoài làm sinh tố."
+    },
+    {
+      "id": "fruit-pineapple-q1",
+      "itemId": "fruit-pineapple",
+      "type": "cloze",
+      "prompt": "For this meal, I need to cut a _____ into chunks.",
+      "acceptedAnswers": [
+        "pineapple"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần cắt dứa thành miếng."
+    },
+    {
+      "id": "fruit-pineapple-q2",
+      "itemId": "fruit-pineapple",
+      "type": "cloze",
+      "prompt": "The next step is to grill _____ for dessert.",
+      "acceptedAnswers": [
+        "pineapple"
+      ],
+      "explanationVi": "Bước tiếp theo là nướng dứa làm tráng miệng."
+    },
+    {
+      "id": "fruit-pineapple-q3",
+      "itemId": "fruit-pineapple",
+      "type": "cloze",
+      "prompt": "Could you help me cut a _____ into chunks?",
+      "acceptedAnswers": [
+        "pineapple"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cắt dứa thành miếng không?"
+    },
+    {
+      "id": "fruit-pineapple-q4",
+      "itemId": "fruit-pineapple",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to grill _____ for dessert.",
+      "acceptedAnswers": [
+        "pineapple"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nướng dứa làm tráng miệng."
+    },
+    {
+      "id": "fruit-watermelon-q1",
+      "itemId": "fruit-watermelon",
+      "type": "cloze",
+      "prompt": "For this meal, I need to share a _____ at a picnic.",
+      "acceptedAnswers": [
+        "watermelon"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần chia dưa hấu trong buổi dã ngoại."
+    },
+    {
+      "id": "fruit-watermelon-q2",
+      "itemId": "fruit-watermelon",
+      "type": "cloze",
+      "prompt": "The next step is to chill the _____ before serving.",
+      "acceptedAnswers": [
+        "watermelon"
+      ],
+      "explanationVi": "Bước tiếp theo là làm lạnh dưa hấu trước khi dọn."
+    },
+    {
+      "id": "fruit-watermelon-q3",
+      "itemId": "fruit-watermelon",
+      "type": "cloze",
+      "prompt": "Could you help me share a _____ at a picnic?",
+      "acceptedAnswers": [
+        "watermelon"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chia dưa hấu trong buổi dã ngoại không?"
+    },
+    {
+      "id": "fruit-watermelon-q4",
+      "itemId": "fruit-watermelon",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to chill the _____ before serving.",
+      "acceptedAnswers": [
+        "watermelon"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ làm lạnh dưa hấu trước khi dọn."
+    },
+    {
+      "id": "fruit-strawberry-q1",
+      "itemId": "fruit-strawberry",
+      "type": "cloze",
+      "prompt": "For this meal, I need to put a _____ on the cake.",
+      "acceptedAnswers": [
+        "strawberry"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần đặt dâu tây lên bánh."
+    },
+    {
+      "id": "fruit-strawberry-q2",
+      "itemId": "fruit-strawberry",
+      "type": "cloze",
+      "prompt": "The next step is to dip a _____ in chocolate.",
+      "acceptedAnswers": [
+        "strawberry"
+      ],
+      "explanationVi": "Bước tiếp theo là nhúng dâu tây vào sô cô la."
+    },
+    {
+      "id": "fruit-strawberry-q3",
+      "itemId": "fruit-strawberry",
+      "type": "cloze",
+      "prompt": "Could you help me put a _____ on the cake?",
+      "acceptedAnswers": [
+        "strawberry"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đặt dâu tây lên bánh không?"
+    },
+    {
+      "id": "fruit-strawberry-q4",
+      "itemId": "fruit-strawberry",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to dip a _____ in chocolate.",
+      "acceptedAnswers": [
+        "strawberry"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nhúng dâu tây vào sô cô la."
+    },
+    {
+      "id": "fruit-grape-q1",
+      "itemId": "fruit-grape",
+      "type": "cloze",
+      "prompt": "For this meal, I need to taste a _____ before buying.",
+      "acceptedAnswers": [
+        "grape"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nếm quả nho trước khi mua."
+    },
+    {
+      "id": "fruit-grape-q2",
+      "itemId": "fruit-grape",
+      "type": "cloze",
+      "prompt": "The next step is to remove a _____ from the bunch.",
+      "acceptedAnswers": [
+        "grape"
+      ],
+      "explanationVi": "Bước tiếp theo là tách quả nho khỏi chùm."
+    },
+    {
+      "id": "fruit-grape-q3",
+      "itemId": "fruit-grape",
+      "type": "cloze",
+      "prompt": "Could you help me taste a _____ before buying?",
+      "acceptedAnswers": [
+        "grape"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nếm quả nho trước khi mua không?"
+    },
+    {
+      "id": "fruit-grape-q4",
+      "itemId": "fruit-grape",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to remove a _____ from the bunch.",
+      "acceptedAnswers": [
+        "grape"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ tách quả nho khỏi chùm."
+    },
+    {
+      "id": "fruit-peach-q1",
+      "itemId": "fruit-peach",
+      "type": "cloze",
+      "prompt": "For this meal, I need to slice a _____ into yoghurt.",
+      "acceptedAnswers": [
+        "peach"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái quả đào vào sữa chua."
+    },
+    {
+      "id": "fruit-peach-q2",
+      "itemId": "fruit-peach",
+      "type": "cloze",
+      "prompt": "The next step is to bake a _____ in a pie.",
+      "acceptedAnswers": [
+        "peach"
+      ],
+      "explanationVi": "Bước tiếp theo là nướng quả đào trong bánh."
+    },
+    {
+      "id": "fruit-peach-q3",
+      "itemId": "fruit-peach",
+      "type": "cloze",
+      "prompt": "Could you help me slice a _____ into yoghurt?",
+      "acceptedAnswers": [
+        "peach"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái quả đào vào sữa chua không?"
+    },
+    {
+      "id": "fruit-peach-q4",
+      "itemId": "fruit-peach",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to bake a _____ in a pie.",
+      "acceptedAnswers": [
+        "peach"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nướng quả đào trong bánh."
+    }
+  ]
+}

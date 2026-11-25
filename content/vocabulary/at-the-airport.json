@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 2,
+  "id": "at-the-airport",
+  "topicId": "travel",
+  "title": "At the airport",
+  "description": "Ở sân bay",
+  "level": "A2",
+  "order": 0,
+  "items": [
+    {
+      "id": "at-the-airport-passport",
+      "term": "passport",
+      "meaningVi": "hộ chiếu",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈpɑːspɔːt/",
+      "examples": [
+        {
+          "text": "I need to show my passport at the border.",
+          "translation": "Tôi cần trình hộ chiếu tại biên giới."
+        },
+        {
+          "text": "I would like to check the expiry date on my passport.",
+          "translation": "Tôi muốn kiểm tra hạn hộ chiếu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "show my passport at the border",
+          "translation": "trình hộ chiếu tại biên giới"
+        },
+        {
+          "text": "check the expiry date on my passport",
+          "translation": "kiểm tra hạn hộ chiếu"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-boarding-pass",
+      "term": "boarding pass",
+      "meaningVi": "thẻ lên máy bay",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "examples": [
+        {
+          "text": "I need to show my boarding pass at the gate.",
+          "translation": "Tôi cần trình thẻ lên máy bay tại cửa."
+        },
+        {
+          "text": "I would like to download my boarding pass to my phone.",
+          "translation": "Tôi muốn lưu thẻ lên máy bay vào điện thoại."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "show my boarding pass at the gate",
+          "translation": "trình thẻ lên máy bay tại cửa"
+        },
+        {
+          "text": "download my boarding pass to my phone",
+          "translation": "lưu thẻ lên máy bay vào điện thoại"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-gate",
+      "term": "gate",
+      "meaningVi": "cửa ra máy bay",
+      "partOfSpeech": "noun",
+      "ipa": "/ɡeɪt/",
+      "examples": [
+        {
+          "text": "I need to find the departure gate.",
+          "translation": "Tôi cần tìm cửa ra máy bay khởi hành."
+        },
+        {
+          "text": "I would like to wait at the correct gate.",
+          "translation": "Tôi muốn đợi đúng cửa ra máy bay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the departure gate",
+          "translation": "tìm cửa ra máy bay khởi hành"
+        },
+        {
+          "text": "wait at the correct gate",
+          "translation": "đợi đúng cửa ra máy bay"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-luggage",
+      "term": "luggage",
+      "meaningVi": "hành lý",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "examples": [
+        {
+          "text": "I need to collect my luggage after landing.",
+          "translation": "Tôi cần lấy hành lý sau hạ cánh."
+        },
+        {
+          "text": "I would like to weigh my luggage before the flight.",
+          "translation": "Tôi muốn cân hành lý trước chuyến bay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "collect my luggage after landing",
+          "translation": "lấy hành lý sau hạ cánh"
+        },
+        {
+          "text": "weigh my luggage before the flight",
+          "translation": "cân hành lý trước chuyến bay"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-departure",
+      "term": "departure",
+      "meaningVi": "sự khởi hành",
+      "partOfSpeech": "noun",
+      "ipa": "/dɪˈpɑːtʃə/",
+      "examples": [
+        {
+          "text": "I need to check the departure time.",
+          "translation": "Tôi cần kiểm tra giờ sự khởi hành."
+        },
+        {
+          "text": "I would like to wait in the departure lounge.",
+          "translation": "Tôi muốn đợi trong phòng chờ sự khởi hành."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the departure time",
+          "translation": "kiểm tra giờ sự khởi hành"
+        },
+        {
+          "text": "wait in the departure lounge",
+          "translation": "đợi trong phòng chờ sự khởi hành"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-delayed",
+      "term": "delayed",
+      "meaningVi": "bị hoãn",
+      "partOfSpeech": "adjective",
+      "ipa": "/dɪˈleɪd/",
+      "examples": [
+        {
+          "text": "I need to check whether the flight is delayed.",
+          "translation": "Tôi cần kiểm tra chuyến bay có bị hoãn không."
+        },
+        {
+          "text": "I would like to ask why the train is delayed.",
+          "translation": "Tôi muốn hỏi vì sao tàu bị hoãn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check whether the flight is delayed",
+          "translation": "kiểm tra chuyến bay có bị hoãn không"
+        },
+        {
+          "text": "ask why the train is delayed",
+          "translation": "hỏi vì sao tàu bị hoãn"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-terminal",
+      "term": "terminal",
+      "meaningVi": "nhà ga sân bay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to find the international terminal.",
+          "translation": "Tôi cần tìm nhà ga sân bay quốc tế."
+        },
+        {
+          "text": "I would like to take a shuttle to another terminal.",
+          "translation": "Tôi muốn đi xe trung chuyển sang nhà ga sân bay khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the international terminal",
+          "translation": "tìm nhà ga sân bay quốc tế"
+        },
+        {
+          "text": "take a shuttle to another terminal",
+          "translation": "đi xe trung chuyển sang nhà ga sân bay khác"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-security",
+      "term": "security",
+      "meaningVi": "an ninh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to go through security before boarding.",
+          "translation": "Tôi cần qua kiểm tra an ninh trước lên máy bay."
+        },
+        {
+          "text": "I would like to show my bag to security staff.",
+          "translation": "Tôi muốn đưa túi cho nhân viên an ninh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go through security before boarding",
+          "translation": "qua kiểm tra an ninh trước lên máy bay"
+        },
+        {
+          "text": "show my bag to security staff",
+          "translation": "đưa túi cho nhân viên an ninh"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-baggage-claim",
+      "term": "baggage claim",
+      "meaningVi": "khu nhận hành lý",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to follow signs to baggage claim.",
+          "translation": "Tôi cần theo biển đến khu nhận hành lý."
+        },
+        {
+          "text": "I would like to meet my family near baggage claim.",
+          "translation": "Tôi muốn gặp gia đình gần khu nhận hành lý."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "follow signs to baggage claim",
+          "translation": "theo biển đến khu nhận hành lý"
+        },
+        {
+          "text": "meet my family near baggage claim",
+          "translation": "gặp gia đình gần khu nhận hành lý"
+        }
+      ]
+    },
+    {
+      "id": "at-the-airport-carry-on",
+      "term": "carry-on",
+      "meaningVi": "hành lý xách tay",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to pack medicine in my carry-on.",
+          "translation": "Tôi cần xếp thuốc vào hành lý xách tay."
+        },
+        {
+          "text": "I would like to check the weight of my carry-on.",
+          "translation": "Tôi muốn kiểm tra cân nặng hành lý xách tay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pack medicine in my carry-on",
+          "translation": "xếp thuốc vào hành lý xách tay"
+        },
+        {
+          "text": "check the weight of my carry-on",
+          "translation": "kiểm tra cân nặng hành lý xách tay"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "at-the-airport-passport-q1",
+      "itemId": "at-the-airport-passport",
+      "type": "cloze",
+      "prompt": "On this trip, I need to show my _____ at the border.",
+      "acceptedAnswers": [
+        "passport"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần trình hộ chiếu tại biên giới."
+    },
+    {
+      "id": "at-the-airport-passport-q2",
+      "itemId": "at-the-airport-passport",
+      "type": "cloze",
+      "prompt": "Could you help me check the expiry date on my _____?",
+      "acceptedAnswers": [
+        "passport"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra hạn hộ chiếu không?"
+    },
+    {
+      "id": "at-the-airport-passport-q3",
+      "itemId": "at-the-airport-passport",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to show my _____ at the border.",
+      "acceptedAnswers": [
+        "passport"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn trình hộ chiếu tại biên giới."
+    },
+    {
+      "id": "at-the-airport-passport-q4",
+      "itemId": "at-the-airport-passport",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will check the expiry date on my _____.",
+      "acceptedAnswers": [
+        "passport"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ kiểm tra hạn hộ chiếu."
+    },
+    {
+      "id": "at-the-airport-boarding-pass-q1",
+      "itemId": "at-the-airport-boarding-pass",
+      "type": "cloze",
+      "prompt": "On this trip, I need to show my _____ at the gate.",
+      "acceptedAnswers": [
+        "boarding pass"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần trình thẻ lên máy bay tại cửa."
+    },
+    {
+      "id": "at-the-airport-boarding-pass-q2",
+      "itemId": "at-the-airport-boarding-pass",
+      "type": "cloze",
+      "prompt": "Could you help me download my _____ to my phone?",
+      "acceptedAnswers": [
+        "boarding pass"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lưu thẻ lên máy bay vào điện thoại không?"
+    },
+    {
+      "id": "at-the-airport-boarding-pass-q3",
+      "itemId": "at-the-airport-boarding-pass",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to show my _____ at the gate.",
+      "acceptedAnswers": [
+        "boarding pass"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn trình thẻ lên máy bay tại cửa."
+    },
+    {
+      "id": "at-the-airport-boarding-pass-q4",
+      "itemId": "at-the-airport-boarding-pass",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will download my _____ to my phone.",
+      "acceptedAnswers": [
+        "boarding pass"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ lưu thẻ lên máy bay vào điện thoại."
+    },
+    {
+      "id": "at-the-airport-gate-q1",
+      "itemId": "at-the-airport-gate",
+      "type": "cloze",
+      "prompt": "On this trip, I need to find the departure _____.",
+      "acceptedAnswers": [
+        "gate"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần tìm cửa ra máy bay khởi hành."
+    },
+    {
+      "id": "at-the-airport-gate-q2",
+      "itemId": "at-the-airport-gate",
+      "type": "cloze",
+      "prompt": "Could you help me wait at the correct _____?",
+      "acceptedAnswers": [
+        "gate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi đúng cửa ra máy bay không?"
+    },
+    {
+      "id": "at-the-airport-gate-q3",
+      "itemId": "at-the-airport-gate",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to find the departure _____.",
+      "acceptedAnswers": [
+        "gate"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn tìm cửa ra máy bay khởi hành."
+    },
+    {
+      "id": "at-the-airport-gate-q4",
+      "itemId": "at-the-airport-gate",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will wait at the correct _____.",
+      "acceptedAnswers": [
+        "gate"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đợi đúng cửa ra máy bay."
+    },
+    {
+      "id": "at-the-airport-luggage-q1",
+      "itemId": "at-the-airport-luggage",
+      "type": "cloze",
+      "prompt": "On this trip, I need to collect my _____ after landing.",
+      "acceptedAnswers": [
+        "luggage"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần lấy hành lý sau hạ cánh."
+    },
+    {
+      "id": "at-the-airport-luggage-q2",
+      "itemId": "at-the-airport-luggage",
+      "type": "cloze",
+      "prompt": "Could you help me weigh my _____ before the flight?",
+      "acceptedAnswers": [
+        "luggage"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cân hành lý trước chuyến bay không?"
+    },
+    {
+      "id": "at-the-airport-luggage-q3",
+      "itemId": "at-the-airport-luggage",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to collect my _____ after landing.",
+      "acceptedAnswers": [
+        "luggage"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn lấy hành lý sau hạ cánh."
+    },
+    {
+      "id": "at-the-airport-luggage-q4",
+      "itemId": "at-the-airport-luggage",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will weigh my _____ before the flight.",
+      "acceptedAnswers": [
+        "luggage"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ cân hành lý trước chuyến bay."
+    },
+    {
+      "id": "at-the-airport-departure-q1",
+      "itemId": "at-the-airport-departure",
+      "type": "cloze",
+      "prompt": "On this trip, I need to check the _____ time.",
+      "acceptedAnswers": [
+        "departure"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần kiểm tra giờ sự khởi hành."
+    },
+    {
+      "id": "at-the-airport-departure-q2",
+      "itemId": "at-the-airport-departure",
+      "type": "cloze",
+      "prompt": "Could you help me wait in the _____ lounge?",
+      "acceptedAnswers": [
+        "departure"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi trong phòng chờ sự khởi hành không?"
+    },
+    {
+      "id": "at-the-airport-departure-q3",
+      "itemId": "at-the-airport-departure",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to check the _____ time.",
+      "acceptedAnswers": [
+        "departure"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn kiểm tra giờ sự khởi hành."
+    },
+    {
+      "id": "at-the-airport-departure-q4",
+      "itemId": "at-the-airport-departure",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will wait in the _____ lounge.",
+      "acceptedAnswers": [
+        "departure"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đợi trong phòng chờ sự khởi hành."
+    },
+    {
+      "id": "at-the-airport-delayed-q1",
+      "itemId": "at-the-airport-delayed",
+      "type": "cloze",
+      "prompt": "On this trip, I need to check whether the flight is _____.",
+      "acceptedAnswers": [
+        "delayed"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần kiểm tra chuyến bay có bị hoãn không."
+    },
+    {
+      "id": "at-the-airport-delayed-q2",
+      "itemId": "at-the-airport-delayed",
+      "type": "cloze",
+      "prompt": "Could you help me ask why the train is _____?",
+      "acceptedAnswers": [
+        "delayed"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi vì sao tàu bị hoãn không?"
+    },
+    {
+      "id": "at-the-airport-delayed-q3",
+      "itemId": "at-the-airport-delayed",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to check whether the flight is _____.",
+      "acceptedAnswers": [
+        "delayed"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn kiểm tra chuyến bay có bị hoãn không."
+    },
+    {
+      "id": "at-the-airport-delayed-q4",
+      "itemId": "at-the-airport-delayed",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask why the train is _____.",
+      "acceptedAnswers": [
+        "delayed"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi vì sao tàu bị hoãn."
+    },
+    {
+      "id": "at-the-airport-terminal-q1",
+      "itemId": "at-the-airport-terminal",
+      "type": "cloze",
+      "prompt": "On this trip, I need to find the international _____.",
+      "acceptedAnswers": [
+        "terminal"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần tìm nhà ga sân bay quốc tế."
+    },
+    {
+      "id": "at-the-airport-terminal-q2",
+      "itemId": "at-the-airport-terminal",
+      "type": "cloze",
+      "prompt": "Could you help me take a shuttle to another _____?",
+      "acceptedAnswers": [
+        "terminal"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi xe trung chuyển sang nhà ga sân bay khác không?"
+    },
+    {
+      "id": "at-the-airport-terminal-q3",
+      "itemId": "at-the-airport-terminal",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to find the international _____.",
+      "acceptedAnswers": [
+        "terminal"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn tìm nhà ga sân bay quốc tế."
+    },
+    {
+      "id": "at-the-airport-terminal-q4",
+      "itemId": "at-the-airport-terminal",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will take a shuttle to another _____.",
+      "acceptedAnswers": [
+        "terminal"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đi xe trung chuyển sang nhà ga sân bay khác."
+    },
+    {
+      "id": "at-the-airport-security-q1",
+      "itemId": "at-the-airport-security",
+      "type": "cloze",
+      "prompt": "On this trip, I need to go through _____ before boarding.",
+      "acceptedAnswers": [
+        "security"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần qua kiểm tra an ninh trước lên máy bay."
+    },
+    {
+      "id": "at-the-airport-security-q2",
+      "itemId": "at-the-airport-security",
+      "type": "cloze",
+      "prompt": "Could you help me show my bag to _____ staff?",
+      "acceptedAnswers": [
+        "security"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đưa túi cho nhân viên an ninh không?"
+    },
+    {
+      "id": "at-the-airport-security-q3",
+      "itemId": "at-the-airport-security",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to go through _____ before boarding.",
+      "acceptedAnswers": [
+        "security"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn qua kiểm tra an ninh trước lên máy bay."
+    },
+    {
+      "id": "at-the-airport-security-q4",
+      "itemId": "at-the-airport-security",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will show my bag to _____ staff.",
+      "acceptedAnswers": [
+        "security"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ đưa túi cho nhân viên an ninh."
+    },
+    {
+      "id": "at-the-airport-baggage-claim-q1",
+      "itemId": "at-the-airport-baggage-claim",
+      "type": "cloze",
+      "prompt": "On this trip, I need to follow signs to _____.",
+      "acceptedAnswers": [
+        "baggage claim"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần theo biển đến khu nhận hành lý."
+    },
+    {
+      "id": "at-the-airport-baggage-claim-q2",
+      "itemId": "at-the-airport-baggage-claim",
+      "type": "cloze",
+      "prompt": "Could you help me meet my family near _____?",
+      "acceptedAnswers": [
+        "baggage claim"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp gia đình gần khu nhận hành lý không?"
+    },
+    {
+      "id": "at-the-airport-baggage-claim-q3",
+      "itemId": "at-the-airport-baggage-claim",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to follow signs to _____.",
+      "acceptedAnswers": [
+        "baggage claim"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn theo biển đến khu nhận hành lý."
+    },
+    {
+      "id": "at-the-airport-baggage-claim-q4",
+      "itemId": "at-the-airport-baggage-claim",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will meet my family near _____.",
+      "acceptedAnswers": [
+        "baggage claim"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ gặp gia đình gần khu nhận hành lý."
+    },
+    {
+      "id": "at-the-airport-carry-on-q1",
+      "itemId": "at-the-airport-carry-on",
+      "type": "cloze",
+      "prompt": "On this trip, I need to pack medicine in my _____.",
+      "acceptedAnswers": [
+        "carry-on"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xếp thuốc vào hành lý xách tay."
+    },
+    {
+      "id": "at-the-airport-carry-on-q2",
+      "itemId": "at-the-airport-carry-on",
+      "type": "cloze",
+      "prompt": "Could you help me check the weight of my _____?",
+      "acceptedAnswers": [
+        "carry-on"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra cân nặng hành lý xách tay không?"
+    },
+    {
+      "id": "at-the-airport-carry-on-q3",
+      "itemId": "at-the-airport-carry-on",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to pack medicine in my _____.",
+      "acceptedAnswers": [
+        "carry-on"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xếp thuốc vào hành lý xách tay."
+    },
+    {
+      "id": "at-the-airport-carry-on-q4",
+      "itemId": "at-the-airport-carry-on",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will check the weight of my _____.",
+      "acceptedAnswers": [
+        "carry-on"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ kiểm tra cân nặng hành lý xách tay."
+    }
+  ]
+}

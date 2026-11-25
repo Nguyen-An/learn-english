@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "films",
+  "topicId": "hobbies",
+  "title": "Films & shows",
+  "description": "Phim và chương trình",
+  "level": "A2",
+  "order": 2,
+  "items": [
+    {
+      "id": "films-film",
+      "term": "film",
+      "meaningVi": "bộ phim",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a film with friends.",
+          "translation": "Tôi thích xem bộ phim với bạn."
+        },
+        {
+          "text": "I want to recommend a film to my sister.",
+          "translation": "Tôi muốn giới thiệu bộ phim cho chị em."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a film with friends",
+          "translation": "xem bộ phim với bạn"
+        },
+        {
+          "text": "recommend a film to my sister",
+          "translation": "giới thiệu bộ phim cho chị em"
+        }
+      ]
+    },
+    {
+      "id": "films-comedy",
+      "term": "comedy",
+      "meaningVi": "phim hài",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a comedy after work.",
+          "translation": "Tôi thích xem phim hài sau giờ làm."
+        },
+        {
+          "text": "I want to choose a comedy for movie night.",
+          "translation": "Tôi muốn chọn phim hài cho tối xem phim."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a comedy after work",
+          "translation": "xem phim hài sau giờ làm"
+        },
+        {
+          "text": "choose a comedy for movie night",
+          "translation": "chọn phim hài cho tối xem phim"
+        }
+      ]
+    },
+    {
+      "id": "films-drama",
+      "term": "drama",
+      "meaningVi": "phim chính kịch",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a historical drama.",
+          "translation": "Tôi thích xem phim chính kịch lịch sử."
+        },
+        {
+          "text": "I want to discuss a television drama.",
+          "translation": "Tôi muốn thảo luận phim chính kịch truyền hình."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a historical drama",
+          "translation": "xem phim chính kịch lịch sử"
+        },
+        {
+          "text": "discuss a television drama",
+          "translation": "thảo luận phim chính kịch truyền hình"
+        }
+      ]
+    },
+    {
+      "id": "films-documentary",
+      "term": "documentary",
+      "meaningVi": "phim tài liệu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a nature documentary.",
+          "translation": "Tôi thích xem phim tài liệu thiên nhiên."
+        },
+        {
+          "text": "I want to learn history from a documentary.",
+          "translation": "Tôi muốn học lịch sử từ phim tài liệu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a nature documentary",
+          "translation": "xem phim tài liệu thiên nhiên"
+        },
+        {
+          "text": "learn history from a documentary",
+          "translation": "học lịch sử từ phim tài liệu"
+        }
+      ]
+    },
+    {
+      "id": "films-cartoon",
+      "term": "cartoon",
+      "meaningVi": "phim hoạt hình",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch a cartoon with the children.",
+          "translation": "Tôi thích xem phim hoạt hình cùng trẻ."
+        },
+        {
+          "text": "I want to draw a character from a cartoon.",
+          "translation": "Tôi muốn vẽ nhân vật trong phim hoạt hình."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a cartoon with the children",
+          "translation": "xem phim hoạt hình cùng trẻ"
+        },
+        {
+          "text": "draw a character from a cartoon",
+          "translation": "vẽ nhân vật trong phim hoạt hình"
+        }
+      ]
+    },
+    {
+      "id": "films-series",
+      "term": "series",
+      "meaningVi": "phim nhiều tập",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to start a new series on television.",
+          "translation": "Tôi thích bắt đầu phim nhiều tập mới trên truyền hình."
+        },
+        {
+          "text": "I want to watch the final episode of a series.",
+          "translation": "Tôi muốn xem tập cuối phim nhiều tập."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "start a new series on television",
+          "translation": "bắt đầu phim nhiều tập mới trên truyền hình"
+        },
+        {
+          "text": "watch the final episode of a series",
+          "translation": "xem tập cuối phim nhiều tập"
+        }
+      ]
+    },
+    {
+      "id": "films-episode",
+      "term": "episode",
+      "meaningVi": "tập phim",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch the next episode.",
+          "translation": "Tôi thích xem tập phim tiếp theo."
+        },
+        {
+          "text": "I want to discuss the latest episode.",
+          "translation": "Tôi muốn thảo luận tập phim mới nhất."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch the next episode",
+          "translation": "xem tập phim tiếp theo"
+        },
+        {
+          "text": "discuss the latest episode",
+          "translation": "thảo luận tập phim mới nhất"
+        }
+      ]
+    },
+    {
+      "id": "films-actor",
+      "term": "actor",
+      "meaningVi": "diễn viên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to watch an actor in a play.",
+          "translation": "Tôi thích xem diễn viên diễn kịch."
+        },
+        {
+          "text": "I want to read a recent interview with an actor.",
+          "translation": "Tôi muốn đọc phỏng vấn diễn viên gần đây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch an actor in a play",
+          "translation": "xem diễn viên diễn kịch"
+        },
+        {
+          "text": "read a recent interview with an actor",
+          "translation": "đọc phỏng vấn diễn viên gần đây"
+        }
+      ]
+    },
+    {
+      "id": "films-plot",
+      "term": "plot",
+      "meaningVi": "cốt truyện",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to follow the plot carefully.",
+          "translation": "Tôi thích theo dõi cốt truyện kỹ."
+        },
+        {
+          "text": "I want to describe the plot without spoilers.",
+          "translation": "Tôi muốn miêu tả cốt truyện không tiết lộ kết."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "follow the plot carefully",
+          "translation": "theo dõi cốt truyện kỹ"
+        },
+        {
+          "text": "describe the plot without spoilers",
+          "translation": "miêu tả cốt truyện không tiết lộ kết"
+        }
+      ]
+    },
+    {
+      "id": "films-subtitle",
+      "term": "subtitle",
+      "meaningVi": "phụ đề",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I like to read each subtitle carefully.",
+          "translation": "Tôi thích đọc từng phụ đề kỹ."
+        },
+        {
+          "text": "I want to translate a subtitle into Vietnamese.",
+          "translation": "Tôi muốn dịch phụ đề sang tiếng Việt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read each subtitle carefully",
+          "translation": "đọc từng phụ đề kỹ"
+        },
+        {
+          "text": "translate a subtitle into Vietnamese",
+          "translation": "dịch phụ đề sang tiếng Việt"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "films-film-q1",
+      "itemId": "films-film",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a _____ with friends.",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem bộ phim với bạn."
+    },
+    {
+      "id": "films-film-q2",
+      "itemId": "films-film",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to recommend a _____ to my sister.",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "explanationVi": "Cuối tuần này tôi định giới thiệu bộ phim cho chị em."
+    },
+    {
+      "id": "films-film-q3",
+      "itemId": "films-film",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a _____ with friends?",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem bộ phim với bạn không?"
+    },
+    {
+      "id": "films-film-q4",
+      "itemId": "films-film",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to recommend a _____ to my sister.",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn giới thiệu bộ phim cho chị em."
+    },
+    {
+      "id": "films-comedy-q1",
+      "itemId": "films-comedy",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a _____ after work.",
+      "acceptedAnswers": [
+        "comedy"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem phim hài sau giờ làm."
+    },
+    {
+      "id": "films-comedy-q2",
+      "itemId": "films-comedy",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to choose a _____ for movie night.",
+      "acceptedAnswers": [
+        "comedy"
+      ],
+      "explanationVi": "Cuối tuần này tôi định chọn phim hài cho tối xem phim."
+    },
+    {
+      "id": "films-comedy-q3",
+      "itemId": "films-comedy",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a _____ after work?",
+      "acceptedAnswers": [
+        "comedy"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem phim hài sau giờ làm không?"
+    },
+    {
+      "id": "films-comedy-q4",
+      "itemId": "films-comedy",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to choose a _____ for movie night.",
+      "acceptedAnswers": [
+        "comedy"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn chọn phim hài cho tối xem phim."
+    },
+    {
+      "id": "films-drama-q1",
+      "itemId": "films-drama",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a historical _____.",
+      "acceptedAnswers": [
+        "drama"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem phim chính kịch lịch sử."
+    },
+    {
+      "id": "films-drama-q2",
+      "itemId": "films-drama",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to discuss a television _____.",
+      "acceptedAnswers": [
+        "drama"
+      ],
+      "explanationVi": "Cuối tuần này tôi định thảo luận phim chính kịch truyền hình."
+    },
+    {
+      "id": "films-drama-q3",
+      "itemId": "films-drama",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a historical _____?",
+      "acceptedAnswers": [
+        "drama"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem phim chính kịch lịch sử không?"
+    },
+    {
+      "id": "films-drama-q4",
+      "itemId": "films-drama",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to discuss a television _____.",
+      "acceptedAnswers": [
+        "drama"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn thảo luận phim chính kịch truyền hình."
+    },
+    {
+      "id": "films-documentary-q1",
+      "itemId": "films-documentary",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a nature _____.",
+      "acceptedAnswers": [
+        "documentary"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem phim tài liệu thiên nhiên."
+    },
+    {
+      "id": "films-documentary-q2",
+      "itemId": "films-documentary",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to learn history from a _____.",
+      "acceptedAnswers": [
+        "documentary"
+      ],
+      "explanationVi": "Cuối tuần này tôi định học lịch sử từ phim tài liệu."
+    },
+    {
+      "id": "films-documentary-q3",
+      "itemId": "films-documentary",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a nature _____?",
+      "acceptedAnswers": [
+        "documentary"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem phim tài liệu thiên nhiên không?"
+    },
+    {
+      "id": "films-documentary-q4",
+      "itemId": "films-documentary",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to learn history from a _____.",
+      "acceptedAnswers": [
+        "documentary"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn học lịch sử từ phim tài liệu."
+    },
+    {
+      "id": "films-cartoon-q1",
+      "itemId": "films-cartoon",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch a _____ with the children.",
+      "acceptedAnswers": [
+        "cartoon"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem phim hoạt hình cùng trẻ."
+    },
+    {
+      "id": "films-cartoon-q2",
+      "itemId": "films-cartoon",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to draw a character from a _____.",
+      "acceptedAnswers": [
+        "cartoon"
+      ],
+      "explanationVi": "Cuối tuần này tôi định vẽ nhân vật trong phim hoạt hình."
+    },
+    {
+      "id": "films-cartoon-q3",
+      "itemId": "films-cartoon",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch a _____ with the children?",
+      "acceptedAnswers": [
+        "cartoon"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem phim hoạt hình cùng trẻ không?"
+    },
+    {
+      "id": "films-cartoon-q4",
+      "itemId": "films-cartoon",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to draw a character from a _____.",
+      "acceptedAnswers": [
+        "cartoon"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn vẽ nhân vật trong phim hoạt hình."
+    },
+    {
+      "id": "films-series-q1",
+      "itemId": "films-series",
+      "type": "cloze",
+      "prompt": "In my free time, I like to start a new _____ on television.",
+      "acceptedAnswers": [
+        "series"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích bắt đầu phim nhiều tập mới trên truyền hình."
+    },
+    {
+      "id": "films-series-q2",
+      "itemId": "films-series",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to watch the final episode of a _____.",
+      "acceptedAnswers": [
+        "series"
+      ],
+      "explanationVi": "Cuối tuần này tôi định xem tập cuối phim nhiều tập."
+    },
+    {
+      "id": "films-series-q3",
+      "itemId": "films-series",
+      "type": "cloze",
+      "prompt": "Could you show me how to start a new _____ on television?",
+      "acceptedAnswers": [
+        "series"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách bắt đầu phim nhiều tập mới trên truyền hình không?"
+    },
+    {
+      "id": "films-series-q4",
+      "itemId": "films-series",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to watch the final episode of a _____.",
+      "acceptedAnswers": [
+        "series"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn xem tập cuối phim nhiều tập."
+    },
+    {
+      "id": "films-episode-q1",
+      "itemId": "films-episode",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch the next _____.",
+      "acceptedAnswers": [
+        "episode"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem tập phim tiếp theo."
+    },
+    {
+      "id": "films-episode-q2",
+      "itemId": "films-episode",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to discuss the latest _____.",
+      "acceptedAnswers": [
+        "episode"
+      ],
+      "explanationVi": "Cuối tuần này tôi định thảo luận tập phim mới nhất."
+    },
+    {
+      "id": "films-episode-q3",
+      "itemId": "films-episode",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch the next _____?",
+      "acceptedAnswers": [
+        "episode"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem tập phim tiếp theo không?"
+    },
+    {
+      "id": "films-episode-q4",
+      "itemId": "films-episode",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to discuss the latest _____.",
+      "acceptedAnswers": [
+        "episode"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn thảo luận tập phim mới nhất."
+    },
+    {
+      "id": "films-actor-q1",
+      "itemId": "films-actor",
+      "type": "cloze",
+      "prompt": "In my free time, I like to watch an _____ in a play.",
+      "acceptedAnswers": [
+        "actor"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích xem diễn viên diễn kịch."
+    },
+    {
+      "id": "films-actor-q2",
+      "itemId": "films-actor",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to read a recent interview with an _____.",
+      "acceptedAnswers": [
+        "actor"
+      ],
+      "explanationVi": "Cuối tuần này tôi định đọc phỏng vấn diễn viên gần đây."
+    },
+    {
+      "id": "films-actor-q3",
+      "itemId": "films-actor",
+      "type": "cloze",
+      "prompt": "Could you show me how to watch an _____ in a play?",
+      "acceptedAnswers": [
+        "actor"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách xem diễn viên diễn kịch không?"
+    },
+    {
+      "id": "films-actor-q4",
+      "itemId": "films-actor",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to read a recent interview with an _____.",
+      "acceptedAnswers": [
+        "actor"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn đọc phỏng vấn diễn viên gần đây."
+    },
+    {
+      "id": "films-plot-q1",
+      "itemId": "films-plot",
+      "type": "cloze",
+      "prompt": "In my free time, I like to follow the _____ carefully.",
+      "acceptedAnswers": [
+        "plot"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích theo dõi cốt truyện kỹ."
+    },
+    {
+      "id": "films-plot-q2",
+      "itemId": "films-plot",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to describe the _____ without spoilers.",
+      "acceptedAnswers": [
+        "plot"
+      ],
+      "explanationVi": "Cuối tuần này tôi định miêu tả cốt truyện không tiết lộ kết."
+    },
+    {
+      "id": "films-plot-q3",
+      "itemId": "films-plot",
+      "type": "cloze",
+      "prompt": "Could you show me how to follow the _____ carefully?",
+      "acceptedAnswers": [
+        "plot"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách theo dõi cốt truyện kỹ không?"
+    },
+    {
+      "id": "films-plot-q4",
+      "itemId": "films-plot",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to describe the _____ without spoilers.",
+      "acceptedAnswers": [
+        "plot"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn miêu tả cốt truyện không tiết lộ kết."
+    },
+    {
+      "id": "films-subtitle-q1",
+      "itemId": "films-subtitle",
+      "type": "cloze",
+      "prompt": "In my free time, I like to read each _____ carefully.",
+      "acceptedAnswers": [
+        "subtitle"
+      ],
+      "explanationVi": "Lúc rảnh, tôi thích đọc từng phụ đề kỹ."
+    },
+    {
+      "id": "films-subtitle-q2",
+      "itemId": "films-subtitle",
+      "type": "cloze",
+      "prompt": "This weekend, I plan to translate a _____ into Vietnamese.",
+      "acceptedAnswers": [
+        "subtitle"
+      ],
+      "explanationVi": "Cuối tuần này tôi định dịch phụ đề sang tiếng Việt."
+    },
+    {
+      "id": "films-subtitle-q3",
+      "itemId": "films-subtitle",
+      "type": "cloze",
+      "prompt": "Could you show me how to read each _____ carefully?",
+      "acceptedAnswers": [
+        "subtitle"
+      ],
+      "explanationVi": "Bạn có thể chỉ tôi cách đọc từng phụ đề kỹ không?"
+    },
+    {
+      "id": "films-subtitle-q4",
+      "itemId": "films-subtitle",
+      "type": "cloze",
+      "prompt": "With my friends, I would like to translate a _____ into Vietnamese.",
+      "acceptedAnswers": [
+        "subtitle"
+      ],
+      "explanationVi": "Cùng bạn bè, tôi muốn dịch phụ đề sang tiếng Việt."
+    }
+  ]
+}

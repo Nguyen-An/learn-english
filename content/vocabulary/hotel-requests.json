@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "hotel-requests",
+  "topicId": "travel",
+  "title": "Hotel requests",
+  "description": "Yêu cầu ở khách sạn",
+  "level": "A2",
+  "order": 3,
+  "items": [
+    {
+      "id": "hotel-requests-check-in",
+      "term": "check in",
+      "meaningVi": "nhận phòng",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to check in at the hotel.",
+          "translation": "Tôi cần nhận phòng khách sạn."
+        },
+        {
+          "text": "I would like to check in after three in the afternoon.",
+          "translation": "Tôi muốn nhận phòng sau ba giờ chiều."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check in at the hotel",
+          "translation": "nhận phòng khách sạn"
+        },
+        {
+          "text": "check in after three in the afternoon",
+          "translation": "nhận phòng sau ba giờ chiều"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-check-out",
+      "term": "check out",
+      "meaningVi": "trả phòng",
+      "partOfSpeech": "verb phrase",
+      "examples": [
+        {
+          "text": "I need to check out before noon.",
+          "translation": "Tôi cần trả phòng trước trưa."
+        },
+        {
+          "text": "I would like to check out after paying the bill.",
+          "translation": "Tôi muốn trả phòng sau khi thanh toán."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check out before noon",
+          "translation": "trả phòng trước trưa"
+        },
+        {
+          "text": "check out after paying the bill",
+          "translation": "trả phòng sau khi thanh toán"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-available-room",
+      "term": "available room",
+      "meaningVi": "phòng còn trống",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask for an available room tonight.",
+          "translation": "Tôi cần hỏi phòng còn trống tối nay."
+        },
+        {
+          "text": "I would like to look for an available room near the beach.",
+          "translation": "Tôi muốn tìm phòng còn trống gần biển."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for an available room tonight",
+          "translation": "hỏi phòng còn trống tối nay"
+        },
+        {
+          "text": "look for an available room near the beach",
+          "translation": "tìm phòng còn trống gần biển"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-extra-towel",
+      "term": "extra towel",
+      "meaningVi": "khăn tắm thêm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask for an extra towel.",
+          "translation": "Tôi cần xin khăn tắm thêm."
+        },
+        {
+          "text": "I would like to request an extra towel for my child.",
+          "translation": "Tôi muốn yêu cầu khăn tắm thêm cho con."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for an extra towel",
+          "translation": "xin khăn tắm thêm"
+        },
+        {
+          "text": "request an extra towel for my child",
+          "translation": "yêu cầu khăn tắm thêm cho con"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-wake-up-call",
+      "term": "wake-up call",
+      "meaningVi": "cuộc gọi báo thức",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to request a wake-up call at six.",
+          "translation": "Tôi cần yêu cầu cuộc gọi báo thức lúc sáu."
+        },
+        {
+          "text": "I would like to cancel my wake-up call for tomorrow.",
+          "translation": "Tôi muốn hủy cuộc gọi báo thức ngày mai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "request a wake-up call at six",
+          "translation": "yêu cầu cuộc gọi báo thức lúc sáu"
+        },
+        {
+          "text": "cancel my wake-up call for tomorrow",
+          "translation": "hủy cuộc gọi báo thức ngày mai"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-housekeeping",
+      "term": "housekeeping",
+      "meaningVi": "bộ phận dọn phòng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to call housekeeping for clean sheets.",
+          "translation": "Tôi cần gọi bộ phận dọn phòng xin ga sạch."
+        },
+        {
+          "text": "I would like to ask housekeeping to clean the room.",
+          "translation": "Tôi muốn nhờ bộ phận dọn phòng dọn phòng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "call housekeeping for clean sheets",
+          "translation": "gọi bộ phận dọn phòng xin ga sạch"
+        },
+        {
+          "text": "ask housekeeping to clean the room",
+          "translation": "nhờ bộ phận dọn phòng dọn phòng"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-noisy",
+      "term": "noisy",
+      "meaningVi": "ồn ào",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I need to report a noisy room.",
+          "translation": "Tôi cần báo phòng ồn ào."
+        },
+        {
+          "text": "I would like to avoid a noisy street at night.",
+          "translation": "Tôi muốn tránh phố ồn ào ban đêm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "report a noisy room",
+          "translation": "báo phòng ồn ào"
+        },
+        {
+          "text": "avoid a noisy street at night",
+          "translation": "tránh phố ồn ào ban đêm"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-view",
+      "term": "view",
+      "meaningVi": "tầm nhìn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ask for a room with a sea view.",
+          "translation": "Tôi cần xin phòng có tầm nhìn ra biển."
+        },
+        {
+          "text": "I would like to enjoy the view from the window.",
+          "translation": "Tôi muốn ngắm tầm nhìn từ cửa sổ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a room with a sea view",
+          "translation": "xin phòng có tầm nhìn ra biển"
+        },
+        {
+          "text": "enjoy the view from the window",
+          "translation": "ngắm tầm nhìn từ cửa sổ"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-deposit",
+      "term": "deposit",
+      "meaningVi": "tiền đặt cọc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to pay a deposit for the room.",
+          "translation": "Tôi cần trả tiền đặt cọc phòng."
+        },
+        {
+          "text": "I would like to ask when the deposit will be returned.",
+          "translation": "Tôi muốn hỏi khi nào hoàn tiền đặt cọc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pay a deposit for the room",
+          "translation": "trả tiền đặt cọc phòng"
+        },
+        {
+          "text": "ask when the deposit will be returned",
+          "translation": "hỏi khi nào hoàn tiền đặt cọc"
+        }
+      ]
+    },
+    {
+      "id": "hotel-requests-cancellation",
+      "term": "cancellation",
+      "meaningVi": "việc hủy đặt chỗ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the cancellation policy.",
+          "translation": "Tôi cần kiểm tra chính sách việc hủy đặt chỗ."
+        },
+        {
+          "text": "I would like to ask about the cancellation fee.",
+          "translation": "Tôi muốn hỏi phí việc hủy đặt chỗ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the cancellation policy",
+          "translation": "kiểm tra chính sách việc hủy đặt chỗ"
+        },
+        {
+          "text": "ask about the cancellation fee",
+          "translation": "hỏi phí việc hủy đặt chỗ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "hotel-requests-check-in-q1",
+      "itemId": "hotel-requests-check-in",
+      "type": "cloze",
+      "prompt": "On this trip, I need to _____ at the hotel.",
+      "acceptedAnswers": [
+        "check in"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần nhận phòng khách sạn."
+    },
+    {
+      "id": "hotel-requests-check-in-q2",
+      "itemId": "hotel-requests-check-in",
+      "type": "cloze",
+      "prompt": "Could you help me _____ after three in the afternoon?",
+      "acceptedAnswers": [
+        "check in"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhận phòng sau ba giờ chiều không?"
+    },
+    {
+      "id": "hotel-requests-check-in-q3",
+      "itemId": "hotel-requests-check-in",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to _____ at the hotel.",
+      "acceptedAnswers": [
+        "check in"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn nhận phòng khách sạn."
+    },
+    {
+      "id": "hotel-requests-check-in-q4",
+      "itemId": "hotel-requests-check-in",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will _____ after three in the afternoon.",
+      "acceptedAnswers": [
+        "check in"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ nhận phòng sau ba giờ chiều."
+    },
+    {
+      "id": "hotel-requests-check-out-q1",
+      "itemId": "hotel-requests-check-out",
+      "type": "cloze",
+      "prompt": "On this trip, I need to _____ before noon.",
+      "acceptedAnswers": [
+        "check out"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần trả phòng trước trưa."
+    },
+    {
+      "id": "hotel-requests-check-out-q2",
+      "itemId": "hotel-requests-check-out",
+      "type": "cloze",
+      "prompt": "Could you help me _____ after paying the bill?",
+      "acceptedAnswers": [
+        "check out"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả phòng sau khi thanh toán không?"
+    },
+    {
+      "id": "hotel-requests-check-out-q3",
+      "itemId": "hotel-requests-check-out",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to _____ before noon.",
+      "acceptedAnswers": [
+        "check out"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn trả phòng trước trưa."
+    },
+    {
+      "id": "hotel-requests-check-out-q4",
+      "itemId": "hotel-requests-check-out",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will _____ after paying the bill.",
+      "acceptedAnswers": [
+        "check out"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ trả phòng sau khi thanh toán."
+    },
+    {
+      "id": "hotel-requests-available-room-q1",
+      "itemId": "hotel-requests-available-room",
+      "type": "cloze",
+      "prompt": "On this trip, I need to ask for an _____ tonight.",
+      "acceptedAnswers": [
+        "available room"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần hỏi phòng còn trống tối nay."
+    },
+    {
+      "id": "hotel-requests-available-room-q2",
+      "itemId": "hotel-requests-available-room",
+      "type": "cloze",
+      "prompt": "Could you help me look for an _____ near the beach?",
+      "acceptedAnswers": [
+        "available room"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm phòng còn trống gần biển không?"
+    },
+    {
+      "id": "hotel-requests-available-room-q3",
+      "itemId": "hotel-requests-available-room",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to ask for an _____ tonight.",
+      "acceptedAnswers": [
+        "available room"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn hỏi phòng còn trống tối nay."
+    },
+    {
+      "id": "hotel-requests-available-room-q4",
+      "itemId": "hotel-requests-available-room",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will look for an _____ near the beach.",
+      "acceptedAnswers": [
+        "available room"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tìm phòng còn trống gần biển."
+    },
+    {
+      "id": "hotel-requests-extra-towel-q1",
+      "itemId": "hotel-requests-extra-towel",
+      "type": "cloze",
+      "prompt": "On this trip, I need to ask for an _____.",
+      "acceptedAnswers": [
+        "extra towel"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xin khăn tắm thêm."
+    },
+    {
+      "id": "hotel-requests-extra-towel-q2",
+      "itemId": "hotel-requests-extra-towel",
+      "type": "cloze",
+      "prompt": "Could you help me request an _____ for my child?",
+      "acceptedAnswers": [
+        "extra towel"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi yêu cầu khăn tắm thêm cho con không?"
+    },
+    {
+      "id": "hotel-requests-extra-towel-q3",
+      "itemId": "hotel-requests-extra-towel",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to ask for an _____.",
+      "acceptedAnswers": [
+        "extra towel"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xin khăn tắm thêm."
+    },
+    {
+      "id": "hotel-requests-extra-towel-q4",
+      "itemId": "hotel-requests-extra-towel",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will request an _____ for my child.",
+      "acceptedAnswers": [
+        "extra towel"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ yêu cầu khăn tắm thêm cho con."
+    },
+    {
+      "id": "hotel-requests-wake-up-call-q1",
+      "itemId": "hotel-requests-wake-up-call",
+      "type": "cloze",
+      "prompt": "On this trip, I need to request a _____ at six.",
+      "acceptedAnswers": [
+        "wake-up call"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần yêu cầu cuộc gọi báo thức lúc sáu."
+    },
+    {
+      "id": "hotel-requests-wake-up-call-q2",
+      "itemId": "hotel-requests-wake-up-call",
+      "type": "cloze",
+      "prompt": "Could you help me cancel my _____ for tomorrow?",
+      "acceptedAnswers": [
+        "wake-up call"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hủy cuộc gọi báo thức ngày mai không?"
+    },
+    {
+      "id": "hotel-requests-wake-up-call-q3",
+      "itemId": "hotel-requests-wake-up-call",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to request a _____ at six.",
+      "acceptedAnswers": [
+        "wake-up call"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn yêu cầu cuộc gọi báo thức lúc sáu."
+    },
+    {
+      "id": "hotel-requests-wake-up-call-q4",
+      "itemId": "hotel-requests-wake-up-call",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will cancel my _____ for tomorrow.",
+      "acceptedAnswers": [
+        "wake-up call"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hủy cuộc gọi báo thức ngày mai."
+    },
+    {
+      "id": "hotel-requests-housekeeping-q1",
+      "itemId": "hotel-requests-housekeeping",
+      "type": "cloze",
+      "prompt": "On this trip, I need to call _____ for clean sheets.",
+      "acceptedAnswers": [
+        "housekeeping"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần gọi bộ phận dọn phòng xin ga sạch."
+    },
+    {
+      "id": "hotel-requests-housekeeping-q2",
+      "itemId": "hotel-requests-housekeeping",
+      "type": "cloze",
+      "prompt": "Could you help me ask _____ to clean the room?",
+      "acceptedAnswers": [
+        "housekeeping"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nhờ bộ phận dọn phòng dọn phòng không?"
+    },
+    {
+      "id": "hotel-requests-housekeeping-q3",
+      "itemId": "hotel-requests-housekeeping",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to call _____ for clean sheets.",
+      "acceptedAnswers": [
+        "housekeeping"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn gọi bộ phận dọn phòng xin ga sạch."
+    },
+    {
+      "id": "hotel-requests-housekeeping-q4",
+      "itemId": "hotel-requests-housekeeping",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask _____ to clean the room.",
+      "acceptedAnswers": [
+        "housekeeping"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ nhờ bộ phận dọn phòng dọn phòng."
+    },
+    {
+      "id": "hotel-requests-noisy-q1",
+      "itemId": "hotel-requests-noisy",
+      "type": "cloze",
+      "prompt": "On this trip, I need to report a _____ room.",
+      "acceptedAnswers": [
+        "noisy"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần báo phòng ồn ào."
+    },
+    {
+      "id": "hotel-requests-noisy-q2",
+      "itemId": "hotel-requests-noisy",
+      "type": "cloze",
+      "prompt": "Could you help me avoid a _____ street at night?",
+      "acceptedAnswers": [
+        "noisy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tránh phố ồn ào ban đêm không?"
+    },
+    {
+      "id": "hotel-requests-noisy-q3",
+      "itemId": "hotel-requests-noisy",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to report a _____ room.",
+      "acceptedAnswers": [
+        "noisy"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn báo phòng ồn ào."
+    },
+    {
+      "id": "hotel-requests-noisy-q4",
+      "itemId": "hotel-requests-noisy",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will avoid a _____ street at night.",
+      "acceptedAnswers": [
+        "noisy"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ tránh phố ồn ào ban đêm."
+    },
+    {
+      "id": "hotel-requests-view-q1",
+      "itemId": "hotel-requests-view",
+      "type": "cloze",
+      "prompt": "On this trip, I need to ask for a room with a sea _____.",
+      "acceptedAnswers": [
+        "view"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần xin phòng có tầm nhìn ra biển."
+    },
+    {
+      "id": "hotel-requests-view-q2",
+      "itemId": "hotel-requests-view",
+      "type": "cloze",
+      "prompt": "Could you help me enjoy the _____ from the window?",
+      "acceptedAnswers": [
+        "view"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ngắm tầm nhìn từ cửa sổ không?"
+    },
+    {
+      "id": "hotel-requests-view-q3",
+      "itemId": "hotel-requests-view",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to ask for a room with a sea _____.",
+      "acceptedAnswers": [
+        "view"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn xin phòng có tầm nhìn ra biển."
+    },
+    {
+      "id": "hotel-requests-view-q4",
+      "itemId": "hotel-requests-view",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will enjoy the _____ from the window.",
+      "acceptedAnswers": [
+        "view"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ ngắm tầm nhìn từ cửa sổ."
+    },
+    {
+      "id": "hotel-requests-deposit-q1",
+      "itemId": "hotel-requests-deposit",
+      "type": "cloze",
+      "prompt": "On this trip, I need to pay a _____ for the room.",
+      "acceptedAnswers": [
+        "deposit"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần trả tiền đặt cọc phòng."
+    },
+    {
+      "id": "hotel-requests-deposit-q2",
+      "itemId": "hotel-requests-deposit",
+      "type": "cloze",
+      "prompt": "Could you help me ask when the _____ will be returned?",
+      "acceptedAnswers": [
+        "deposit"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi khi nào hoàn tiền đặt cọc không?"
+    },
+    {
+      "id": "hotel-requests-deposit-q3",
+      "itemId": "hotel-requests-deposit",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to pay a _____ for the room.",
+      "acceptedAnswers": [
+        "deposit"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn trả tiền đặt cọc phòng."
+    },
+    {
+      "id": "hotel-requests-deposit-q4",
+      "itemId": "hotel-requests-deposit",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask when the _____ will be returned.",
+      "acceptedAnswers": [
+        "deposit"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi khi nào hoàn tiền đặt cọc."
+    },
+    {
+      "id": "hotel-requests-cancellation-q1",
+      "itemId": "hotel-requests-cancellation",
+      "type": "cloze",
+      "prompt": "On this trip, I need to check the _____ policy.",
+      "acceptedAnswers": [
+        "cancellation"
+      ],
+      "explanationVi": "Trong chuyến đi này, tôi cần kiểm tra chính sách việc hủy đặt chỗ."
+    },
+    {
+      "id": "hotel-requests-cancellation-q2",
+      "itemId": "hotel-requests-cancellation",
+      "type": "cloze",
+      "prompt": "Could you help me ask about the _____ fee?",
+      "acceptedAnswers": [
+        "cancellation"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hỏi phí việc hủy đặt chỗ không?"
+    },
+    {
+      "id": "hotel-requests-cancellation-q3",
+      "itemId": "hotel-requests-cancellation",
+      "type": "cloze",
+      "prompt": "Before continuing my journey, I want to check the _____ policy.",
+      "acceptedAnswers": [
+        "cancellation"
+      ],
+      "explanationVi": "Trước khi đi tiếp, tôi muốn kiểm tra chính sách việc hủy đặt chỗ."
+    },
+    {
+      "id": "hotel-requests-cancellation-q4",
+      "itemId": "hotel-requests-cancellation",
+      "type": "cloze",
+      "prompt": "Next time I travel, I will ask about the _____ fee.",
+      "acceptedAnswers": [
+        "cancellation"
+      ],
+      "explanationVi": "Lần sau đi du lịch, tôi sẽ hỏi phí việc hủy đặt chỗ."
+    }
+  ]
+}

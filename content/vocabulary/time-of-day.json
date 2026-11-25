@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "time-of-day",
+  "topicId": "time",
+  "title": "Time of day",
+  "description": "Các khoảng thời gian",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "time-of-day-morning",
+      "term": "morning",
+      "meaningVi": "buổi sáng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to exercise in the morning.",
+          "translation": "Tôi cần tập vào buổi sáng."
+        },
+        {
+          "text": "I plan to make plans for tomorrow morning.",
+          "translation": "Tôi định lên kế hoạch buổi sáng mai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "exercise in the morning",
+          "translation": "tập vào buổi sáng"
+        },
+        {
+          "text": "make plans for tomorrow morning",
+          "translation": "lên kế hoạch buổi sáng mai"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-afternoon",
+      "term": "afternoon",
+      "meaningVi": "buổi chiều",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to meet a friend in the afternoon.",
+          "translation": "Tôi cần gặp bạn vào buổi chiều."
+        },
+        {
+          "text": "I plan to study during the afternoon.",
+          "translation": "Tôi định học trong buổi chiều."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet a friend in the afternoon",
+          "translation": "gặp bạn vào buổi chiều"
+        },
+        {
+          "text": "study during the afternoon",
+          "translation": "học trong buổi chiều"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-evening",
+      "term": "evening",
+      "meaningVi": "buổi tối",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to read in the evening.",
+          "translation": "Tôi cần đọc vào buổi tối."
+        },
+        {
+          "text": "I plan to take a walk this evening.",
+          "translation": "Tôi định đi dạo buổi tối nay."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read in the evening",
+          "translation": "đọc vào buổi tối"
+        },
+        {
+          "text": "take a walk this evening",
+          "translation": "đi dạo buổi tối nay"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-night",
+      "term": "night",
+      "meaningVi": "ban đêm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to avoid driving at night.",
+          "translation": "Tôi cần tránh lái xe ban đêm."
+        },
+        {
+          "text": "I plan to look at the sky at night.",
+          "translation": "Tôi định ngắm trời ban đêm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "avoid driving at night",
+          "translation": "tránh lái xe ban đêm"
+        },
+        {
+          "text": "look at the sky at night",
+          "translation": "ngắm trời ban đêm"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-noon",
+      "term": "noon",
+      "meaningVi": "buổi trưa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to meet at noon.",
+          "translation": "Tôi cần gặp vào buổi trưa."
+        },
+        {
+          "text": "I plan to finish work before noon.",
+          "translation": "Tôi định xong việc trước buổi trưa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet at noon",
+          "translation": "gặp vào buổi trưa"
+        },
+        {
+          "text": "finish work before noon",
+          "translation": "xong việc trước buổi trưa"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-midnight",
+      "term": "midnight",
+      "meaningVi": "nửa đêm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to go to bed before midnight.",
+          "translation": "Tôi cần đi ngủ trước nửa đêm."
+        },
+        {
+          "text": "I plan to catch a train that leaves at midnight.",
+          "translation": "Tôi định đón tàu khởi hành lúc nửa đêm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "go to bed before midnight",
+          "translation": "đi ngủ trước nửa đêm"
+        },
+        {
+          "text": "catch a train that leaves at midnight",
+          "translation": "đón tàu khởi hành lúc nửa đêm"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-sunrise",
+      "term": "sunrise",
+      "meaningVi": "bình minh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to watch the sunrise from a hill.",
+          "translation": "Tôi cần ngắm bình minh từ đồi."
+        },
+        {
+          "text": "I plan to get up before sunrise.",
+          "translation": "Tôi định dậy trước bình minh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch the sunrise from a hill",
+          "translation": "ngắm bình minh từ đồi"
+        },
+        {
+          "text": "get up before sunrise",
+          "translation": "dậy trước bình minh"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-sunset",
+      "term": "sunset",
+      "meaningVi": "hoàng hôn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to walk along the beach at sunset.",
+          "translation": "Tôi cần đi biển lúc hoàng hôn."
+        },
+        {
+          "text": "I plan to take photos before sunset.",
+          "translation": "Tôi định chụp ảnh trước hoàng hôn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk along the beach at sunset",
+          "translation": "đi biển lúc hoàng hôn"
+        },
+        {
+          "text": "take photos before sunset",
+          "translation": "chụp ảnh trước hoàng hôn"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-weekday",
+      "term": "weekday",
+      "meaningVi": "ngày trong tuần từ thứ Hai đến thứ Sáu",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to choose a weekday for the appointment.",
+          "translation": "Tôi cần chọn ngày trong tuần từ thứ Hai đến thứ Sáu để hẹn."
+        },
+        {
+          "text": "I plan to visit the museum on a weekday.",
+          "translation": "Tôi định thăm bảo tàng vào ngày trong tuần từ thứ Hai đến thứ Sáu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose a weekday for the appointment",
+          "translation": "chọn ngày trong tuần từ thứ Hai đến thứ Sáu để hẹn"
+        },
+        {
+          "text": "visit the museum on a weekday",
+          "translation": "thăm bảo tàng vào ngày trong tuần từ thứ Hai đến thứ Sáu"
+        }
+      ]
+    },
+    {
+      "id": "time-of-day-weekend",
+      "term": "weekend",
+      "meaningVi": "cuối tuần",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to plan a trip for the weekend.",
+          "translation": "Tôi cần lên chuyến đi vào cuối tuần."
+        },
+        {
+          "text": "I plan to visit family at the weekend.",
+          "translation": "Tôi định thăm nhà vào cuối tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "plan a trip for the weekend",
+          "translation": "lên chuyến đi vào cuối tuần"
+        },
+        {
+          "text": "visit family at the weekend",
+          "translation": "thăm nhà vào cuối tuần"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "time-of-day-morning-q1",
+      "itemId": "time-of-day-morning",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to exercise in the _____.",
+      "acceptedAnswers": [
+        "morning"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần tập vào buổi sáng."
+    },
+    {
+      "id": "time-of-day-morning-q2",
+      "itemId": "time-of-day-morning",
+      "type": "cloze",
+      "prompt": "Could you help me make plans for tomorrow _____?",
+      "acceptedAnswers": [
+        "morning"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi lên kế hoạch buổi sáng mai không?"
+    },
+    {
+      "id": "time-of-day-morning-q3",
+      "itemId": "time-of-day-morning",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to exercise in the _____.",
+      "acceptedAnswers": [
+        "morning"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn tập vào buổi sáng."
+    },
+    {
+      "id": "time-of-day-morning-q4",
+      "itemId": "time-of-day-morning",
+      "type": "cloze",
+      "prompt": "Next time, I will make plans for tomorrow _____.",
+      "acceptedAnswers": [
+        "morning"
+      ],
+      "explanationVi": "Lần sau tôi sẽ lên kế hoạch buổi sáng mai."
+    },
+    {
+      "id": "time-of-day-afternoon-q1",
+      "itemId": "time-of-day-afternoon",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to meet a friend in the _____.",
+      "acceptedAnswers": [
+        "afternoon"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần gặp bạn vào buổi chiều."
+    },
+    {
+      "id": "time-of-day-afternoon-q2",
+      "itemId": "time-of-day-afternoon",
+      "type": "cloze",
+      "prompt": "Could you help me study during the _____?",
+      "acceptedAnswers": [
+        "afternoon"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi học trong buổi chiều không?"
+    },
+    {
+      "id": "time-of-day-afternoon-q3",
+      "itemId": "time-of-day-afternoon",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to meet a friend in the _____.",
+      "acceptedAnswers": [
+        "afternoon"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn gặp bạn vào buổi chiều."
+    },
+    {
+      "id": "time-of-day-afternoon-q4",
+      "itemId": "time-of-day-afternoon",
+      "type": "cloze",
+      "prompt": "Next time, I will study during the _____.",
+      "acceptedAnswers": [
+        "afternoon"
+      ],
+      "explanationVi": "Lần sau tôi sẽ học trong buổi chiều."
+    },
+    {
+      "id": "time-of-day-evening-q1",
+      "itemId": "time-of-day-evening",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to read in the _____.",
+      "acceptedAnswers": [
+        "evening"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đọc vào buổi tối."
+    },
+    {
+      "id": "time-of-day-evening-q2",
+      "itemId": "time-of-day-evening",
+      "type": "cloze",
+      "prompt": "Could you help me take a walk this _____?",
+      "acceptedAnswers": [
+        "evening"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi dạo buổi tối nay không?"
+    },
+    {
+      "id": "time-of-day-evening-q3",
+      "itemId": "time-of-day-evening",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to read in the _____.",
+      "acceptedAnswers": [
+        "evening"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đọc vào buổi tối."
+    },
+    {
+      "id": "time-of-day-evening-q4",
+      "itemId": "time-of-day-evening",
+      "type": "cloze",
+      "prompt": "Next time, I will take a walk this _____.",
+      "acceptedAnswers": [
+        "evening"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi dạo buổi tối nay."
+    },
+    {
+      "id": "time-of-day-night-q1",
+      "itemId": "time-of-day-night",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to avoid driving at _____.",
+      "acceptedAnswers": [
+        "night"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần tránh lái xe ban đêm."
+    },
+    {
+      "id": "time-of-day-night-q2",
+      "itemId": "time-of-day-night",
+      "type": "cloze",
+      "prompt": "Could you help me look at the sky at _____?",
+      "acceptedAnswers": [
+        "night"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ngắm trời ban đêm không?"
+    },
+    {
+      "id": "time-of-day-night-q3",
+      "itemId": "time-of-day-night",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to avoid driving at _____.",
+      "acceptedAnswers": [
+        "night"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn tránh lái xe ban đêm."
+    },
+    {
+      "id": "time-of-day-night-q4",
+      "itemId": "time-of-day-night",
+      "type": "cloze",
+      "prompt": "Next time, I will look at the sky at _____.",
+      "acceptedAnswers": [
+        "night"
+      ],
+      "explanationVi": "Lần sau tôi sẽ ngắm trời ban đêm."
+    },
+    {
+      "id": "time-of-day-noon-q1",
+      "itemId": "time-of-day-noon",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to meet at _____.",
+      "acceptedAnswers": [
+        "noon"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần gặp vào buổi trưa."
+    },
+    {
+      "id": "time-of-day-noon-q2",
+      "itemId": "time-of-day-noon",
+      "type": "cloze",
+      "prompt": "Could you help me finish work before _____?",
+      "acceptedAnswers": [
+        "noon"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xong việc trước buổi trưa không?"
+    },
+    {
+      "id": "time-of-day-noon-q3",
+      "itemId": "time-of-day-noon",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to meet at _____.",
+      "acceptedAnswers": [
+        "noon"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn gặp vào buổi trưa."
+    },
+    {
+      "id": "time-of-day-noon-q4",
+      "itemId": "time-of-day-noon",
+      "type": "cloze",
+      "prompt": "Next time, I will finish work before _____.",
+      "acceptedAnswers": [
+        "noon"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xong việc trước buổi trưa."
+    },
+    {
+      "id": "time-of-day-midnight-q1",
+      "itemId": "time-of-day-midnight",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to go to bed before _____.",
+      "acceptedAnswers": [
+        "midnight"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đi ngủ trước nửa đêm."
+    },
+    {
+      "id": "time-of-day-midnight-q2",
+      "itemId": "time-of-day-midnight",
+      "type": "cloze",
+      "prompt": "Could you help me catch a train that leaves at _____?",
+      "acceptedAnswers": [
+        "midnight"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đón tàu khởi hành lúc nửa đêm không?"
+    },
+    {
+      "id": "time-of-day-midnight-q3",
+      "itemId": "time-of-day-midnight",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to go to bed before _____.",
+      "acceptedAnswers": [
+        "midnight"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đi ngủ trước nửa đêm."
+    },
+    {
+      "id": "time-of-day-midnight-q4",
+      "itemId": "time-of-day-midnight",
+      "type": "cloze",
+      "prompt": "Next time, I will catch a train that leaves at _____.",
+      "acceptedAnswers": [
+        "midnight"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đón tàu khởi hành lúc nửa đêm."
+    },
+    {
+      "id": "time-of-day-sunrise-q1",
+      "itemId": "time-of-day-sunrise",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to watch the _____ from a hill.",
+      "acceptedAnswers": [
+        "sunrise"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần ngắm bình minh từ đồi."
+    },
+    {
+      "id": "time-of-day-sunrise-q2",
+      "itemId": "time-of-day-sunrise",
+      "type": "cloze",
+      "prompt": "Could you help me get up before _____?",
+      "acceptedAnswers": [
+        "sunrise"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dậy trước bình minh không?"
+    },
+    {
+      "id": "time-of-day-sunrise-q3",
+      "itemId": "time-of-day-sunrise",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to watch the _____ from a hill.",
+      "acceptedAnswers": [
+        "sunrise"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn ngắm bình minh từ đồi."
+    },
+    {
+      "id": "time-of-day-sunrise-q4",
+      "itemId": "time-of-day-sunrise",
+      "type": "cloze",
+      "prompt": "Next time, I will get up before _____.",
+      "acceptedAnswers": [
+        "sunrise"
+      ],
+      "explanationVi": "Lần sau tôi sẽ dậy trước bình minh."
+    },
+    {
+      "id": "time-of-day-sunset-q1",
+      "itemId": "time-of-day-sunset",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to walk along the beach at _____.",
+      "acceptedAnswers": [
+        "sunset"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần đi biển lúc hoàng hôn."
+    },
+    {
+      "id": "time-of-day-sunset-q2",
+      "itemId": "time-of-day-sunset",
+      "type": "cloze",
+      "prompt": "Could you help me take photos before _____?",
+      "acceptedAnswers": [
+        "sunset"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chụp ảnh trước hoàng hôn không?"
+    },
+    {
+      "id": "time-of-day-sunset-q3",
+      "itemId": "time-of-day-sunset",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to walk along the beach at _____.",
+      "acceptedAnswers": [
+        "sunset"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn đi biển lúc hoàng hôn."
+    },
+    {
+      "id": "time-of-day-sunset-q4",
+      "itemId": "time-of-day-sunset",
+      "type": "cloze",
+      "prompt": "Next time, I will take photos before _____.",
+      "acceptedAnswers": [
+        "sunset"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chụp ảnh trước hoàng hôn."
+    },
+    {
+      "id": "time-of-day-weekday-q1",
+      "itemId": "time-of-day-weekday",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to choose a _____ for the appointment.",
+      "acceptedAnswers": [
+        "weekday"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần chọn ngày trong tuần từ thứ Hai đến thứ Sáu để hẹn."
+    },
+    {
+      "id": "time-of-day-weekday-q2",
+      "itemId": "time-of-day-weekday",
+      "type": "cloze",
+      "prompt": "Could you help me visit the museum on a _____?",
+      "acceptedAnswers": [
+        "weekday"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm bảo tàng vào ngày trong tuần từ thứ Hai đến thứ Sáu không?"
+    },
+    {
+      "id": "time-of-day-weekday-q3",
+      "itemId": "time-of-day-weekday",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to choose a _____ for the appointment.",
+      "acceptedAnswers": [
+        "weekday"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn chọn ngày trong tuần từ thứ Hai đến thứ Sáu để hẹn."
+    },
+    {
+      "id": "time-of-day-weekday-q4",
+      "itemId": "time-of-day-weekday",
+      "type": "cloze",
+      "prompt": "Next time, I will visit the museum on a _____.",
+      "acceptedAnswers": [
+        "weekday"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thăm bảo tàng vào ngày trong tuần từ thứ Hai đến thứ Sáu."
+    },
+    {
+      "id": "time-of-day-weekend-q1",
+      "itemId": "time-of-day-weekend",
+      "type": "cloze",
+      "prompt": "When arranging my day, I need to plan a trip for the _____.",
+      "acceptedAnswers": [
+        "weekend"
+      ],
+      "explanationVi": "Khi sắp xếp ngày của mình, tôi cần lên chuyến đi vào cuối tuần."
+    },
+    {
+      "id": "time-of-day-weekend-q2",
+      "itemId": "time-of-day-weekend",
+      "type": "cloze",
+      "prompt": "Could you help me visit family at the _____?",
+      "acceptedAnswers": [
+        "weekend"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm nhà vào cuối tuần không?"
+    },
+    {
+      "id": "time-of-day-weekend-q3",
+      "itemId": "time-of-day-weekend",
+      "type": "cloze",
+      "prompt": "Before confirming the details, I want to plan a trip for the _____.",
+      "acceptedAnswers": [
+        "weekend"
+      ],
+      "explanationVi": "Trước khi xác nhận chi tiết, tôi muốn lên chuyến đi vào cuối tuần."
+    },
+    {
+      "id": "time-of-day-weekend-q4",
+      "itemId": "time-of-day-weekend",
+      "type": "cloze",
+      "prompt": "Next time, I will visit family at the _____.",
+      "acceptedAnswers": [
+        "weekend"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thăm nhà vào cuối tuần."
+    }
+  ]
+}

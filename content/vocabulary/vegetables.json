@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "vegetables",
+  "topicId": "food",
+  "title": "Vegetables",
+  "description": "Rau củ",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "vegetables-carrot",
+      "term": "carrot",
+      "meaningVi": "cà rốt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to peel a carrot for soup.",
+          "translation": "Tôi muốn gọt cà rốt nấu súp."
+        },
+        {
+          "text": "We need to grate a carrot for salad.",
+          "translation": "Chúng ta cần bào cà rốt làm salad."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "peel a carrot for soup",
+          "translation": "gọt cà rốt nấu súp"
+        },
+        {
+          "text": "grate a carrot for salad",
+          "translation": "bào cà rốt làm salad"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-potato",
+      "term": "potato",
+      "meaningVi": "khoai tây",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to boil a potato until soft.",
+          "translation": "Tôi muốn luộc khoai tây cho mềm."
+        },
+        {
+          "text": "We need to bake a potato in the oven.",
+          "translation": "Chúng ta cần nướng khoai tây trong lò."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "boil a potato until soft",
+          "translation": "luộc khoai tây cho mềm"
+        },
+        {
+          "text": "bake a potato in the oven",
+          "translation": "nướng khoai tây trong lò"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-tomato",
+      "term": "tomato",
+      "meaningVi": "cà chua",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to slice a tomato for a sandwich.",
+          "translation": "Tôi muốn thái cà chua làm bánh mì kẹp."
+        },
+        {
+          "text": "We need to add a tomato to the sauce.",
+          "translation": "Chúng ta cần thêm cà chua vào nước sốt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice a tomato for a sandwich",
+          "translation": "thái cà chua làm bánh mì kẹp"
+        },
+        {
+          "text": "add a tomato to the sauce",
+          "translation": "thêm cà chua vào nước sốt"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-onion",
+      "term": "onion",
+      "meaningVi": "hành tây",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to chop an onion finely.",
+          "translation": "Tôi muốn băm nhỏ hành tây."
+        },
+        {
+          "text": "We need to fry an onion in oil.",
+          "translation": "Chúng ta cần phi hành tây trong dầu."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "chop an onion finely",
+          "translation": "băm nhỏ hành tây"
+        },
+        {
+          "text": "fry an onion in oil",
+          "translation": "phi hành tây trong dầu"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-garlic",
+      "term": "garlic",
+      "meaningVi": "tỏi",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to crush the garlic.",
+          "translation": "Tôi muốn nghiền tỏi."
+        },
+        {
+          "text": "We need to add garlic to the pan.",
+          "translation": "Chúng ta cần thêm tỏi vào chảo."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "crush the garlic",
+          "translation": "nghiền tỏi"
+        },
+        {
+          "text": "add garlic to the pan",
+          "translation": "thêm tỏi vào chảo"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-cabbage",
+      "term": "cabbage",
+      "meaningVi": "bắp cải",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to shred the cabbage.",
+          "translation": "Tôi muốn thái nhỏ bắp cải."
+        },
+        {
+          "text": "We need to cook cabbage with noodles.",
+          "translation": "Chúng ta cần nấu bắp cải với mì."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "shred the cabbage",
+          "translation": "thái nhỏ bắp cải"
+        },
+        {
+          "text": "cook cabbage with noodles",
+          "translation": "nấu bắp cải với mì"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-spinach",
+      "term": "spinach",
+      "meaningVi": "rau chân vịt",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to wash the spinach thoroughly.",
+          "translation": "Tôi muốn rửa kỹ rau chân vịt."
+        },
+        {
+          "text": "We need to add spinach to the soup.",
+          "translation": "Chúng ta cần thêm rau chân vịt vào súp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wash the spinach thoroughly",
+          "translation": "rửa kỹ rau chân vịt"
+        },
+        {
+          "text": "add spinach to the soup",
+          "translation": "thêm rau chân vịt vào súp"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-cucumber",
+      "term": "cucumber",
+      "meaningVi": "dưa chuột",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to slice a cucumber for lunch.",
+          "translation": "Tôi muốn thái dưa chuột ăn trưa."
+        },
+        {
+          "text": "We need to serve cucumber with rice.",
+          "translation": "Chúng ta cần dọn dưa chuột ăn cùng cơm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice a cucumber for lunch",
+          "translation": "thái dưa chuột ăn trưa"
+        },
+        {
+          "text": "serve cucumber with rice",
+          "translation": "dọn dưa chuột ăn cùng cơm"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-mushroom",
+      "term": "mushroom",
+      "meaningVi": "nấm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to slice a mushroom thinly.",
+          "translation": "Tôi muốn thái nấm mỏng."
+        },
+        {
+          "text": "We need to add a mushroom to the omelette.",
+          "translation": "Chúng ta cần thêm nấm vào trứng tráng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "slice a mushroom thinly",
+          "translation": "thái nấm mỏng"
+        },
+        {
+          "text": "add a mushroom to the omelette",
+          "translation": "thêm nấm vào trứng tráng"
+        }
+      ]
+    },
+    {
+      "id": "vegetables-pepper",
+      "term": "pepper",
+      "meaningVi": "ớt chuông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to cut a pepper into strips.",
+          "translation": "Tôi muốn cắt ớt chuông thành sợi."
+        },
+        {
+          "text": "We need to roast a pepper with vegetables.",
+          "translation": "Chúng ta cần nướng ớt chuông cùng rau."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cut a pepper into strips",
+          "translation": "cắt ớt chuông thành sợi"
+        },
+        {
+          "text": "roast a pepper with vegetables",
+          "translation": "nướng ớt chuông cùng rau"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vegetables-carrot-q1",
+      "itemId": "vegetables-carrot",
+      "type": "cloze",
+      "prompt": "For this meal, I need to peel a _____ for soup.",
+      "acceptedAnswers": [
+        "carrot"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần gọt cà rốt nấu súp."
+    },
+    {
+      "id": "vegetables-carrot-q2",
+      "itemId": "vegetables-carrot",
+      "type": "cloze",
+      "prompt": "The next step is to grate a _____ for salad.",
+      "acceptedAnswers": [
+        "carrot"
+      ],
+      "explanationVi": "Bước tiếp theo là bào cà rốt làm salad."
+    },
+    {
+      "id": "vegetables-carrot-q3",
+      "itemId": "vegetables-carrot",
+      "type": "cloze",
+      "prompt": "Could you help me peel a _____ for soup?",
+      "acceptedAnswers": [
+        "carrot"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọt cà rốt nấu súp không?"
+    },
+    {
+      "id": "vegetables-carrot-q4",
+      "itemId": "vegetables-carrot",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to grate a _____ for salad.",
+      "acceptedAnswers": [
+        "carrot"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ bào cà rốt làm salad."
+    },
+    {
+      "id": "vegetables-potato-q1",
+      "itemId": "vegetables-potato",
+      "type": "cloze",
+      "prompt": "For this meal, I need to boil a _____ until soft.",
+      "acceptedAnswers": [
+        "potato"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần luộc khoai tây cho mềm."
+    },
+    {
+      "id": "vegetables-potato-q2",
+      "itemId": "vegetables-potato",
+      "type": "cloze",
+      "prompt": "The next step is to bake a _____ in the oven.",
+      "acceptedAnswers": [
+        "potato"
+      ],
+      "explanationVi": "Bước tiếp theo là nướng khoai tây trong lò."
+    },
+    {
+      "id": "vegetables-potato-q3",
+      "itemId": "vegetables-potato",
+      "type": "cloze",
+      "prompt": "Could you help me boil a _____ until soft?",
+      "acceptedAnswers": [
+        "potato"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi luộc khoai tây cho mềm không?"
+    },
+    {
+      "id": "vegetables-potato-q4",
+      "itemId": "vegetables-potato",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to bake a _____ in the oven.",
+      "acceptedAnswers": [
+        "potato"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nướng khoai tây trong lò."
+    },
+    {
+      "id": "vegetables-tomato-q1",
+      "itemId": "vegetables-tomato",
+      "type": "cloze",
+      "prompt": "For this meal, I need to slice a _____ for a sandwich.",
+      "acceptedAnswers": [
+        "tomato"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái cà chua làm bánh mì kẹp."
+    },
+    {
+      "id": "vegetables-tomato-q2",
+      "itemId": "vegetables-tomato",
+      "type": "cloze",
+      "prompt": "The next step is to add a _____ to the sauce.",
+      "acceptedAnswers": [
+        "tomato"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm cà chua vào nước sốt."
+    },
+    {
+      "id": "vegetables-tomato-q3",
+      "itemId": "vegetables-tomato",
+      "type": "cloze",
+      "prompt": "Could you help me slice a _____ for a sandwich?",
+      "acceptedAnswers": [
+        "tomato"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái cà chua làm bánh mì kẹp không?"
+    },
+    {
+      "id": "vegetables-tomato-q4",
+      "itemId": "vegetables-tomato",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add a _____ to the sauce.",
+      "acceptedAnswers": [
+        "tomato"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm cà chua vào nước sốt."
+    },
+    {
+      "id": "vegetables-onion-q1",
+      "itemId": "vegetables-onion",
+      "type": "cloze",
+      "prompt": "For this meal, I need to chop an _____ finely.",
+      "acceptedAnswers": [
+        "onion"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần băm nhỏ hành tây."
+    },
+    {
+      "id": "vegetables-onion-q2",
+      "itemId": "vegetables-onion",
+      "type": "cloze",
+      "prompt": "The next step is to fry an _____ in oil.",
+      "acceptedAnswers": [
+        "onion"
+      ],
+      "explanationVi": "Bước tiếp theo là phi hành tây trong dầu."
+    },
+    {
+      "id": "vegetables-onion-q3",
+      "itemId": "vegetables-onion",
+      "type": "cloze",
+      "prompt": "Could you help me chop an _____ finely?",
+      "acceptedAnswers": [
+        "onion"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi băm nhỏ hành tây không?"
+    },
+    {
+      "id": "vegetables-onion-q4",
+      "itemId": "vegetables-onion",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to fry an _____ in oil.",
+      "acceptedAnswers": [
+        "onion"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ phi hành tây trong dầu."
+    },
+    {
+      "id": "vegetables-garlic-q1",
+      "itemId": "vegetables-garlic",
+      "type": "cloze",
+      "prompt": "For this meal, I need to crush the _____.",
+      "acceptedAnswers": [
+        "garlic"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần nghiền tỏi."
+    },
+    {
+      "id": "vegetables-garlic-q2",
+      "itemId": "vegetables-garlic",
+      "type": "cloze",
+      "prompt": "The next step is to add _____ to the pan.",
+      "acceptedAnswers": [
+        "garlic"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm tỏi vào chảo."
+    },
+    {
+      "id": "vegetables-garlic-q3",
+      "itemId": "vegetables-garlic",
+      "type": "cloze",
+      "prompt": "Could you help me crush the _____?",
+      "acceptedAnswers": [
+        "garlic"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nghiền tỏi không?"
+    },
+    {
+      "id": "vegetables-garlic-q4",
+      "itemId": "vegetables-garlic",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add _____ to the pan.",
+      "acceptedAnswers": [
+        "garlic"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm tỏi vào chảo."
+    },
+    {
+      "id": "vegetables-cabbage-q1",
+      "itemId": "vegetables-cabbage",
+      "type": "cloze",
+      "prompt": "For this meal, I need to shred the _____.",
+      "acceptedAnswers": [
+        "cabbage"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái nhỏ bắp cải."
+    },
+    {
+      "id": "vegetables-cabbage-q2",
+      "itemId": "vegetables-cabbage",
+      "type": "cloze",
+      "prompt": "The next step is to cook _____ with noodles.",
+      "acceptedAnswers": [
+        "cabbage"
+      ],
+      "explanationVi": "Bước tiếp theo là nấu bắp cải với mì."
+    },
+    {
+      "id": "vegetables-cabbage-q3",
+      "itemId": "vegetables-cabbage",
+      "type": "cloze",
+      "prompt": "Could you help me shred the _____?",
+      "acceptedAnswers": [
+        "cabbage"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái nhỏ bắp cải không?"
+    },
+    {
+      "id": "vegetables-cabbage-q4",
+      "itemId": "vegetables-cabbage",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to cook _____ with noodles.",
+      "acceptedAnswers": [
+        "cabbage"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nấu bắp cải với mì."
+    },
+    {
+      "id": "vegetables-spinach-q1",
+      "itemId": "vegetables-spinach",
+      "type": "cloze",
+      "prompt": "For this meal, I need to wash the _____ thoroughly.",
+      "acceptedAnswers": [
+        "spinach"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần rửa kỹ rau chân vịt."
+    },
+    {
+      "id": "vegetables-spinach-q2",
+      "itemId": "vegetables-spinach",
+      "type": "cloze",
+      "prompt": "The next step is to add _____ to the soup.",
+      "acceptedAnswers": [
+        "spinach"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm rau chân vịt vào súp."
+    },
+    {
+      "id": "vegetables-spinach-q3",
+      "itemId": "vegetables-spinach",
+      "type": "cloze",
+      "prompt": "Could you help me wash the _____ thoroughly?",
+      "acceptedAnswers": [
+        "spinach"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rửa kỹ rau chân vịt không?"
+    },
+    {
+      "id": "vegetables-spinach-q4",
+      "itemId": "vegetables-spinach",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add _____ to the soup.",
+      "acceptedAnswers": [
+        "spinach"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm rau chân vịt vào súp."
+    },
+    {
+      "id": "vegetables-cucumber-q1",
+      "itemId": "vegetables-cucumber",
+      "type": "cloze",
+      "prompt": "For this meal, I need to slice a _____ for lunch.",
+      "acceptedAnswers": [
+        "cucumber"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái dưa chuột ăn trưa."
+    },
+    {
+      "id": "vegetables-cucumber-q2",
+      "itemId": "vegetables-cucumber",
+      "type": "cloze",
+      "prompt": "The next step is to serve _____ with rice.",
+      "acceptedAnswers": [
+        "cucumber"
+      ],
+      "explanationVi": "Bước tiếp theo là dọn dưa chuột ăn cùng cơm."
+    },
+    {
+      "id": "vegetables-cucumber-q3",
+      "itemId": "vegetables-cucumber",
+      "type": "cloze",
+      "prompt": "Could you help me slice a _____ for lunch?",
+      "acceptedAnswers": [
+        "cucumber"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái dưa chuột ăn trưa không?"
+    },
+    {
+      "id": "vegetables-cucumber-q4",
+      "itemId": "vegetables-cucumber",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to serve _____ with rice.",
+      "acceptedAnswers": [
+        "cucumber"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ dọn dưa chuột ăn cùng cơm."
+    },
+    {
+      "id": "vegetables-mushroom-q1",
+      "itemId": "vegetables-mushroom",
+      "type": "cloze",
+      "prompt": "For this meal, I need to slice a _____ thinly.",
+      "acceptedAnswers": [
+        "mushroom"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần thái nấm mỏng."
+    },
+    {
+      "id": "vegetables-mushroom-q2",
+      "itemId": "vegetables-mushroom",
+      "type": "cloze",
+      "prompt": "The next step is to add a _____ to the omelette.",
+      "acceptedAnswers": [
+        "mushroom"
+      ],
+      "explanationVi": "Bước tiếp theo là thêm nấm vào trứng tráng."
+    },
+    {
+      "id": "vegetables-mushroom-q3",
+      "itemId": "vegetables-mushroom",
+      "type": "cloze",
+      "prompt": "Could you help me slice a _____ thinly?",
+      "acceptedAnswers": [
+        "mushroom"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thái nấm mỏng không?"
+    },
+    {
+      "id": "vegetables-mushroom-q4",
+      "itemId": "vegetables-mushroom",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to add a _____ to the omelette.",
+      "acceptedAnswers": [
+        "mushroom"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ thêm nấm vào trứng tráng."
+    },
+    {
+      "id": "vegetables-pepper-q1",
+      "itemId": "vegetables-pepper",
+      "type": "cloze",
+      "prompt": "For this meal, I need to cut a _____ into strips.",
+      "acceptedAnswers": [
+        "pepper"
+      ],
+      "explanationVi": "Để làm bữa này, tôi cần cắt ớt chuông thành sợi."
+    },
+    {
+      "id": "vegetables-pepper-q2",
+      "itemId": "vegetables-pepper",
+      "type": "cloze",
+      "prompt": "The next step is to roast a _____ with vegetables.",
+      "acceptedAnswers": [
+        "pepper"
+      ],
+      "explanationVi": "Bước tiếp theo là nướng ớt chuông cùng rau."
+    },
+    {
+      "id": "vegetables-pepper-q3",
+      "itemId": "vegetables-pepper",
+      "type": "cloze",
+      "prompt": "Could you help me cut a _____ into strips?",
+      "acceptedAnswers": [
+        "pepper"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cắt ớt chuông thành sợi không?"
+    },
+    {
+      "id": "vegetables-pepper-q4",
+      "itemId": "vegetables-pepper",
+      "type": "cloze",
+      "prompt": "Before serving the food, remember to roast a _____ with vegetables.",
+      "acceptedAnswers": [
+        "pepper"
+      ],
+      "explanationVi": "Trước khi dọn đồ ăn, nhớ nướng ớt chuông cùng rau."
+    }
+  ]
+}

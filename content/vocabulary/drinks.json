@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "drinks",
+  "topicId": "eating-out",
+  "title": "Ordering drinks",
+  "description": "Gọi đồ uống",
+  "level": "A1",
+  "order": 2,
+  "items": [
+    {
+      "id": "drinks-coffee",
+      "term": "coffee",
+      "meaningVi": "cà phê",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a black coffee.",
+          "translation": "Tôi muốn gọi cà phê đen."
+        },
+        {
+          "text": "We can drink coffee without sugar.",
+          "translation": "Chúng ta có thể uống cà phê không đường."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a black coffee",
+          "translation": "gọi cà phê đen"
+        },
+        {
+          "text": "drink coffee without sugar",
+          "translation": "uống cà phê không đường"
+        }
+      ]
+    },
+    {
+      "id": "drinks-tea",
+      "term": "tea",
+      "meaningVi": "trà",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for a pot of tea.",
+          "translation": "Tôi muốn xin ấm trà."
+        },
+        {
+          "text": "We can drink tea with lemon.",
+          "translation": "Chúng ta có thể uống trà với chanh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a pot of tea",
+          "translation": "xin ấm trà"
+        },
+        {
+          "text": "drink tea with lemon",
+          "translation": "uống trà với chanh"
+        }
+      ]
+    },
+    {
+      "id": "drinks-juice",
+      "term": "juice",
+      "meaningVi": "nước ép",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order fresh orange juice.",
+          "translation": "Tôi muốn gọi nước ép cam tươi."
+        },
+        {
+          "text": "We can ask for juice without ice.",
+          "translation": "Chúng ta có thể xin nước ép không đá."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order fresh orange juice",
+          "translation": "gọi nước ép cam tươi"
+        },
+        {
+          "text": "ask for juice without ice",
+          "translation": "xin nước ép không đá"
+        }
+      ]
+    },
+    {
+      "id": "drinks-mineral-water",
+      "term": "mineral water",
+      "meaningVi": "nước khoáng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a bottle of mineral water.",
+          "translation": "Tôi muốn gọi chai nước khoáng."
+        },
+        {
+          "text": "We can drink mineral water with the meal.",
+          "translation": "Chúng ta có thể uống nước khoáng cùng bữa ăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a bottle of mineral water",
+          "translation": "gọi chai nước khoáng"
+        },
+        {
+          "text": "drink mineral water with the meal",
+          "translation": "uống nước khoáng cùng bữa ăn"
+        }
+      ]
+    },
+    {
+      "id": "drinks-sparkling-water",
+      "term": "sparkling water",
+      "meaningVi": "nước có ga",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to choose sparkling water instead of soda.",
+          "translation": "Tôi muốn chọn nước có ga thay nước ngọt."
+        },
+        {
+          "text": "We can ask for chilled sparkling water.",
+          "translation": "Chúng ta có thể xin nước có ga lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "choose sparkling water instead of soda",
+          "translation": "chọn nước có ga thay nước ngọt"
+        },
+        {
+          "text": "ask for chilled sparkling water",
+          "translation": "xin nước có ga lạnh"
+        }
+      ]
+    },
+    {
+      "id": "drinks-smoothie",
+      "term": "smoothie",
+      "meaningVi": "sinh tố",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a mango smoothie.",
+          "translation": "Tôi muốn gọi sinh tố xoài."
+        },
+        {
+          "text": "We can share a fruit smoothie.",
+          "translation": "Chúng ta có thể chia sẻ sinh tố trái cây."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a mango smoothie",
+          "translation": "gọi sinh tố xoài"
+        },
+        {
+          "text": "share a fruit smoothie",
+          "translation": "chia sẻ sinh tố trái cây"
+        }
+      ]
+    },
+    {
+      "id": "drinks-lemonade",
+      "term": "lemonade",
+      "meaningVi": "nước chanh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order a glass of lemonade.",
+          "translation": "Tôi muốn gọi ly nước chanh."
+        },
+        {
+          "text": "We can make lemonade less sweet.",
+          "translation": "Chúng ta có thể làm nước chanh bớt ngọt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order a glass of lemonade",
+          "translation": "gọi ly nước chanh"
+        },
+        {
+          "text": "make lemonade less sweet",
+          "translation": "làm nước chanh bớt ngọt"
+        }
+      ]
+    },
+    {
+      "id": "drinks-hot-chocolate",
+      "term": "hot chocolate",
+      "meaningVi": "sô cô la nóng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to order hot chocolate on a cold day.",
+          "translation": "Tôi muốn gọi sô cô la nóng ngày lạnh."
+        },
+        {
+          "text": "We can drink hot chocolate after dinner.",
+          "translation": "Chúng ta có thể uống sô cô la nóng sau bữa tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "order hot chocolate on a cold day",
+          "translation": "gọi sô cô la nóng ngày lạnh"
+        },
+        {
+          "text": "drink hot chocolate after dinner",
+          "translation": "uống sô cô la nóng sau bữa tối"
+        }
+      ]
+    },
+    {
+      "id": "drinks-ice",
+      "term": "ice",
+      "meaningVi": "đá lạnh",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for extra ice.",
+          "translation": "Tôi muốn xin thêm đá lạnh."
+        },
+        {
+          "text": "We can order a drink without ice.",
+          "translation": "Chúng ta có thể gọi đồ uống không đá lạnh."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for extra ice",
+          "translation": "xin thêm đá lạnh"
+        },
+        {
+          "text": "order a drink without ice",
+          "translation": "gọi đồ uống không đá lạnh"
+        }
+      ]
+    },
+    {
+      "id": "drinks-straw",
+      "term": "straw",
+      "meaningVi": "ống hút",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to ask for a paper straw.",
+          "translation": "Tôi muốn xin ống hút giấy."
+        },
+        {
+          "text": "We can drink through a straw.",
+          "translation": "Chúng ta có thể uống bằng ống hút."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a paper straw",
+          "translation": "xin ống hút giấy"
+        },
+        {
+          "text": "drink through a straw",
+          "translation": "uống bằng ống hút"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "drinks-coffee-q1",
+      "itemId": "drinks-coffee",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a black _____.",
+      "acceptedAnswers": [
+        "coffee"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi cà phê đen."
+    },
+    {
+      "id": "drinks-coffee-q2",
+      "itemId": "drinks-coffee",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to drink _____ without sugar.",
+      "acceptedAnswers": [
+        "coffee"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần uống cà phê không đường."
+    },
+    {
+      "id": "drinks-coffee-q3",
+      "itemId": "drinks-coffee",
+      "type": "cloze",
+      "prompt": "Could you help me order a black _____?",
+      "acceptedAnswers": [
+        "coffee"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi cà phê đen không?"
+    },
+    {
+      "id": "drinks-coffee-q4",
+      "itemId": "drinks-coffee",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should drink _____ without sugar.",
+      "acceptedAnswers": [
+        "coffee"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên uống cà phê không đường."
+    },
+    {
+      "id": "drinks-tea-q1",
+      "itemId": "drinks-tea",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for a pot of _____.",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin ấm trà."
+    },
+    {
+      "id": "drinks-tea-q2",
+      "itemId": "drinks-tea",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to drink _____ with lemon.",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần uống trà với chanh."
+    },
+    {
+      "id": "drinks-tea-q3",
+      "itemId": "drinks-tea",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a pot of _____?",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin ấm trà không?"
+    },
+    {
+      "id": "drinks-tea-q4",
+      "itemId": "drinks-tea",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should drink _____ with lemon.",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên uống trà với chanh."
+    },
+    {
+      "id": "drinks-juice-q1",
+      "itemId": "drinks-juice",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order fresh orange _____.",
+      "acceptedAnswers": [
+        "juice"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi nước ép cam tươi."
+    },
+    {
+      "id": "drinks-juice-q2",
+      "itemId": "drinks-juice",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for _____ without ice.",
+      "acceptedAnswers": [
+        "juice"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin nước ép không đá."
+    },
+    {
+      "id": "drinks-juice-q3",
+      "itemId": "drinks-juice",
+      "type": "cloze",
+      "prompt": "Could you help me order fresh orange _____?",
+      "acceptedAnswers": [
+        "juice"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi nước ép cam tươi không?"
+    },
+    {
+      "id": "drinks-juice-q4",
+      "itemId": "drinks-juice",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for _____ without ice.",
+      "acceptedAnswers": [
+        "juice"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin nước ép không đá."
+    },
+    {
+      "id": "drinks-mineral-water-q1",
+      "itemId": "drinks-mineral-water",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a bottle of _____.",
+      "acceptedAnswers": [
+        "mineral water"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi chai nước khoáng."
+    },
+    {
+      "id": "drinks-mineral-water-q2",
+      "itemId": "drinks-mineral-water",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to drink _____ with the meal.",
+      "acceptedAnswers": [
+        "mineral water"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần uống nước khoáng cùng bữa ăn."
+    },
+    {
+      "id": "drinks-mineral-water-q3",
+      "itemId": "drinks-mineral-water",
+      "type": "cloze",
+      "prompt": "Could you help me order a bottle of _____?",
+      "acceptedAnswers": [
+        "mineral water"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi chai nước khoáng không?"
+    },
+    {
+      "id": "drinks-mineral-water-q4",
+      "itemId": "drinks-mineral-water",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should drink _____ with the meal.",
+      "acceptedAnswers": [
+        "mineral water"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên uống nước khoáng cùng bữa ăn."
+    },
+    {
+      "id": "drinks-sparkling-water-q1",
+      "itemId": "drinks-sparkling-water",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to choose _____ instead of soda.",
+      "acceptedAnswers": [
+        "sparkling water"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn chọn nước có ga thay nước ngọt."
+    },
+    {
+      "id": "drinks-sparkling-water-q2",
+      "itemId": "drinks-sparkling-water",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to ask for chilled _____.",
+      "acceptedAnswers": [
+        "sparkling water"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần xin nước có ga lạnh."
+    },
+    {
+      "id": "drinks-sparkling-water-q3",
+      "itemId": "drinks-sparkling-water",
+      "type": "cloze",
+      "prompt": "Could you help me choose _____ instead of soda?",
+      "acceptedAnswers": [
+        "sparkling water"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chọn nước có ga thay nước ngọt không?"
+    },
+    {
+      "id": "drinks-sparkling-water-q4",
+      "itemId": "drinks-sparkling-water",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should ask for chilled _____.",
+      "acceptedAnswers": [
+        "sparkling water"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên xin nước có ga lạnh."
+    },
+    {
+      "id": "drinks-smoothie-q1",
+      "itemId": "drinks-smoothie",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a mango _____.",
+      "acceptedAnswers": [
+        "smoothie"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi sinh tố xoài."
+    },
+    {
+      "id": "drinks-smoothie-q2",
+      "itemId": "drinks-smoothie",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to share a fruit _____.",
+      "acceptedAnswers": [
+        "smoothie"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần chia sẻ sinh tố trái cây."
+    },
+    {
+      "id": "drinks-smoothie-q3",
+      "itemId": "drinks-smoothie",
+      "type": "cloze",
+      "prompt": "Could you help me order a mango _____?",
+      "acceptedAnswers": [
+        "smoothie"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi sinh tố xoài không?"
+    },
+    {
+      "id": "drinks-smoothie-q4",
+      "itemId": "drinks-smoothie",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should share a fruit _____.",
+      "acceptedAnswers": [
+        "smoothie"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên chia sẻ sinh tố trái cây."
+    },
+    {
+      "id": "drinks-lemonade-q1",
+      "itemId": "drinks-lemonade",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order a glass of _____.",
+      "acceptedAnswers": [
+        "lemonade"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi ly nước chanh."
+    },
+    {
+      "id": "drinks-lemonade-q2",
+      "itemId": "drinks-lemonade",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to make _____ less sweet.",
+      "acceptedAnswers": [
+        "lemonade"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần làm nước chanh bớt ngọt."
+    },
+    {
+      "id": "drinks-lemonade-q3",
+      "itemId": "drinks-lemonade",
+      "type": "cloze",
+      "prompt": "Could you help me order a glass of _____?",
+      "acceptedAnswers": [
+        "lemonade"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi ly nước chanh không?"
+    },
+    {
+      "id": "drinks-lemonade-q4",
+      "itemId": "drinks-lemonade",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should make _____ less sweet.",
+      "acceptedAnswers": [
+        "lemonade"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên làm nước chanh bớt ngọt."
+    },
+    {
+      "id": "drinks-hot-chocolate-q1",
+      "itemId": "drinks-hot-chocolate",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to order _____ on a cold day.",
+      "acceptedAnswers": [
+        "hot chocolate"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn gọi sô cô la nóng ngày lạnh."
+    },
+    {
+      "id": "drinks-hot-chocolate-q2",
+      "itemId": "drinks-hot-chocolate",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to drink _____ after dinner.",
+      "acceptedAnswers": [
+        "hot chocolate"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần uống sô cô la nóng sau bữa tối."
+    },
+    {
+      "id": "drinks-hot-chocolate-q3",
+      "itemId": "drinks-hot-chocolate",
+      "type": "cloze",
+      "prompt": "Could you help me order _____ on a cold day?",
+      "acceptedAnswers": [
+        "hot chocolate"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi sô cô la nóng ngày lạnh không?"
+    },
+    {
+      "id": "drinks-hot-chocolate-q4",
+      "itemId": "drinks-hot-chocolate",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should drink _____ after dinner.",
+      "acceptedAnswers": [
+        "hot chocolate"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên uống sô cô la nóng sau bữa tối."
+    },
+    {
+      "id": "drinks-ice-q1",
+      "itemId": "drinks-ice",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for extra _____.",
+      "acceptedAnswers": [
+        "ice"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin thêm đá lạnh."
+    },
+    {
+      "id": "drinks-ice-q2",
+      "itemId": "drinks-ice",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to order a drink without _____.",
+      "acceptedAnswers": [
+        "ice"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần gọi đồ uống không đá lạnh."
+    },
+    {
+      "id": "drinks-ice-q3",
+      "itemId": "drinks-ice",
+      "type": "cloze",
+      "prompt": "Could you help me ask for extra _____?",
+      "acceptedAnswers": [
+        "ice"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin thêm đá lạnh không?"
+    },
+    {
+      "id": "drinks-ice-q4",
+      "itemId": "drinks-ice",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should order a drink without _____.",
+      "acceptedAnswers": [
+        "ice"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên gọi đồ uống không đá lạnh."
+    },
+    {
+      "id": "drinks-straw-q1",
+      "itemId": "drinks-straw",
+      "type": "cloze",
+      "prompt": "At this restaurant, I want to ask for a paper _____.",
+      "acceptedAnswers": [
+        "straw"
+      ],
+      "explanationVi": "Ở nhà hàng này, tôi muốn xin ống hút giấy."
+    },
+    {
+      "id": "drinks-straw-q2",
+      "itemId": "drinks-straw",
+      "type": "cloze",
+      "prompt": "Before we finish our meal, I need to drink through a _____.",
+      "acceptedAnswers": [
+        "straw"
+      ],
+      "explanationVi": "Trước khi kết thúc bữa ăn, tôi cần uống bằng ống hút."
+    },
+    {
+      "id": "drinks-straw-q3",
+      "itemId": "drinks-straw",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a paper _____?",
+      "acceptedAnswers": [
+        "straw"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin ống hút giấy không?"
+    },
+    {
+      "id": "drinks-straw-q4",
+      "itemId": "drinks-straw",
+      "type": "cloze",
+      "prompt": "Next time we eat out, we should drink through a _____.",
+      "acceptedAnswers": [
+        "straw"
+      ],
+      "explanationVi": "Lần sau đi ăn ngoài, chúng ta nên uống bằng ống hút."
+    }
+  ]
+}

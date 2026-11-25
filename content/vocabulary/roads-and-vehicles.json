@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "id": "roads-and-vehicles",
+  "topicId": "transport",
+  "title": "On the road",
+  "description": "Đường sá và phương tiện",
+  "level": "A1",
+  "order": 1,
+  "items": [
+    {
+      "id": "roads-and-vehicles-car",
+      "term": "car",
+      "meaningVi": "ô tô",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to drive a car carefully.",
+          "translation": "Tôi cần lái ô tô cẩn thận."
+        },
+        {
+          "text": "I plan to park the car near the station.",
+          "translation": "Tôi định đỗ ô tô gần ga."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drive a car carefully",
+          "translation": "lái ô tô cẩn thận"
+        },
+        {
+          "text": "park the car near the station",
+          "translation": "đỗ ô tô gần ga"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-motorbike",
+      "term": "motorbike",
+      "meaningVi": "xe máy",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ride a motorbike to work.",
+          "translation": "Tôi cần đi xe máy đến chỗ làm."
+        },
+        {
+          "text": "I plan to park my motorbike outside.",
+          "translation": "Tôi định đỗ xe máy bên ngoài."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ride a motorbike to work",
+          "translation": "đi xe máy đến chỗ làm"
+        },
+        {
+          "text": "park my motorbike outside",
+          "translation": "đỗ xe máy bên ngoài"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-bicycle",
+      "term": "bicycle",
+      "meaningVi": "xe đạp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to ride a bicycle to the park.",
+          "translation": "Tôi cần đi xe đạp ra công viên."
+        },
+        {
+          "text": "I plan to lock my bicycle near the shop.",
+          "translation": "Tôi định khóa xe đạp gần cửa hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ride a bicycle to the park",
+          "translation": "đi xe đạp ra công viên"
+        },
+        {
+          "text": "lock my bicycle near the shop",
+          "translation": "khóa xe đạp gần cửa hàng"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-lorry",
+      "term": "lorry",
+      "meaningVi": "xe tải",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to drive a lorry on the main road.",
+          "translation": "Tôi cần lái xe tải trên đường chính."
+        },
+        {
+          "text": "I plan to load boxes onto the lorry.",
+          "translation": "Tôi định chất hộp lên xe tải."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drive a lorry on the main road",
+          "translation": "lái xe tải trên đường chính"
+        },
+        {
+          "text": "load boxes onto the lorry",
+          "translation": "chất hộp lên xe tải"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-van",
+      "term": "van",
+      "meaningVi": "xe tải nhỏ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to rent a van for moving.",
+          "translation": "Tôi cần thuê xe tải nhỏ để chuyển nhà."
+        },
+        {
+          "text": "I plan to load furniture into the van.",
+          "translation": "Tôi định xếp nội thất vào xe tải nhỏ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "rent a van for moving",
+          "translation": "thuê xe tải nhỏ để chuyển nhà"
+        },
+        {
+          "text": "load furniture into the van",
+          "translation": "xếp nội thất vào xe tải nhỏ"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-road",
+      "term": "road",
+      "meaningVi": "đường",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to cross the road safely.",
+          "translation": "Tôi cần qua đường an toàn."
+        },
+        {
+          "text": "I plan to follow the main road.",
+          "translation": "Tôi định đi theo đường chính."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cross the road safely",
+          "translation": "qua đường an toàn"
+        },
+        {
+          "text": "follow the main road",
+          "translation": "đi theo đường chính"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-motorway",
+      "term": "motorway",
+      "meaningVi": "đường cao tốc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to drive on the motorway.",
+          "translation": "Tôi cần lái trên đường cao tốc."
+        },
+        {
+          "text": "I plan to leave the motorway at the next exit.",
+          "translation": "Tôi định rời đường cao tốc ở lối ra tới."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "drive on the motorway",
+          "translation": "lái trên đường cao tốc"
+        },
+        {
+          "text": "leave the motorway at the next exit",
+          "translation": "rời đường cao tốc ở lối ra tới"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-pavement",
+      "term": "pavement",
+      "meaningVi": "vỉa hè",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to walk on the pavement.",
+          "translation": "Tôi cần đi trên vỉa hè."
+        },
+        {
+          "text": "I plan to keep the pavement clear.",
+          "translation": "Tôi định giữ vỉa hè thông thoáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk on the pavement",
+          "translation": "đi trên vỉa hè"
+        },
+        {
+          "text": "keep the pavement clear",
+          "translation": "giữ vỉa hè thông thoáng"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-junction",
+      "term": "junction",
+      "meaningVi": "nút giao",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to turn left at the junction.",
+          "translation": "Tôi cần rẽ trái ở nút giao."
+        },
+        {
+          "text": "I plan to slow down near the junction.",
+          "translation": "Tôi định giảm tốc gần nút giao."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "turn left at the junction",
+          "translation": "rẽ trái ở nút giao"
+        },
+        {
+          "text": "slow down near the junction",
+          "translation": "giảm tốc gần nút giao"
+        }
+      ]
+    },
+    {
+      "id": "roads-and-vehicles-roundabout",
+      "term": "roundabout",
+      "meaningVi": "vòng xuyến",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to take the first exit at the roundabout.",
+          "translation": "Tôi cần ra lối đầu tại vòng xuyến."
+        },
+        {
+          "text": "I plan to drive carefully around the roundabout.",
+          "translation": "Tôi định đi cẩn thận quanh vòng xuyến."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take the first exit at the roundabout",
+          "translation": "ra lối đầu tại vòng xuyến"
+        },
+        {
+          "text": "drive carefully around the roundabout",
+          "translation": "đi cẩn thận quanh vòng xuyến"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "roads-and-vehicles-car-q1",
+      "itemId": "roads-and-vehicles-car",
+      "type": "cloze",
+      "prompt": "For this journey, I need to drive a _____ carefully.",
+      "acceptedAnswers": [
+        "car"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần lái ô tô cẩn thận."
+    },
+    {
+      "id": "roads-and-vehicles-car-q2",
+      "itemId": "roads-and-vehicles-car",
+      "type": "cloze",
+      "prompt": "Could you help me park the _____ near the station?",
+      "acceptedAnswers": [
+        "car"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đỗ ô tô gần ga không?"
+    },
+    {
+      "id": "roads-and-vehicles-car-q3",
+      "itemId": "roads-and-vehicles-car",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to drive a _____ carefully.",
+      "acceptedAnswers": [
+        "car"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn lái ô tô cẩn thận."
+    },
+    {
+      "id": "roads-and-vehicles-car-q4",
+      "itemId": "roads-and-vehicles-car",
+      "type": "cloze",
+      "prompt": "Next time, I will park the _____ near the station.",
+      "acceptedAnswers": [
+        "car"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đỗ ô tô gần ga."
+    },
+    {
+      "id": "roads-and-vehicles-motorbike-q1",
+      "itemId": "roads-and-vehicles-motorbike",
+      "type": "cloze",
+      "prompt": "For this journey, I need to ride a _____ to work.",
+      "acceptedAnswers": [
+        "motorbike"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi xe máy đến chỗ làm."
+    },
+    {
+      "id": "roads-and-vehicles-motorbike-q2",
+      "itemId": "roads-and-vehicles-motorbike",
+      "type": "cloze",
+      "prompt": "Could you help me park my _____ outside?",
+      "acceptedAnswers": [
+        "motorbike"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đỗ xe máy bên ngoài không?"
+    },
+    {
+      "id": "roads-and-vehicles-motorbike-q3",
+      "itemId": "roads-and-vehicles-motorbike",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to ride a _____ to work.",
+      "acceptedAnswers": [
+        "motorbike"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi xe máy đến chỗ làm."
+    },
+    {
+      "id": "roads-and-vehicles-motorbike-q4",
+      "itemId": "roads-and-vehicles-motorbike",
+      "type": "cloze",
+      "prompt": "Next time, I will park my _____ outside.",
+      "acceptedAnswers": [
+        "motorbike"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đỗ xe máy bên ngoài."
+    },
+    {
+      "id": "roads-and-vehicles-bicycle-q1",
+      "itemId": "roads-and-vehicles-bicycle",
+      "type": "cloze",
+      "prompt": "For this journey, I need to ride a _____ to the park.",
+      "acceptedAnswers": [
+        "bicycle"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi xe đạp ra công viên."
+    },
+    {
+      "id": "roads-and-vehicles-bicycle-q2",
+      "itemId": "roads-and-vehicles-bicycle",
+      "type": "cloze",
+      "prompt": "Could you help me lock my _____ near the shop?",
+      "acceptedAnswers": [
+        "bicycle"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi khóa xe đạp gần cửa hàng không?"
+    },
+    {
+      "id": "roads-and-vehicles-bicycle-q3",
+      "itemId": "roads-and-vehicles-bicycle",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to ride a _____ to the park.",
+      "acceptedAnswers": [
+        "bicycle"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi xe đạp ra công viên."
+    },
+    {
+      "id": "roads-and-vehicles-bicycle-q4",
+      "itemId": "roads-and-vehicles-bicycle",
+      "type": "cloze",
+      "prompt": "Next time, I will lock my _____ near the shop.",
+      "acceptedAnswers": [
+        "bicycle"
+      ],
+      "explanationVi": "Lần sau tôi sẽ khóa xe đạp gần cửa hàng."
+    },
+    {
+      "id": "roads-and-vehicles-lorry-q1",
+      "itemId": "roads-and-vehicles-lorry",
+      "type": "cloze",
+      "prompt": "For this journey, I need to drive a _____ on the main road.",
+      "acceptedAnswers": [
+        "lorry",
+        "truck"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần lái xe tải trên đường chính."
+    },
+    {
+      "id": "roads-and-vehicles-lorry-q2",
+      "itemId": "roads-and-vehicles-lorry",
+      "type": "cloze",
+      "prompt": "Could you help me load boxes onto the _____?",
+      "acceptedAnswers": [
+        "lorry",
+        "truck"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chất hộp lên xe tải không?"
+    },
+    {
+      "id": "roads-and-vehicles-lorry-q3",
+      "itemId": "roads-and-vehicles-lorry",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to drive a _____ on the main road.",
+      "acceptedAnswers": [
+        "lorry",
+        "truck"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn lái xe tải trên đường chính."
+    },
+    {
+      "id": "roads-and-vehicles-lorry-q4",
+      "itemId": "roads-and-vehicles-lorry",
+      "type": "cloze",
+      "prompt": "Next time, I will load boxes onto the _____.",
+      "acceptedAnswers": [
+        "lorry",
+        "truck"
+      ],
+      "explanationVi": "Lần sau tôi sẽ chất hộp lên xe tải."
+    },
+    {
+      "id": "roads-and-vehicles-van-q1",
+      "itemId": "roads-and-vehicles-van",
+      "type": "cloze",
+      "prompt": "For this journey, I need to rent a _____ for moving.",
+      "acceptedAnswers": [
+        "van"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần thuê xe tải nhỏ để chuyển nhà."
+    },
+    {
+      "id": "roads-and-vehicles-van-q2",
+      "itemId": "roads-and-vehicles-van",
+      "type": "cloze",
+      "prompt": "Could you help me load furniture into the _____?",
+      "acceptedAnswers": [
+        "van"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xếp nội thất vào xe tải nhỏ không?"
+    },
+    {
+      "id": "roads-and-vehicles-van-q3",
+      "itemId": "roads-and-vehicles-van",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to rent a _____ for moving.",
+      "acceptedAnswers": [
+        "van"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn thuê xe tải nhỏ để chuyển nhà."
+    },
+    {
+      "id": "roads-and-vehicles-van-q4",
+      "itemId": "roads-and-vehicles-van",
+      "type": "cloze",
+      "prompt": "Next time, I will load furniture into the _____.",
+      "acceptedAnswers": [
+        "van"
+      ],
+      "explanationVi": "Lần sau tôi sẽ xếp nội thất vào xe tải nhỏ."
+    },
+    {
+      "id": "roads-and-vehicles-road-q1",
+      "itemId": "roads-and-vehicles-road",
+      "type": "cloze",
+      "prompt": "For this journey, I need to cross the _____ safely.",
+      "acceptedAnswers": [
+        "road"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần qua đường an toàn."
+    },
+    {
+      "id": "roads-and-vehicles-road-q2",
+      "itemId": "roads-and-vehicles-road",
+      "type": "cloze",
+      "prompt": "Could you help me follow the main _____?",
+      "acceptedAnswers": [
+        "road"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi theo đường chính không?"
+    },
+    {
+      "id": "roads-and-vehicles-road-q3",
+      "itemId": "roads-and-vehicles-road",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to cross the _____ safely.",
+      "acceptedAnswers": [
+        "road"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn qua đường an toàn."
+    },
+    {
+      "id": "roads-and-vehicles-road-q4",
+      "itemId": "roads-and-vehicles-road",
+      "type": "cloze",
+      "prompt": "Next time, I will follow the main _____.",
+      "acceptedAnswers": [
+        "road"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi theo đường chính."
+    },
+    {
+      "id": "roads-and-vehicles-motorway-q1",
+      "itemId": "roads-and-vehicles-motorway",
+      "type": "cloze",
+      "prompt": "For this journey, I need to drive on the _____.",
+      "acceptedAnswers": [
+        "motorway"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần lái trên đường cao tốc."
+    },
+    {
+      "id": "roads-and-vehicles-motorway-q2",
+      "itemId": "roads-and-vehicles-motorway",
+      "type": "cloze",
+      "prompt": "Could you help me leave the _____ at the next exit?",
+      "acceptedAnswers": [
+        "motorway"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi rời đường cao tốc ở lối ra tới không?"
+    },
+    {
+      "id": "roads-and-vehicles-motorway-q3",
+      "itemId": "roads-and-vehicles-motorway",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to drive on the _____.",
+      "acceptedAnswers": [
+        "motorway"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn lái trên đường cao tốc."
+    },
+    {
+      "id": "roads-and-vehicles-motorway-q4",
+      "itemId": "roads-and-vehicles-motorway",
+      "type": "cloze",
+      "prompt": "Next time, I will leave the _____ at the next exit.",
+      "acceptedAnswers": [
+        "motorway"
+      ],
+      "explanationVi": "Lần sau tôi sẽ rời đường cao tốc ở lối ra tới."
+    },
+    {
+      "id": "roads-and-vehicles-pavement-q1",
+      "itemId": "roads-and-vehicles-pavement",
+      "type": "cloze",
+      "prompt": "For this journey, I need to walk on the _____.",
+      "acceptedAnswers": [
+        "pavement",
+        "sidewalk"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần đi trên vỉa hè."
+    },
+    {
+      "id": "roads-and-vehicles-pavement-q2",
+      "itemId": "roads-and-vehicles-pavement",
+      "type": "cloze",
+      "prompt": "Could you help me keep the _____ clear?",
+      "acceptedAnswers": [
+        "pavement",
+        "sidewalk"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ vỉa hè thông thoáng không?"
+    },
+    {
+      "id": "roads-and-vehicles-pavement-q3",
+      "itemId": "roads-and-vehicles-pavement",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to walk on the _____.",
+      "acceptedAnswers": [
+        "pavement",
+        "sidewalk"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn đi trên vỉa hè."
+    },
+    {
+      "id": "roads-and-vehicles-pavement-q4",
+      "itemId": "roads-and-vehicles-pavement",
+      "type": "cloze",
+      "prompt": "Next time, I will keep the _____ clear.",
+      "acceptedAnswers": [
+        "pavement",
+        "sidewalk"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giữ vỉa hè thông thoáng."
+    },
+    {
+      "id": "roads-and-vehicles-junction-q1",
+      "itemId": "roads-and-vehicles-junction",
+      "type": "cloze",
+      "prompt": "For this journey, I need to turn left at the _____.",
+      "acceptedAnswers": [
+        "junction"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần rẽ trái ở nút giao."
+    },
+    {
+      "id": "roads-and-vehicles-junction-q2",
+      "itemId": "roads-and-vehicles-junction",
+      "type": "cloze",
+      "prompt": "Could you help me slow down near the _____?",
+      "acceptedAnswers": [
+        "junction"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giảm tốc gần nút giao không?"
+    },
+    {
+      "id": "roads-and-vehicles-junction-q3",
+      "itemId": "roads-and-vehicles-junction",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to turn left at the _____.",
+      "acceptedAnswers": [
+        "junction"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn rẽ trái ở nút giao."
+    },
+    {
+      "id": "roads-and-vehicles-junction-q4",
+      "itemId": "roads-and-vehicles-junction",
+      "type": "cloze",
+      "prompt": "Next time, I will slow down near the _____.",
+      "acceptedAnswers": [
+        "junction"
+      ],
+      "explanationVi": "Lần sau tôi sẽ giảm tốc gần nút giao."
+    },
+    {
+      "id": "roads-and-vehicles-roundabout-q1",
+      "itemId": "roads-and-vehicles-roundabout",
+      "type": "cloze",
+      "prompt": "For this journey, I need to take the first exit at the _____.",
+      "acceptedAnswers": [
+        "roundabout"
+      ],
+      "explanationVi": "Cho hành trình này, tôi cần ra lối đầu tại vòng xuyến."
+    },
+    {
+      "id": "roads-and-vehicles-roundabout-q2",
+      "itemId": "roads-and-vehicles-roundabout",
+      "type": "cloze",
+      "prompt": "Could you help me drive carefully around the _____?",
+      "acceptedAnswers": [
+        "roundabout"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi cẩn thận quanh vòng xuyến không?"
+    },
+    {
+      "id": "roads-and-vehicles-roundabout-q3",
+      "itemId": "roads-and-vehicles-roundabout",
+      "type": "cloze",
+      "prompt": "Before setting off, I want to take the first exit at the _____.",
+      "acceptedAnswers": [
+        "roundabout"
+      ],
+      "explanationVi": "Trước khi khởi hành, tôi muốn ra lối đầu tại vòng xuyến."
+    },
+    {
+      "id": "roads-and-vehicles-roundabout-q4",
+      "itemId": "roads-and-vehicles-roundabout",
+      "type": "cloze",
+      "prompt": "Next time, I will drive carefully around the _____.",
+      "acceptedAnswers": [
+        "roundabout"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đi cẩn thận quanh vòng xuyến."
+    }
+  ]
+}

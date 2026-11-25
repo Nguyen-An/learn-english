@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 2,
+  "id": "shopping",
+  "topicId": "shopping-money",
+  "title": "Shopping basics",
+  "description": "Mua sắm cơ bản",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "shopping-price",
+      "term": "price",
+      "meaningVi": "giá",
+      "partOfSpeech": "noun",
+      "ipa": "/praɪs/",
+      "examples": [
+        {
+          "text": "I want to check the price before buying.",
+          "translation": "Tôi muốn kiểm tra giá trước khi mua."
+        },
+        {
+          "text": "I need to compare the price with another shop.",
+          "translation": "Tôi cần so sánh giá với cửa hàng khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the price before buying",
+          "translation": "kiểm tra giá trước khi mua"
+        },
+        {
+          "text": "compare the price with another shop",
+          "translation": "so sánh giá với cửa hàng khác"
+        }
+      ]
+    },
+    {
+      "id": "shopping-receipt",
+      "term": "receipt",
+      "meaningVi": "hóa đơn mua hàng",
+      "partOfSpeech": "noun",
+      "ipa": "/rɪˈsiːt/",
+      "examples": [
+        {
+          "text": "I want to keep the receipt for a return.",
+          "translation": "Tôi muốn giữ hóa đơn mua hàng để đổi trả."
+        },
+        {
+          "text": "I need to check the receipt for a mistake.",
+          "translation": "Tôi cần kiểm tra sai sót trên hóa đơn mua hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "keep the receipt for a return",
+          "translation": "giữ hóa đơn mua hàng để đổi trả"
+        },
+        {
+          "text": "check the receipt for a mistake",
+          "translation": "kiểm tra sai sót trên hóa đơn mua hàng"
+        }
+      ]
+    },
+    {
+      "id": "shopping-cash",
+      "term": "cash",
+      "meaningVi": "tiền mặt",
+      "partOfSpeech": "noun",
+      "ipa": "/kæʃ/",
+      "examples": [
+        {
+          "text": "I want to pay in cash at the market.",
+          "translation": "Tôi muốn trả bằng tiền mặt ở chợ."
+        },
+        {
+          "text": "I need to withdraw cash for the weekend.",
+          "translation": "Tôi cần rút tiền mặt cho cuối tuần."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "pay in cash at the market",
+          "translation": "trả bằng tiền mặt ở chợ"
+        },
+        {
+          "text": "withdraw cash for the weekend",
+          "translation": "rút tiền mặt cho cuối tuần"
+        }
+      ]
+    },
+    {
+      "id": "shopping-try-on",
+      "term": "try on",
+      "meaningVi": "thử quần áo",
+      "partOfSpeech": "verb phrase",
+      "ipa": "/traɪ ɒn/",
+      "examples": [
+        {
+          "text": "I want to try on a jacket before buying.",
+          "translation": "Tôi muốn thử quần áo áo khoác trước khi mua."
+        },
+        {
+          "text": "I need to try on shoes in the shop.",
+          "translation": "Tôi cần thử quần áo giày trong cửa hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "try on a jacket before buying",
+          "translation": "thử quần áo áo khoác trước khi mua"
+        },
+        {
+          "text": "try on shoes in the shop",
+          "translation": "thử quần áo giày trong cửa hàng"
+        }
+      ]
+    },
+    {
+      "id": "shopping-size",
+      "term": "size",
+      "meaningVi": "kích cỡ",
+      "partOfSpeech": "noun",
+      "ipa": "/saɪz/",
+      "examples": [
+        {
+          "text": "I want to ask for a larger size.",
+          "translation": "Tôi muốn xin kích cỡ lớn hơn."
+        },
+        {
+          "text": "I need to check the size on the label.",
+          "translation": "Tôi cần kiểm tra kích cỡ trên nhãn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a larger size",
+          "translation": "xin kích cỡ lớn hơn"
+        },
+        {
+          "text": "check the size on the label",
+          "translation": "kiểm tra kích cỡ trên nhãn"
+        }
+      ]
+    },
+    {
+      "id": "shopping-discount",
+      "term": "discount",
+      "meaningVi": "khoản giảm giá",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈdɪskaʊnt/",
+      "examples": [
+        {
+          "text": "I want to ask for a student discount.",
+          "translation": "Tôi muốn xin khoản giảm giá sinh viên."
+        },
+        {
+          "text": "I need to use a discount at checkout.",
+          "translation": "Tôi cần dùng khoản giảm giá lúc thanh toán."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask for a student discount",
+          "translation": "xin khoản giảm giá sinh viên"
+        },
+        {
+          "text": "use a discount at checkout",
+          "translation": "dùng khoản giảm giá lúc thanh toán"
+        }
+      ]
+    },
+    {
+      "id": "shopping-sale",
+      "term": "sale",
+      "meaningVi": "đợt bán giảm giá",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to shop during the summer sale.",
+          "translation": "Tôi muốn mua trong đợt bán giảm giá mùa hè."
+        },
+        {
+          "text": "I need to wait for the next sale.",
+          "translation": "Tôi cần đợi đợt bán giảm giá tiếp theo."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "shop during the summer sale",
+          "translation": "mua trong đợt bán giảm giá mùa hè"
+        },
+        {
+          "text": "wait for the next sale",
+          "translation": "đợi đợt bán giảm giá tiếp theo"
+        }
+      ]
+    },
+    {
+      "id": "shopping-bargain",
+      "term": "bargain",
+      "meaningVi": "món hời",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to find a bargain at the market.",
+          "translation": "Tôi muốn tìm món hời ở chợ."
+        },
+        {
+          "text": "I need to look for a bargain online.",
+          "translation": "Tôi cần tìm món hời trên mạng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find a bargain at the market",
+          "translation": "tìm món hời ở chợ"
+        },
+        {
+          "text": "look for a bargain online",
+          "translation": "tìm món hời trên mạng"
+        }
+      ]
+    },
+    {
+      "id": "shopping-checkout",
+      "term": "checkout",
+      "meaningVi": "quầy thanh toán",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to wait at the checkout.",
+          "translation": "Tôi muốn đợi ở quầy thanh toán."
+        },
+        {
+          "text": "I need to take my basket to the checkout.",
+          "translation": "Tôi cần mang giỏ đến quầy thanh toán."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "wait at the checkout",
+          "translation": "đợi ở quầy thanh toán"
+        },
+        {
+          "text": "take my basket to the checkout",
+          "translation": "mang giỏ đến quầy thanh toán"
+        }
+      ]
+    },
+    {
+      "id": "shopping-shopping-basket",
+      "term": "shopping basket",
+      "meaningVi": "giỏ mua hàng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to carry a shopping basket around the shop.",
+          "translation": "Tôi muốn mang giỏ mua hàng quanh cửa hàng."
+        },
+        {
+          "text": "I need to put fruit in the shopping basket.",
+          "translation": "Tôi cần cho trái cây vào giỏ mua hàng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "carry a shopping basket around the shop",
+          "translation": "mang giỏ mua hàng quanh cửa hàng"
+        },
+        {
+          "text": "put fruit in the shopping basket",
+          "translation": "cho trái cây vào giỏ mua hàng"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "shopping-price-q1",
+      "itemId": "shopping-price",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to check the _____ before buying.",
+      "acceptedAnswers": [
+        "price"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định kiểm tra giá trước khi mua."
+    },
+    {
+      "id": "shopping-price-q2",
+      "itemId": "shopping-price",
+      "type": "cloze",
+      "prompt": "Before paying, I should compare the _____ with another shop.",
+      "acceptedAnswers": [
+        "price"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên so sánh giá với cửa hàng khác."
+    },
+    {
+      "id": "shopping-price-q3",
+      "itemId": "shopping-price",
+      "type": "cloze",
+      "prompt": "Could you help me check the _____ before buying?",
+      "acceptedAnswers": [
+        "price"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiểm tra giá trước khi mua không?"
+    },
+    {
+      "id": "shopping-price-q4",
+      "itemId": "shopping-price",
+      "type": "cloze",
+      "prompt": "Next time, I will compare the _____ with another shop.",
+      "acceptedAnswers": [
+        "price"
+      ],
+      "explanationVi": "Lần sau tôi sẽ so sánh giá với cửa hàng khác."
+    },
+    {
+      "id": "shopping-receipt-q1",
+      "itemId": "shopping-receipt",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to keep the _____ for a return.",
+      "acceptedAnswers": [
+        "receipt"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định giữ hóa đơn mua hàng để đổi trả."
+    },
+    {
+      "id": "shopping-receipt-q2",
+      "itemId": "shopping-receipt",
+      "type": "cloze",
+      "prompt": "Before paying, I should check the _____ for a mistake.",
+      "acceptedAnswers": [
+        "receipt"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra sai sót trên hóa đơn mua hàng."
+    },
+    {
+      "id": "shopping-receipt-q3",
+      "itemId": "shopping-receipt",
+      "type": "cloze",
+      "prompt": "Could you help me keep the _____ for a return?",
+      "acceptedAnswers": [
+        "receipt"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ hóa đơn mua hàng để đổi trả không?"
+    },
+    {
+      "id": "shopping-receipt-q4",
+      "itemId": "shopping-receipt",
+      "type": "cloze",
+      "prompt": "Next time, I will check the _____ for a mistake.",
+      "acceptedAnswers": [
+        "receipt"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra sai sót trên hóa đơn mua hàng."
+    },
+    {
+      "id": "shopping-cash-q1",
+      "itemId": "shopping-cash",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to pay in _____ at the market.",
+      "acceptedAnswers": [
+        "cash"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định trả bằng tiền mặt ở chợ."
+    },
+    {
+      "id": "shopping-cash-q2",
+      "itemId": "shopping-cash",
+      "type": "cloze",
+      "prompt": "Before paying, I should withdraw _____ for the weekend.",
+      "acceptedAnswers": [
+        "cash"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên rút tiền mặt cho cuối tuần."
+    },
+    {
+      "id": "shopping-cash-q3",
+      "itemId": "shopping-cash",
+      "type": "cloze",
+      "prompt": "Could you help me pay in _____ at the market?",
+      "acceptedAnswers": [
+        "cash"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trả bằng tiền mặt ở chợ không?"
+    },
+    {
+      "id": "shopping-cash-q4",
+      "itemId": "shopping-cash",
+      "type": "cloze",
+      "prompt": "Next time, I will withdraw _____ for the weekend.",
+      "acceptedAnswers": [
+        "cash"
+      ],
+      "explanationVi": "Lần sau tôi sẽ rút tiền mặt cho cuối tuần."
+    },
+    {
+      "id": "shopping-try-on-q1",
+      "itemId": "shopping-try-on",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to _____ a jacket before buying.",
+      "acceptedAnswers": [
+        "try on"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định thử quần áo áo khoác trước khi mua."
+    },
+    {
+      "id": "shopping-try-on-q2",
+      "itemId": "shopping-try-on",
+      "type": "cloze",
+      "prompt": "Before paying, I should _____ shoes in the shop.",
+      "acceptedAnswers": [
+        "try on"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên thử quần áo giày trong cửa hàng."
+    },
+    {
+      "id": "shopping-try-on-q3",
+      "itemId": "shopping-try-on",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a jacket before buying?",
+      "acceptedAnswers": [
+        "try on"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thử quần áo áo khoác trước khi mua không?"
+    },
+    {
+      "id": "shopping-try-on-q4",
+      "itemId": "shopping-try-on",
+      "type": "cloze",
+      "prompt": "Next time, I will _____ shoes in the shop.",
+      "acceptedAnswers": [
+        "try on"
+      ],
+      "explanationVi": "Lần sau tôi sẽ thử quần áo giày trong cửa hàng."
+    },
+    {
+      "id": "shopping-size-q1",
+      "itemId": "shopping-size",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to ask for a larger _____.",
+      "acceptedAnswers": [
+        "size"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định xin kích cỡ lớn hơn."
+    },
+    {
+      "id": "shopping-size-q2",
+      "itemId": "shopping-size",
+      "type": "cloze",
+      "prompt": "Before paying, I should check the _____ on the label.",
+      "acceptedAnswers": [
+        "size"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên kiểm tra kích cỡ trên nhãn."
+    },
+    {
+      "id": "shopping-size-q3",
+      "itemId": "shopping-size",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a larger _____?",
+      "acceptedAnswers": [
+        "size"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin kích cỡ lớn hơn không?"
+    },
+    {
+      "id": "shopping-size-q4",
+      "itemId": "shopping-size",
+      "type": "cloze",
+      "prompt": "Next time, I will check the _____ on the label.",
+      "acceptedAnswers": [
+        "size"
+      ],
+      "explanationVi": "Lần sau tôi sẽ kiểm tra kích cỡ trên nhãn."
+    },
+    {
+      "id": "shopping-discount-q1",
+      "itemId": "shopping-discount",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to ask for a student _____.",
+      "acceptedAnswers": [
+        "discount"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định xin khoản giảm giá sinh viên."
+    },
+    {
+      "id": "shopping-discount-q2",
+      "itemId": "shopping-discount",
+      "type": "cloze",
+      "prompt": "Before paying, I should use a _____ at checkout.",
+      "acceptedAnswers": [
+        "discount"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên dùng khoản giảm giá lúc thanh toán."
+    },
+    {
+      "id": "shopping-discount-q3",
+      "itemId": "shopping-discount",
+      "type": "cloze",
+      "prompt": "Could you help me ask for a student _____?",
+      "acceptedAnswers": [
+        "discount"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi xin khoản giảm giá sinh viên không?"
+    },
+    {
+      "id": "shopping-discount-q4",
+      "itemId": "shopping-discount",
+      "type": "cloze",
+      "prompt": "Next time, I will use a _____ at checkout.",
+      "acceptedAnswers": [
+        "discount"
+      ],
+      "explanationVi": "Lần sau tôi sẽ dùng khoản giảm giá lúc thanh toán."
+    },
+    {
+      "id": "shopping-sale-q1",
+      "itemId": "shopping-sale",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to shop during the summer _____.",
+      "acceptedAnswers": [
+        "sale"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mua trong đợt bán giảm giá mùa hè."
+    },
+    {
+      "id": "shopping-sale-q2",
+      "itemId": "shopping-sale",
+      "type": "cloze",
+      "prompt": "Before paying, I should wait for the next _____.",
+      "acceptedAnswers": [
+        "sale"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên đợi đợt bán giảm giá tiếp theo."
+    },
+    {
+      "id": "shopping-sale-q3",
+      "itemId": "shopping-sale",
+      "type": "cloze",
+      "prompt": "Could you help me shop during the summer _____?",
+      "acceptedAnswers": [
+        "sale"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mua trong đợt bán giảm giá mùa hè không?"
+    },
+    {
+      "id": "shopping-sale-q4",
+      "itemId": "shopping-sale",
+      "type": "cloze",
+      "prompt": "Next time, I will wait for the next _____.",
+      "acceptedAnswers": [
+        "sale"
+      ],
+      "explanationVi": "Lần sau tôi sẽ đợi đợt bán giảm giá tiếp theo."
+    },
+    {
+      "id": "shopping-bargain-q1",
+      "itemId": "shopping-bargain",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to find a _____ at the market.",
+      "acceptedAnswers": [
+        "bargain"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định tìm món hời ở chợ."
+    },
+    {
+      "id": "shopping-bargain-q2",
+      "itemId": "shopping-bargain",
+      "type": "cloze",
+      "prompt": "Before paying, I should look for a _____ online.",
+      "acceptedAnswers": [
+        "bargain"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên tìm món hời trên mạng."
+    },
+    {
+      "id": "shopping-bargain-q3",
+      "itemId": "shopping-bargain",
+      "type": "cloze",
+      "prompt": "Could you help me find a _____ at the market?",
+      "acceptedAnswers": [
+        "bargain"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm món hời ở chợ không?"
+    },
+    {
+      "id": "shopping-bargain-q4",
+      "itemId": "shopping-bargain",
+      "type": "cloze",
+      "prompt": "Next time, I will look for a _____ online.",
+      "acceptedAnswers": [
+        "bargain"
+      ],
+      "explanationVi": "Lần sau tôi sẽ tìm món hời trên mạng."
+    },
+    {
+      "id": "shopping-checkout-q1",
+      "itemId": "shopping-checkout",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to wait at the _____.",
+      "acceptedAnswers": [
+        "checkout"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định đợi ở quầy thanh toán."
+    },
+    {
+      "id": "shopping-checkout-q2",
+      "itemId": "shopping-checkout",
+      "type": "cloze",
+      "prompt": "Before paying, I should take my basket to the _____.",
+      "acceptedAnswers": [
+        "checkout"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên mang giỏ đến quầy thanh toán."
+    },
+    {
+      "id": "shopping-checkout-q3",
+      "itemId": "shopping-checkout",
+      "type": "cloze",
+      "prompt": "Could you help me wait at the _____?",
+      "acceptedAnswers": [
+        "checkout"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đợi ở quầy thanh toán không?"
+    },
+    {
+      "id": "shopping-checkout-q4",
+      "itemId": "shopping-checkout",
+      "type": "cloze",
+      "prompt": "Next time, I will take my basket to the _____.",
+      "acceptedAnswers": [
+        "checkout"
+      ],
+      "explanationVi": "Lần sau tôi sẽ mang giỏ đến quầy thanh toán."
+    },
+    {
+      "id": "shopping-shopping-basket-q1",
+      "itemId": "shopping-shopping-basket",
+      "type": "cloze",
+      "prompt": "While shopping, I plan to carry a _____ around the shop.",
+      "acceptedAnswers": [
+        "shopping basket"
+      ],
+      "explanationVi": "Khi mua sắm, tôi định mang giỏ mua hàng quanh cửa hàng."
+    },
+    {
+      "id": "shopping-shopping-basket-q2",
+      "itemId": "shopping-shopping-basket",
+      "type": "cloze",
+      "prompt": "Before paying, I should put fruit in the _____.",
+      "acceptedAnswers": [
+        "shopping basket"
+      ],
+      "explanationVi": "Trước khi trả tiền, tôi nên cho trái cây vào giỏ mua hàng."
+    },
+    {
+      "id": "shopping-shopping-basket-q3",
+      "itemId": "shopping-shopping-basket",
+      "type": "cloze",
+      "prompt": "Could you help me carry a _____ around the shop?",
+      "acceptedAnswers": [
+        "shopping basket"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mang giỏ mua hàng quanh cửa hàng không?"
+    },
+    {
+      "id": "shopping-shopping-basket-q4",
+      "itemId": "shopping-shopping-basket",
+      "type": "cloze",
+      "prompt": "Next time, I will put fruit in the _____.",
+      "acceptedAnswers": [
+        "shopping basket"
+      ],
+      "explanationVi": "Lần sau tôi sẽ cho trái cây vào giỏ mua hàng."
+    }
+  ]
+}

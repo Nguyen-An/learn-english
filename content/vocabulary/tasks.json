@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "tasks",
+  "topicId": "work",
+  "title": "Tasks & projects",
+  "description": "Nhiệm vụ và dự án",
+  "level": "A2",
+  "order": 2,
+  "items": [
+    {
+      "id": "tasks-task",
+      "term": "task",
+      "meaningVi": "nhiệm vụ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to complete an urgent task.",
+          "translation": "Tôi cần hoàn thành nhiệm vụ khẩn."
+        },
+        {
+          "text": "We plan to break a large task into steps.",
+          "translation": "Chúng ta định chia nhiệm vụ lớn thành bước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "complete an urgent task",
+          "translation": "hoàn thành nhiệm vụ khẩn"
+        },
+        {
+          "text": "break a large task into steps",
+          "translation": "chia nhiệm vụ lớn thành bước"
+        }
+      ]
+    },
+    {
+      "id": "tasks-project",
+      "term": "project",
+      "meaningVi": "dự án",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to start a new project.",
+          "translation": "Tôi cần bắt đầu dự án mới."
+        },
+        {
+          "text": "We plan to review the project with the team.",
+          "translation": "Chúng ta định đánh giá dự án cùng nhóm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "start a new project",
+          "translation": "bắt đầu dự án mới"
+        },
+        {
+          "text": "review the project with the team",
+          "translation": "đánh giá dự án cùng nhóm"
+        }
+      ]
+    },
+    {
+      "id": "tasks-report",
+      "term": "report",
+      "meaningVi": "báo cáo",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to write a weekly report.",
+          "translation": "Tôi cần viết báo cáo tuần."
+        },
+        {
+          "text": "We plan to send the report to my manager.",
+          "translation": "Chúng ta định gửi báo cáo cho quản lý."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write a weekly report",
+          "translation": "viết báo cáo tuần"
+        },
+        {
+          "text": "send the report to my manager",
+          "translation": "gửi báo cáo cho quản lý"
+        }
+      ]
+    },
+    {
+      "id": "tasks-schedule",
+      "term": "schedule",
+      "meaningVi": "lịch trình",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to check the work schedule.",
+          "translation": "Tôi cần kiểm tra lịch trình làm việc."
+        },
+        {
+          "text": "We plan to update the schedule after a delay.",
+          "translation": "Chúng ta định cập nhật lịch trình sau trì hoãn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the work schedule",
+          "translation": "kiểm tra lịch trình làm việc"
+        },
+        {
+          "text": "update the schedule after a delay",
+          "translation": "cập nhật lịch trình sau trì hoãn"
+        }
+      ]
+    },
+    {
+      "id": "tasks-priority",
+      "term": "priority",
+      "meaningVi": "việc ưu tiên",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to set a clear priority.",
+          "translation": "Tôi cần đặt việc ưu tiên rõ ràng."
+        },
+        {
+          "text": "We plan to make safety a priority.",
+          "translation": "Chúng ta định đặt an toàn thành việc ưu tiên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "set a clear priority",
+          "translation": "đặt việc ưu tiên rõ ràng"
+        },
+        {
+          "text": "make safety a priority",
+          "translation": "đặt an toàn thành việc ưu tiên"
+        }
+      ]
+    },
+    {
+      "id": "tasks-progress",
+      "term": "progress",
+      "meaningVi": "tiến độ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to track the team's progress.",
+          "translation": "Tôi cần theo dõi tiến độ nhóm."
+        },
+        {
+          "text": "We plan to give an update on progress.",
+          "translation": "Chúng ta định báo cập nhật tiến độ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "track the team's progress",
+          "translation": "theo dõi tiến độ nhóm"
+        },
+        {
+          "text": "give an update on progress",
+          "translation": "báo cập nhật tiến độ"
+        }
+      ]
+    },
+    {
+      "id": "tasks-solution",
+      "term": "solution",
+      "meaningVi": "giải pháp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to find a practical solution.",
+          "translation": "Tôi cần tìm giải pháp thực tế."
+        },
+        {
+          "text": "We plan to suggest a cheaper solution.",
+          "translation": "Chúng ta định gợi ý giải pháp rẻ hơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find a practical solution",
+          "translation": "tìm giải pháp thực tế"
+        },
+        {
+          "text": "suggest a cheaper solution",
+          "translation": "gợi ý giải pháp rẻ hơn"
+        }
+      ]
+    },
+    {
+      "id": "tasks-assign",
+      "term": "assign",
+      "meaningVi": "giao việc",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to assign tasks to the team.",
+          "translation": "Tôi cần giao việc cho nhóm."
+        },
+        {
+          "text": "We plan to assign a project to a colleague.",
+          "translation": "Chúng ta định giao việc dự án cho đồng nghiệp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "assign tasks to the team",
+          "translation": "giao việc cho nhóm"
+        },
+        {
+          "text": "assign a project to a colleague",
+          "translation": "giao việc dự án cho đồng nghiệp"
+        }
+      ]
+    },
+    {
+      "id": "tasks-complete",
+      "term": "complete",
+      "meaningVi": "hoàn thành",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to complete the report today.",
+          "translation": "Tôi cần hoàn thành báo cáo hôm nay."
+        },
+        {
+          "text": "We plan to complete a task before lunch.",
+          "translation": "Chúng ta định hoàn thành nhiệm vụ trước bữa trưa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "complete the report today",
+          "translation": "hoàn thành báo cáo hôm nay"
+        },
+        {
+          "text": "complete a task before lunch",
+          "translation": "hoàn thành nhiệm vụ trước bữa trưa"
+        }
+      ]
+    },
+    {
+      "id": "tasks-postpone",
+      "term": "postpone",
+      "meaningVi": "hoãn lại",
+      "partOfSpeech": "verb",
+      "examples": [
+        {
+          "text": "I need to postpone the meeting until Monday.",
+          "translation": "Tôi cần hoãn lại cuộc họp đến thứ Hai."
+        },
+        {
+          "text": "We plan to postpone a task until next week.",
+          "translation": "Chúng ta định hoãn lại việc đến tuần sau."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "postpone the meeting until Monday",
+          "translation": "hoãn lại cuộc họp đến thứ Hai"
+        },
+        {
+          "text": "postpone a task until next week",
+          "translation": "hoãn lại việc đến tuần sau"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "tasks-task-q1",
+      "itemId": "tasks-task",
+      "type": "cloze",
+      "prompt": "During the working day, I need to complete an urgent _____.",
+      "acceptedAnswers": [
+        "task"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần hoàn thành nhiệm vụ khẩn."
+    },
+    {
+      "id": "tasks-task-q2",
+      "itemId": "tasks-task",
+      "type": "cloze",
+      "prompt": "Could you help me break a large _____ into steps?",
+      "acceptedAnswers": [
+        "task"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chia nhiệm vụ lớn thành bước không?"
+    },
+    {
+      "id": "tasks-task-q3",
+      "itemId": "tasks-task",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to complete an urgent _____.",
+      "acceptedAnswers": [
+        "task"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn hoàn thành nhiệm vụ khẩn."
+    },
+    {
+      "id": "tasks-task-q4",
+      "itemId": "tasks-task",
+      "type": "cloze",
+      "prompt": "Our team has decided to break a large _____ into steps.",
+      "acceptedAnswers": [
+        "task"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định chia nhiệm vụ lớn thành bước."
+    },
+    {
+      "id": "tasks-project-q1",
+      "itemId": "tasks-project",
+      "type": "cloze",
+      "prompt": "During the working day, I need to start a new _____.",
+      "acceptedAnswers": [
+        "project"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần bắt đầu dự án mới."
+    },
+    {
+      "id": "tasks-project-q2",
+      "itemId": "tasks-project",
+      "type": "cloze",
+      "prompt": "Could you help me review the _____ with the team?",
+      "acceptedAnswers": [
+        "project"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đánh giá dự án cùng nhóm không?"
+    },
+    {
+      "id": "tasks-project-q3",
+      "itemId": "tasks-project",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to start a new _____.",
+      "acceptedAnswers": [
+        "project"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn bắt đầu dự án mới."
+    },
+    {
+      "id": "tasks-project-q4",
+      "itemId": "tasks-project",
+      "type": "cloze",
+      "prompt": "Our team has decided to review the _____ with the team.",
+      "acceptedAnswers": [
+        "project"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định đánh giá dự án cùng nhóm."
+    },
+    {
+      "id": "tasks-report-q1",
+      "itemId": "tasks-report",
+      "type": "cloze",
+      "prompt": "During the working day, I need to write a weekly _____.",
+      "acceptedAnswers": [
+        "report"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần viết báo cáo tuần."
+    },
+    {
+      "id": "tasks-report-q2",
+      "itemId": "tasks-report",
+      "type": "cloze",
+      "prompt": "Could you help me send the _____ to my manager?",
+      "acceptedAnswers": [
+        "report"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gửi báo cáo cho quản lý không?"
+    },
+    {
+      "id": "tasks-report-q3",
+      "itemId": "tasks-report",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to write a weekly _____.",
+      "acceptedAnswers": [
+        "report"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn viết báo cáo tuần."
+    },
+    {
+      "id": "tasks-report-q4",
+      "itemId": "tasks-report",
+      "type": "cloze",
+      "prompt": "Our team has decided to send the _____ to my manager.",
+      "acceptedAnswers": [
+        "report"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định gửi báo cáo cho quản lý."
+    },
+    {
+      "id": "tasks-schedule-q1",
+      "itemId": "tasks-schedule",
+      "type": "cloze",
+      "prompt": "During the working day, I need to check the work _____.",
+      "acceptedAnswers": [
+        "schedule"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần kiểm tra lịch trình làm việc."
+    },
+    {
+      "id": "tasks-schedule-q2",
+      "itemId": "tasks-schedule",
+      "type": "cloze",
+      "prompt": "Could you help me update the _____ after a delay?",
+      "acceptedAnswers": [
+        "schedule"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cập nhật lịch trình sau trì hoãn không?"
+    },
+    {
+      "id": "tasks-schedule-q3",
+      "itemId": "tasks-schedule",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to check the work _____.",
+      "acceptedAnswers": [
+        "schedule"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn kiểm tra lịch trình làm việc."
+    },
+    {
+      "id": "tasks-schedule-q4",
+      "itemId": "tasks-schedule",
+      "type": "cloze",
+      "prompt": "Our team has decided to update the _____ after a delay.",
+      "acceptedAnswers": [
+        "schedule"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định cập nhật lịch trình sau trì hoãn."
+    },
+    {
+      "id": "tasks-priority-q1",
+      "itemId": "tasks-priority",
+      "type": "cloze",
+      "prompt": "During the working day, I need to set a clear _____.",
+      "acceptedAnswers": [
+        "priority"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần đặt việc ưu tiên rõ ràng."
+    },
+    {
+      "id": "tasks-priority-q2",
+      "itemId": "tasks-priority",
+      "type": "cloze",
+      "prompt": "Could you help me make safety a _____?",
+      "acceptedAnswers": [
+        "priority"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đặt an toàn thành việc ưu tiên không?"
+    },
+    {
+      "id": "tasks-priority-q3",
+      "itemId": "tasks-priority",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to set a clear _____.",
+      "acceptedAnswers": [
+        "priority"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn đặt việc ưu tiên rõ ràng."
+    },
+    {
+      "id": "tasks-priority-q4",
+      "itemId": "tasks-priority",
+      "type": "cloze",
+      "prompt": "Our team has decided to make safety a _____.",
+      "acceptedAnswers": [
+        "priority"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định đặt an toàn thành việc ưu tiên."
+    },
+    {
+      "id": "tasks-progress-q1",
+      "itemId": "tasks-progress",
+      "type": "cloze",
+      "prompt": "During the working day, I need to track the team's _____.",
+      "acceptedAnswers": [
+        "progress"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần theo dõi tiến độ nhóm."
+    },
+    {
+      "id": "tasks-progress-q2",
+      "itemId": "tasks-progress",
+      "type": "cloze",
+      "prompt": "Could you help me give an update on _____?",
+      "acceptedAnswers": [
+        "progress"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi báo cập nhật tiến độ không?"
+    },
+    {
+      "id": "tasks-progress-q3",
+      "itemId": "tasks-progress",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to track the team's _____.",
+      "acceptedAnswers": [
+        "progress"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn theo dõi tiến độ nhóm."
+    },
+    {
+      "id": "tasks-progress-q4",
+      "itemId": "tasks-progress",
+      "type": "cloze",
+      "prompt": "Our team has decided to give an update on _____.",
+      "acceptedAnswers": [
+        "progress"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định báo cập nhật tiến độ."
+    },
+    {
+      "id": "tasks-solution-q1",
+      "itemId": "tasks-solution",
+      "type": "cloze",
+      "prompt": "During the working day, I need to find a practical _____.",
+      "acceptedAnswers": [
+        "solution"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần tìm giải pháp thực tế."
+    },
+    {
+      "id": "tasks-solution-q2",
+      "itemId": "tasks-solution",
+      "type": "cloze",
+      "prompt": "Could you help me suggest a cheaper _____?",
+      "acceptedAnswers": [
+        "solution"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gợi ý giải pháp rẻ hơn không?"
+    },
+    {
+      "id": "tasks-solution-q3",
+      "itemId": "tasks-solution",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to find a practical _____.",
+      "acceptedAnswers": [
+        "solution"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn tìm giải pháp thực tế."
+    },
+    {
+      "id": "tasks-solution-q4",
+      "itemId": "tasks-solution",
+      "type": "cloze",
+      "prompt": "Our team has decided to suggest a cheaper _____.",
+      "acceptedAnswers": [
+        "solution"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định gợi ý giải pháp rẻ hơn."
+    },
+    {
+      "id": "tasks-assign-q1",
+      "itemId": "tasks-assign",
+      "type": "cloze",
+      "prompt": "During the working day, I need to _____ tasks to the team.",
+      "acceptedAnswers": [
+        "assign"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần giao việc cho nhóm."
+    },
+    {
+      "id": "tasks-assign-q2",
+      "itemId": "tasks-assign",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a project to a colleague?",
+      "acceptedAnswers": [
+        "assign"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giao việc dự án cho đồng nghiệp không?"
+    },
+    {
+      "id": "tasks-assign-q3",
+      "itemId": "tasks-assign",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to _____ tasks to the team.",
+      "acceptedAnswers": [
+        "assign"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn giao việc cho nhóm."
+    },
+    {
+      "id": "tasks-assign-q4",
+      "itemId": "tasks-assign",
+      "type": "cloze",
+      "prompt": "Our team has decided to _____ a project to a colleague.",
+      "acceptedAnswers": [
+        "assign"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định giao việc dự án cho đồng nghiệp."
+    },
+    {
+      "id": "tasks-complete-q1",
+      "itemId": "tasks-complete",
+      "type": "cloze",
+      "prompt": "During the working day, I need to _____ the report today.",
+      "acceptedAnswers": [
+        "complete"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần hoàn thành báo cáo hôm nay."
+    },
+    {
+      "id": "tasks-complete-q2",
+      "itemId": "tasks-complete",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a task before lunch?",
+      "acceptedAnswers": [
+        "complete"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hoàn thành nhiệm vụ trước bữa trưa không?"
+    },
+    {
+      "id": "tasks-complete-q3",
+      "itemId": "tasks-complete",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to _____ the report today.",
+      "acceptedAnswers": [
+        "complete"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn hoàn thành báo cáo hôm nay."
+    },
+    {
+      "id": "tasks-complete-q4",
+      "itemId": "tasks-complete",
+      "type": "cloze",
+      "prompt": "Our team has decided to _____ a task before lunch.",
+      "acceptedAnswers": [
+        "complete"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định hoàn thành nhiệm vụ trước bữa trưa."
+    },
+    {
+      "id": "tasks-postpone-q1",
+      "itemId": "tasks-postpone",
+      "type": "cloze",
+      "prompt": "During the working day, I need to _____ the meeting until Monday.",
+      "acceptedAnswers": [
+        "postpone"
+      ],
+      "explanationVi": "Trong ngày làm việc, tôi cần hoãn lại cuộc họp đến thứ Hai."
+    },
+    {
+      "id": "tasks-postpone-q2",
+      "itemId": "tasks-postpone",
+      "type": "cloze",
+      "prompt": "Could you help me _____ a task until next week?",
+      "acceptedAnswers": [
+        "postpone"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi hoãn lại việc đến tuần sau không?"
+    },
+    {
+      "id": "tasks-postpone-q3",
+      "itemId": "tasks-postpone",
+      "type": "cloze",
+      "prompt": "Before the next meeting, I want to _____ the meeting until Monday.",
+      "acceptedAnswers": [
+        "postpone"
+      ],
+      "explanationVi": "Trước cuộc họp tới, tôi muốn hoãn lại cuộc họp đến thứ Hai."
+    },
+    {
+      "id": "tasks-postpone-q4",
+      "itemId": "tasks-postpone",
+      "type": "cloze",
+      "prompt": "Our team has decided to _____ a task until next week.",
+      "acceptedAnswers": [
+        "postpone"
+      ],
+      "explanationVi": "Nhóm chúng tôi đã quyết định hoãn lại việc đến tuần sau."
+    }
+  ]
+}

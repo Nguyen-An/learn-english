@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "public-signs",
+  "topicId": "places",
+  "title": "Signs & access",
+  "description": "Biển báo và lối đi",
+  "level": "A1",
+  "order": 4,
+  "items": [
+    {
+      "id": "public-signs-entrance",
+      "term": "entrance",
+      "meaningVi": "lối vào",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to find the main entrance.",
+          "translation": "Tôi muốn tìm lối vào chính."
+        },
+        {
+          "text": "I need to meet a friend at the entrance.",
+          "translation": "Tôi cần gặp bạn tại lối vào."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "find the main entrance",
+          "translation": "tìm lối vào chính"
+        },
+        {
+          "text": "meet a friend at the entrance",
+          "translation": "gặp bạn tại lối vào"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-exit",
+      "term": "exit",
+      "meaningVi": "lối ra",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to follow signs to the exit.",
+          "translation": "Tôi muốn theo biển đến lối ra."
+        },
+        {
+          "text": "I need to keep the emergency exit clear.",
+          "translation": "Tôi cần giữ lối ra khẩn cấp thông thoáng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "follow signs to the exit",
+          "translation": "theo biển đến lối ra"
+        },
+        {
+          "text": "keep the emergency exit clear",
+          "translation": "giữ lối ra khẩn cấp thông thoáng"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-queue",
+      "term": "queue",
+      "meaningVi": "hàng chờ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to join the queue at the counter.",
+          "translation": "Tôi muốn vào hàng chờ ở quầy."
+        },
+        {
+          "text": "I need to wait patiently in the queue.",
+          "translation": "Tôi cần kiên nhẫn đợi trong hàng chờ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "join the queue at the counter",
+          "translation": "vào hàng chờ ở quầy"
+        },
+        {
+          "text": "wait patiently in the queue",
+          "translation": "kiên nhẫn đợi trong hàng chờ"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-opening-hours",
+      "term": "opening hours",
+      "meaningVi": "giờ mở cửa",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to check the opening hours online.",
+          "translation": "Tôi muốn kiểm tra giờ mở cửa trực tuyến."
+        },
+        {
+          "text": "I need to read the opening hours on the door.",
+          "translation": "Tôi cần đọc giờ mở cửa trên cửa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check the opening hours online",
+          "translation": "kiểm tra giờ mở cửa trực tuyến"
+        },
+        {
+          "text": "read the opening hours on the door",
+          "translation": "đọc giờ mở cửa trên cửa"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-closed",
+      "term": "closed",
+      "meaningVi": "đã đóng cửa",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I want to check whether the shop is closed.",
+          "translation": "Tôi muốn kiểm tra tiệm có đã đóng cửa không."
+        },
+        {
+          "text": "I need to find another café if this one is closed.",
+          "translation": "Tôi cần tìm quán khác nếu quán này đã đóng cửa."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check whether the shop is closed",
+          "translation": "kiểm tra tiệm có đã đóng cửa không"
+        },
+        {
+          "text": "find another café if this one is closed",
+          "translation": "tìm quán khác nếu quán này đã đóng cửa"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-appointment-only",
+      "term": "appointment only",
+      "meaningVi": "chỉ tiếp theo lịch hẹn",
+      "partOfSpeech": "phrase",
+      "examples": [
+        {
+          "text": "I want to check whether visits are by appointment only.",
+          "translation": "Tôi muốn kiểm tra có chỉ tiếp theo lịch hẹn không."
+        },
+        {
+          "text": "I need to notice the sign saying appointment only.",
+          "translation": "Tôi cần chú ý biển ghi chỉ tiếp theo lịch hẹn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "check whether visits are by appointment only",
+          "translation": "kiểm tra có chỉ tiếp theo lịch hẹn không"
+        },
+        {
+          "text": "notice the sign saying appointment only",
+          "translation": "chú ý biển ghi chỉ tiếp theo lịch hẹn"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-no-entry",
+      "term": "no entry",
+      "meaningVi": "cấm vào",
+      "partOfSpeech": "phrase",
+      "examples": [
+        {
+          "text": "I want to read the sign saying no entry.",
+          "translation": "Tôi muốn đọc biển ghi cấm vào."
+        },
+        {
+          "text": "I need to stop at a gate marked no entry.",
+          "translation": "Tôi cần dừng ở cổng ghi cấm vào."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "read the sign saying no entry",
+          "translation": "đọc biển ghi cấm vào"
+        },
+        {
+          "text": "stop at a gate marked no entry",
+          "translation": "dừng ở cổng ghi cấm vào"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-wheelchair-access",
+      "term": "wheelchair access",
+      "meaningVi": "lối tiếp cận cho xe lăn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask about wheelchair access.",
+          "translation": "Tôi muốn hỏi lối tiếp cận cho xe lăn."
+        },
+        {
+          "text": "I need to look for a building with wheelchair access.",
+          "translation": "Tôi cần tìm tòa nhà có lối tiếp cận cho xe lăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask about wheelchair access",
+          "translation": "hỏi lối tiếp cận cho xe lăn"
+        },
+        {
+          "text": "look for a building with wheelchair access",
+          "translation": "tìm tòa nhà có lối tiếp cận cho xe lăn"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-help-desk",
+      "term": "help desk",
+      "meaningVi": "quầy hỗ trợ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask the help desk for assistance.",
+          "translation": "Tôi muốn nhờ quầy hỗ trợ giúp."
+        },
+        {
+          "text": "I need to find the help desk on the ground floor.",
+          "translation": "Tôi cần tìm quầy hỗ trợ ở tầng trệt."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask the help desk for assistance",
+          "translation": "nhờ quầy hỗ trợ giúp"
+        },
+        {
+          "text": "find the help desk on the ground floor",
+          "translation": "tìm quầy hỗ trợ ở tầng trệt"
+        }
+      ]
+    },
+    {
+      "id": "public-signs-lost-property",
+      "term": "lost property",
+      "meaningVi": "bộ phận đồ thất lạc",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I want to ask at lost property about my bag.",
+          "translation": "Tôi muốn hỏi bộ phận đồ thất lạc về túi."
+        },
+        {
+          "text": "I need to hand a lost wallet in to lost property.",
+          "translation": "Tôi cần nộp ví nhặt được cho bộ phận đồ thất lạc."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "ask at lost property about my bag",
+          "translation": "hỏi bộ phận đồ thất lạc về túi"
+        },
+        {
+          "text": "hand a lost wallet in to lost property",
+          "translation": "nộp ví nhặt được cho bộ phận đồ thất lạc"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "public-signs-entrance-q1",
+      "itemId": "public-signs-entrance",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to find the main _____.",
+      "acceptedAnswers": [
+        "entrance"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định tìm lối vào chính."
+    },
+    {
+      "id": "public-signs-entrance-q2",
+      "itemId": "public-signs-entrance",
+      "type": "cloze",
+      "prompt": "Could you help me meet a friend at the _____?",
+      "acceptedAnswers": [
+        "entrance"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp bạn tại lối vào không?"
+    },
+    {
+      "id": "public-signs-entrance-q3",
+      "itemId": "public-signs-entrance",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to find the main _____.",
+      "acceptedAnswers": [
+        "entrance"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn tìm lối vào chính."
+    },
+    {
+      "id": "public-signs-entrance-q4",
+      "itemId": "public-signs-entrance",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will meet a friend at the _____.",
+      "acceptedAnswers": [
+        "entrance"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ gặp bạn tại lối vào."
+    },
+    {
+      "id": "public-signs-exit-q1",
+      "itemId": "public-signs-exit",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to follow signs to the _____.",
+      "acceptedAnswers": [
+        "exit"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định theo biển đến lối ra."
+    },
+    {
+      "id": "public-signs-exit-q2",
+      "itemId": "public-signs-exit",
+      "type": "cloze",
+      "prompt": "Could you help me keep the emergency _____ clear?",
+      "acceptedAnswers": [
+        "exit"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giữ lối ra khẩn cấp thông thoáng không?"
+    },
+    {
+      "id": "public-signs-exit-q3",
+      "itemId": "public-signs-exit",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to follow signs to the _____.",
+      "acceptedAnswers": [
+        "exit"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn theo biển đến lối ra."
+    },
+    {
+      "id": "public-signs-exit-q4",
+      "itemId": "public-signs-exit",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will keep the emergency _____ clear.",
+      "acceptedAnswers": [
+        "exit"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ giữ lối ra khẩn cấp thông thoáng."
+    },
+    {
+      "id": "public-signs-queue-q1",
+      "itemId": "public-signs-queue",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to join the _____ at the counter.",
+      "acceptedAnswers": [
+        "queue"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định vào hàng chờ ở quầy."
+    },
+    {
+      "id": "public-signs-queue-q2",
+      "itemId": "public-signs-queue",
+      "type": "cloze",
+      "prompt": "Could you help me wait patiently in the _____?",
+      "acceptedAnswers": [
+        "queue"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kiên nhẫn đợi trong hàng chờ không?"
+    },
+    {
+      "id": "public-signs-queue-q3",
+      "itemId": "public-signs-queue",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to join the _____ at the counter.",
+      "acceptedAnswers": [
+        "queue"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn vào hàng chờ ở quầy."
+    },
+    {
+      "id": "public-signs-queue-q4",
+      "itemId": "public-signs-queue",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will wait patiently in the _____.",
+      "acceptedAnswers": [
+        "queue"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ kiên nhẫn đợi trong hàng chờ."
+    },
+    {
+      "id": "public-signs-opening-hours-q1",
+      "itemId": "public-signs-opening-hours",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check the _____ online.",
+      "acceptedAnswers": [
+        "opening hours"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra giờ mở cửa trực tuyến."
+    },
+    {
+      "id": "public-signs-opening-hours-q2",
+      "itemId": "public-signs-opening-hours",
+      "type": "cloze",
+      "prompt": "Could you help me read the _____ on the door?",
+      "acceptedAnswers": [
+        "opening hours"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đọc giờ mở cửa trên cửa không?"
+    },
+    {
+      "id": "public-signs-opening-hours-q3",
+      "itemId": "public-signs-opening-hours",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check the _____ online.",
+      "acceptedAnswers": [
+        "opening hours"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra giờ mở cửa trực tuyến."
+    },
+    {
+      "id": "public-signs-opening-hours-q4",
+      "itemId": "public-signs-opening-hours",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will read the _____ on the door.",
+      "acceptedAnswers": [
+        "opening hours"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ đọc giờ mở cửa trên cửa."
+    },
+    {
+      "id": "public-signs-closed-q1",
+      "itemId": "public-signs-closed",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check whether the shop is _____.",
+      "acceptedAnswers": [
+        "closed"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra tiệm có đã đóng cửa không."
+    },
+    {
+      "id": "public-signs-closed-q2",
+      "itemId": "public-signs-closed",
+      "type": "cloze",
+      "prompt": "Could you help me find another café if this one is _____?",
+      "acceptedAnswers": [
+        "closed"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm quán khác nếu quán này đã đóng cửa không?"
+    },
+    {
+      "id": "public-signs-closed-q3",
+      "itemId": "public-signs-closed",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check whether the shop is _____.",
+      "acceptedAnswers": [
+        "closed"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra tiệm có đã đóng cửa không."
+    },
+    {
+      "id": "public-signs-closed-q4",
+      "itemId": "public-signs-closed",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find another café if this one is _____.",
+      "acceptedAnswers": [
+        "closed"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm quán khác nếu quán này đã đóng cửa."
+    },
+    {
+      "id": "public-signs-appointment-only-q1",
+      "itemId": "public-signs-appointment-only",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to check whether visits are by _____.",
+      "acceptedAnswers": [
+        "appointment only"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định kiểm tra có chỉ tiếp theo lịch hẹn không."
+    },
+    {
+      "id": "public-signs-appointment-only-q2",
+      "itemId": "public-signs-appointment-only",
+      "type": "cloze",
+      "prompt": "Could you help me notice the sign saying _____?",
+      "acceptedAnswers": [
+        "appointment only"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi chú ý biển ghi chỉ tiếp theo lịch hẹn không?"
+    },
+    {
+      "id": "public-signs-appointment-only-q3",
+      "itemId": "public-signs-appointment-only",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to check whether visits are by _____.",
+      "acceptedAnswers": [
+        "appointment only"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn kiểm tra có chỉ tiếp theo lịch hẹn không."
+    },
+    {
+      "id": "public-signs-appointment-only-q4",
+      "itemId": "public-signs-appointment-only",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will notice the sign saying _____.",
+      "acceptedAnswers": [
+        "appointment only"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ chú ý biển ghi chỉ tiếp theo lịch hẹn."
+    },
+    {
+      "id": "public-signs-no-entry-q1",
+      "itemId": "public-signs-no-entry",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to read the sign saying _____.",
+      "acceptedAnswers": [
+        "no entry"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định đọc biển ghi cấm vào."
+    },
+    {
+      "id": "public-signs-no-entry-q2",
+      "itemId": "public-signs-no-entry",
+      "type": "cloze",
+      "prompt": "Could you help me stop at a gate marked _____?",
+      "acceptedAnswers": [
+        "no entry"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi dừng ở cổng ghi cấm vào không?"
+    },
+    {
+      "id": "public-signs-no-entry-q3",
+      "itemId": "public-signs-no-entry",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to read the sign saying _____.",
+      "acceptedAnswers": [
+        "no entry"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn đọc biển ghi cấm vào."
+    },
+    {
+      "id": "public-signs-no-entry-q4",
+      "itemId": "public-signs-no-entry",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will stop at a gate marked _____.",
+      "acceptedAnswers": [
+        "no entry"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ dừng ở cổng ghi cấm vào."
+    },
+    {
+      "id": "public-signs-wheelchair-access-q1",
+      "itemId": "public-signs-wheelchair-access",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to ask about _____.",
+      "acceptedAnswers": [
+        "wheelchair access"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định hỏi lối tiếp cận cho xe lăn."
+    },
+    {
+      "id": "public-signs-wheelchair-access-q2",
+      "itemId": "public-signs-wheelchair-access",
+      "type": "cloze",
+      "prompt": "Could you help me look for a building with _____?",
+      "acceptedAnswers": [
+        "wheelchair access"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm tòa nhà có lối tiếp cận cho xe lăn không?"
+    },
+    {
+      "id": "public-signs-wheelchair-access-q3",
+      "itemId": "public-signs-wheelchair-access",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to ask about _____.",
+      "acceptedAnswers": [
+        "wheelchair access"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn hỏi lối tiếp cận cho xe lăn."
+    },
+    {
+      "id": "public-signs-wheelchair-access-q4",
+      "itemId": "public-signs-wheelchair-access",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will look for a building with _____.",
+      "acceptedAnswers": [
+        "wheelchair access"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm tòa nhà có lối tiếp cận cho xe lăn."
+    },
+    {
+      "id": "public-signs-help-desk-q1",
+      "itemId": "public-signs-help-desk",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to ask the _____ for assistance.",
+      "acceptedAnswers": [
+        "help desk"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định nhờ quầy hỗ trợ giúp."
+    },
+    {
+      "id": "public-signs-help-desk-q2",
+      "itemId": "public-signs-help-desk",
+      "type": "cloze",
+      "prompt": "Could you help me find the _____ on the ground floor?",
+      "acceptedAnswers": [
+        "help desk"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tìm quầy hỗ trợ ở tầng trệt không?"
+    },
+    {
+      "id": "public-signs-help-desk-q3",
+      "itemId": "public-signs-help-desk",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to ask the _____ for assistance.",
+      "acceptedAnswers": [
+        "help desk"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn nhờ quầy hỗ trợ giúp."
+    },
+    {
+      "id": "public-signs-help-desk-q4",
+      "itemId": "public-signs-help-desk",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will find the _____ on the ground floor.",
+      "acceptedAnswers": [
+        "help desk"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ tìm quầy hỗ trợ ở tầng trệt."
+    },
+    {
+      "id": "public-signs-lost-property-q1",
+      "itemId": "public-signs-lost-property",
+      "type": "cloze",
+      "prompt": "While exploring the town, I plan to ask at _____ about my bag.",
+      "acceptedAnswers": [
+        "lost property"
+      ],
+      "explanationVi": "Khi khám phá thị trấn, tôi định hỏi bộ phận đồ thất lạc về túi."
+    },
+    {
+      "id": "public-signs-lost-property-q2",
+      "itemId": "public-signs-lost-property",
+      "type": "cloze",
+      "prompt": "Could you help me hand a lost wallet in to _____?",
+      "acceptedAnswers": [
+        "lost property"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nộp ví nhặt được cho bộ phận đồ thất lạc không?"
+    },
+    {
+      "id": "public-signs-lost-property-q3",
+      "itemId": "public-signs-lost-property",
+      "type": "cloze",
+      "prompt": "Before heading home, I want to ask at _____ about my bag.",
+      "acceptedAnswers": [
+        "lost property"
+      ],
+      "explanationVi": "Trước khi về nhà, tôi muốn hỏi bộ phận đồ thất lạc về túi."
+    },
+    {
+      "id": "public-signs-lost-property-q4",
+      "itemId": "public-signs-lost-property",
+      "type": "cloze",
+      "prompt": "Tomorrow, I will hand a lost wallet in to _____.",
+      "acceptedAnswers": [
+        "lost property"
+      ],
+      "explanationVi": "Ngày mai tôi sẽ nộp ví nhặt được cho bộ phận đồ thất lạc."
+    }
+  ]
+}

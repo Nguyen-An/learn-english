@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "rooms",
+  "topicId": "home",
+  "title": "Rooms at home",
+  "description": "Các không gian trong nhà",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "rooms-kitchen",
+      "term": "kitchen",
+      "meaningVi": "nhà bếp",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to clean the kitchen after cooking.",
+          "translation": "Tôi cần dọn nhà bếp sau khi nấu."
+        },
+        {
+          "text": "We plan to put a table in the kitchen.",
+          "translation": "Chúng ta định đặt bàn trong nhà bếp."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "clean the kitchen after cooking",
+          "translation": "dọn nhà bếp sau khi nấu"
+        },
+        {
+          "text": "put a table in the kitchen",
+          "translation": "đặt bàn trong nhà bếp"
+        }
+      ]
+    },
+    {
+      "id": "rooms-bedroom",
+      "term": "bedroom",
+      "meaningVi": "phòng ngủ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to tidy the bedroom before bed.",
+          "translation": "Tôi cần dọn phòng ngủ trước giờ ngủ."
+        },
+        {
+          "text": "We plan to put a lamp in the bedroom.",
+          "translation": "Chúng ta định đặt đèn trong phòng ngủ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "tidy the bedroom before bed",
+          "translation": "dọn phòng ngủ trước giờ ngủ"
+        },
+        {
+          "text": "put a lamp in the bedroom",
+          "translation": "đặt đèn trong phòng ngủ"
+        }
+      ]
+    },
+    {
+      "id": "rooms-bathroom",
+      "term": "bathroom",
+      "meaningVi": "phòng tắm",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to clean the bathroom floor.",
+          "translation": "Tôi cần lau sàn phòng tắm."
+        },
+        {
+          "text": "We plan to replace the mirror in the bathroom.",
+          "translation": "Chúng ta định thay gương trong phòng tắm."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "clean the bathroom floor",
+          "translation": "lau sàn phòng tắm"
+        },
+        {
+          "text": "replace the mirror in the bathroom",
+          "translation": "thay gương trong phòng tắm"
+        }
+      ]
+    },
+    {
+      "id": "rooms-living-room",
+      "term": "living room",
+      "meaningVi": "phòng khách",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to watch a film in the living room.",
+          "translation": "Tôi cần xem phim trong phòng khách."
+        },
+        {
+          "text": "We plan to move the sofa into the living room.",
+          "translation": "Chúng ta định chuyển sô pha vào phòng khách."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "watch a film in the living room",
+          "translation": "xem phim trong phòng khách"
+        },
+        {
+          "text": "move the sofa into the living room",
+          "translation": "chuyển sô pha vào phòng khách"
+        }
+      ]
+    },
+    {
+      "id": "rooms-dining-room",
+      "term": "dining room",
+      "meaningVi": "phòng ăn",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to serve dinner in the dining room.",
+          "translation": "Tôi cần dọn bữa tối trong phòng ăn."
+        },
+        {
+          "text": "We plan to set the table in the dining room.",
+          "translation": "Chúng ta định bày bàn trong phòng ăn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "serve dinner in the dining room",
+          "translation": "dọn bữa tối trong phòng ăn"
+        },
+        {
+          "text": "set the table in the dining room",
+          "translation": "bày bàn trong phòng ăn"
+        }
+      ]
+    },
+    {
+      "id": "rooms-balcony",
+      "term": "balcony",
+      "meaningVi": "ban công",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to grow flowers on the balcony.",
+          "translation": "Tôi cần trồng hoa trên ban công."
+        },
+        {
+          "text": "We plan to sit on the balcony in the evening.",
+          "translation": "Chúng ta định ngồi trên ban công buổi tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "grow flowers on the balcony",
+          "translation": "trồng hoa trên ban công"
+        },
+        {
+          "text": "sit on the balcony in the evening",
+          "translation": "ngồi trên ban công buổi tối"
+        }
+      ]
+    },
+    {
+      "id": "rooms-garage",
+      "term": "garage",
+      "meaningVi": "ga ra",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to park the car in the garage.",
+          "translation": "Tôi cần đỗ xe trong ga ra."
+        },
+        {
+          "text": "We plan to store tools in the garage.",
+          "translation": "Chúng ta định cất dụng cụ trong ga ra."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "park the car in the garage",
+          "translation": "đỗ xe trong ga ra"
+        },
+        {
+          "text": "store tools in the garage",
+          "translation": "cất dụng cụ trong ga ra"
+        }
+      ]
+    },
+    {
+      "id": "rooms-hallway",
+      "term": "hallway",
+      "meaningVi": "hành lang",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to leave my shoes in the hallway.",
+          "translation": "Tôi cần để giày ở hành lang."
+        },
+        {
+          "text": "We plan to hang a picture in the hallway.",
+          "translation": "Chúng ta định treo tranh ở hành lang."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "leave my shoes in the hallway",
+          "translation": "để giày ở hành lang"
+        },
+        {
+          "text": "hang a picture in the hallway",
+          "translation": "treo tranh ở hành lang"
+        }
+      ]
+    },
+    {
+      "id": "rooms-stairs",
+      "term": "stairs",
+      "meaningVi": "cầu thang",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to walk up the stairs.",
+          "translation": "Tôi cần đi lên cầu thang."
+        },
+        {
+          "text": "We plan to clean the stairs carefully.",
+          "translation": "Chúng ta định lau cầu thang cẩn thận."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "walk up the stairs",
+          "translation": "đi lên cầu thang"
+        },
+        {
+          "text": "clean the stairs carefully",
+          "translation": "lau cầu thang cẩn thận"
+        }
+      ]
+    },
+    {
+      "id": "rooms-roof",
+      "term": "roof",
+      "meaningVi": "mái nhà",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I need to repair the roof before winter.",
+          "translation": "Tôi cần sửa mái nhà trước mùa đông."
+        },
+        {
+          "text": "We plan to check the roof after the storm.",
+          "translation": "Chúng ta định kiểm tra mái nhà sau cơn bão."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "repair the roof before winter",
+          "translation": "sửa mái nhà trước mùa đông"
+        },
+        {
+          "text": "check the roof after the storm",
+          "translation": "kiểm tra mái nhà sau cơn bão"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "rooms-kitchen-q1",
+      "itemId": "rooms-kitchen",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to clean the _____ after cooking.",
+      "acceptedAnswers": [
+        "kitchen"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dọn nhà bếp sau khi nấu."
+    },
+    {
+      "id": "rooms-kitchen-q2",
+      "itemId": "rooms-kitchen",
+      "type": "cloze",
+      "prompt": "Could you put a table in the _____?",
+      "acceptedAnswers": [
+        "kitchen"
+      ],
+      "explanationVi": "Bạn có thể đặt bàn trong nhà bếp không?"
+    },
+    {
+      "id": "rooms-kitchen-q3",
+      "itemId": "rooms-kitchen",
+      "type": "cloze",
+      "prompt": "Please remember to clean the _____ after cooking.",
+      "acceptedAnswers": [
+        "kitchen"
+      ],
+      "explanationVi": "Xin nhớ dọn nhà bếp sau khi nấu."
+    },
+    {
+      "id": "rooms-kitchen-q4",
+      "itemId": "rooms-kitchen",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to put a table in the _____.",
+      "acceptedAnswers": [
+        "kitchen"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đặt bàn trong nhà bếp."
+    },
+    {
+      "id": "rooms-bedroom-q1",
+      "itemId": "rooms-bedroom",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to tidy the _____ before bed.",
+      "acceptedAnswers": [
+        "bedroom"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dọn phòng ngủ trước giờ ngủ."
+    },
+    {
+      "id": "rooms-bedroom-q2",
+      "itemId": "rooms-bedroom",
+      "type": "cloze",
+      "prompt": "Could you put a lamp in the _____?",
+      "acceptedAnswers": [
+        "bedroom"
+      ],
+      "explanationVi": "Bạn có thể đặt đèn trong phòng ngủ không?"
+    },
+    {
+      "id": "rooms-bedroom-q3",
+      "itemId": "rooms-bedroom",
+      "type": "cloze",
+      "prompt": "Please remember to tidy the _____ before bed.",
+      "acceptedAnswers": [
+        "bedroom"
+      ],
+      "explanationVi": "Xin nhớ dọn phòng ngủ trước giờ ngủ."
+    },
+    {
+      "id": "rooms-bedroom-q4",
+      "itemId": "rooms-bedroom",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to put a lamp in the _____.",
+      "acceptedAnswers": [
+        "bedroom"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian đặt đèn trong phòng ngủ."
+    },
+    {
+      "id": "rooms-bathroom-q1",
+      "itemId": "rooms-bathroom",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to clean the _____ floor.",
+      "acceptedAnswers": [
+        "bathroom"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần lau sàn phòng tắm."
+    },
+    {
+      "id": "rooms-bathroom-q2",
+      "itemId": "rooms-bathroom",
+      "type": "cloze",
+      "prompt": "Could you replace the mirror in the _____?",
+      "acceptedAnswers": [
+        "bathroom"
+      ],
+      "explanationVi": "Bạn có thể thay gương trong phòng tắm không?"
+    },
+    {
+      "id": "rooms-bathroom-q3",
+      "itemId": "rooms-bathroom",
+      "type": "cloze",
+      "prompt": "Please remember to clean the _____ floor.",
+      "acceptedAnswers": [
+        "bathroom"
+      ],
+      "explanationVi": "Xin nhớ lau sàn phòng tắm."
+    },
+    {
+      "id": "rooms-bathroom-q4",
+      "itemId": "rooms-bathroom",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to replace the mirror in the _____.",
+      "acceptedAnswers": [
+        "bathroom"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian thay gương trong phòng tắm."
+    },
+    {
+      "id": "rooms-living-room-q1",
+      "itemId": "rooms-living-room",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to watch a film in the _____.",
+      "acceptedAnswers": [
+        "living room"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần xem phim trong phòng khách."
+    },
+    {
+      "id": "rooms-living-room-q2",
+      "itemId": "rooms-living-room",
+      "type": "cloze",
+      "prompt": "Could you move the sofa into the _____?",
+      "acceptedAnswers": [
+        "living room"
+      ],
+      "explanationVi": "Bạn có thể chuyển sô pha vào phòng khách không?"
+    },
+    {
+      "id": "rooms-living-room-q3",
+      "itemId": "rooms-living-room",
+      "type": "cloze",
+      "prompt": "Please remember to watch a film in the _____.",
+      "acceptedAnswers": [
+        "living room"
+      ],
+      "explanationVi": "Xin nhớ xem phim trong phòng khách."
+    },
+    {
+      "id": "rooms-living-room-q4",
+      "itemId": "rooms-living-room",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to move the sofa into the _____.",
+      "acceptedAnswers": [
+        "living room"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian chuyển sô pha vào phòng khách."
+    },
+    {
+      "id": "rooms-dining-room-q1",
+      "itemId": "rooms-dining-room",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to serve dinner in the _____.",
+      "acceptedAnswers": [
+        "dining room"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần dọn bữa tối trong phòng ăn."
+    },
+    {
+      "id": "rooms-dining-room-q2",
+      "itemId": "rooms-dining-room",
+      "type": "cloze",
+      "prompt": "Could you set the table in the _____?",
+      "acceptedAnswers": [
+        "dining room"
+      ],
+      "explanationVi": "Bạn có thể bày bàn trong phòng ăn không?"
+    },
+    {
+      "id": "rooms-dining-room-q3",
+      "itemId": "rooms-dining-room",
+      "type": "cloze",
+      "prompt": "Please remember to serve dinner in the _____.",
+      "acceptedAnswers": [
+        "dining room"
+      ],
+      "explanationVi": "Xin nhớ dọn bữa tối trong phòng ăn."
+    },
+    {
+      "id": "rooms-dining-room-q4",
+      "itemId": "rooms-dining-room",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to set the table in the _____.",
+      "acceptedAnswers": [
+        "dining room"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian bày bàn trong phòng ăn."
+    },
+    {
+      "id": "rooms-balcony-q1",
+      "itemId": "rooms-balcony",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to grow flowers on the _____.",
+      "acceptedAnswers": [
+        "balcony"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần trồng hoa trên ban công."
+    },
+    {
+      "id": "rooms-balcony-q2",
+      "itemId": "rooms-balcony",
+      "type": "cloze",
+      "prompt": "Could you sit on the _____ in the evening?",
+      "acceptedAnswers": [
+        "balcony"
+      ],
+      "explanationVi": "Bạn có thể ngồi trên ban công buổi tối không?"
+    },
+    {
+      "id": "rooms-balcony-q3",
+      "itemId": "rooms-balcony",
+      "type": "cloze",
+      "prompt": "Please remember to grow flowers on the _____.",
+      "acceptedAnswers": [
+        "balcony"
+      ],
+      "explanationVi": "Xin nhớ trồng hoa trên ban công."
+    },
+    {
+      "id": "rooms-balcony-q4",
+      "itemId": "rooms-balcony",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to sit on the _____ in the evening.",
+      "acceptedAnswers": [
+        "balcony"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian ngồi trên ban công buổi tối."
+    },
+    {
+      "id": "rooms-garage-q1",
+      "itemId": "rooms-garage",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to park the car in the _____.",
+      "acceptedAnswers": [
+        "garage"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đỗ xe trong ga ra."
+    },
+    {
+      "id": "rooms-garage-q2",
+      "itemId": "rooms-garage",
+      "type": "cloze",
+      "prompt": "Could you store tools in the _____?",
+      "acceptedAnswers": [
+        "garage"
+      ],
+      "explanationVi": "Bạn có thể cất dụng cụ trong ga ra không?"
+    },
+    {
+      "id": "rooms-garage-q3",
+      "itemId": "rooms-garage",
+      "type": "cloze",
+      "prompt": "Please remember to park the car in the _____.",
+      "acceptedAnswers": [
+        "garage"
+      ],
+      "explanationVi": "Xin nhớ đỗ xe trong ga ra."
+    },
+    {
+      "id": "rooms-garage-q4",
+      "itemId": "rooms-garage",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to store tools in the _____.",
+      "acceptedAnswers": [
+        "garage"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian cất dụng cụ trong ga ra."
+    },
+    {
+      "id": "rooms-hallway-q1",
+      "itemId": "rooms-hallway",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to leave my shoes in the _____.",
+      "acceptedAnswers": [
+        "hallway"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần để giày ở hành lang."
+    },
+    {
+      "id": "rooms-hallway-q2",
+      "itemId": "rooms-hallway",
+      "type": "cloze",
+      "prompt": "Could you hang a picture in the _____?",
+      "acceptedAnswers": [
+        "hallway"
+      ],
+      "explanationVi": "Bạn có thể treo tranh ở hành lang không?"
+    },
+    {
+      "id": "rooms-hallway-q3",
+      "itemId": "rooms-hallway",
+      "type": "cloze",
+      "prompt": "Please remember to leave my shoes in the _____.",
+      "acceptedAnswers": [
+        "hallway"
+      ],
+      "explanationVi": "Xin nhớ để giày ở hành lang."
+    },
+    {
+      "id": "rooms-hallway-q4",
+      "itemId": "rooms-hallway",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to hang a picture in the _____.",
+      "acceptedAnswers": [
+        "hallway"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian treo tranh ở hành lang."
+    },
+    {
+      "id": "rooms-stairs-q1",
+      "itemId": "rooms-stairs",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to walk up the _____.",
+      "acceptedAnswers": [
+        "stairs"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần đi lên cầu thang."
+    },
+    {
+      "id": "rooms-stairs-q2",
+      "itemId": "rooms-stairs",
+      "type": "cloze",
+      "prompt": "Could you clean the _____ carefully?",
+      "acceptedAnswers": [
+        "stairs"
+      ],
+      "explanationVi": "Bạn có thể lau cầu thang cẩn thận không?"
+    },
+    {
+      "id": "rooms-stairs-q3",
+      "itemId": "rooms-stairs",
+      "type": "cloze",
+      "prompt": "Please remember to walk up the _____.",
+      "acceptedAnswers": [
+        "stairs"
+      ],
+      "explanationVi": "Xin nhớ đi lên cầu thang."
+    },
+    {
+      "id": "rooms-stairs-q4",
+      "itemId": "rooms-stairs",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to clean the _____ carefully.",
+      "acceptedAnswers": [
+        "stairs"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian lau cầu thang cẩn thận."
+    },
+    {
+      "id": "rooms-roof-q1",
+      "itemId": "rooms-roof",
+      "type": "cloze",
+      "prompt": "While looking after our home, we need to repair the _____ before winter.",
+      "acceptedAnswers": [
+        "roof"
+      ],
+      "explanationVi": "Khi chăm sóc nhà cửa, chúng ta cần sửa mái nhà trước mùa đông."
+    },
+    {
+      "id": "rooms-roof-q2",
+      "itemId": "rooms-roof",
+      "type": "cloze",
+      "prompt": "Could you check the _____ after the storm?",
+      "acceptedAnswers": [
+        "roof"
+      ],
+      "explanationVi": "Bạn có thể kiểm tra mái nhà sau cơn bão không?"
+    },
+    {
+      "id": "rooms-roof-q3",
+      "itemId": "rooms-roof",
+      "type": "cloze",
+      "prompt": "Please remember to repair the _____ before winter.",
+      "acceptedAnswers": [
+        "roof"
+      ],
+      "explanationVi": "Xin nhớ sửa mái nhà trước mùa đông."
+    },
+    {
+      "id": "rooms-roof-q4",
+      "itemId": "rooms-roof",
+      "type": "cloze",
+      "prompt": "This weekend, we have time to check the _____ after the storm.",
+      "acceptedAnswers": [
+        "roof"
+      ],
+      "explanationVi": "Cuối tuần này, chúng ta có thời gian kiểm tra mái nhà sau cơn bão."
+    }
+  ]
+}

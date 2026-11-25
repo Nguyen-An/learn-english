@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "family",
+  "topicId": "people",
+  "title": "Family ties",
+  "description": "Gia đình",
+  "level": "A1",
+  "order": 0,
+  "items": [
+    {
+      "id": "family-mother",
+      "term": "mother",
+      "meaningVi": "mẹ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to call my mother after work.",
+          "translation": "Tôi muốn gọi cho mẹ sau giờ làm."
+        },
+        {
+          "text": "I plan to help my mother with dinner.",
+          "translation": "Tôi định giúp mẹ chuẩn bị bữa tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "call my mother after work",
+          "translation": "gọi cho mẹ sau giờ làm"
+        },
+        {
+          "text": "help my mother with dinner",
+          "translation": "giúp mẹ chuẩn bị bữa tối"
+        }
+      ]
+    },
+    {
+      "id": "family-father",
+      "term": "father",
+      "meaningVi": "bố",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to visit my father at the weekend.",
+          "translation": "Tôi muốn thăm bố cuối tuần."
+        },
+        {
+          "text": "I plan to ask my father for advice.",
+          "translation": "Tôi định xin bố lời khuyên."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit my father at the weekend",
+          "translation": "thăm bố cuối tuần"
+        },
+        {
+          "text": "ask my father for advice",
+          "translation": "xin bố lời khuyên"
+        }
+      ]
+    },
+    {
+      "id": "family-parent",
+      "term": "parent",
+      "meaningVi": "cha hoặc mẹ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to talk to a parent about school.",
+          "translation": "Tôi muốn nói với cha hoặc mẹ về trường học."
+        },
+        {
+          "text": "I plan to ask a parent to sign the form.",
+          "translation": "Tôi định nhờ cha hoặc mẹ ký đơn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "talk to a parent about school",
+          "translation": "nói với cha hoặc mẹ về trường học"
+        },
+        {
+          "text": "ask a parent to sign the form",
+          "translation": "nhờ cha hoặc mẹ ký đơn"
+        }
+      ]
+    },
+    {
+      "id": "family-brother",
+      "term": "brother",
+      "meaningVi": "anh hoặc em trai",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to share a room with my brother.",
+          "translation": "Tôi muốn ở chung phòng với anh hoặc em trai."
+        },
+        {
+          "text": "I plan to play chess with my brother.",
+          "translation": "Tôi định chơi cờ với anh hoặc em trai."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "share a room with my brother",
+          "translation": "ở chung phòng với anh hoặc em trai"
+        },
+        {
+          "text": "play chess with my brother",
+          "translation": "chơi cờ với anh hoặc em trai"
+        }
+      ]
+    },
+    {
+      "id": "family-sister",
+      "term": "sister",
+      "meaningVi": "chị hoặc em gái",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to borrow a book from my sister.",
+          "translation": "Tôi muốn mượn sách của chị hoặc em gái."
+        },
+        {
+          "text": "I plan to send a photo to my sister.",
+          "translation": "Tôi định gửi ảnh cho chị hoặc em gái."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "borrow a book from my sister",
+          "translation": "mượn sách của chị hoặc em gái"
+        },
+        {
+          "text": "send a photo to my sister",
+          "translation": "gửi ảnh cho chị hoặc em gái"
+        }
+      ]
+    },
+    {
+      "id": "family-grandmother",
+      "term": "grandmother",
+      "meaningVi": "bà",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to visit my grandmother on Sunday.",
+          "translation": "Tôi muốn thăm bà vào Chủ nhật."
+        },
+        {
+          "text": "I plan to learn a recipe from my grandmother.",
+          "translation": "Tôi định học công thức nấu ăn từ bà."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "visit my grandmother on Sunday",
+          "translation": "thăm bà vào Chủ nhật"
+        },
+        {
+          "text": "learn a recipe from my grandmother",
+          "translation": "học công thức nấu ăn từ bà"
+        }
+      ]
+    },
+    {
+      "id": "family-grandfather",
+      "term": "grandfather",
+      "meaningVi": "ông",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to take a walk with my grandfather.",
+          "translation": "Tôi muốn đi dạo cùng ông."
+        },
+        {
+          "text": "I plan to listen to my grandfather tell stories.",
+          "translation": "Tôi định nghe ông kể chuyện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "take a walk with my grandfather",
+          "translation": "đi dạo cùng ông"
+        },
+        {
+          "text": "listen to my grandfather tell stories",
+          "translation": "nghe ông kể chuyện"
+        }
+      ]
+    },
+    {
+      "id": "family-cousin",
+      "term": "cousin",
+      "meaningVi": "anh chị em họ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to meet my cousin for coffee.",
+          "translation": "Tôi muốn gặp anh chị em họ uống cà phê."
+        },
+        {
+          "text": "I plan to invite my cousin to dinner.",
+          "translation": "Tôi định mời anh chị em họ ăn tối."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "meet my cousin for coffee",
+          "translation": "gặp anh chị em họ uống cà phê"
+        },
+        {
+          "text": "invite my cousin to dinner",
+          "translation": "mời anh chị em họ ăn tối"
+        }
+      ]
+    },
+    {
+      "id": "family-husband",
+      "term": "husband",
+      "meaningVi": "chồng",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to travel with my husband.",
+          "translation": "Tôi muốn đi du lịch cùng chồng."
+        },
+        {
+          "text": "I plan to buy a gift for my husband.",
+          "translation": "Tôi định mua quà cho chồng."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "travel with my husband",
+          "translation": "đi du lịch cùng chồng"
+        },
+        {
+          "text": "buy a gift for my husband",
+          "translation": "mua quà cho chồng"
+        }
+      ]
+    },
+    {
+      "id": "family-wife",
+      "term": "wife",
+      "meaningVi": "vợ",
+      "partOfSpeech": "noun",
+      "examples": [
+        {
+          "text": "I would like to cook dinner with my wife.",
+          "translation": "Tôi muốn nấu tối cùng vợ."
+        },
+        {
+          "text": "I plan to celebrate my birthday with my wife.",
+          "translation": "Tôi định mừng sinh nhật cùng vợ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "cook dinner with my wife",
+          "translation": "nấu tối cùng vợ"
+        },
+        {
+          "text": "celebrate my birthday with my wife",
+          "translation": "mừng sinh nhật cùng vợ"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "family-mother-q1",
+      "itemId": "family-mother",
+      "type": "cloze",
+      "prompt": "This week, I want to call my _____ after work.",
+      "acceptedAnswers": [
+        "mother"
+      ],
+      "explanationVi": "Tuần này tôi muốn gọi cho mẹ sau giờ làm."
+    },
+    {
+      "id": "family-mother-q2",
+      "itemId": "family-mother",
+      "type": "cloze",
+      "prompt": "It would be nice to help my _____ with dinner.",
+      "acceptedAnswers": [
+        "mother"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu giúp mẹ chuẩn bị bữa tối."
+    },
+    {
+      "id": "family-mother-q3",
+      "itemId": "family-mother",
+      "type": "cloze",
+      "prompt": "Can you help me call my _____ after work?",
+      "acceptedAnswers": [
+        "mother"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gọi cho mẹ sau giờ làm không?"
+    },
+    {
+      "id": "family-mother-q4",
+      "itemId": "family-mother",
+      "type": "cloze",
+      "prompt": "We have decided to help my _____ with dinner.",
+      "acceptedAnswers": [
+        "mother"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định giúp mẹ chuẩn bị bữa tối."
+    },
+    {
+      "id": "family-father-q1",
+      "itemId": "family-father",
+      "type": "cloze",
+      "prompt": "This week, I want to visit my _____ at the weekend.",
+      "acceptedAnswers": [
+        "father"
+      ],
+      "explanationVi": "Tuần này tôi muốn thăm bố cuối tuần."
+    },
+    {
+      "id": "family-father-q2",
+      "itemId": "family-father",
+      "type": "cloze",
+      "prompt": "It would be nice to ask my _____ for advice.",
+      "acceptedAnswers": [
+        "father"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu xin bố lời khuyên."
+    },
+    {
+      "id": "family-father-q3",
+      "itemId": "family-father",
+      "type": "cloze",
+      "prompt": "Can you help me visit my _____ at the weekend?",
+      "acceptedAnswers": [
+        "father"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm bố cuối tuần không?"
+    },
+    {
+      "id": "family-father-q4",
+      "itemId": "family-father",
+      "type": "cloze",
+      "prompt": "We have decided to ask my _____ for advice.",
+      "acceptedAnswers": [
+        "father"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định xin bố lời khuyên."
+    },
+    {
+      "id": "family-parent-q1",
+      "itemId": "family-parent",
+      "type": "cloze",
+      "prompt": "This week, I want to talk to a _____ about school.",
+      "acceptedAnswers": [
+        "parent"
+      ],
+      "explanationVi": "Tuần này tôi muốn nói với cha hoặc mẹ về trường học."
+    },
+    {
+      "id": "family-parent-q2",
+      "itemId": "family-parent",
+      "type": "cloze",
+      "prompt": "It would be nice to ask a _____ to sign the form.",
+      "acceptedAnswers": [
+        "parent"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu nhờ cha hoặc mẹ ký đơn."
+    },
+    {
+      "id": "family-parent-q3",
+      "itemId": "family-parent",
+      "type": "cloze",
+      "prompt": "Can you help me talk to a _____ about school?",
+      "acceptedAnswers": [
+        "parent"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nói với cha hoặc mẹ về trường học không?"
+    },
+    {
+      "id": "family-parent-q4",
+      "itemId": "family-parent",
+      "type": "cloze",
+      "prompt": "We have decided to ask a _____ to sign the form.",
+      "acceptedAnswers": [
+        "parent"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định nhờ cha hoặc mẹ ký đơn."
+    },
+    {
+      "id": "family-brother-q1",
+      "itemId": "family-brother",
+      "type": "cloze",
+      "prompt": "This week, I want to share a room with my _____.",
+      "acceptedAnswers": [
+        "brother"
+      ],
+      "explanationVi": "Tuần này tôi muốn ở chung phòng với anh hoặc em trai."
+    },
+    {
+      "id": "family-brother-q2",
+      "itemId": "family-brother",
+      "type": "cloze",
+      "prompt": "It would be nice to play chess with my _____.",
+      "acceptedAnswers": [
+        "brother"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu chơi cờ với anh hoặc em trai."
+    },
+    {
+      "id": "family-brother-q3",
+      "itemId": "family-brother",
+      "type": "cloze",
+      "prompt": "Can you help me share a room with my _____?",
+      "acceptedAnswers": [
+        "brother"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi ở chung phòng với anh hoặc em trai không?"
+    },
+    {
+      "id": "family-brother-q4",
+      "itemId": "family-brother",
+      "type": "cloze",
+      "prompt": "We have decided to play chess with my _____.",
+      "acceptedAnswers": [
+        "brother"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định chơi cờ với anh hoặc em trai."
+    },
+    {
+      "id": "family-sister-q1",
+      "itemId": "family-sister",
+      "type": "cloze",
+      "prompt": "This week, I want to borrow a book from my _____.",
+      "acceptedAnswers": [
+        "sister"
+      ],
+      "explanationVi": "Tuần này tôi muốn mượn sách của chị hoặc em gái."
+    },
+    {
+      "id": "family-sister-q2",
+      "itemId": "family-sister",
+      "type": "cloze",
+      "prompt": "It would be nice to send a photo to my _____.",
+      "acceptedAnswers": [
+        "sister"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu gửi ảnh cho chị hoặc em gái."
+    },
+    {
+      "id": "family-sister-q3",
+      "itemId": "family-sister",
+      "type": "cloze",
+      "prompt": "Can you help me borrow a book from my _____?",
+      "acceptedAnswers": [
+        "sister"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi mượn sách của chị hoặc em gái không?"
+    },
+    {
+      "id": "family-sister-q4",
+      "itemId": "family-sister",
+      "type": "cloze",
+      "prompt": "We have decided to send a photo to my _____.",
+      "acceptedAnswers": [
+        "sister"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định gửi ảnh cho chị hoặc em gái."
+    },
+    {
+      "id": "family-grandmother-q1",
+      "itemId": "family-grandmother",
+      "type": "cloze",
+      "prompt": "This week, I want to visit my _____ on Sunday.",
+      "acceptedAnswers": [
+        "grandmother"
+      ],
+      "explanationVi": "Tuần này tôi muốn thăm bà vào Chủ nhật."
+    },
+    {
+      "id": "family-grandmother-q2",
+      "itemId": "family-grandmother",
+      "type": "cloze",
+      "prompt": "It would be nice to learn a recipe from my _____.",
+      "acceptedAnswers": [
+        "grandmother"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu học công thức nấu ăn từ bà."
+    },
+    {
+      "id": "family-grandmother-q3",
+      "itemId": "family-grandmother",
+      "type": "cloze",
+      "prompt": "Can you help me visit my _____ on Sunday?",
+      "acceptedAnswers": [
+        "grandmother"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thăm bà vào Chủ nhật không?"
+    },
+    {
+      "id": "family-grandmother-q4",
+      "itemId": "family-grandmother",
+      "type": "cloze",
+      "prompt": "We have decided to learn a recipe from my _____.",
+      "acceptedAnswers": [
+        "grandmother"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định học công thức nấu ăn từ bà."
+    },
+    {
+      "id": "family-grandfather-q1",
+      "itemId": "family-grandfather",
+      "type": "cloze",
+      "prompt": "This week, I want to take a walk with my _____.",
+      "acceptedAnswers": [
+        "grandfather"
+      ],
+      "explanationVi": "Tuần này tôi muốn đi dạo cùng ông."
+    },
+    {
+      "id": "family-grandfather-q2",
+      "itemId": "family-grandfather",
+      "type": "cloze",
+      "prompt": "It would be nice to listen to my _____ tell stories.",
+      "acceptedAnswers": [
+        "grandfather"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu nghe ông kể chuyện."
+    },
+    {
+      "id": "family-grandfather-q3",
+      "itemId": "family-grandfather",
+      "type": "cloze",
+      "prompt": "Can you help me take a walk with my _____?",
+      "acceptedAnswers": [
+        "grandfather"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi dạo cùng ông không?"
+    },
+    {
+      "id": "family-grandfather-q4",
+      "itemId": "family-grandfather",
+      "type": "cloze",
+      "prompt": "We have decided to listen to my _____ tell stories.",
+      "acceptedAnswers": [
+        "grandfather"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định nghe ông kể chuyện."
+    },
+    {
+      "id": "family-cousin-q1",
+      "itemId": "family-cousin",
+      "type": "cloze",
+      "prompt": "This week, I want to meet my _____ for coffee.",
+      "acceptedAnswers": [
+        "cousin"
+      ],
+      "explanationVi": "Tuần này tôi muốn gặp anh chị em họ uống cà phê."
+    },
+    {
+      "id": "family-cousin-q2",
+      "itemId": "family-cousin",
+      "type": "cloze",
+      "prompt": "It would be nice to invite my _____ to dinner.",
+      "acceptedAnswers": [
+        "cousin"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mời anh chị em họ ăn tối."
+    },
+    {
+      "id": "family-cousin-q3",
+      "itemId": "family-cousin",
+      "type": "cloze",
+      "prompt": "Can you help me meet my _____ for coffee?",
+      "acceptedAnswers": [
+        "cousin"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi gặp anh chị em họ uống cà phê không?"
+    },
+    {
+      "id": "family-cousin-q4",
+      "itemId": "family-cousin",
+      "type": "cloze",
+      "prompt": "We have decided to invite my _____ to dinner.",
+      "acceptedAnswers": [
+        "cousin"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mời anh chị em họ ăn tối."
+    },
+    {
+      "id": "family-husband-q1",
+      "itemId": "family-husband",
+      "type": "cloze",
+      "prompt": "This week, I want to travel with my _____.",
+      "acceptedAnswers": [
+        "husband"
+      ],
+      "explanationVi": "Tuần này tôi muốn đi du lịch cùng chồng."
+    },
+    {
+      "id": "family-husband-q2",
+      "itemId": "family-husband",
+      "type": "cloze",
+      "prompt": "It would be nice to buy a gift for my _____.",
+      "acceptedAnswers": [
+        "husband"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mua quà cho chồng."
+    },
+    {
+      "id": "family-husband-q3",
+      "itemId": "family-husband",
+      "type": "cloze",
+      "prompt": "Can you help me travel with my _____?",
+      "acceptedAnswers": [
+        "husband"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi đi du lịch cùng chồng không?"
+    },
+    {
+      "id": "family-husband-q4",
+      "itemId": "family-husband",
+      "type": "cloze",
+      "prompt": "We have decided to buy a gift for my _____.",
+      "acceptedAnswers": [
+        "husband"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mua quà cho chồng."
+    },
+    {
+      "id": "family-wife-q1",
+      "itemId": "family-wife",
+      "type": "cloze",
+      "prompt": "This week, I want to cook dinner with my _____.",
+      "acceptedAnswers": [
+        "wife"
+      ],
+      "explanationVi": "Tuần này tôi muốn nấu tối cùng vợ."
+    },
+    {
+      "id": "family-wife-q2",
+      "itemId": "family-wife",
+      "type": "cloze",
+      "prompt": "It would be nice to celebrate my birthday with my _____.",
+      "acceptedAnswers": [
+        "wife"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu mừng sinh nhật cùng vợ."
+    },
+    {
+      "id": "family-wife-q3",
+      "itemId": "family-wife",
+      "type": "cloze",
+      "prompt": "Can you help me cook dinner with my _____?",
+      "acceptedAnswers": [
+        "wife"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nấu tối cùng vợ không?"
+    },
+    {
+      "id": "family-wife-q4",
+      "itemId": "family-wife",
+      "type": "cloze",
+      "prompt": "We have decided to celebrate my birthday with my _____.",
+      "acceptedAnswers": [
+        "wife"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định mừng sinh nhật cùng vợ."
+    }
+  ]
+}

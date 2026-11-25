@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "id": "personality",
+  "topicId": "people",
+  "title": "Personality",
+  "description": "Tính cách",
+  "level": "A1",
+  "order": 3,
+  "items": [
+    {
+      "id": "personality-kind",
+      "term": "kind",
+      "meaningVi": "tốt bụng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to be kind to new students.",
+          "translation": "Tôi muốn tốt bụng với học sinh mới."
+        },
+        {
+          "text": "I plan to say something kind to a friend.",
+          "translation": "Tôi định nói điều tốt bụng với bạn."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "be kind to new students",
+          "translation": "tốt bụng với học sinh mới"
+        },
+        {
+          "text": "say something kind to a friend",
+          "translation": "nói điều tốt bụng với bạn"
+        }
+      ]
+    },
+    {
+      "id": "personality-friendly",
+      "term": "friendly",
+      "meaningVi": "thân thiện",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to give a friendly smile.",
+          "translation": "Tôi muốn nở nụ cười thân thiện."
+        },
+        {
+          "text": "I plan to be friendly to visitors.",
+          "translation": "Tôi định thân thiện với khách."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "give a friendly smile",
+          "translation": "nở nụ cười thân thiện"
+        },
+        {
+          "text": "be friendly to visitors",
+          "translation": "thân thiện với khách"
+        }
+      ]
+    },
+    {
+      "id": "personality-shy",
+      "term": "shy",
+      "meaningVi": "nhút nhát",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to help a shy child feel comfortable.",
+          "translation": "Tôi muốn giúp trẻ nhút nhát thoải mái."
+        },
+        {
+          "text": "I plan to understand someone who is shy.",
+          "translation": "Tôi định thấu hiểu người nhút nhát."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "help a shy child feel comfortable",
+          "translation": "giúp trẻ nhút nhát thoải mái"
+        },
+        {
+          "text": "understand someone who is shy",
+          "translation": "thấu hiểu người nhút nhát"
+        }
+      ]
+    },
+    {
+      "id": "personality-thoughtful",
+      "term": "thoughtful",
+      "meaningVi": "chu đáo",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to give a thoughtful gift.",
+          "translation": "Tôi muốn tặng món quà chu đáo."
+        },
+        {
+          "text": "I plan to be thoughtful towards others.",
+          "translation": "Tôi định chu đáo với người khác."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "give a thoughtful gift",
+          "translation": "tặng món quà chu đáo"
+        },
+        {
+          "text": "be thoughtful towards others",
+          "translation": "chu đáo với người khác"
+        }
+      ]
+    },
+    {
+      "id": "personality-honest",
+      "term": "honest",
+      "meaningVi": "trung thực",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to be honest about my mistakes.",
+          "translation": "Tôi muốn trung thực về lỗi của mình."
+        },
+        {
+          "text": "I plan to give an honest answer.",
+          "translation": "Tôi định đưa câu trả lời trung thực."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "be honest about my mistakes",
+          "translation": "trung thực về lỗi của mình"
+        },
+        {
+          "text": "give an honest answer",
+          "translation": "đưa câu trả lời trung thực"
+        }
+      ]
+    },
+    {
+      "id": "personality-generous",
+      "term": "generous",
+      "meaningVi": "hào phóng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to thank a generous friend.",
+          "translation": "Tôi muốn cảm ơn người bạn hào phóng."
+        },
+        {
+          "text": "I plan to be generous with my time.",
+          "translation": "Tôi định hào phóng với thời gian của mình."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "thank a generous friend",
+          "translation": "cảm ơn người bạn hào phóng"
+        },
+        {
+          "text": "be generous with my time",
+          "translation": "hào phóng với thời gian của mình"
+        }
+      ]
+    },
+    {
+      "id": "personality-polite",
+      "term": "polite",
+      "meaningVi": "lịch sự",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to write a polite reply.",
+          "translation": "Tôi muốn viết lời đáp lịch sự."
+        },
+        {
+          "text": "I plan to be polite to the waiter.",
+          "translation": "Tôi định lịch sự với phục vụ."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "write a polite reply",
+          "translation": "viết lời đáp lịch sự"
+        },
+        {
+          "text": "be polite to the waiter",
+          "translation": "lịch sự với phục vụ"
+        }
+      ]
+    },
+    {
+      "id": "personality-confident",
+      "term": "confident",
+      "meaningVi": "tự tin",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to feel confident before a presentation.",
+          "translation": "Tôi muốn cảm thấy tự tin trước thuyết trình."
+        },
+        {
+          "text": "I plan to sound confident when speaking.",
+          "translation": "Tôi định nói với giọng tự tin."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "feel confident before a presentation",
+          "translation": "cảm thấy tự tin trước thuyết trình"
+        },
+        {
+          "text": "sound confident when speaking",
+          "translation": "nói với giọng tự tin"
+        }
+      ]
+    },
+    {
+      "id": "personality-quiet",
+      "term": "quiet",
+      "meaningVi": "ít nói, yên lặng",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to understand a quiet person.",
+          "translation": "Tôi muốn thấu hiểu người ít nói, yên lặng."
+        },
+        {
+          "text": "I plan to stay quiet in the library.",
+          "translation": "Tôi định giữ ít nói, yên lặng trong thư viện."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "understand a quiet person",
+          "translation": "thấu hiểu người ít nói, yên lặng"
+        },
+        {
+          "text": "stay quiet in the library",
+          "translation": "giữ ít nói, yên lặng trong thư viện"
+        }
+      ]
+    },
+    {
+      "id": "personality-funny",
+      "term": "funny",
+      "meaningVi": "hài hước",
+      "partOfSpeech": "adjective",
+      "examples": [
+        {
+          "text": "I would like to tell a funny story.",
+          "translation": "Tôi muốn kể chuyện hài hước."
+        },
+        {
+          "text": "I plan to watch a funny performance.",
+          "translation": "Tôi định xem màn biểu diễn hài hước."
+        }
+      ],
+      "collocations": [
+        {
+          "text": "tell a funny story",
+          "translation": "kể chuyện hài hước"
+        },
+        {
+          "text": "watch a funny performance",
+          "translation": "xem màn biểu diễn hài hước"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "personality-kind-q1",
+      "itemId": "personality-kind",
+      "type": "cloze",
+      "prompt": "This week, I want to be _____ to new students.",
+      "acceptedAnswers": [
+        "kind"
+      ],
+      "explanationVi": "Tuần này tôi muốn tốt bụng với học sinh mới."
+    },
+    {
+      "id": "personality-kind-q2",
+      "itemId": "personality-kind",
+      "type": "cloze",
+      "prompt": "It would be nice to say something _____ to a friend.",
+      "acceptedAnswers": [
+        "kind"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu nói điều tốt bụng với bạn."
+    },
+    {
+      "id": "personality-kind-q3",
+      "itemId": "personality-kind",
+      "type": "cloze",
+      "prompt": "Can you help me be _____ to new students?",
+      "acceptedAnswers": [
+        "kind"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tốt bụng với học sinh mới không?"
+    },
+    {
+      "id": "personality-kind-q4",
+      "itemId": "personality-kind",
+      "type": "cloze",
+      "prompt": "We have decided to say something _____ to a friend.",
+      "acceptedAnswers": [
+        "kind"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định nói điều tốt bụng với bạn."
+    },
+    {
+      "id": "personality-friendly-q1",
+      "itemId": "personality-friendly",
+      "type": "cloze",
+      "prompt": "This week, I want to give a _____ smile.",
+      "acceptedAnswers": [
+        "friendly"
+      ],
+      "explanationVi": "Tuần này tôi muốn nở nụ cười thân thiện."
+    },
+    {
+      "id": "personality-friendly-q2",
+      "itemId": "personality-friendly",
+      "type": "cloze",
+      "prompt": "It would be nice to be _____ to visitors.",
+      "acceptedAnswers": [
+        "friendly"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu thân thiện với khách."
+    },
+    {
+      "id": "personality-friendly-q3",
+      "itemId": "personality-friendly",
+      "type": "cloze",
+      "prompt": "Can you help me give a _____ smile?",
+      "acceptedAnswers": [
+        "friendly"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi nở nụ cười thân thiện không?"
+    },
+    {
+      "id": "personality-friendly-q4",
+      "itemId": "personality-friendly",
+      "type": "cloze",
+      "prompt": "We have decided to be _____ to visitors.",
+      "acceptedAnswers": [
+        "friendly"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định thân thiện với khách."
+    },
+    {
+      "id": "personality-shy-q1",
+      "itemId": "personality-shy",
+      "type": "cloze",
+      "prompt": "This week, I want to help a _____ child feel comfortable.",
+      "acceptedAnswers": [
+        "shy"
+      ],
+      "explanationVi": "Tuần này tôi muốn giúp trẻ nhút nhát thoải mái."
+    },
+    {
+      "id": "personality-shy-q2",
+      "itemId": "personality-shy",
+      "type": "cloze",
+      "prompt": "It would be nice to understand someone who is _____.",
+      "acceptedAnswers": [
+        "shy"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu thấu hiểu người nhút nhát."
+    },
+    {
+      "id": "personality-shy-q3",
+      "itemId": "personality-shy",
+      "type": "cloze",
+      "prompt": "Can you help me help a _____ child feel comfortable?",
+      "acceptedAnswers": [
+        "shy"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi giúp trẻ nhút nhát thoải mái không?"
+    },
+    {
+      "id": "personality-shy-q4",
+      "itemId": "personality-shy",
+      "type": "cloze",
+      "prompt": "We have decided to understand someone who is _____.",
+      "acceptedAnswers": [
+        "shy"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định thấu hiểu người nhút nhát."
+    },
+    {
+      "id": "personality-thoughtful-q1",
+      "itemId": "personality-thoughtful",
+      "type": "cloze",
+      "prompt": "This week, I want to give a _____ gift.",
+      "acceptedAnswers": [
+        "thoughtful"
+      ],
+      "explanationVi": "Tuần này tôi muốn tặng món quà chu đáo."
+    },
+    {
+      "id": "personality-thoughtful-q2",
+      "itemId": "personality-thoughtful",
+      "type": "cloze",
+      "prompt": "It would be nice to be _____ towards others.",
+      "acceptedAnswers": [
+        "thoughtful"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu chu đáo với người khác."
+    },
+    {
+      "id": "personality-thoughtful-q3",
+      "itemId": "personality-thoughtful",
+      "type": "cloze",
+      "prompt": "Can you help me give a _____ gift?",
+      "acceptedAnswers": [
+        "thoughtful"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi tặng món quà chu đáo không?"
+    },
+    {
+      "id": "personality-thoughtful-q4",
+      "itemId": "personality-thoughtful",
+      "type": "cloze",
+      "prompt": "We have decided to be _____ towards others.",
+      "acceptedAnswers": [
+        "thoughtful"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định chu đáo với người khác."
+    },
+    {
+      "id": "personality-honest-q1",
+      "itemId": "personality-honest",
+      "type": "cloze",
+      "prompt": "This week, I want to be _____ about my mistakes.",
+      "acceptedAnswers": [
+        "honest"
+      ],
+      "explanationVi": "Tuần này tôi muốn trung thực về lỗi của mình."
+    },
+    {
+      "id": "personality-honest-q2",
+      "itemId": "personality-honest",
+      "type": "cloze",
+      "prompt": "It would be nice to give an _____ answer.",
+      "acceptedAnswers": [
+        "honest"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu đưa câu trả lời trung thực."
+    },
+    {
+      "id": "personality-honest-q3",
+      "itemId": "personality-honest",
+      "type": "cloze",
+      "prompt": "Can you help me be _____ about my mistakes?",
+      "acceptedAnswers": [
+        "honest"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi trung thực về lỗi của mình không?"
+    },
+    {
+      "id": "personality-honest-q4",
+      "itemId": "personality-honest",
+      "type": "cloze",
+      "prompt": "We have decided to give an _____ answer.",
+      "acceptedAnswers": [
+        "honest"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định đưa câu trả lời trung thực."
+    },
+    {
+      "id": "personality-generous-q1",
+      "itemId": "personality-generous",
+      "type": "cloze",
+      "prompt": "This week, I want to thank a _____ friend.",
+      "acceptedAnswers": [
+        "generous"
+      ],
+      "explanationVi": "Tuần này tôi muốn cảm ơn người bạn hào phóng."
+    },
+    {
+      "id": "personality-generous-q2",
+      "itemId": "personality-generous",
+      "type": "cloze",
+      "prompt": "It would be nice to be _____ with my time.",
+      "acceptedAnswers": [
+        "generous"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu hào phóng với thời gian của mình."
+    },
+    {
+      "id": "personality-generous-q3",
+      "itemId": "personality-generous",
+      "type": "cloze",
+      "prompt": "Can you help me thank a _____ friend?",
+      "acceptedAnswers": [
+        "generous"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm ơn người bạn hào phóng không?"
+    },
+    {
+      "id": "personality-generous-q4",
+      "itemId": "personality-generous",
+      "type": "cloze",
+      "prompt": "We have decided to be _____ with my time.",
+      "acceptedAnswers": [
+        "generous"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định hào phóng với thời gian của mình."
+    },
+    {
+      "id": "personality-polite-q1",
+      "itemId": "personality-polite",
+      "type": "cloze",
+      "prompt": "This week, I want to write a _____ reply.",
+      "acceptedAnswers": [
+        "polite"
+      ],
+      "explanationVi": "Tuần này tôi muốn viết lời đáp lịch sự."
+    },
+    {
+      "id": "personality-polite-q2",
+      "itemId": "personality-polite",
+      "type": "cloze",
+      "prompt": "It would be nice to be _____ to the waiter.",
+      "acceptedAnswers": [
+        "polite"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu lịch sự với phục vụ."
+    },
+    {
+      "id": "personality-polite-q3",
+      "itemId": "personality-polite",
+      "type": "cloze",
+      "prompt": "Can you help me write a _____ reply?",
+      "acceptedAnswers": [
+        "polite"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi viết lời đáp lịch sự không?"
+    },
+    {
+      "id": "personality-polite-q4",
+      "itemId": "personality-polite",
+      "type": "cloze",
+      "prompt": "We have decided to be _____ to the waiter.",
+      "acceptedAnswers": [
+        "polite"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định lịch sự với phục vụ."
+    },
+    {
+      "id": "personality-confident-q1",
+      "itemId": "personality-confident",
+      "type": "cloze",
+      "prompt": "This week, I want to feel _____ before a presentation.",
+      "acceptedAnswers": [
+        "confident"
+      ],
+      "explanationVi": "Tuần này tôi muốn cảm thấy tự tin trước thuyết trình."
+    },
+    {
+      "id": "personality-confident-q2",
+      "itemId": "personality-confident",
+      "type": "cloze",
+      "prompt": "It would be nice to sound _____ when speaking.",
+      "acceptedAnswers": [
+        "confident"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu nói với giọng tự tin."
+    },
+    {
+      "id": "personality-confident-q3",
+      "itemId": "personality-confident",
+      "type": "cloze",
+      "prompt": "Can you help me feel _____ before a presentation?",
+      "acceptedAnswers": [
+        "confident"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi cảm thấy tự tin trước thuyết trình không?"
+    },
+    {
+      "id": "personality-confident-q4",
+      "itemId": "personality-confident",
+      "type": "cloze",
+      "prompt": "We have decided to sound _____ when speaking.",
+      "acceptedAnswers": [
+        "confident"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định nói với giọng tự tin."
+    },
+    {
+      "id": "personality-quiet-q1",
+      "itemId": "personality-quiet",
+      "type": "cloze",
+      "prompt": "This week, I want to understand a _____ person.",
+      "acceptedAnswers": [
+        "quiet"
+      ],
+      "explanationVi": "Tuần này tôi muốn thấu hiểu người ít nói, yên lặng."
+    },
+    {
+      "id": "personality-quiet-q2",
+      "itemId": "personality-quiet",
+      "type": "cloze",
+      "prompt": "It would be nice to stay _____ in the library.",
+      "acceptedAnswers": [
+        "quiet"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu giữ ít nói, yên lặng trong thư viện."
+    },
+    {
+      "id": "personality-quiet-q3",
+      "itemId": "personality-quiet",
+      "type": "cloze",
+      "prompt": "Can you help me understand a _____ person?",
+      "acceptedAnswers": [
+        "quiet"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi thấu hiểu người ít nói, yên lặng không?"
+    },
+    {
+      "id": "personality-quiet-q4",
+      "itemId": "personality-quiet",
+      "type": "cloze",
+      "prompt": "We have decided to stay _____ in the library.",
+      "acceptedAnswers": [
+        "quiet"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định giữ ít nói, yên lặng trong thư viện."
+    },
+    {
+      "id": "personality-funny-q1",
+      "itemId": "personality-funny",
+      "type": "cloze",
+      "prompt": "This week, I want to tell a _____ story.",
+      "acceptedAnswers": [
+        "funny"
+      ],
+      "explanationVi": "Tuần này tôi muốn kể chuyện hài hước."
+    },
+    {
+      "id": "personality-funny-q2",
+      "itemId": "personality-funny",
+      "type": "cloze",
+      "prompt": "It would be nice to watch a _____ performance.",
+      "acceptedAnswers": [
+        "funny"
+      ],
+      "explanationVi": "Sẽ thật tốt nếu xem màn biểu diễn hài hước."
+    },
+    {
+      "id": "personality-funny-q3",
+      "itemId": "personality-funny",
+      "type": "cloze",
+      "prompt": "Can you help me tell a _____ story?",
+      "acceptedAnswers": [
+        "funny"
+      ],
+      "explanationVi": "Bạn có thể giúp tôi kể chuyện hài hước không?"
+    },
+    {
+      "id": "personality-funny-q4",
+      "itemId": "personality-funny",
+      "type": "cloze",
+      "prompt": "We have decided to watch a _____ performance.",
+      "acceptedAnswers": [
+        "funny"
+      ],
+      "explanationVi": "Chúng tôi đã quyết định xem màn biểu diễn hài hước."
+    }
+  ]
+}
