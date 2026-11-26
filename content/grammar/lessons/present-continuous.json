@@ -1,0 +1,78 @@
+{
+  "id": "present-continuous",
+  "topicId": "tenses",
+  "title": "Hiện tại tiếp diễn",
+  "englishTitle": "Present continuous",
+  "description": "Nói về hành động đang diễn ra hoặc tình huống tạm thời.",
+  "level": "A2",
+  "order": 2,
+  "objectives": [
+    "Nói về hành động đang diễn ra hoặc tình huống tạm thời.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "present-continuous-forming",
+      "title": "Be + V-ing",
+      "explanationVi": "Chọn am/is/are theo chủ ngữ rồi thêm động từ V-ing. Dùng cho việc đang xảy ra hoặc tạm thời quanh hiện tại.",
+      "pattern": "S + am/is/are + V-ing",
+      "examples": [
+        {
+          "text": "We are waiting for a taxi.",
+          "translation": "Chúng tôi đang đợi taxi."
+        }
+      ],
+      "pitfalls": [
+        "Không bỏ be: We waiting là thiếu trợ động từ."
+      ]
+    },
+    {
+      "id": "present-continuous-spelling",
+      "title": "Cách thêm ing",
+      "explanationVi": "Thông thường thêm ing; nhiều động từ tận cùng e bỏ e; một số động từ ngắn gấp đôi phụ âm cuối.",
+      "pattern": "write → writing; run → running; study → studying",
+      "examples": [
+        {
+          "text": "She is making dinner.",
+          "translation": "Cô ấy đang nấu bữa tối."
+        }
+      ],
+      "pitfalls": [
+        "Không viết writeing hoặc runing."
+      ]
+    },
+    {
+      "id": "present-continuous-negative",
+      "title": "Phủ định",
+      "explanationVi": "Đặt not sau am/is/are, giữ động từ V-ing.",
+      "pattern": "S + am/is/are + not + V-ing",
+      "examples": [
+        {
+          "text": "He is not sleeping.",
+          "translation": "Anh ấy không đang ngủ."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng doesn’t sleeping."
+      ]
+    },
+    {
+      "id": "present-continuous-questions",
+      "title": "Câu hỏi",
+      "explanationVi": "Đảo am/is/are trước chủ ngữ, giữ V-ing.",
+      "pattern": "(Wh-word) + am/is/are + S + V-ing?",
+      "examples": [
+        {
+          "text": "What are they doing?",
+          "translation": "Họ đang làm gì?"
+        }
+      ],
+      "pitfalls": [
+        "Are you listening? không phải Do you listening?"
+      ]
+    }
+  ],
+  "notes": [
+    "Một số động từ trạng thái như know, belong, need thường không dùng tiếp diễn trong nghĩa cơ bản; xem bài phân biệt để luyện thêm."
+  ]
+}

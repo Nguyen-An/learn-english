@@ -1,0 +1,76 @@
+{
+  "id": "past-simple",
+  "topicId": "tenses",
+  "title": "Quá khứ đơn",
+  "englishTitle": "Past simple",
+  "description": "Kể sự kiện và trạng thái đã kết thúc trong quá khứ.",
+  "level": "A2",
+  "order": 3,
+  "objectives": [
+    "Kể sự kiện và trạng thái đã kết thúc trong quá khứ.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "past-simple-affirmative",
+      "title": "Động từ quá khứ",
+      "explanationVi": "Động từ có quy tắc thường thêm ed; động từ bất quy tắc cần học dạng riêng như go → went.",
+      "pattern": "S + V-ed / V2",
+      "examples": [
+        {
+          "text": "We visited the museum yesterday.",
+          "translation": "Chúng tôi thăm bảo tàng hôm qua."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng go khi kể sự kiện đã kết thúc hôm qua."
+      ]
+    },
+    {
+      "id": "past-simple-be",
+      "title": "Was / were",
+      "explanationVi": "I/he/she/it dùng was; you/we/they dùng were. Phủ định thêm not, câu hỏi đảo was/were lên trước chủ ngữ.",
+      "pattern": "S + was/were; Was/Were + S?",
+      "examples": [
+        {
+          "text": "They were at home last night.",
+          "translation": "Tối qua họ ở nhà."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng did cùng was/were trong câu hỏi cơ bản."
+      ]
+    },
+    {
+      "id": "past-simple-negative",
+      "title": "Did not + nguyên mẫu",
+      "explanationVi": "Với động từ thường, dùng didn’t và động từ nguyên mẫu cho mọi chủ ngữ.",
+      "pattern": "S + didn’t + V",
+      "examples": [
+        {
+          "text": "She did not come.",
+          "translation": "Cô ấy đã không đến."
+        }
+      ],
+      "pitfalls": [
+        "Không nói didn’t came."
+      ]
+    },
+    {
+      "id": "past-simple-questions",
+      "title": "Câu hỏi với did",
+      "explanationVi": "Dùng Did trước chủ ngữ và động từ nguyên mẫu; Wh-word đứng trước did.",
+      "pattern": "(Wh-word) + did + S + V?",
+      "examples": [
+        {
+          "text": "Where did he go?",
+          "translation": "Anh ấy đã đi đâu?"
+        }
+      ],
+      "pitfalls": [
+        "Không nói Did he went?"
+      ]
+    }
+  ],
+  "notes": []
+}

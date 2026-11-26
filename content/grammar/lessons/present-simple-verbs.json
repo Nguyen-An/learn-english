@@ -1,0 +1,61 @@
+{
+  "id": "present-simple-verbs",
+  "topicId": "tenses",
+  "title": "Hiện tại đơn với động từ thường",
+  "englishTitle": "Present simple: verbs",
+  "description": "Nói về thói quen, sự thật và lịch trình.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Nói về thói quen, sự thật và lịch trình.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "present-simple-verbs-affirmative",
+      "title": "Khẳng định và ngôi thứ ba",
+      "explanationVi": "I/you/we/they dùng nguyên mẫu. He/she/it thêm s/es; phụ âm + y đổi thành ies. Have đổi thành has.",
+      "pattern": "S + V / V-s/es",
+      "examples": [
+        {
+          "text": "She studies English.",
+          "translation": "Cô ấy học tiếng Anh."
+        }
+      ],
+      "pitfalls": [
+        "She study là sai trong câu khẳng định hiện tại đơn."
+      ]
+    },
+    {
+      "id": "present-simple-verbs-negative",
+      "title": "Phủ định với do/does",
+      "explanationVi": "Dùng do not hoặc does not, sau đó là động từ nguyên mẫu.",
+      "pattern": "S + don’t/doesn’t + V",
+      "examples": [
+        {
+          "text": "He does not eat meat.",
+          "translation": "Anh ấy không ăn thịt."
+        }
+      ],
+      "pitfalls": [
+        "Không nói doesn’t eats; dấu ngôi đã nằm ở does."
+      ]
+    },
+    {
+      "id": "present-simple-verbs-questions",
+      "title": "Câu hỏi và trả lời ngắn",
+      "explanationVi": "Dùng Do với I/you/we/they; Does với he/she/it. Động từ chính giữ nguyên mẫu.",
+      "pattern": "(Wh-word) + do/does + S + V?",
+      "examples": [
+        {
+          "text": "Does she live here?",
+          "translation": "Cô ấy sống ở đây phải không?"
+        }
+      ],
+      "pitfalls": [
+        "Yes, she does; không trả lời Yes, she is cho câu hỏi này."
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,78 @@
+{
+  "id": "comparatives",
+  "topicId": "comparisons",
+  "title": "So sánh hơn",
+  "englishTitle": "Comparatives",
+  "description": "So sánh hai người, vật hoặc tình huống.",
+  "level": "A2",
+  "order": 0,
+  "objectives": [
+    "So sánh hai người, vật hoặc tình huống.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "comparatives-short",
+      "title": "Tính từ ngắn + er",
+      "explanationVi": "Nhiều tính từ một âm tiết thêm er. Một số tính từ hai âm tiết cũng có dạng er thông dụng.",
+      "pattern": "A + be + adjective-er + than + B",
+      "examples": [
+        {
+          "text": "The train is faster than the bus.",
+          "translation": "Tàu nhanh hơn xe buýt."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng more faster."
+      ]
+    },
+    {
+      "id": "comparatives-long",
+      "title": "More + tính từ",
+      "explanationVi": "Nhiều tính từ dài dùng more đứng trước, không thêm er.",
+      "pattern": "A + be + more + adjective + than + B",
+      "examples": [
+        {
+          "text": "This chair is more comfortable than that one.",
+          "translation": "Ghế này thoải mái hơn ghế kia."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng comfortabler trong ngữ cảnh này."
+      ]
+    },
+    {
+      "id": "comparatives-spelling",
+      "title": "Thay đổi chính tả",
+      "explanationVi": "Phụ âm + y đổi thành ier; tận cùng e thêm r; một số từ ngắn gấp đôi phụ âm.",
+      "pattern": "heavy → heavier; big → bigger",
+      "examples": [
+        {
+          "text": "This box is heavier than mine.",
+          "translation": "Hộp này nặng hơn hộp của tôi."
+        }
+      ],
+      "pitfalls": [
+        "Không viết heavyer hoặc biger."
+      ]
+    },
+    {
+      "id": "comparatives-structure",
+      "title": "Than và đối tượng so sánh",
+      "explanationVi": "Dùng than để nối với đối tượng thứ hai trong so sánh hơn.",
+      "pattern": "comparative + than",
+      "examples": [
+        {
+          "text": "A feather is lighter than a stone.",
+          "translation": "Lông vũ nhẹ hơn hòn đá."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng as thay than trong cấu trúc này."
+      ]
+    }
+  ],
+  "notes": [
+    "Một số từ có hơn một dạng hợp lệ, như quieter/more quiet. Câu hỏi tránh đặt hai đáp án hợp lệ cạnh nhau."
+  ]
+}

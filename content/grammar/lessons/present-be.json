@@ -1,0 +1,61 @@
+{
+  "id": "present-be",
+  "topicId": "tenses",
+  "title": "Hiện tại đơn với be",
+  "englishTitle": "Present simple: be",
+  "description": "Dùng am/is/are trong câu khẳng định, phủ định và câu hỏi.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Dùng am/is/are trong câu khẳng định, phủ định và câu hỏi.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "present-be-forms",
+      "title": "Am / is / are",
+      "explanationVi": "I dùng am; he/she/it và danh từ số ít dùng is; you/we/they và danh từ số nhiều dùng are.",
+      "pattern": "S + am/is/are + bổ ngữ",
+      "examples": [
+        {
+          "text": "She is a teacher.",
+          "translation": "Cô ấy là giáo viên."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng is với they."
+      ]
+    },
+    {
+      "id": "present-be-negative",
+      "title": "Phủ định với be",
+      "explanationVi": "Đặt not ngay sau am/is/are. Có thể rút gọn isn’t, aren’t và I’m not.",
+      "pattern": "S + am/is/are + not",
+      "examples": [
+        {
+          "text": "They are not tired.",
+          "translation": "Họ không mệt."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm do/does trước be trong cấu trúc cơ bản này."
+      ]
+    },
+    {
+      "id": "present-be-questions",
+      "title": "Câu hỏi với be",
+      "explanationVi": "Đảo be lên trước chủ ngữ; nếu có từ hỏi thì đặt từ hỏi trước be.",
+      "pattern": "(Wh-word) + am/is/are + S?",
+      "examples": [
+        {
+          "text": "Where are the keys?",
+          "translation": "Chìa khóa ở đâu?"
+        }
+      ],
+      "pitfalls": [
+        "Câu trả lời ngắn dùng be: Yes, she is; No, they aren’t."
+      ]
+    }
+  ],
+  "notes": []
+}

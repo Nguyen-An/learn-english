@@ -1,0 +1,76 @@
+{
+  "id": "superlatives",
+  "topicId": "comparisons",
+  "title": "So sánh nhất",
+  "englishTitle": "Superlatives",
+  "description": "Chọn một đối tượng nổi bật nhất trong một nhóm.",
+  "level": "A2",
+  "order": 1,
+  "objectives": [
+    "Chọn một đối tượng nổi bật nhất trong một nhóm.",
+    "Nhận biết cấu trúc và vận dụng trong câu có ngữ cảnh."
+  ],
+  "rules": [
+    {
+      "id": "superlatives-short",
+      "title": "Tính từ ngắn + est",
+      "explanationVi": "Nhiều tính từ ngắn thêm est khi so sánh một đối tượng với toàn bộ nhóm.",
+      "pattern": "the + adjective-est",
+      "examples": [
+        {
+          "text": "This is the tallest building in town.",
+          "translation": "Đây là tòa nhà cao nhất thị trấn."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng taller cho ý cao nhất cả thị trấn."
+      ]
+    },
+    {
+      "id": "superlatives-long",
+      "title": "Most + tính từ",
+      "explanationVi": "Dùng most trước nhiều tính từ dài.",
+      "pattern": "the most + adjective",
+      "examples": [
+        {
+          "text": "It is the most useful tool here.",
+          "translation": "Đó là công cụ hữu ích nhất ở đây."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng more khi cần so sánh nhất."
+      ]
+    },
+    {
+      "id": "superlatives-spelling",
+      "title": "Chính tả với est",
+      "explanationVi": "Phụ âm + y đổi thành iest; tận cùng e thêm st; một số từ ngắn gấp đôi phụ âm.",
+      "pattern": "easy → easiest; hot → hottest",
+      "examples": [
+        {
+          "text": "It was the hottest day.",
+          "translation": "Đó là ngày nóng nhất."
+        }
+      ],
+      "pitfalls": [
+        "Không viết hotest hoặc easyest."
+      ]
+    },
+    {
+      "id": "superlatives-article",
+      "title": "The và phạm vi so sánh",
+      "explanationVi": "Thông thường dùng the trước dạng so sánh nhất có danh từ. In thường đi với nơi/nhóm; of có thể đi với tập hợp được nêu.",
+      "pattern": "the tallest in the class; the fastest of the three",
+      "examples": [
+        {
+          "text": "He is the fastest of the three runners.",
+          "translation": "Anh ấy nhanh nhất trong ba người chạy."
+        }
+      ],
+      "pitfalls": [
+        "Có những cấu trúc không dùng the; bài này tập trung vào dạng có phạm vi rõ."
+      ]
+    }
+  ],
+  "notes": []
+}
