@@ -3,6 +3,7 @@ import path from 'node:path';
 import { lessonSchema, topicSchema, validateCurriculum } from '../src/content-schema.ts';
 const root = path.resolve(import.meta.dirname, '..');
 const source = fs.readFileSync(path.join(root, 'content/source/curriculum.txt'), 'utf8');
+const matching = JSON.parse(fs.readFileSync(path.join(root, 'content/source/matching.json'), 'utf8'));
 const pronunciations = JSON.parse(fs.readFileSync(path.join(root, 'content/source/pronunciations.json'), 'utf8'));
 // Frames surround authored, bilingual collocations; no server or runtime text generation is used.
 const frames = {
@@ -65,9 +66,11 @@ for (const [lineNumber,raw] of source.split('\n').entries()) {
   const collocations=usages.map((u,i)=>({text:u.replace('@',term),translation:translations[i].replace('@',meaningVi)}));
   let partOfSpeech=overrides[term]??(lesson.sourcePos==='mixed'?(usages[0].startsWith('@')?(term.includes(' ')?'verb phrase':'verb'):'noun'):lesson.sourcePos);
   if(lesson.id==='morning-routine'&&['wake up','get up','get dressed','make the bed'].includes(term))partOfSpeech='verb phrase';
-  lesson.items.push({id,term,meaningVi,partOfSpeech,...(pronunciations[term]?{ipa:pronunciations[term]}:{}),examples,collocations});
+  lesson.items.push({id,term,meaningVi,partOfSpeech,...(matching[id]??{}),...(pronunciations[term]?{ipa:pronunciations[term]}:{}),examples,collocations});
   frames[pack].slice(2).forEach((f,i)=>{const[e,v]=f.split('|');lesson.questions.push({id:`${id}-q${i+1}`,itemId:id,type:'cloze',prompt:fill(e,'en',true),acceptedAnswers:[term,...(alternatives[term]??[]).filter((a,i,all)=>a.toLowerCase()!==term.toLowerCase()&&all.findIndex(b=>b.toLowerCase()===a.toLowerCase())===i)],explanationVi:fill(v,'vi')});});
 }
+const knownIds = new Set(lessons.flatMap(l => l.items.map(w => w.id)));
+for (const id of Object.keys(matching)) if (!knownIds.has(id)) throw new Error(`Unknown matching metadata item: ${id}`);
 for(const l of lessons)delete l.sourcePos;
 const parsedTopics=topics.map(t=>topicSchema.parse(t));const parsedLessons=lessons.map(l=>lessonSchema.parse(l));
 validateCurriculum(parsedTopics,parsedLessons);

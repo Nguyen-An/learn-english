@@ -95,3 +95,30 @@ npm test
 **Lệnh generate sẽ tạo lại toàn bộ `content/vocabulary/*.json`, `topics.json` và `manifest.json`.** Hãy chỉnh nguồn biên soạn nếu dùng quy trình này; thay đổi chỉ có trong JSON sẽ bị ghi đè. Khi biên tập ngân hàng JSON độc lập, không chạy generate lại nếu chưa đưa những thay đổi đó vào nguồn.
 
 Nguồn hiện có tối thiểu 50 mục/chủ đề. Có thể thêm bài và mục về sau; không có giới hạn 50 trong giao diện hoặc thuật toán tạo đề. Khi tăng quy mô, cập nhật các kiểm thử số lượng của bản nội dung tương ứng.
+
+## Ghép từ & nghĩa
+
+Chế độ ghép cặp có ở trang bài học và trang chủ đề:
+
+- `/lessons/:lessonId/matching`: mặc định 10 cặp.
+- `/topics/:topicId/matching`: chọn 10 hoặc 20 cặp, lấy đều giữa các bài và ưu tiên từ chưa xuất hiện trong tab.
+- Mỗi lượt tối đa 5 cặp, hai cột xáo trộn riêng. Chạm một ô rồi chạm ô ở cột còn lại; chọn lại trong cùng cột để đổi hoặc bỏ chọn. Dùng Tab, Enter và Space khi học bằng bàn phím.
+- Cặp đúng giữ nguyên vị trí và được khóa. Cặp sai chỉ đánh dấu hai ô vừa chọn, cho thử lại ngay, không tự lộ đáp án.
+- Chuyển lượt bằng nút khi đã ghép hết. Không có giới hạn thời gian.
+- Kết quả gồm số cặp đúng ngay lần đầu và tổng số lần ghép nhầm. Cả hai mục từ liên quan trong một lần ghép nhầm được tính là cần luyện lại, dù sau đó ghép đúng.
+- Luyện lại chỉ lấy những từ đã nhầm; “Chơi lượt mới” trở lại số cặp đã chọn ban đầu.
+
+Để tránh đáp án mơ hồ, bộ tạo lượt tách các mục có nghĩa trùng/đồng nghĩa được khai báo sang lượt khác; không bỏ mất mục nào. Vì vậy một số lượt có thể ít hơn 5 cặp.
+
+Thông tin dành riêng cho chế độ này trong mỗi mục JSON:
+
+```json
+{
+  "matchingMeaningVi": "nghĩa ngắn dành cho ô ghép, không bắt buộc",
+  "matchingConflictGroups": ["nhom-tu-co-nghia-de-nham"]
+}
+```
+
+Nếu không có `matchingMeaningVi`, dùng nguyên `meaningVi`. Giữ nguyên dấu tiếng Việt; không tự cắt ngắn nghĩa. Các mục chia sẻ một nhóm xung đột không xuất hiện chung trong một lượt. Những nghĩa trùng nguyên văn hoặc có thành phần nghĩa trùng nhau qua dấu phẩy, chấm phẩy hoặc gạch chéo cũng được tách tự động.
+
+Khi dùng quy trình generate, biên tập các trường này tại `content/source/matching.json`, khóa là ID mục từ. Generator kiểm tra ID tồn tại và ghi metadata vào JSON bài học. `src/matching.ts` xử lý chọn từ, chia lượt và trạng thái ghép; `src/matching-session.tsx` là giao diện. Dữ liệu lựa chọn và kết quả chỉ nằm trong bộ nhớ tab.

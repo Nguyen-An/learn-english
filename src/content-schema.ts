@@ -3,6 +3,7 @@ const nonempty = z.string().trim().min(1);
 export const exampleSchema = z.object({ text: nonempty, translation: nonempty });
 export const itemSchema = z.object({
   id: nonempty, term: nonempty, meaningVi: nonempty, partOfSpeech: nonempty,
+  matchingMeaningVi: nonempty.optional(), matchingConflictGroups: z.array(nonempty).optional(),
   ipa: nonempty.optional(), examples: z.array(exampleSchema).min(2),
   collocations: z.array(exampleSchema).min(2),
 });

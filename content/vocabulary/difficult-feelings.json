@@ -12,6 +12,9 @@
       "term": "sad",
       "meaningVi": "buồn",
       "partOfSpeech": "adjective",
+      "matchingConflictGroups": [
+        "sad-upset"
+      ],
       "examples": [
         {
           "text": "I would like to feel sad after saying goodbye.",
@@ -38,6 +41,9 @@
       "term": "worried",
       "meaningVi": "lo lắng",
       "partOfSpeech": "adjective",
+      "matchingConflictGroups": [
+        "worried-nervous"
+      ],
       "examples": [
         {
           "text": "I would like to feel worried about an exam.",
@@ -90,6 +96,10 @@
       "term": "upset",
       "meaningVi": "buồn bực",
       "partOfSpeech": "adjective",
+      "matchingConflictGroups": [
+        "sad-upset",
+        "upset-frustrated"
+      ],
       "examples": [
         {
           "text": "I would like to feel upset after an argument.",
@@ -220,6 +230,9 @@
       "term": "frustrated",
       "meaningVi": "bực bội",
       "partOfSpeech": "adjective",
+      "matchingConflictGroups": [
+        "upset-frustrated"
+      ],
       "examples": [
         {
           "text": "I would like to feel frustrated when the computer freezes.",
@@ -246,6 +259,9 @@
       "term": "nervous",
       "meaningVi": "hồi hộp",
       "partOfSpeech": "adjective",
+      "matchingConflictGroups": [
+        "worried-nervous"
+      ],
       "examples": [
         {
           "text": "I would like to feel nervous before an interview.",

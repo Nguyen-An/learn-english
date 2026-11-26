@@ -12,6 +12,9 @@
       "term": "mother",
       "meaningVi": "mẹ",
       "partOfSpeech": "noun",
+      "matchingConflictGroups": [
+        "family-parent"
+      ],
       "examples": [
         {
           "text": "I would like to call my mother after work.",
@@ -38,6 +41,9 @@
       "term": "father",
       "meaningVi": "bố",
       "partOfSpeech": "noun",
+      "matchingConflictGroups": [
+        "family-parent"
+      ],
       "examples": [
         {
           "text": "I would like to visit my father at the weekend.",
@@ -64,6 +70,9 @@
       "term": "parent",
       "meaningVi": "cha hoặc mẹ",
       "partOfSpeech": "noun",
+      "matchingConflictGroups": [
+        "family-parent"
+      ],
       "examples": [
         {
           "text": "I would like to talk to a parent about school.",

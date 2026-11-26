@@ -12,6 +12,10 @@
       "term": "soon",
       "meaningVi": "sớm, trong thời gian ngắn nữa",
       "partOfSpeech": "adverb",
+      "matchingMeaningVi": "sắp, trong thời gian ngắn nữa",
+      "matchingConflictGroups": [
+        "early-soon"
+      ],
       "examples": [
         {
           "text": "I need to promise to call back soon.",
@@ -64,6 +68,9 @@
       "term": "early",
       "meaningVi": "sớm hơn giờ thường lệ",
       "partOfSpeech": "adverb",
+      "matchingConflictGroups": [
+        "early-soon"
+      ],
       "examples": [
         {
           "text": "I need to arrive early for an appointment.",
