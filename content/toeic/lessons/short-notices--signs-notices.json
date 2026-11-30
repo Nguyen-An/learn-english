@@ -1,0 +1,324 @@
+{
+  "id": "short-notices--signs-notices",
+  "unitId": "short-notices",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Hiểu biển báo và thông báo ngắn",
+  "objective": "Hiểu biển báo và thông báo ngắn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "imperatives-lets",
+    "some-any",
+    "much-many"
+  ],
+  "vocabulary": [
+    {
+      "term": "Staff",
+      "meaningVi": "nhân viên",
+      "example": "Staff only. Ai được vào? Nhân viên",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-1"
+      ],
+      "introducedIn": "short-notices--work-schedules"
+    },
+    {
+      "term": "parking",
+      "meaningVi": "đỗ xe",
+      "example": "No parking at the entrance. Không được đỗ xe tại lối vào",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--signs-notices-task-2"
+      ]
+    },
+    {
+      "term": "door",
+      "meaningVi": "cửa",
+      "example": "Please keep this door closed. Cần giữ cửa đóng",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-3"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "lift",
+      "meaningVi": "thang máy",
+      "example": "Out of order: use the lift on the left. Thang này đang hỏng",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-4"
+      ],
+      "introducedIn": "places-directions--simple-directions"
+    },
+    {
+      "term": "delivery",
+      "meaningVi": "giao hàng",
+      "example": "Free delivery on orders over $50. Miễn phí khi đơn trên 50 đô",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-5"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "Reception",
+      "meaningVi": "lễ tân",
+      "example": "Reception closes at 5 p.m. Quầy đóng lúc 5 giờ chiều",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-6"
+      ],
+      "introducedIn": "places-directions--simple-directions"
+    },
+    {
+      "term": "Visitors",
+      "meaningVi": "khách",
+      "example": "Visitors must sign in. Khách phải đăng ký vào",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--signs-notices-task-7"
+      ],
+      "introducedIn": "people-actions--plural-nouns"
+    }
+  ],
+  "explanation": [
+    "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "No… / Staff only / Please…",
+  "examples": [
+    {
+      "text": "No entry: authorized personnel only.",
+      "translationVi": "Cấm vào: chỉ người có phận sự.",
+      "noteVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+    },
+    {
+      "text": "Please keep the corridor clear.",
+      "translationVi": "Giữ hành lang thông thoáng.",
+      "noteVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-notices--signs-notices-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Staff only. Ai được vào? _____",
+      "translationVi": "Only giới hạn chỉ nhân viên.",
+      "solution": "Staff only. Ai được vào? Nhân viên",
+      "contextFamilyId": "short-notices--signs-notices-context-1",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q1",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nhân viên",
+              "explanationVi": "Only giới hạn chỉ nhân viên."
+            },
+            {
+              "id": "b",
+              "text": "Mọi khách hàng",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Only giới hạn chỉ nhân viên.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Staff only. Ai được vào? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--signs-notices-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "No parking at the entrance. Không được _____",
+      "translationVi": "No parking là cấm đỗ xe.",
+      "solution": "No parking at the entrance. Không được đỗ xe tại lối vào",
+      "contextFamilyId": "short-notices--signs-notices-context-2",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q2",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đỗ xe tại lối vào",
+              "explanationVi": "No parking là cấm đỗ xe."
+            },
+            {
+              "id": "b",
+              "text": "đi bộ qua lối vào",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "No parking là cấm đỗ xe.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "No parking at the entrance. Không được _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-notices--signs-notices-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Please keep this door closed. Cần _____",
+      "translationVi": "Keep closed là giữ đóng.",
+      "solution": "Please keep this door closed. Cần giữ cửa đóng",
+      "contextFamilyId": "short-notices--signs-notices-context-3",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q3",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "giữ cửa đóng",
+              "explanationVi": "Keep closed là giữ đóng."
+            },
+            {
+              "id": "b",
+              "text": "mở cửa liên tục",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Keep closed là giữ đóng.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Please keep this door closed. Cần _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--signs-notices-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Out of order: use the lift on the left. Thang này _____",
+      "translationVi": "Out of order nghĩa là hỏng.",
+      "solution": "Out of order: use the lift on the left. Thang này đang hỏng",
+      "contextFamilyId": "short-notices--signs-notices-context-4",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q4",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đang hỏng",
+              "explanationVi": "Out of order nghĩa là hỏng."
+            },
+            {
+              "id": "b",
+              "text": "đang hoạt động",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Out of order nghĩa là hỏng.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Out of order: use the lift on the left. Thang này _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--signs-notices-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Free delivery on orders over $50. Miễn phí khi _____",
+      "translationVi": "Over giới hạn số tiền phải lớn hơn 50.",
+      "solution": "Free delivery on orders over $50. Miễn phí khi đơn trên 50 đô",
+      "contextFamilyId": "short-notices--signs-notices-context-5",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q5",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đơn trên 50 đô",
+              "explanationVi": "Over giới hạn số tiền phải lớn hơn 50."
+            },
+            {
+              "id": "b",
+              "text": "mọi đơn",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Over giới hạn số tiền phải lớn hơn 50.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Free delivery on orders over $50. Miễn phí khi _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--signs-notices-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Reception closes at 5 p.m. Quầy đóng lúc _____",
+      "translationVi": "P.m. là sau trưa.",
+      "solution": "Reception closes at 5 p.m. Quầy đóng lúc 5 giờ chiều",
+      "contextFamilyId": "short-notices--signs-notices-context-6",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q6",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "5 giờ chiều",
+              "explanationVi": "P.m. là sau trưa."
+            },
+            {
+              "id": "b",
+              "text": "5 giờ sáng",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "P.m. là sau trưa.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Reception closes at 5 p.m. Quầy đóng lúc _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--signs-notices-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Visitors must sign in. Khách phải _____",
+      "translationVi": "Must chỉ yêu cầu bắt buộc.",
+      "solution": "Visitors must sign in. Khách phải đăng ký vào",
+      "contextFamilyId": "short-notices--signs-notices-context-7",
+      "questions": [
+        {
+          "id": "short-notices--signs-notices-q7",
+          "prompt": "Chọn cách hiểu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đăng ký vào",
+              "explanationVi": "Must chỉ yêu cầu bắt buộc."
+            },
+            {
+              "id": "b",
+              "text": "mang hóa đơn",
+              "explanationVi": "Lựa chọn này không phù hợp. Chú ý từ phủ định, giới hạn người dùng và hành động được phép."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Must chỉ yêu cầu bắt buộc.",
+          "hintVi": "Chú ý từ phủ định, giới hạn người dùng và hành động được phép.",
+          "evidence": "Visitors must sign in. Khách phải _____"
+        }
+      ]
+    }
+  ]
+}

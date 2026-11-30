@@ -1,0 +1,242 @@
+{
+  "id": "short-responses--what-how",
+  "unitId": "short-responses",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Trả lời What và How",
+  "objective": "Trả lời What và How",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "yes-no-questions",
+    "wh-questions",
+    "choice-questions"
+  ],
+  "vocabulary": [
+    {
+      "term": "receipt",
+      "meaningVi": "biên lai",
+      "example": "What do you need? A receipt.",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "train",
+      "meaningVi": "tàu",
+      "example": "How do you get to work? By train.",
+      "kind": "review",
+      "sourceIds": [
+        "example-4"
+      ],
+      "introducedIn": "workday-routines--routines"
+    },
+    {
+      "term": "ticket",
+      "meaningVi": "vé",
+      "example": "How much is the ticket? Ten dollars.",
+      "kind": "core",
+      "sourceIds": [
+        "example-5"
+      ]
+    },
+    {
+      "term": "printer",
+      "meaningVi": "máy in",
+      "example": "What is the problem? The printer is jammed.",
+      "kind": "review",
+      "sourceIds": [
+        "example-6"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "support",
+      "meaningVi": "bộ phận hỗ trợ",
+      "example": "How can I contact support? Send an email.",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "ID card",
+      "meaningVi": "thẻ căn cước",
+      "example": "What should I bring? Your ID card.",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "workshop",
+      "meaningVi": "hội thảo",
+      "example": "How long is the workshop? Two hours.",
+      "kind": "review",
+      "sourceIds": [
+        "example-9"
+      ],
+      "introducedIn": "numbers-calendar--dates-schedules"
+    }
+  ],
+  "explanation": [
+    "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "What → information / How → method",
+  "examples": [
+    {
+      "text": "What do you want? A city map.",
+      "translationVi": "Bạn muốn gì? Một bản đồ thành phố.",
+      "noteVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "text": "How can we get there? Take bus 8.",
+      "translationVi": "Đến đó bằng cách nào? Đi xe buýt số 8.",
+      "noteVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "text": "What do you need? A receipt.",
+      "translationVi": "What hỏi vật cần nhận.",
+      "noteVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "text": "How do you get to work? By train.",
+      "translationVi": "How hỏi phương tiện đi làm.",
+      "noteVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "text": "How much is the ticket? Ten dollars.",
+      "translationVi": "vé",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "What is the problem? The printer is jammed.",
+      "translationVi": "máy in",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "How can I contact support? Send an email.",
+      "translationVi": "bộ phận hỗ trợ",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "What should I bring? Your ID card.",
+      "translationVi": "thẻ căn cước",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "How long is the workshop? Two hours.",
+      "translationVi": "hội thảo",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-responses--what-how-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "What do you need? _____",
+      "translationVi": "What hỏi vật cần nhận.",
+      "solution": "What do you need? A receipt.",
+      "contextFamilyId": "short-responses--what-how-context-1",
+      "questions": [
+        {
+          "id": "short-responses--what-how-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "A receipt.",
+              "explanationVi": "What hỏi vật cần nhận."
+            },
+            {
+              "id": "b",
+              "text": "By bus.",
+              "explanationVi": "Lựa chọn này không phù hợp. What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "What hỏi vật cần nhận.",
+          "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá.",
+          "evidence": "What do you need? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-responses--what-how-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "How do you get to work? _____",
+      "translationVi": "How hỏi phương tiện đi làm.",
+      "solution": "How do you get to work? By train.",
+      "contextFamilyId": "short-responses--what-how-context-2",
+      "questions": [
+        {
+          "id": "short-responses--what-how-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "By train.",
+              "explanationVi": "How hỏi phương tiện đi làm."
+            },
+            {
+              "id": "b",
+              "text": "A folder.",
+              "explanationVi": "Lựa chọn này không phù hợp. What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "How hỏi phương tiện đi làm.",
+          "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá.",
+          "evidence": "How do you get to work? _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-responses--what-how-listen-1",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-what-how-1",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "id": "short-responses--what-how-listen-2",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-what-how-2",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "id": "short-responses--what-how-listen-3",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-what-how-3",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "id": "short-responses--what-how-listen-4",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-what-how-4",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    },
+    {
+      "id": "short-responses--what-how-listen-5",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-what-how-5",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "What hỏi sự vật hoặc việc làm; how có thể hỏi cách thức; how much hỏi giá."
+    }
+  ]
+}

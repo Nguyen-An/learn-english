@@ -1,0 +1,309 @@
+{
+  "id": "sentence-foundations--sentence-order",
+  "unitId": "sentence-foundations",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Sắp xếp ý trong câu đơn",
+  "objective": "Sắp xếp ý trong câu đơn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "word-order",
+    "present-be",
+    "subject-object-pronouns"
+  ],
+  "vocabulary": [
+    {
+      "term": "customer",
+      "meaningVi": "khách hàng",
+      "example": "Chọn câu: khách hàng cần hóa đơn. The customer needs a receipt.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-1"
+      ]
+    },
+    {
+      "term": "receipt",
+      "meaningVi": "biên lai",
+      "example": "Chọn câu: khách hàng cần hóa đơn. The customer needs a receipt.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-1"
+      ]
+    },
+    {
+      "term": "email",
+      "meaningVi": "thư điện tử",
+      "example": "Chọn câu: chúng tôi gửi email. We send an email.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-3"
+      ]
+    },
+    {
+      "term": "technician",
+      "meaningVi": "kỹ thuật viên",
+      "example": "Chọn câu: kỹ thuật viên sửa máy. The technician repairs the machine.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-4"
+      ]
+    },
+    {
+      "term": "address",
+      "meaningVi": "địa chỉ",
+      "example": "Chọn câu: tài xế kiểm tra địa chỉ. The driver checks the address.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-5"
+      ]
+    },
+    {
+      "term": "meeting",
+      "meaningVi": "cuộc họp",
+      "example": "Chọn câu: cuộc họp ngắn. The meeting is short.",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--sentence-order-task-6"
+      ]
+    }
+  ],
+  "explanation": [
+    "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "S + V + O",
+  "examples": [
+    {
+      "text": "The chef prepares breakfast.",
+      "translationVi": "Đầu bếp chuẩn bị bữa sáng.",
+      "noteVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+    },
+    {
+      "text": "The café is busy.",
+      "translationVi": "Quán cà phê đông khách.",
+      "noteVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+    }
+  ],
+  "guided": [
+    {
+      "id": "sentence-foundations--sentence-order-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Chọn câu: khách hàng cần hóa đơn. _____",
+      "translationVi": "Chủ ngữ The customer đứng trước needs.",
+      "solution": "Chọn câu: khách hàng cần hóa đơn. The customer needs a receipt.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-1",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The customer needs a receipt.",
+              "explanationVi": "Chủ ngữ The customer đứng trước needs."
+            },
+            {
+              "id": "b",
+              "text": "Needs the customer a receipt.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Chủ ngữ The customer đứng trước needs.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: khách hàng cần hóa đơn. _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--sentence-order-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Chọn câu: văn phòng đang mở. _____",
+      "translationVi": "Is đứng trước open.",
+      "solution": "Chọn câu: văn phòng đang mở. The office is open.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-2",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The office is open.",
+              "explanationVi": "Is đứng trước open."
+            },
+            {
+              "id": "b",
+              "text": "The office open is.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Is đứng trước open.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: văn phòng đang mở. _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "sentence-foundations--sentence-order-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Chọn câu: chúng tôi gửi email. _____",
+      "translationVi": "We là người thực hiện hành động.",
+      "solution": "Chọn câu: chúng tôi gửi email. We send an email.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-3",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "We send an email.",
+              "explanationVi": "We là người thực hiện hành động."
+            },
+            {
+              "id": "b",
+              "text": "An email send we.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "We là người thực hiện hành động.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: chúng tôi gửi email. _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--sentence-order-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Chọn câu: kỹ thuật viên sửa máy. _____",
+      "translationVi": "Chủ ngữ đứng trước repairs.",
+      "solution": "Chọn câu: kỹ thuật viên sửa máy. The technician repairs the machine.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-4",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The technician repairs the machine.",
+              "explanationVi": "Chủ ngữ đứng trước repairs."
+            },
+            {
+              "id": "b",
+              "text": "Repairs the technician the machine.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Chủ ngữ đứng trước repairs.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: kỹ thuật viên sửa máy. _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--sentence-order-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Chọn câu: tài xế kiểm tra địa chỉ. _____",
+      "translationVi": "Tài xế là người kiểm tra.",
+      "solution": "Chọn câu: tài xế kiểm tra địa chỉ. The driver checks the address.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-5",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The driver checks the address.",
+              "explanationVi": "Tài xế là người kiểm tra."
+            },
+            {
+              "id": "b",
+              "text": "The address checks the driver.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Tài xế là người kiểm tra.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: tài xế kiểm tra địa chỉ. _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--sentence-order-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Chọn câu: cuộc họp ngắn. _____",
+      "translationVi": "Tính từ short đứng sau is.",
+      "solution": "Chọn câu: cuộc họp ngắn. The meeting is short.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-6",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The meeting is short.",
+              "explanationVi": "Tính từ short đứng sau is."
+            },
+            {
+              "id": "b",
+              "text": "The meeting short is.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Tính từ short đứng sau is.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: cuộc họp ngắn. _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--sentence-order-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Chọn câu: họ đóng cửa hàng. _____",
+      "translationVi": "Tân ngữ the store đứng sau close.",
+      "solution": "Chọn câu: họ đóng cửa hàng. They close the store.",
+      "contextFamilyId": "sentence-foundations--sentence-order-context-7",
+      "questions": [
+        {
+          "id": "sentence-foundations--sentence-order-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "They close the store.",
+              "explanationVi": "Tân ngữ the store đứng sau close."
+            },
+            {
+              "id": "b",
+              "text": "They the store close.",
+              "explanationVi": "Lựa chọn này không phù hợp. Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Tân ngữ the store đứng sau close.",
+          "hintVi": "Câu kể thường đặt chủ ngữ trước động từ, rồi tân ngữ; tính từ mô tả đi sau be.",
+          "evidence": "Chọn câu: họ đóng cửa hàng. _____"
+        }
+      ]
+    }
+  ]
+}

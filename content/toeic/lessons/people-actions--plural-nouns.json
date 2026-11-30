@@ -1,0 +1,318 @@
+{
+  "id": "people-actions--plural-nouns",
+  "unitId": "people-actions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Một hay nhiều người, vật",
+  "objective": "Một hay nhiều người, vật",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-continuous",
+    "there-is-are",
+    "noun-plurals"
+  ],
+  "vocabulary": [
+    {
+      "term": "chairs",
+      "meaningVi": "ghế",
+      "example": "We need two chairs.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-1"
+      ]
+    },
+    {
+      "term": "folder",
+      "meaningVi": "bìa hồ sơ",
+      "example": "There is a folder on the desk.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-2"
+      ]
+    },
+    {
+      "term": "pens",
+      "meaningVi": "bút",
+      "example": "Please bring three pens.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-3"
+      ]
+    },
+    {
+      "term": "umbrella",
+      "meaningVi": "ô",
+      "example": "She has an umbrella.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-4"
+      ]
+    },
+    {
+      "term": "rooms",
+      "meaningVi": "phòng",
+      "example": "The hotel has four rooms.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-5"
+      ]
+    },
+    {
+      "term": "sandwich",
+      "meaningVi": "bánh mì kẹp",
+      "example": "I ordered one sandwich.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-6"
+      ]
+    },
+    {
+      "term": "visitors",
+      "meaningVi": "khách",
+      "example": "Six visitors are waiting.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--plural-nouns-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "a chair / two chairs",
+  "examples": [
+    {
+      "text": "A guest needs a towel.",
+      "translationVi": "Một vị khách cần một chiếc khăn.",
+      "noteVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+    },
+    {
+      "text": "Three guests need towels.",
+      "translationVi": "Ba vị khách cần khăn.",
+      "noteVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+    }
+  ],
+  "guided": [
+    {
+      "id": "people-actions--plural-nouns-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "We need two _____.",
+      "translationVi": "Two yêu cầu chairs số nhiều.",
+      "solution": "We need two chairs.",
+      "contextFamilyId": "people-actions--plural-nouns-context-1",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "chairs",
+              "explanationVi": "Two yêu cầu chairs số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "chair",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Two yêu cầu chairs số nhiều.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "We need two _____."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--plural-nouns-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "There is a _____ on the desk.",
+      "translationVi": "A đi với folder số ít.",
+      "solution": "There is a folder on the desk.",
+      "contextFamilyId": "people-actions--plural-nouns-context-2",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "folder",
+              "explanationVi": "A đi với folder số ít."
+            },
+            {
+              "id": "b",
+              "text": "folders",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "A đi với folder số ít.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "There is a _____ on the desk."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "people-actions--plural-nouns-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Please bring three _____.",
+      "translationVi": "Three yêu cầu pens số nhiều.",
+      "solution": "Please bring three pens.",
+      "contextFamilyId": "people-actions--plural-nouns-context-3",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "pens",
+              "explanationVi": "Three yêu cầu pens số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "pen",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Three yêu cầu pens số nhiều.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "Please bring three _____."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--plural-nouns-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "She has an _____.",
+      "translationVi": "An đi với umbrella số ít.",
+      "solution": "She has an umbrella.",
+      "contextFamilyId": "people-actions--plural-nouns-context-4",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "umbrella",
+              "explanationVi": "An đi với umbrella số ít."
+            },
+            {
+              "id": "b",
+              "text": "umbrellas",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "An đi với umbrella số ít.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "She has an _____."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--plural-nouns-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The hotel has four _____.",
+      "translationVi": "Four yêu cầu rooms số nhiều.",
+      "solution": "The hotel has four rooms.",
+      "contextFamilyId": "people-actions--plural-nouns-context-5",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "rooms",
+              "explanationVi": "Four yêu cầu rooms số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "room",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Four yêu cầu rooms số nhiều.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "The hotel has four _____."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--plural-nouns-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "I ordered one _____.",
+      "translationVi": "One đi với sandwich số ít.",
+      "solution": "I ordered one sandwich.",
+      "contextFamilyId": "people-actions--plural-nouns-context-6",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sandwich",
+              "explanationVi": "One đi với sandwich số ít."
+            },
+            {
+              "id": "b",
+              "text": "sandwiches",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "One đi với sandwich số ít.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "I ordered one _____."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--plural-nouns-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Six _____ are waiting.",
+      "translationVi": "Six yêu cầu visitors số nhiều.",
+      "solution": "Six visitors are waiting.",
+      "contextFamilyId": "people-actions--plural-nouns-context-7",
+      "questions": [
+        {
+          "id": "people-actions--plural-nouns-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "visitors",
+              "explanationVi": "Six yêu cầu visitors số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "visitor",
+              "explanationVi": "Lựa chọn này không phù hợp. A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Six yêu cầu visitors số nhiều.",
+          "hintVi": "A/an dùng với danh từ đếm được số ít; số đếm lớn hơn một cần danh từ số nhiều.",
+          "evidence": "Six _____ are waiting."
+        }
+      ]
+    }
+  ]
+}

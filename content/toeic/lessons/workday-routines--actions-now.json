@@ -1,0 +1,320 @@
+{
+  "id": "workday-routines--actions-now",
+  "unitId": "workday-routines",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Nhận biết hành động đang diễn ra",
+  "objective": "Nhận biết hành động đang diễn ra",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-simple-verbs",
+    "present-contrast",
+    "frequency-adverbs"
+  ],
+  "vocabulary": [
+    {
+      "term": "clerk",
+      "meaningVi": "nhân viên quầy",
+      "example": "The clerk is helping a customer now.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--actions-now-task-1"
+      ]
+    },
+    {
+      "term": "workers",
+      "meaningVi": "công nhân",
+      "example": "Two workers are carrying a table.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--actions-now-task-2"
+      ]
+    },
+    {
+      "term": "report",
+      "meaningVi": "báo cáo",
+      "example": "She is writing the report at the moment.",
+      "kind": "review",
+      "sourceIds": [
+        "workday-routines--actions-now-task-3"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "van",
+      "meaningVi": "xe tải nhỏ",
+      "example": "The driver is loading the van now.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--actions-now-task-4"
+      ]
+    },
+    {
+      "term": "manager",
+      "meaningVi": "người quản lý",
+      "example": "We are waiting for the manager.",
+      "kind": "review",
+      "sourceIds": [
+        "workday-routines--actions-now-task-5"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "guests",
+      "meaningVi": "khách",
+      "example": "The guests are checking in now.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--actions-now-task-6"
+      ]
+    },
+    {
+      "term": "window",
+      "meaningVi": "cửa sổ",
+      "example": "I am opening the window.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--actions-now-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "is/are + V-ing",
+  "examples": [
+    {
+      "text": "A guest is reading a map.",
+      "translationVi": "Một vị khách đang đọc bản đồ.",
+      "noteVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+    },
+    {
+      "text": "They are moving the chairs.",
+      "translationVi": "Họ đang di chuyển ghế.",
+      "noteVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+    }
+  ],
+  "guided": [
+    {
+      "id": "workday-routines--actions-now-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The clerk is _____ a customer now.",
+      "translationVi": "Is cần helping để chỉ hành động hiện tại.",
+      "solution": "The clerk is helping a customer now.",
+      "contextFamilyId": "workday-routines--actions-now-context-1",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "helping",
+              "explanationVi": "Is cần helping để chỉ hành động hiện tại."
+            },
+            {
+              "id": "b",
+              "text": "helps",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Is cần helping để chỉ hành động hiện tại.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "The clerk is _____ a customer now."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--actions-now-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Two workers _____ carrying a table.",
+      "translationVi": "Two workers số nhiều dùng are.",
+      "solution": "Two workers are carrying a table.",
+      "contextFamilyId": "workday-routines--actions-now-context-2",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are",
+              "explanationVi": "Two workers số nhiều dùng are."
+            },
+            {
+              "id": "b",
+              "text": "is",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Two workers số nhiều dùng are.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "Two workers _____ carrying a table."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "workday-routines--actions-now-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "She is _____ the report at the moment.",
+      "translationVi": "At the moment chỉ hiện tại; is writing.",
+      "solution": "She is writing the report at the moment.",
+      "contextFamilyId": "workday-routines--actions-now-context-3",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "writing",
+              "explanationVi": "At the moment chỉ hiện tại; is writing."
+            },
+            {
+              "id": "b",
+              "text": "writes",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "At the moment chỉ hiện tại; is writing.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "She is _____ the report at the moment."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--actions-now-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The driver _____ loading the van now.",
+      "translationVi": "The driver số ít dùng is.",
+      "solution": "The driver is loading the van now.",
+      "contextFamilyId": "workday-routines--actions-now-context-4",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "The driver số ít dùng is."
+            },
+            {
+              "id": "b",
+              "text": "are",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "The driver số ít dùng is.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "The driver _____ loading the van now."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--actions-now-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "We are _____ for the manager.",
+      "translationVi": "Are cần waiting.",
+      "solution": "We are waiting for the manager.",
+      "contextFamilyId": "workday-routines--actions-now-context-5",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "waiting",
+              "explanationVi": "Are cần waiting."
+            },
+            {
+              "id": "b",
+              "text": "waits",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Are cần waiting.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "We are _____ for the manager."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--actions-now-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The guests _____ checking in now.",
+      "translationVi": "Guests số nhiều dùng are.",
+      "solution": "The guests are checking in now.",
+      "contextFamilyId": "workday-routines--actions-now-context-6",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are",
+              "explanationVi": "Guests số nhiều dùng are."
+            },
+            {
+              "id": "b",
+              "text": "is",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Guests số nhiều dùng are.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "The guests _____ checking in now."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--actions-now-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "I am _____ the window.",
+      "translationVi": "Am cần opening.",
+      "solution": "I am opening the window.",
+      "contextFamilyId": "workday-routines--actions-now-context-7",
+      "questions": [
+        {
+          "id": "workday-routines--actions-now-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "opening",
+              "explanationVi": "Am cần opening."
+            },
+            {
+              "id": "b",
+              "text": "opens",
+              "explanationVi": "Lựa chọn này không phù hợp. Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Am cần opening.",
+          "hintVi": "Be + V-ing mô tả hành động đang xảy ra; chọn be theo chủ ngữ.",
+          "evidence": "I am _____ the window."
+        }
+      ]
+    }
+  ]
+}

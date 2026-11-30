@@ -1,0 +1,320 @@
+{
+  "id": "places-directions--relative-position",
+  "unitId": "places-directions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Mô tả vị trí tương đối",
+  "objective": "Mô tả vị trí tương đối",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "place-prepositions",
+    "position-prepositions",
+    "movement-prepositions"
+  ],
+  "vocabulary": [
+    {
+      "term": "café",
+      "meaningVi": "quán cà phê",
+      "example": "The café is next to the bank. Quán ở bên cạnh ngân hàng",
+      "kind": "review",
+      "sourceIds": [
+        "places-directions--relative-position-task-1"
+      ],
+      "introducedIn": "people-actions--pointing-existence"
+    },
+    {
+      "term": "printer",
+      "meaningVi": "máy in",
+      "example": "The printer is between two desks. Máy ở giữa hai bàn",
+      "kind": "review",
+      "sourceIds": [
+        "places-directions--relative-position-task-2"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "pharmacy",
+      "meaningVi": "hiệu thuốc",
+      "example": "The pharmacy is opposite the hotel. Hiệu thuốc ở đối diện khách sạn",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--relative-position-task-3"
+      ]
+    },
+    {
+      "term": "box",
+      "meaningVi": "hộp",
+      "example": "The box is under the table. Hộp ở dưới bàn",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--relative-position-task-4"
+      ]
+    },
+    {
+      "term": "car park",
+      "meaningVi": "bãi xe",
+      "example": "The car park is behind the office. Bãi xe ở sau văn phòng",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--relative-position-task-5"
+      ]
+    },
+    {
+      "term": "notice",
+      "meaningVi": "thông báo",
+      "example": "The notice is above the door. Thông báo ở phía trên cửa",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--relative-position-task-6"
+      ]
+    },
+    {
+      "term": "entrance",
+      "meaningVi": "lối vào",
+      "example": "The reception desk is near the entrance. Quầy ở gần lối vào",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--relative-position-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "next to / between / opposite",
+  "examples": [
+    {
+      "text": "The station is opposite the museum.",
+      "translationVi": "Ga đối diện bảo tàng.",
+      "noteVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+    },
+    {
+      "text": "The bin is under the shelf.",
+      "translationVi": "Thùng rác ở dưới giá.",
+      "noteVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+    }
+  ],
+  "guided": [
+    {
+      "id": "places-directions--relative-position-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The café is next to the bank. Quán ở _____",
+      "translationVi": "Next to nghĩa là bên cạnh.",
+      "solution": "The café is next to the bank. Quán ở bên cạnh ngân hàng",
+      "contextFamilyId": "places-directions--relative-position-context-1",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q1",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bên cạnh ngân hàng",
+              "explanationVi": "Next to nghĩa là bên cạnh."
+            },
+            {
+              "id": "b",
+              "text": "bên trong ngân hàng",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Next to nghĩa là bên cạnh.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The café is next to the bank. Quán ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--relative-position-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The printer is between two desks. Máy ở _____",
+      "translationVi": "Between chỉ vị trí giữa hai vật.",
+      "solution": "The printer is between two desks. Máy ở giữa hai bàn",
+      "contextFamilyId": "places-directions--relative-position-context-2",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q2",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "giữa hai bàn",
+              "explanationVi": "Between chỉ vị trí giữa hai vật."
+            },
+            {
+              "id": "b",
+              "text": "dưới một bàn",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Between chỉ vị trí giữa hai vật.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The printer is between two desks. Máy ở _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "places-directions--relative-position-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The pharmacy is opposite the hotel. Hiệu thuốc ở _____",
+      "translationVi": "Opposite nghĩa là đối diện.",
+      "solution": "The pharmacy is opposite the hotel. Hiệu thuốc ở đối diện khách sạn",
+      "contextFamilyId": "places-directions--relative-position-context-3",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q3",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đối diện khách sạn",
+              "explanationVi": "Opposite nghĩa là đối diện."
+            },
+            {
+              "id": "b",
+              "text": "phía sau khách sạn",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Opposite nghĩa là đối diện.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The pharmacy is opposite the hotel. Hiệu thuốc ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--relative-position-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The box is under the table. Hộp ở _____",
+      "translationVi": "Under nghĩa là bên dưới.",
+      "solution": "The box is under the table. Hộp ở dưới bàn",
+      "contextFamilyId": "places-directions--relative-position-context-4",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q4",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "dưới bàn",
+              "explanationVi": "Under nghĩa là bên dưới."
+            },
+            {
+              "id": "b",
+              "text": "trên bàn",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Under nghĩa là bên dưới.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The box is under the table. Hộp ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--relative-position-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The car park is behind the office. Bãi xe ở _____",
+      "translationVi": "Behind là phía sau.",
+      "solution": "The car park is behind the office. Bãi xe ở sau văn phòng",
+      "contextFamilyId": "places-directions--relative-position-context-5",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q5",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sau văn phòng",
+              "explanationVi": "Behind là phía sau."
+            },
+            {
+              "id": "b",
+              "text": "trước văn phòng",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Behind là phía sau.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The car park is behind the office. Bãi xe ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--relative-position-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The notice is above the door. Thông báo ở _____",
+      "translationVi": "Above là phía trên.",
+      "solution": "The notice is above the door. Thông báo ở phía trên cửa",
+      "contextFamilyId": "places-directions--relative-position-context-6",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q6",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "phía trên cửa",
+              "explanationVi": "Above là phía trên."
+            },
+            {
+              "id": "b",
+              "text": "dưới cửa",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Above là phía trên.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The notice is above the door. Thông báo ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--relative-position-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The reception desk is near the entrance. Quầy ở _____",
+      "translationVi": "Near nghĩa là gần.",
+      "solution": "The reception desk is near the entrance. Quầy ở gần lối vào",
+      "contextFamilyId": "places-directions--relative-position-context-7",
+      "questions": [
+        {
+          "id": "places-directions--relative-position-q7",
+          "prompt": "Chọn vị trí đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gần lối vào",
+              "explanationVi": "Near nghĩa là gần."
+            },
+            {
+              "id": "b",
+              "text": "xa lối vào",
+              "explanationVi": "Lựa chọn này không phù hợp. Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Near nghĩa là gần.",
+          "hintVi": "Next to là bên cạnh; between là ở giữa hai vật; opposite là đối diện.",
+          "evidence": "The reception desk is near the entrance. Quầy ở _____"
+        }
+      ]
+    }
+  ]
+}

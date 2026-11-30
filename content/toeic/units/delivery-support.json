@@ -3,13 +3,12 @@
     "id": "delivery-support",
     "stageId": "building",
     "status": "ready",
-    "title": "Giao hàng và dịch vụ",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: giao hàng và dịch vụ.",
-    "order": 12,
+    "title": "Giao hàng và hỗ trợ",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 5,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Giao hàng và dịch vụ.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Giao hàng và hỗ trợ",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "past-simple",
@@ -18,104 +17,104 @@
     ],
     "vocabulary": [
       {
-        "term": "quotation",
-        "meaningVi": "báo giá",
-        "example": "The quotation is valid for thirty days."
+        "term": "Shipped",
+        "meaningVi": "đã gửi",
+        "example": "Shipped Monday; expected Wednesday. Dự kiến nhận: Wednesday"
       },
       {
-        "term": "invoice",
-        "meaningVi": "hóa đơn yêu cầu thanh toán",
-        "example": "Please check the invoice before paying."
+        "term": "parcel",
+        "meaningVi": "bưu kiện",
+        "example": "The parcel is in transit. Tình trạng: đang vận chuyển"
       },
       {
-        "term": "dispatch",
-        "meaningVi": "gửi hàng đi",
-        "example": "We will dispatch the order tomorrow."
+        "term": "delayed",
+        "meaningVi": "bị trễ",
+        "example": "Delivery is delayed until Friday. Ngày mới: Friday"
       },
       {
-        "term": "quantity",
-        "meaningVi": "số lượng",
-        "example": "The quantity on the invoice is incorrect."
+        "term": "courier",
+        "meaningVi": "người giao hàng",
+        "example": "The courier will call before arrival. Trước khi đến sẽ gọi điện"
       },
       {
-        "term": "amendment",
-        "meaningVi": "sửa đổi, phần điều chỉnh",
-        "example": "The amendment changes the delivery method."
+        "term": "Tracking",
+        "meaningVi": "theo dõi",
+        "example": "Tracking shows delivered at 10. Tình trạng: đã giao"
+      },
+      {
+        "term": "package",
+        "meaningVi": "kiện hàng",
+        "example": "Collect the package from reception after noon. Lấy ở lễ tân"
+      },
+      {
+        "term": "business days",
+        "meaningVi": "ngày làm việc",
+        "example": "Your refund takes five business days. Chờ 5 ngày làm việc"
+      },
+      {
+        "term": "cups",
+        "meaningVi": "cốc",
+        "example": "I ordered six cups but received four. Vấn đề: thiếu hai cốc"
+      },
+      {
+        "term": "screen",
+        "meaningVi": "màn hình",
+        "example": "The screen arrived cracked. Lỗi: màn hình nứt"
+      },
+      {
+        "term": "damage",
+        "meaningVi": "hư hỏng",
+        "example": "Please send a photo of the damage. Cần gửi ảnh hư hỏng"
+      },
+      {
+        "term": "order number",
+        "meaningVi": "mã đơn",
+        "example": "My order number is A19. Mã cần tra: A19"
+      },
+      {
+        "term": "address",
+        "meaningVi": "địa chỉ",
+        "example": "The parcel went to the wrong address. Vấn đề: sai địa chỉ"
+      },
+      {
+        "term": "empty",
+        "meaningVi": "trống",
+        "example": "The box was empty when it arrived. Vấn đề: hộp trống"
+      },
+      {
+        "term": "model",
+        "meaningVi": "mẫu sản phẩm",
+        "example": "The wrong model was delivered. Cần báo giao sai mẫu"
       },
       {
         "term": "refund",
-        "meaningVi": "khoản hoàn tiền",
-        "example": "The customer requested a refund."
+        "meaningVi": "hoàn tiền",
+        "example": "Return the item within 14 days for a refund. Hạn: 14 days"
       },
       {
-        "term": "deposit",
-        "meaningVi": "tiền đặt cọc",
-        "example": "A deposit is required to reserve the room."
+        "term": "replacement",
+        "meaningVi": "hàng thay thế",
+        "example": "We will send a replacement tomorrow. Giải pháp: gửi hàng thay thế"
       },
       {
-        "term": "outstanding",
-        "meaningVi": "chưa thanh toán",
-        "example": "The outstanding balance is due on Monday."
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Keep the receipt to request a refund. Cần giữ biên lai"
       },
       {
-        "term": "reimbursement",
-        "meaningVi": "hoàn trả chi phí",
-        "example": "Submit your receipts for reimbursement."
-      },
-      {
-        "term": "discrepancy",
-        "meaningVi": "sự sai lệch",
-        "example": "There is a discrepancy between the two totals."
-      },
-      {
-        "term": "quality",
-        "meaningVi": "chất lượng",
-        "example": "I want to check the quality of the fabric."
-      },
-      {
-        "term": "brand",
-        "meaningVi": "thương hiệu",
-        "example": "I want to choose a familiar brand."
-      },
-      {
-        "term": "label",
-        "meaningVi": "nhãn",
-        "example": "I want to read the care label."
-      },
-      {
-        "term": "fitting room",
-        "meaningVi": "phòng thử đồ",
-        "example": "I want to ask where the fitting room is."
-      },
-      {
-        "term": "tight",
-        "meaningVi": "chật",
-        "example": "I want to avoid shoes that feel tight."
-      },
-      {
-        "term": "loose",
-        "meaningVi": "rộng",
-        "example": "I want to choose a loose shirt."
-      },
-      {
-        "term": "faulty",
-        "meaningVi": "bị lỗi",
-        "example": "I want to return a faulty charger."
-      },
-      {
-        "term": "exchange",
-        "meaningVi": "đổi hàng",
-        "example": "I want to exchange a shirt for a larger size."
+        "term": "support",
+        "meaningVi": "hỗ trợ",
+        "example": "Contact support before returning the parcel. Bước đầu: liên hệ hỗ trợ"
       },
       {
         "term": "warranty",
         "meaningVi": "bảo hành",
-        "example": "I want to check the manufacturer's warranty before buying."
+        "example": "The warranty covers manufacturing defects. Bảo hành cho lỗi sản xuất"
       },
       {
-        "term": "in stock",
-        "meaningVi": "còn hàng",
-        "example": "I want to ask whether the shoes are in stock."
+        "term": "prepaid label",
+        "meaningVi": "nhãn vận chuyển trả trước",
+        "example": "A prepaid label is attached. Dùng để gửi trả hàng đã trả phí"
       }
     ],
     "strategies": [

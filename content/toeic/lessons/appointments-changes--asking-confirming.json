@@ -1,0 +1,319 @@
+{
+  "id": "appointments-changes--asking-confirming",
+  "unitId": "appointments-changes",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Đặt và xác nhận lịch hẹn",
+  "objective": "Đặt và xác nhận lịch hẹn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "permission-requests",
+    "going-to"
+  ],
+  "vocabulary": [
+    {
+      "term": "appointment",
+      "meaningVi": "lịch hẹn",
+      "example": "Your appointment is confirmed for Friday at 3. Lịch hẹn: Friday at 3",
+      "kind": "review",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-2"
+      ],
+      "introducedIn": "numbers-calendar--clock-times"
+    },
+    {
+      "term": "confirmed",
+      "meaningVi": "đã xác nhận",
+      "example": "Your appointment is confirmed for Friday at 3. Lịch hẹn: Friday at 3",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-2"
+      ]
+    },
+    {
+      "term": "available",
+      "meaningVi": "còn trống",
+      "example": "Is Room 2 available at noon? No, try Room 5. Phòng được gợi ý: Room 5",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-3"
+      ]
+    },
+    {
+      "term": "consultation",
+      "meaningVi": "buổi tư vấn",
+      "example": "Can I book a consultation? We have a slot at 9. Giờ trống: 9",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-4"
+      ]
+    },
+    {
+      "term": "attendance",
+      "meaningVi": "sự tham dự",
+      "example": "Please confirm your attendance by email. Cần gửi email xác nhận",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-5"
+      ]
+    },
+    {
+      "term": "suits",
+      "meaningVi": "phù hợp",
+      "example": "I can meet Tuesday or Thursday. Thursday suits me. Ngày chốt: Thursday",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-6"
+      ]
+    },
+    {
+      "term": "booking reference",
+      "meaningVi": "mã đặt chỗ",
+      "example": "Your booking reference is BK12. Mã đặt lịch: BK12",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--asking-confirming-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "request → available time → confirmation",
+  "examples": [
+    {
+      "text": "Are you free at four? Yes, let us meet then.",
+      "translationVi": "Bạn rảnh lúc bốn giờ chứ? Có, gặp lúc đó nhé.",
+      "noteVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+    },
+    {
+      "text": "Your booking for June 2 is confirmed.",
+      "translationVi": "Đặt chỗ ngày 2 tháng 6 đã được xác nhận.",
+      "noteVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+    }
+  ],
+  "guided": [
+    {
+      "id": "appointments-changes--asking-confirming-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Could we meet on Monday? Yes, at ten. Lịch đã xác nhận: _____",
+      "translationVi": "Yes xác nhận thứ Hai lúc 10.",
+      "solution": "Could we meet on Monday? Yes, at ten. Lịch đã xác nhận: Monday at ten",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-1",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q1",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Monday at ten",
+              "explanationVi": "Yes xác nhận thứ Hai lúc 10."
+            },
+            {
+              "id": "b",
+              "text": "Tuesday at ten",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Yes xác nhận thứ Hai lúc 10.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Could we meet on Monday? Yes, at ten. Lịch đã xác nhận: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--asking-confirming-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Your appointment is confirmed for Friday at 3. Lịch hẹn: _____",
+      "translationVi": "Confirmed cho biết lịch đã chốt.",
+      "solution": "Your appointment is confirmed for Friday at 3. Lịch hẹn: Friday at 3",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-2",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q2",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Friday at 3",
+              "explanationVi": "Confirmed cho biết lịch đã chốt."
+            },
+            {
+              "id": "b",
+              "text": "Friday at 4",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Confirmed cho biết lịch đã chốt.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Your appointment is confirmed for Friday at 3. Lịch hẹn: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "appointments-changes--asking-confirming-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Is Room 2 available at noon? No, try Room 5. Phòng được gợi ý: _____",
+      "translationVi": "Room 2 không trống nên dùng Room 5.",
+      "solution": "Is Room 2 available at noon? No, try Room 5. Phòng được gợi ý: Room 5",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-3",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q3",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Room 5",
+              "explanationVi": "Room 2 không trống nên dùng Room 5."
+            },
+            {
+              "id": "b",
+              "text": "Room 2",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Room 2 không trống nên dùng Room 5.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Is Room 2 available at noon? No, try Room 5. Phòng được gợi ý: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--asking-confirming-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Can I book a consultation? We have a slot at 9. Giờ trống: _____",
+      "translationVi": "Slot at 9 là khung còn trống.",
+      "solution": "Can I book a consultation? We have a slot at 9. Giờ trống: 9",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-4",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q4",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "9",
+              "explanationVi": "Slot at 9 là khung còn trống."
+            },
+            {
+              "id": "b",
+              "text": "10",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Slot at 9 là khung còn trống.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Can I book a consultation? We have a slot at 9. Giờ trống: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--asking-confirming-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Please confirm your attendance by email. Cần _____",
+      "translationVi": "Confirm attendance là xác nhận tham dự.",
+      "solution": "Please confirm your attendance by email. Cần gửi email xác nhận",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-5",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q5",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gửi email xác nhận",
+              "explanationVi": "Confirm attendance là xác nhận tham dự."
+            },
+            {
+              "id": "b",
+              "text": "gọi taxi",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Confirm attendance là xác nhận tham dự.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Please confirm your attendance by email. Cần _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--asking-confirming-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "I can meet Tuesday or Thursday. Thursday suits me. Ngày chốt: _____",
+      "translationVi": "Người nhận chọn thứ Năm.",
+      "solution": "I can meet Tuesday or Thursday. Thursday suits me. Ngày chốt: Thursday",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-6",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q6",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thursday",
+              "explanationVi": "Người nhận chọn thứ Năm."
+            },
+            {
+              "id": "b",
+              "text": "Tuesday",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Người nhận chọn thứ Năm.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "I can meet Tuesday or Thursday. Thursday suits me. Ngày chốt: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--asking-confirming-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Your booking reference is BK12. Mã đặt lịch: _____",
+      "translationVi": "Booking reference là mã tham chiếu.",
+      "solution": "Your booking reference is BK12. Mã đặt lịch: BK12",
+      "contextFamilyId": "appointments-changes--asking-confirming-context-7",
+      "questions": [
+        {
+          "id": "appointments-changes--asking-confirming-q7",
+          "prompt": "Chọn thông tin đã xác nhận.",
+          "options": [
+            {
+              "id": "a",
+              "text": "BK12",
+              "explanationVi": "Booking reference là mã tham chiếu."
+            },
+            {
+              "id": "b",
+              "text": "Room 12",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Booking reference là mã tham chiếu.",
+          "hintVi": "Phân biệt đề nghị ban đầu với thời điểm đã được người nhận xác nhận.",
+          "evidence": "Your booking reference is BK12. Mã đặt lịch: _____"
+        }
+      ]
+    }
+  ]
+}

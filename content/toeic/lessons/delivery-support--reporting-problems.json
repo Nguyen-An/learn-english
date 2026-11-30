@@ -1,0 +1,319 @@
+{
+  "id": "delivery-support--reporting-problems",
+  "unitId": "delivery-support",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Báo thiếu hàng hoặc hàng hỏng",
+  "objective": "Báo thiếu hàng hoặc hàng hỏng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "past-simple",
+    "should-advice",
+    "passive-past"
+  ],
+  "vocabulary": [
+    {
+      "term": "cups",
+      "meaningVi": "cốc",
+      "example": "I ordered six cups but received four. Vấn đề: thiếu hai cốc",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-1"
+      ]
+    },
+    {
+      "term": "screen",
+      "meaningVi": "màn hình",
+      "example": "The screen arrived cracked. Lỗi: màn hình nứt",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-2"
+      ]
+    },
+    {
+      "term": "damage",
+      "meaningVi": "hư hỏng",
+      "example": "Please send a photo of the damage. Cần gửi ảnh hư hỏng",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-3"
+      ]
+    },
+    {
+      "term": "order number",
+      "meaningVi": "mã đơn",
+      "example": "My order number is A19. Mã cần tra: A19",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-4"
+      ]
+    },
+    {
+      "term": "address",
+      "meaningVi": "địa chỉ",
+      "example": "The parcel went to the wrong address. Vấn đề: sai địa chỉ",
+      "kind": "review",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-5"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "empty",
+      "meaningVi": "trống",
+      "example": "The box was empty when it arrived. Vấn đề: hộp trống",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-6"
+      ]
+    },
+    {
+      "term": "model",
+      "meaningVi": "mẫu sản phẩm",
+      "example": "The wrong model was delivered. Cần báo giao sai mẫu",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--reporting-problems-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "problem → order number → evidence",
+  "examples": [
+    {
+      "text": "One item is missing from my parcel.",
+      "translationVi": "Kiện hàng của tôi thiếu một món.",
+      "noteVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+    },
+    {
+      "text": "The handle is broken; I have attached a photo.",
+      "translationVi": "Tay cầm hỏng; tôi đã đính kèm ảnh.",
+      "noteVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+    }
+  ],
+  "guided": [
+    {
+      "id": "delivery-support--reporting-problems-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "I ordered six cups but received four. Vấn đề: _____",
+      "translationVi": "6 đặt trừ 4 nhận là thiếu 2.",
+      "solution": "I ordered six cups but received four. Vấn đề: thiếu hai cốc",
+      "contextFamilyId": "delivery-support--reporting-problems-context-1",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q1",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "thiếu hai cốc",
+              "explanationVi": "6 đặt trừ 4 nhận là thiếu 2."
+            },
+            {
+              "id": "b",
+              "text": "thừa hai cốc",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "6 đặt trừ 4 nhận là thiếu 2.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "I ordered six cups but received four. Vấn đề: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--reporting-problems-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The screen arrived cracked. Lỗi: _____",
+      "translationVi": "Cracked là bị nứt.",
+      "solution": "The screen arrived cracked. Lỗi: màn hình nứt",
+      "contextFamilyId": "delivery-support--reporting-problems-context-2",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q2",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "màn hình nứt",
+              "explanationVi": "Cracked là bị nứt."
+            },
+            {
+              "id": "b",
+              "text": "giao nhầm màu",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cracked là bị nứt.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "The screen arrived cracked. Lỗi: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "delivery-support--reporting-problems-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Please send a photo of the damage. Cần gửi _____",
+      "translationVi": "Photo of damage là bằng chứng được yêu cầu.",
+      "solution": "Please send a photo of the damage. Cần gửi ảnh hư hỏng",
+      "contextFamilyId": "delivery-support--reporting-problems-context-3",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q3",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ảnh hư hỏng",
+              "explanationVi": "Photo of damage là bằng chứng được yêu cầu."
+            },
+            {
+              "id": "b",
+              "text": "lịch họp",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Photo of damage là bằng chứng được yêu cầu.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "Please send a photo of the damage. Cần gửi _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--reporting-problems-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "My order number is A19. Mã cần tra: _____",
+      "translationVi": "Order number xác định đơn.",
+      "solution": "My order number is A19. Mã cần tra: A19",
+      "contextFamilyId": "delivery-support--reporting-problems-context-4",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q4",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "A19",
+              "explanationVi": "Order number xác định đơn."
+            },
+            {
+              "id": "b",
+              "text": "19 đô",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Order number xác định đơn.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "My order number is A19. Mã cần tra: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--reporting-problems-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The parcel went to the wrong address. Vấn đề: _____",
+      "translationVi": "Wrong address là địa chỉ sai.",
+      "solution": "The parcel went to the wrong address. Vấn đề: sai địa chỉ",
+      "contextFamilyId": "delivery-support--reporting-problems-context-5",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q5",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sai địa chỉ",
+              "explanationVi": "Wrong address là địa chỉ sai."
+            },
+            {
+              "id": "b",
+              "text": "đúng hạn",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Wrong address là địa chỉ sai.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "The parcel went to the wrong address. Vấn đề: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--reporting-problems-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The box was empty when it arrived. Vấn đề: _____",
+      "translationVi": "Empty nghĩa là không có hàng.",
+      "solution": "The box was empty when it arrived. Vấn đề: hộp trống",
+      "contextFamilyId": "delivery-support--reporting-problems-context-6",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q6",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hộp trống",
+              "explanationVi": "Empty nghĩa là không có hàng."
+            },
+            {
+              "id": "b",
+              "text": "hộp quá nặng",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Empty nghĩa là không có hàng.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "The box was empty when it arrived. Vấn đề: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--reporting-problems-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The wrong model was delivered. Cần báo _____",
+      "translationVi": "Wrong model là sai mẫu sản phẩm.",
+      "solution": "The wrong model was delivered. Cần báo giao sai mẫu",
+      "contextFamilyId": "delivery-support--reporting-problems-context-7",
+      "questions": [
+        {
+          "id": "delivery-support--reporting-problems-q7",
+          "prompt": "Chọn vấn đề hoặc bằng chứng được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "giao sai mẫu",
+              "explanationVi": "Wrong model là sai mẫu sản phẩm."
+            },
+            {
+              "id": "b",
+              "text": "chậm thanh toán",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Wrong model là sai mẫu sản phẩm.",
+          "hintVi": "Xác định lỗi thực tế, mã đơn và bằng chứng cần gửi; không tự suy ra cách giải quyết.",
+          "evidence": "The wrong model was delivered. Cần báo _____"
+        }
+      ]
+    }
+  ]
+}

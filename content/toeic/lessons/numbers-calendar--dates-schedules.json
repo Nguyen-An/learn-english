@@ -1,0 +1,320 @@
+{
+  "id": "numbers-calendar--dates-schedules",
+  "unitId": "numbers-calendar",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Đọc ngày và lịch làm việc",
+  "objective": "Đọc ngày và lịch làm việc",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "how-much-many",
+    "demonstratives"
+  ],
+  "vocabulary": [
+    {
+      "term": "training",
+      "meaningVi": "đào tạo",
+      "example": "Training: Monday, 10 a.m. Ngày học: Monday",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-1"
+      ]
+    },
+    {
+      "term": "form",
+      "meaningVi": "biểu mẫu",
+      "example": "Submit the form by Friday. Hạn chót: Friday",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-2"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "closed",
+      "meaningVi": "đóng cửa",
+      "example": "The office is closed on Sunday. Ngày nghỉ: Sunday",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-3"
+      ]
+    },
+    {
+      "term": "delivery",
+      "meaningVi": "giao hàng",
+      "example": "Delivery: March 12. Ngày giao: March 12",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-4"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "interview",
+      "meaningVi": "phỏng vấn",
+      "example": "Interview: Tuesday at 2 p.m. Giờ hẹn: 2 p.m.",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-5"
+      ]
+    },
+    {
+      "term": "workshop",
+      "meaningVi": "hội thảo",
+      "example": "The workshop runs from April 3 to April 5. Ngày cuối: April 5",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-6"
+      ]
+    },
+    {
+      "term": "sale",
+      "meaningVi": "đợt giảm giá",
+      "example": "The sale begins on June 8. Ngày bắt đầu: June 8",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--dates-schedules-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "on Monday / at 10 / by Friday",
+  "examples": [
+    {
+      "text": "The course starts on September 6 at 1 p.m.",
+      "translationVi": "Khóa học bắt đầu ngày 6 tháng 9 lúc 1 giờ chiều.",
+      "noteVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+    },
+    {
+      "text": "Register by September 1.",
+      "translationVi": "Đăng ký chậm nhất ngày 1 tháng 9.",
+      "noteVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+    }
+  ],
+  "guided": [
+    {
+      "id": "numbers-calendar--dates-schedules-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Training: Monday, 10 a.m. Ngày học: _____",
+      "translationVi": "Lịch ghi thứ Hai.",
+      "solution": "Training: Monday, 10 a.m. Ngày học: Monday",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-1",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q1",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Monday",
+              "explanationVi": "Lịch ghi thứ Hai."
+            },
+            {
+              "id": "b",
+              "text": "Friday",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Lịch ghi thứ Hai.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "Training: Monday, 10 a.m. Ngày học: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--dates-schedules-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Submit the form by Friday. Hạn chót: _____",
+      "translationVi": "By Friday là chậm nhất thứ Sáu.",
+      "solution": "Submit the form by Friday. Hạn chót: Friday",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-2",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q2",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Friday",
+              "explanationVi": "By Friday là chậm nhất thứ Sáu."
+            },
+            {
+              "id": "b",
+              "text": "Monday",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "By Friday là chậm nhất thứ Sáu.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "Submit the form by Friday. Hạn chót: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "numbers-calendar--dates-schedules-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The office is closed on Sunday. Ngày nghỉ: _____",
+      "translationVi": "Văn phòng đóng cửa Chủ nhật.",
+      "solution": "The office is closed on Sunday. Ngày nghỉ: Sunday",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-3",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q3",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sunday",
+              "explanationVi": "Văn phòng đóng cửa Chủ nhật."
+            },
+            {
+              "id": "b",
+              "text": "Saturday",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Văn phòng đóng cửa Chủ nhật.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "The office is closed on Sunday. Ngày nghỉ: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--dates-schedules-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Delivery: March 12. Ngày giao: _____",
+      "translationVi": "Đọc theo thứ tự tháng rồi ngày.",
+      "solution": "Delivery: March 12. Ngày giao: March 12",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-4",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q4",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "March 12",
+              "explanationVi": "Đọc theo thứ tự tháng rồi ngày."
+            },
+            {
+              "id": "b",
+              "text": "March 21",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Đọc theo thứ tự tháng rồi ngày.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "Delivery: March 12. Ngày giao: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--dates-schedules-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Interview: Tuesday at 2 p.m. Giờ hẹn: _____",
+      "translationVi": "Câu hỏi hỏi giờ, không hỏi ngày.",
+      "solution": "Interview: Tuesday at 2 p.m. Giờ hẹn: 2 p.m.",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-5",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q5",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 p.m.",
+              "explanationVi": "Câu hỏi hỏi giờ, không hỏi ngày."
+            },
+            {
+              "id": "b",
+              "text": "Tuesday",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Câu hỏi hỏi giờ, không hỏi ngày.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "Interview: Tuesday at 2 p.m. Giờ hẹn: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--dates-schedules-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The workshop runs from April 3 to April 5. Ngày cuối: _____",
+      "translationVi": "To chỉ ngày kết thúc.",
+      "solution": "The workshop runs from April 3 to April 5. Ngày cuối: April 5",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-6",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q6",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "April 5",
+              "explanationVi": "To chỉ ngày kết thúc."
+            },
+            {
+              "id": "b",
+              "text": "April 3",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "To chỉ ngày kết thúc.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "The workshop runs from April 3 to April 5. Ngày cuối: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--dates-schedules-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The sale begins on June 8. Ngày bắt đầu: _____",
+      "translationVi": "Begins chỉ mốc bắt đầu.",
+      "solution": "The sale begins on June 8. Ngày bắt đầu: June 8",
+      "contextFamilyId": "numbers-calendar--dates-schedules-context-7",
+      "questions": [
+        {
+          "id": "numbers-calendar--dates-schedules-q7",
+          "prompt": "Chọn thông tin được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "June 8",
+              "explanationVi": "Begins chỉ mốc bắt đầu."
+            },
+            {
+              "id": "b",
+              "text": "June 18",
+              "explanationVi": "Lựa chọn này không phù hợp. On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Begins chỉ mốc bắt đầu.",
+          "hintVi": "On đi với ngày; at đi với giờ. Đọc kỹ ngày thực hiện và hạn chót.",
+          "evidence": "The sale begins on June 8. Ngày bắt đầu: _____"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "id": "office-meetings--internal-notices",
+  "unitId": "office-meetings",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Đọc thông báo nội bộ",
+  "objective": "Đọc thông báo nội bộ",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "must-have-to",
+    "there-is-are",
+    "to-infinitive"
+  ],
+  "vocabulary": [
+    {
+      "term": "badges",
+      "meaningVi": "thẻ",
+      "example": "All staff: badges are required from Monday. Áp dụng cho mọi nhân viên",
+      "kind": "review",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-1"
+      ],
+      "introducedIn": "numbers-calendar--numbers-prices"
+    },
+    {
+      "term": "expenses",
+      "meaningVi": "chi phí",
+      "example": "Finance team: submit expenses by noon. Hạn: noon",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-2"
+      ]
+    },
+    {
+      "term": "cleaning",
+      "meaningVi": "vệ sinh",
+      "example": "The kitchen is closed for cleaning today. Lý do đóng: vệ sinh",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-3"
+      ]
+    },
+    {
+      "term": "orientation",
+      "meaningVi": "buổi định hướng",
+      "example": "New employees must attend orientation. Ai tham gia? nhân viên mới",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-4"
+      ]
+    },
+    {
+      "term": "server",
+      "meaningVi": "máy chủ",
+      "example": "The server will be offline at 6. Save your work before then. Cần lưu công việc trước 6",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-5"
+      ]
+    },
+    {
+      "term": "main hall",
+      "meaningVi": "hội trường chính",
+      "example": "The meeting has moved to the main hall. Nơi mới: main hall",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-6"
+      ]
+    },
+    {
+      "term": "permits",
+      "meaningVi": "giấy phép",
+      "example": "Parking permits expire Friday. Renew them online. Cần gia hạn trực tuyến",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--internal-notices-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "audience → update → action",
+  "examples": [
+    {
+      "text": "All technicians must wear safety shoes.",
+      "translationVi": "Tất cả kỹ thuật viên phải mang giày bảo hộ.",
+      "noteVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+    },
+    {
+      "text": "The copy room will close for repairs.",
+      "translationVi": "Phòng photocopy sẽ đóng để sửa chữa.",
+      "noteVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+    }
+  ],
+  "guided": [
+    {
+      "id": "office-meetings--internal-notices-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "All staff: badges are required from Monday. Áp dụng cho _____",
+      "translationVi": "All staff là toàn bộ nhân viên.",
+      "solution": "All staff: badges are required from Monday. Áp dụng cho mọi nhân viên",
+      "contextFamilyId": "office-meetings--internal-notices-context-1",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q1",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "mọi nhân viên",
+              "explanationVi": "All staff là toàn bộ nhân viên."
+            },
+            {
+              "id": "b",
+              "text": "chỉ khách",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "All staff là toàn bộ nhân viên.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "All staff: badges are required from Monday. Áp dụng cho _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--internal-notices-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Finance team: submit expenses by noon. Hạn: _____",
+      "translationVi": "By noon nghĩa trước hoặc vào giữa trưa.",
+      "solution": "Finance team: submit expenses by noon. Hạn: noon",
+      "contextFamilyId": "office-meetings--internal-notices-context-2",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q2",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "noon",
+              "explanationVi": "By noon nghĩa trước hoặc vào giữa trưa."
+            },
+            {
+              "id": "b",
+              "text": "midnight",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "By noon nghĩa trước hoặc vào giữa trưa.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "Finance team: submit expenses by noon. Hạn: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "office-meetings--internal-notices-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The kitchen is closed for cleaning today. Lý do đóng: _____",
+      "translationVi": "For cleaning nêu lý do.",
+      "solution": "The kitchen is closed for cleaning today. Lý do đóng: vệ sinh",
+      "contextFamilyId": "office-meetings--internal-notices-context-3",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q3",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "vệ sinh",
+              "explanationVi": "For cleaning nêu lý do."
+            },
+            {
+              "id": "b",
+              "text": "họp",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "For cleaning nêu lý do.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "The kitchen is closed for cleaning today. Lý do đóng: _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--internal-notices-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "New employees must attend orientation. Ai tham gia? _____",
+      "translationVi": "New employees là đối tượng bắt buộc.",
+      "solution": "New employees must attend orientation. Ai tham gia? nhân viên mới",
+      "contextFamilyId": "office-meetings--internal-notices-context-4",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q4",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "nhân viên mới",
+              "explanationVi": "New employees là đối tượng bắt buộc."
+            },
+            {
+              "id": "b",
+              "text": "mọi nhà cung cấp",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "New employees là đối tượng bắt buộc.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "New employees must attend orientation. Ai tham gia? _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--internal-notices-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The server will be offline at 6. Save your work before then. Cần _____",
+      "translationVi": "Save before then là yêu cầu.",
+      "solution": "The server will be offline at 6. Save your work before then. Cần lưu công việc trước 6",
+      "contextFamilyId": "office-meetings--internal-notices-context-5",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q5",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lưu công việc trước 6",
+              "explanationVi": "Save before then là yêu cầu."
+            },
+            {
+              "id": "b",
+              "text": "xóa công việc",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Save before then là yêu cầu.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "The server will be offline at 6. Save your work before then. Cần _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--internal-notices-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The meeting has moved to the main hall. Nơi mới: _____",
+      "translationVi": "Moved to ghi địa điểm mới.",
+      "solution": "The meeting has moved to the main hall. Nơi mới: main hall",
+      "contextFamilyId": "office-meetings--internal-notices-context-6",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q6",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "main hall",
+              "explanationVi": "Moved to ghi địa điểm mới."
+            },
+            {
+              "id": "b",
+              "text": "reception",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Moved to ghi địa điểm mới.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "The meeting has moved to the main hall. Nơi mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--internal-notices-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Parking permits expire Friday. Renew them online. Cần _____",
+      "translationVi": "Renew online là hành động cụ thể.",
+      "solution": "Parking permits expire Friday. Renew them online. Cần gia hạn trực tuyến",
+      "contextFamilyId": "office-meetings--internal-notices-context-7",
+      "questions": [
+        {
+          "id": "office-meetings--internal-notices-q7",
+          "prompt": "Chọn thông tin từ thông báo.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gia hạn trực tuyến",
+              "explanationVi": "Renew online là hành động cụ thể."
+            },
+            {
+              "id": "b",
+              "text": "mua vé tàu",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Renew online là hành động cụ thể.",
+          "hintVi": "Tìm đối tượng áp dụng, thay đổi và hành động được yêu cầu.",
+          "evidence": "Parking permits expire Friday. Renew them online. Cần _____"
+        }
+      ]
+    }
+  ]
+}

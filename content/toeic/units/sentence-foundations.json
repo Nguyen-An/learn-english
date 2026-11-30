@@ -3,13 +3,12 @@
     "id": "sentence-foundations",
     "stageId": "foundation",
     "status": "ready",
-    "title": "Nhận diện cấu tạo câu",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: nhận diện cấu tạo câu.",
+    "title": "Hiểu một câu đơn",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
     "order": 0,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Nhận diện cấu tạo câu.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Hiểu một câu đơn",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "word-order",
@@ -18,94 +17,94 @@
     ],
     "vocabulary": [
       {
-        "term": "agenda",
-        "meaningVi": "chương trình họp",
-        "example": "The agenda lists three topics."
+        "term": "receptionist",
+        "meaningVi": "nhân viên lễ tân",
+        "example": "The receptionist greets visitors. Chủ ngữ là The receptionist"
       },
       {
-        "term": "minutes",
-        "meaningVi": "biên bản họp",
-        "example": "Please send the minutes after the meeting."
+        "term": "printer",
+        "meaningVi": "máy in",
+        "example": "The printer works well. Động từ là works"
       },
       {
-        "term": "deadline",
-        "meaningVi": "hạn chót",
-        "example": "The deadline for comments is Friday."
+        "term": "manager",
+        "meaningVi": "người quản lý",
+        "example": "Our manager signs the form. Chủ ngữ là Our manager"
+      },
+      {
+        "term": "form",
+        "meaningVi": "biểu mẫu",
+        "example": "Our manager signs the form. Chủ ngữ là Our manager"
+      },
+      {
+        "term": "customers",
+        "meaningVi": "khách hàng",
+        "example": "Two customers wait outside. Chủ ngữ là Two customers"
       },
       {
         "term": "colleague",
         "meaningVi": "đồng nghiệp",
-        "example": "A colleague will cover my shift."
+        "example": "My colleague checks the list. Động từ là checks"
       },
       {
-        "term": "attachment",
-        "meaningVi": "tệp đính kèm",
-        "example": "The attachment contains the timetable."
+        "term": "assistant",
+        "meaningVi": "trợ lý",
+        "example": "The assistant opens the door. Phần nhận hành động là the door"
       },
       {
-        "term": "approve",
-        "meaningVi": "phê duyệt",
-        "example": "A manager must approve the request."
+        "term": "door",
+        "meaningVi": "cửa",
+        "example": "The assistant opens the door. Phần nhận hành động là the door"
       },
       {
-        "term": "revise",
-        "meaningVi": "chỉnh sửa",
-        "example": "We need to revise the final paragraph."
+        "term": "report",
+        "meaningVi": "báo cáo",
+        "example": "We prepare a report. Phần nhận hành động là a report"
       },
       {
-        "term": "confirm",
-        "meaningVi": "xác nhận",
-        "example": "Please confirm your attendance."
+        "term": "package",
+        "meaningVi": "kiện hàng",
+        "example": "The package is heavy. Phần mô tả kiện hàng là heavy"
       },
       {
-        "term": "provisional",
-        "meaningVi": "tạm thời, chưa chốt",
-        "example": "The provisional date may change."
+        "term": "tickets",
+        "meaningVi": "vé",
+        "example": "The tickets are ready. Phần mô tả vé là ready"
       },
       {
-        "term": "recurring",
-        "meaningVi": "định kỳ, lặp lại",
-        "example": "Maintenance is a recurring cost."
+        "term": "equipment",
+        "meaningVi": "thiết bị",
+        "example": "They inspect the equipment. Phần nhận hành động là the equipment"
+      },
+      {
+        "term": "customer",
+        "meaningVi": "khách hàng",
+        "example": "Chọn câu: khách hàng cần hóa đơn. The customer needs a receipt."
+      },
+      {
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Chọn câu: khách hàng cần hóa đơn. The customer needs a receipt."
       },
       {
         "term": "email",
         "meaningVi": "thư điện tử",
-        "example": "I need to write a polite email."
+        "example": "Chọn câu: chúng tôi gửi email. We send an email."
       },
       {
-        "term": "subject line",
-        "meaningVi": "dòng tiêu đề",
-        "example": "I need to write a clear subject line."
+        "term": "technician",
+        "meaningVi": "kỹ thuật viên",
+        "example": "Chọn câu: kỹ thuật viên sửa máy. The technician repairs the machine."
       },
       {
-        "term": "reply",
-        "meaningVi": "trả lời",
-        "example": "I need to reply to a customer's email."
+        "term": "address",
+        "meaningVi": "địa chỉ",
+        "example": "Chọn câu: tài xế kiểm tra địa chỉ. The driver checks the address."
       },
       {
-        "term": "forward",
-        "meaningVi": "chuyển tiếp",
-        "example": "I need to forward the email to my manager."
-      },
-      {
-        "term": "request",
-        "meaningVi": "yêu cầu",
-        "example": "I need to send a request for information."
-      },
-      {
-        "term": "available",
-        "meaningVi": "có thể tham gia, còn trống",
-        "example": "I need to check who is available tomorrow."
-      },
-      {
-        "term": "out of office",
-        "meaningVi": "vắng mặt ở văn phòng",
-        "example": "I need to set an out of office reply."
-      },
-      {
-        "term": "work from home",
-        "meaningVi": "làm việc tại nhà",
-        "example": "I need to work from home on Fridays."
+        "term": "meeting",
+        "meaningVi": "cuộc họp",
+        "example": "Chọn câu: cuộc họp ngắn. The meeting is short."
       }
     ],
     "strategies": [

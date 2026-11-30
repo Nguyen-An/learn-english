@@ -1,6 +1,7 @@
+import {generateGuidedCourse} from './guided-course.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
-import {unitBankSchema,stageSchema,validateToeic} from '../src/toeic/schema.ts';
+import {unitBankSchema,stageSchema,groupSchema,validateToeic} from '../src/toeic/schema.ts';
 const base=path.resolve(import.meta.dirname,'../content/toeic');
 const read=p=>JSON.parse(fs.readFileSync(path.join(base,p),'utf8'));
 const write=(p,data)=>fs.writeFileSync(path.join(base,p),JSON.stringify(data,null,2)+'\n');
@@ -88,6 +89,8 @@ for(const [index,s] of source.entries()){
  group('checkpoint-reading',7,[{id:checkpointTextId,title:'Updated arrangements',kind:'notice',body:talkText}],talkFacts.map((_,i)=>{const q=question(s.id+'-checkpoint-q'+(i+1),talkFacts,i,checkpointTextId);return q;}),{role:'checkpoint',contextFamilyId:s.id+'-talk',seconds:150});
  banks.push(unitBankSchema.parse({unit,groups}));
 }
+for(const group of read('source/guided-listening.json')){const parsed=groupSchema.parse(group);const bank=banks.find(b=>b.unit.id===parsed.unitId);if(!bank)throw new Error('Unknown listening unit '+parsed.unitId);bank.groups.push(parsed);}
+generateGuidedCourse(base,banks,stages,new Set(JSON.parse(fs.readFileSync(path.resolve(base,'../grammar/manifest.json'))).map(l=>l.id)));
 validateToeic(stages,banks,new Set(JSON.parse(fs.readFileSync(path.resolve(base,'../grammar/manifest.json'))).map(l=>l.id)));
 for(const bank of banks)write('units/'+bank.unit.id+'.json',bank);
 write('manifest.json',banks.map(({unit,groups})=>{const {vocabulary,strategies,...summary}=unit;return {...summary,vocabularyCount:vocabulary.length,questionCount:groups.filter(g=>g.status==='ready').reduce((n,g)=>n+g.questions.length,0),groupCount:groups.filter(g=>g.status==='ready').length,parts:[...new Set(groups.filter(g=>g.status==='ready').map(g=>g.part))].sort()};}));

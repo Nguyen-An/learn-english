@@ -1,0 +1,310 @@
+{
+  "id": "workday-routines--be-or-verb",
+  "unitId": "workday-routines",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Dùng be hay động từ hành động",
+  "objective": "Dùng be hay động từ hành động",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-simple-verbs",
+    "present-contrast",
+    "frequency-adverbs"
+  ],
+  "vocabulary": [
+    {
+      "term": "busy",
+      "meaningVi": "bận",
+      "example": "The receptionist is busy.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-1"
+      ]
+    },
+    {
+      "term": "technician",
+      "meaningVi": "kỹ thuật viên",
+      "example": "Our technician checks the machines daily.",
+      "kind": "review",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-2"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "daily",
+      "meaningVi": "hằng ngày",
+      "example": "Our technician checks the machines daily.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-2"
+      ]
+    },
+    {
+      "term": "documents",
+      "meaningVi": "tài liệu",
+      "example": "The documents are ready.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-3"
+      ]
+    },
+    {
+      "term": "delivery",
+      "meaningVi": "chuyến giao hàng",
+      "example": "The delivery is late.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-5"
+      ]
+    },
+    {
+      "term": "lobby",
+      "meaningVi": "sảnh",
+      "example": "The lobby is quiet.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--be-or-verb-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "She is ready. / She works.",
+  "examples": [
+    {
+      "text": "The engineer is careful.",
+      "translationVi": "Kỹ sư cẩn thận.",
+      "noteVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+    },
+    {
+      "text": "The engineer tests the motor.",
+      "translationVi": "Kỹ sư kiểm tra động cơ.",
+      "noteVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+    }
+  ],
+  "guided": [
+    {
+      "id": "workday-routines--be-or-verb-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The receptionist _____ busy.",
+      "translationVi": "Busy là tính từ nên cần is.",
+      "solution": "The receptionist is busy.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-1",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "Busy là tính từ nên cần is."
+            },
+            {
+              "id": "b",
+              "text": "works",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Busy là tính từ nên cần is.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "The receptionist _____ busy."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--be-or-verb-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Our technician _____ the machines daily.",
+      "translationVi": "Checks nhận tân ngữ the machines.",
+      "solution": "Our technician checks the machines daily.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-2",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "checks",
+              "explanationVi": "Checks nhận tân ngữ the machines."
+            },
+            {
+              "id": "b",
+              "text": "is",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Checks nhận tân ngữ the machines.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "Our technician _____ the machines daily."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "workday-routines--be-or-verb-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The documents _____ ready.",
+      "translationVi": "Ready diễn tả trạng thái số nhiều.",
+      "solution": "The documents are ready.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-3",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are",
+              "explanationVi": "Ready diễn tả trạng thái số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "work",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Ready diễn tả trạng thái số nhiều.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "The documents _____ ready."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--be-or-verb-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "She _____ at a bank.",
+      "translationVi": "Works at diễn tả nơi làm việc.",
+      "solution": "She works at a bank.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-4",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "works",
+              "explanationVi": "Works at diễn tả nơi làm việc."
+            },
+            {
+              "id": "b",
+              "text": "working",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Works at diễn tả nơi làm việc.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "She _____ at a bank."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--be-or-verb-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The delivery _____ late.",
+      "translationVi": "Late ở đây cần động từ nối is.",
+      "solution": "The delivery is late.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-5",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "Late ở đây cần động từ nối is."
+            },
+            {
+              "id": "b",
+              "text": "are",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Late ở đây cần động từ nối is.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "The delivery _____ late."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--be-or-verb-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "We _____ lunch at noon.",
+      "translationVi": "Have lunch là ăn trưa.",
+      "solution": "We have lunch at noon.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-6",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have",
+              "explanationVi": "Have lunch là ăn trưa."
+            },
+            {
+              "id": "b",
+              "text": "are",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Have lunch là ăn trưa.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "We _____ lunch at noon."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--be-or-verb-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The lobby _____ quiet.",
+      "translationVi": "Quiet là tính từ mô tả sảnh.",
+      "solution": "The lobby is quiet.",
+      "contextFamilyId": "workday-routines--be-or-verb-context-7",
+      "questions": [
+        {
+          "id": "workday-routines--be-or-verb-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "Quiet là tính từ mô tả sảnh."
+            },
+            {
+              "id": "b",
+              "text": "does",
+              "explanationVi": "Lựa chọn này không phù hợp. Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Quiet là tính từ mô tả sảnh.",
+          "hintVi": "Be nối với trạng thái; động từ hành động thường không thêm be trong câu hiện tại đơn.",
+          "evidence": "The lobby _____ quiet."
+        }
+      ]
+    }
+  ]
+}

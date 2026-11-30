@@ -3,13 +3,12 @@
     "id": "linking-texts",
     "stageId": "building",
     "status": "ready",
-    "title": "Liên kết câu và đoạn",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: liên kết câu và đoạn.",
-    "order": 14,
+    "title": "Liên kết các ý",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 1,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Liên kết câu và đoạn.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Liên kết các ý",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "because-so",
@@ -18,94 +17,109 @@
     ],
     "vocabulary": [
       {
-        "term": "agenda",
-        "meaningVi": "chương trình họp",
-        "example": "The agenda lists three topics."
+        "term": "flight",
+        "meaningVi": "chuyến bay",
+        "example": "The flight was canceled, so we booked a train."
       },
       {
-        "term": "minutes",
-        "meaningVi": "biên bản họp",
-        "example": "Please send the minutes after the meeting."
+        "term": "train",
+        "meaningVi": "tàu",
+        "example": "The flight was canceled, so we booked a train."
       },
       {
-        "term": "deadline",
-        "meaningVi": "hạn chót",
-        "example": "The deadline for comments is Friday."
+        "term": "raining",
+        "meaningVi": "đang mưa",
+        "example": "We stayed inside because it was raining."
       },
       {
-        "term": "colleague",
-        "meaningVi": "đồng nghiệp",
-        "example": "A colleague will cover my shift."
+        "term": "items",
+        "meaningVi": "đồ vật",
+        "example": "The bag is small but holds many items."
       },
       {
-        "term": "attachment",
-        "meaningVi": "tệp đính kèm",
-        "example": "The attachment contains the timetable."
+        "term": "price",
+        "meaningVi": "giá",
+        "example": "Although the price is high, the quality is excellent."
       },
       {
-        "term": "approve",
-        "meaningVi": "phê duyệt",
-        "example": "A manager must approve the request."
+        "term": "quality",
+        "meaningVi": "chất lượng",
+        "example": "Although the price is high, the quality is excellent."
       },
       {
-        "term": "revise",
-        "meaningVi": "chỉnh sửa",
-        "example": "We need to revise the final paragraph."
+        "term": "on time",
+        "meaningVi": "đúng giờ",
+        "example": "The road is busy. However, the bus is on time."
       },
       {
-        "term": "confirm",
-        "meaningVi": "xác nhận",
-        "example": "Please confirm your attendance."
+        "term": "scanner",
+        "meaningVi": "máy quét",
+        "example": "The scanner arrived. It works well. It chỉ the scanner"
       },
       {
-        "term": "provisional",
-        "meaningVi": "tạm thời, chưa chốt",
-        "example": "The provisional date may change."
+        "term": "guests",
+        "meaningVi": "khách",
+        "example": "The guests called. They need a taxi. They chỉ the guests"
       },
       {
-        "term": "recurring",
-        "meaningVi": "định kỳ, lặp lại",
-        "example": "Maintenance is a recurring cost."
+        "term": "confusion",
+        "meaningVi": "sự nhầm lẫn",
+        "example": "We changed the date. This caused confusion. This chỉ việc đổi ngày"
       },
       {
-        "term": "email",
-        "meaningVi": "thư điện tử",
-        "example": "I need to write a polite email."
+        "term": "forms",
+        "meaningVi": "biểu mẫu",
+        "example": "The forms are ready. Please sign them. Them chỉ the forms"
       },
       {
-        "term": "subject line",
-        "meaningVi": "dòng tiêu đề",
-        "example": "I need to write a clear subject line."
+        "term": "trainer",
+        "meaningVi": "người đào tạo",
+        "example": "Ms. Lee is our trainer. She starts tomorrow. She chỉ Ms. Lee"
       },
       {
-        "term": "reply",
-        "meaningVi": "trả lời",
-        "example": "I need to reply to a customer's email."
+        "term": "invoice",
+        "meaningVi": "hóa đơn",
+        "example": "I sent an invoice. Did you receive it? It chỉ an invoice"
       },
       {
-        "term": "forward",
-        "meaningVi": "chuyển tiếp",
-        "example": "I need to forward the email to my manager."
+        "term": "tracking number",
+        "meaningVi": "mã theo dõi",
+        "example": "The parcel is late. Its tracking number is AB7. Its chỉ của kiện hàng"
       },
       {
-        "term": "request",
-        "meaningVi": "yêu cầu",
-        "example": "I need to send a request for information."
+        "term": "entrance",
+        "meaningVi": "lối vào",
+        "example": "The entrance is being repaired. It will reopen on Friday.. Please use the rear door."
       },
       {
-        "term": "available",
-        "meaningVi": "có thể tham gia, còn trống",
-        "example": "I need to check who is available tomorrow."
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Your order is ready. You can collect it at the desk.. Bring your receipt."
       },
       {
-        "term": "out of office",
-        "meaningVi": "vắng mặt ở văn phòng",
-        "example": "I need to set an out of office reply."
+        "term": "waiting list",
+        "meaningVi": "danh sách chờ",
+        "example": "The workshop is full. Please join the waiting list.. We will contact you if a place opens."
       },
       {
-        "term": "work from home",
-        "meaningVi": "làm việc tại nhà",
-        "example": "I need to work from home on Fridays."
+        "term": "address",
+        "meaningVi": "địa chỉ",
+        "example": "We have moved offices. Our new address is 8 King Street.. Update your records."
+      },
+      {
+        "term": "stairs",
+        "meaningVi": "cầu thang",
+        "example": "The lift is out of service. Please use the stairs.. We apologize for the inconvenience."
+      },
+      {
+        "term": "payment",
+        "meaningVi": "thanh toán",
+        "example": "Your payment was received. No further payment is required.. Thank you for your purchase."
+      },
+      {
+        "term": "umbrella",
+        "meaningVi": "ô",
+        "example": "The event is outdoors. Please bring an umbrella.. Rain is expected."
       }
     ],
     "strategies": [

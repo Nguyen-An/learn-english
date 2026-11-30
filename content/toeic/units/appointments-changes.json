@@ -3,13 +3,12 @@
     "id": "appointments-changes",
     "stageId": "building",
     "status": "ready",
-    "title": "Lịch hẹn và thay đổi kế hoạch",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: lịch hẹn và thay đổi kế hoạch.",
-    "order": 9,
+    "title": "Lịch hẹn và thay đổi",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 2,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Lịch hẹn và thay đổi kế hoạch.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Lịch hẹn và thay đổi",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "time-prepositions",
@@ -19,103 +18,98 @@
     "vocabulary": [
       {
         "term": "appointment",
-        "meaningVi": "cuộc hẹn",
-        "example": "Your appointment is at ten."
+        "meaningVi": "lịch hẹn",
+        "example": "Our appointment was at 9; it is now at 11. Giờ mới: 11"
       },
       {
-        "term": "reschedule",
-        "meaningVi": "đổi lịch",
-        "example": "Can we reschedule the visit?"
-      },
-      {
-        "term": "enquiry",
-        "meaningVi": "câu hỏi, yêu cầu thông tin",
-        "example": "Send your enquiry to reception."
-      },
-      {
-        "term": "complaint",
-        "meaningVi": "khiếu nại",
-        "example": "We received a complaint about the delay."
-      },
-      {
-        "term": "replacement",
-        "meaningVi": "sản phẩm thay thế",
-        "example": "A replacement will arrive tomorrow."
-      },
-      {
-        "term": "receipt",
-        "meaningVi": "biên lai",
-        "example": "Keep the receipt for your records."
-      },
-      {
-        "term": "assistance",
-        "meaningVi": "sự trợ giúp",
-        "example": "Ask the desk for assistance."
+        "term": "confirmed",
+        "meaningVi": "đã xác nhận",
+        "example": "Your appointment is confirmed for Friday at 3. Lịch hẹn: Friday at 3"
       },
       {
         "term": "available",
-        "meaningVi": "còn chỗ, sẵn có",
-        "example": "A technician is available on Tuesday."
+        "meaningVi": "còn trống",
+        "example": "Is Room 2 available at noon? No, try Room 5. Phòng được gợi ý: Room 5"
       },
       {
-        "term": "waive",
-        "meaningVi": "miễn một khoản phí",
-        "example": "The company agreed to waive the fee."
+        "term": "consultation",
+        "meaningVi": "buổi tư vấn",
+        "example": "Can I book a consultation? We have a slot at 9. Giờ trống: 9"
       },
       {
-        "term": "resolve",
-        "meaningVi": "giải quyết",
-        "example": "The team resolved the booking problem."
+        "term": "attendance",
+        "meaningVi": "sự tham dự",
+        "example": "Please confirm your attendance by email. Cần gửi email xác nhận"
       },
       {
-        "term": "vegetarian",
-        "meaningVi": "chay, không ăn thịt",
-        "example": "I would like to order a vegetarian meal."
+        "term": "suits",
+        "meaningVi": "phù hợp",
+        "example": "I can meet Tuesday or Thursday. Thursday suits me. Ngày chốt: Thursday"
       },
       {
-        "term": "vegan",
-        "meaningVi": "thuần chay",
-        "example": "I would like to choose a vegan dessert."
+        "term": "booking reference",
+        "meaningVi": "mã đặt chỗ",
+        "example": "Your booking reference is BK12. Mã đặt lịch: BK12"
       },
       {
-        "term": "allergy",
-        "meaningVi": "dị ứng",
-        "example": "I would like to mention my nut allergy."
+        "term": "interview",
+        "meaningVi": "phỏng vấn",
+        "example": "The interview is postponed from Monday to Wednesday. Ngày mới: Wednesday"
       },
       {
-        "term": "portion",
-        "meaningVi": "khẩu phần",
-        "example": "I would like to order a smaller portion."
+        "term": "canceled",
+        "meaningVi": "đã hủy",
+        "example": "We canceled the tour. No new date is set. Lịch mới: Chưa có"
       },
       {
-        "term": "takeaway",
-        "meaningVi": "đồ ăn mang đi",
-        "example": "I would like to order a takeaway after work."
+        "term": "call",
+        "meaningVi": "cuộc gọi",
+        "example": "Please move the call from 2 to 4 p.m. Giờ mới: 4 p.m."
       },
       {
-        "term": "refill",
-        "meaningVi": "lần rót thêm",
-        "example": "I would like to ask for a free refill."
+        "term": "seminar",
+        "meaningVi": "hội thảo",
+        "example": "The seminar will start an hour later, at eleven. Giờ mới: eleven"
       },
       {
-        "term": "napkin",
-        "meaningVi": "khăn ăn",
-        "example": "I would like to ask for an extra napkin."
+        "term": "dentist",
+        "meaningVi": "nha sĩ",
+        "example": "Our dentist is ill. We must reschedule. Lý do đổi: bác sĩ bị ốm"
       },
       {
-        "term": "fork",
-        "meaningVi": "nĩa",
-        "example": "I would like to ask for a clean fork."
+        "term": "venue",
+        "meaningVi": "địa điểm",
+        "example": "The venue is unchanged; the start time is 10 instead of 9. Giờ mới: 10"
       },
       {
-        "term": "spoon",
-        "meaningVi": "thìa",
-        "example": "I would like to stir soup with a spoon."
+        "term": "meeting",
+        "meaningVi": "cuộc họp",
+        "example": "The meeting is brought forward from Friday to Thursday. Ngày mới: Thursday"
       },
       {
-        "term": "chopsticks",
-        "meaningVi": "đũa",
-        "example": "I would like to eat noodles with chopsticks."
+        "term": "Room",
+        "meaningVi": "phòng",
+        "example": "The meeting moves from Room 3 to Room 8. Phòng mới: Room 8"
+      },
+      {
+        "term": "delivery",
+        "meaningVi": "giao hàng",
+        "example": "Friday delivery is now on Monday. Ngày mới: Monday"
+      },
+      {
+        "term": "session",
+        "meaningVi": "buổi học",
+        "example": "The session was at noon; it now starts at 1. Giờ cũ: noon"
+      },
+      {
+        "term": "link",
+        "meaningVi": "đường dẫn",
+        "example": "The call remains at 2, but use the new link. Thay đổi: đường dẫn"
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "We moved the visit to Tuesday. Please reply today. Việc cần làm: trả lời hôm nay"
       }
     ],
     "strategies": [

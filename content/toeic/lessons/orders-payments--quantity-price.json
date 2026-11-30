@@ -1,0 +1,320 @@
+{
+  "id": "orders-payments--quantity-price",
+  "unitId": "orders-payments",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Tính số lượng, đơn giá và tổng",
+  "objective": "Tính số lượng, đơn giá và tổng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "countable-nouns",
+    "much-many",
+    "passive-present"
+  ],
+  "vocabulary": [
+    {
+      "term": "mugs",
+      "meaningVi": "cốc",
+      "example": "Four mugs cost $5 each. Total: $20",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-1"
+      ]
+    },
+    {
+      "term": "pens",
+      "meaningVi": "bút",
+      "example": "Ten pens cost $2 each. Total: $20",
+      "kind": "review",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-2"
+      ],
+      "introducedIn": "people-actions--plural-nouns"
+    },
+    {
+      "term": "shipping",
+      "meaningVi": "phí vận chuyển",
+      "example": "Two chairs cost $40 each; shipping is $10. Total: $90",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-3"
+      ]
+    },
+    {
+      "term": "discount",
+      "meaningVi": "giảm giá",
+      "example": "The bill is $100 with a $10 discount. Pay: $90",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-4"
+      ]
+    },
+    {
+      "term": "folders",
+      "meaningVi": "bìa hồ sơ",
+      "example": "Three folders cost $4 each. Total: $12",
+      "kind": "review",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-5"
+      ],
+      "introducedIn": "orders-payments--placing-order"
+    },
+    {
+      "term": "bottles",
+      "meaningVi": "chai",
+      "example": "A pack has 6 bottles. Two packs contain 12 bottles",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-6"
+      ]
+    },
+    {
+      "term": "tax",
+      "meaningVi": "thuế",
+      "example": "The item is $25, including tax. Pay: $25",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--quantity-price-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "unit price × quantity − discount",
+  "examples": [
+    {
+      "text": "Five badges at $4 each cost $20.",
+      "translationVi": "Năm thẻ giá 4 đô mỗi thẻ, tổng 20 đô.",
+      "noteVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+    },
+    {
+      "text": "A $30 charge minus a $5 discount is $25.",
+      "translationVi": "30 đô trừ giảm giá 5 đô còn 25 đô.",
+      "noteVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+    }
+  ],
+  "guided": [
+    {
+      "id": "orders-payments--quantity-price-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Four mugs cost $5 each. Total: _____",
+      "translationVi": "4 nhân 5 bằng 20.",
+      "solution": "Four mugs cost $5 each. Total: $20",
+      "contextFamilyId": "orders-payments--quantity-price-context-1",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$20",
+              "explanationVi": "4 nhân 5 bằng 20."
+            },
+            {
+              "id": "b",
+              "text": "$5",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "4 nhân 5 bằng 20.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "Four mugs cost $5 each. Total: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--quantity-price-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Ten pens cost $2 each. Total: _____",
+      "translationVi": "10 nhân 2 bằng 20.",
+      "solution": "Ten pens cost $2 each. Total: $20",
+      "contextFamilyId": "orders-payments--quantity-price-context-2",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$20",
+              "explanationVi": "10 nhân 2 bằng 20."
+            },
+            {
+              "id": "b",
+              "text": "$12",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "10 nhân 2 bằng 20.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "Ten pens cost $2 each. Total: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "orders-payments--quantity-price-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Two chairs cost $40 each; shipping is $10. Total: _____",
+      "translationVi": "80 tiền ghế cộng 10 giao hàng.",
+      "solution": "Two chairs cost $40 each; shipping is $10. Total: $90",
+      "contextFamilyId": "orders-payments--quantity-price-context-3",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$90",
+              "explanationVi": "80 tiền ghế cộng 10 giao hàng."
+            },
+            {
+              "id": "b",
+              "text": "$80",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "80 tiền ghế cộng 10 giao hàng.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "Two chairs cost $40 each; shipping is $10. Total: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--quantity-price-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The bill is $100 with a $10 discount. Pay: _____",
+      "translationVi": "Trừ 10 từ 100.",
+      "solution": "The bill is $100 with a $10 discount. Pay: $90",
+      "contextFamilyId": "orders-payments--quantity-price-context-4",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$90",
+              "explanationVi": "Trừ 10 từ 100."
+            },
+            {
+              "id": "b",
+              "text": "$110",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Trừ 10 từ 100.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "The bill is $100 with a $10 discount. Pay: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--quantity-price-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Three folders cost $4 each. Total: _____",
+      "translationVi": "3 nhân 4 bằng 12.",
+      "solution": "Three folders cost $4 each. Total: $12",
+      "contextFamilyId": "orders-payments--quantity-price-context-5",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$12",
+              "explanationVi": "3 nhân 4 bằng 12."
+            },
+            {
+              "id": "b",
+              "text": "$7",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "3 nhân 4 bằng 12.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "Three folders cost $4 each. Total: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--quantity-price-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "A pack has 6 bottles. Two packs contain _____",
+      "translationVi": "2 nhân 6 là 12 chai.",
+      "solution": "A pack has 6 bottles. Two packs contain 12 bottles",
+      "contextFamilyId": "orders-payments--quantity-price-context-6",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12 bottles",
+              "explanationVi": "2 nhân 6 là 12 chai."
+            },
+            {
+              "id": "b",
+              "text": "8 bottles",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "2 nhân 6 là 12 chai.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "A pack has 6 bottles. Two packs contain _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--quantity-price-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The item is $25, including tax. Pay: _____",
+      "translationVi": "Giá ghi đã gồm thuế, không tự cộng thêm.",
+      "solution": "The item is $25, including tax. Pay: $25",
+      "contextFamilyId": "orders-payments--quantity-price-context-7",
+      "questions": [
+        {
+          "id": "orders-payments--quantity-price-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$25",
+              "explanationVi": "Giá ghi đã gồm thuế, không tự cộng thêm."
+            },
+            {
+              "id": "b",
+              "text": "$30",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Giá ghi đã gồm thuế, không tự cộng thêm.",
+          "hintVi": "Đọc đơn vị, giá mỗi món và khoản giảm; chỉ tính những khoản được nêu.",
+          "evidence": "The item is $25, including tax. Pay: _____"
+        }
+      ]
+    }
+  ]
+}

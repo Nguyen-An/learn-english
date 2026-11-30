@@ -1,0 +1,319 @@
+{
+  "id": "linking-texts--connectors",
+  "unitId": "linking-texts",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Nối nguyên nhân, kết quả và tương phản",
+  "objective": "Nối nguyên nhân, kết quả và tương phản",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "because-so",
+    "although",
+    "relative-who"
+  ],
+  "vocabulary": [
+    {
+      "term": "flight",
+      "meaningVi": "chuyến bay",
+      "example": "The flight was canceled, so we booked a train.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-1"
+      ]
+    },
+    {
+      "term": "train",
+      "meaningVi": "tàu",
+      "example": "The flight was canceled, so we booked a train.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--connectors-task-1"
+      ],
+      "introducedIn": "workday-routines--routines"
+    },
+    {
+      "term": "raining",
+      "meaningVi": "đang mưa",
+      "example": "We stayed inside because it was raining.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-2"
+      ]
+    },
+    {
+      "term": "items",
+      "meaningVi": "đồ vật",
+      "example": "The bag is small but holds many items.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-3"
+      ]
+    },
+    {
+      "term": "price",
+      "meaningVi": "giá",
+      "example": "Although the price is high, the quality is excellent.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-5"
+      ]
+    },
+    {
+      "term": "quality",
+      "meaningVi": "chất lượng",
+      "example": "Although the price is high, the quality is excellent.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-5"
+      ]
+    },
+    {
+      "term": "on time",
+      "meaningVi": "đúng giờ",
+      "example": "The road is busy. However, the bus is on time.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--connectors-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "because / so / but",
+  "examples": [
+    {
+      "text": "It was snowing, so the event moved indoors.",
+      "translationVi": "Tuyết rơi nên sự kiện chuyển vào trong.",
+      "noteVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+    },
+    {
+      "text": "Although it was cold, the tour continued.",
+      "translationVi": "Dù trời lạnh, tour vẫn tiếp tục.",
+      "noteVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+    }
+  ],
+  "guided": [
+    {
+      "id": "linking-texts--connectors-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The flight was canceled, _____ we booked a train.",
+      "translationVi": "Đặt tàu là kết quả của việc hủy chuyến bay.",
+      "solution": "The flight was canceled, so we booked a train.",
+      "contextFamilyId": "linking-texts--connectors-context-1",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "so",
+              "explanationVi": "Đặt tàu là kết quả của việc hủy chuyến bay."
+            },
+            {
+              "id": "b",
+              "text": "because",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Đặt tàu là kết quả của việc hủy chuyến bay.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "The flight was canceled, _____ we booked a train."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--connectors-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We stayed inside _____ it was raining.",
+      "translationVi": "Mưa là nguyên nhân ở trong nhà.",
+      "solution": "We stayed inside because it was raining.",
+      "contextFamilyId": "linking-texts--connectors-context-2",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "because",
+              "explanationVi": "Mưa là nguyên nhân ở trong nhà."
+            },
+            {
+              "id": "b",
+              "text": "but",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Mưa là nguyên nhân ở trong nhà.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "We stayed inside _____ it was raining."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "linking-texts--connectors-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The bag is small _____ holds many items.",
+      "translationVi": "Nhỏ nhưng chứa nhiều là tương phản.",
+      "solution": "The bag is small but holds many items.",
+      "contextFamilyId": "linking-texts--connectors-context-3",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "but",
+              "explanationVi": "Nhỏ nhưng chứa nhiều là tương phản."
+            },
+            {
+              "id": "b",
+              "text": "so",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Nhỏ nhưng chứa nhiều là tương phản.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "The bag is small _____ holds many items."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--connectors-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The shop was closed, _____ we returned later.",
+      "translationVi": "Quay lại sau là kết quả.",
+      "solution": "The shop was closed, so we returned later.",
+      "contextFamilyId": "linking-texts--connectors-context-4",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "so",
+              "explanationVi": "Quay lại sau là kết quả."
+            },
+            {
+              "id": "b",
+              "text": "although",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Quay lại sau là kết quả.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "The shop was closed, _____ we returned later."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--connectors-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "_____ the price is high, the quality is excellent.",
+      "translationVi": "Although nối hai ý tương phản.",
+      "solution": "Although the price is high, the quality is excellent.",
+      "contextFamilyId": "linking-texts--connectors-context-5",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Although",
+              "explanationVi": "Although nối hai ý tương phản."
+            },
+            {
+              "id": "b",
+              "text": "Because",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Although nối hai ý tương phản.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "_____ the price is high, the quality is excellent."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--connectors-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "I called _____ I needed help.",
+      "translationVi": "Cần giúp là lý do gọi.",
+      "solution": "I called because I needed help.",
+      "contextFamilyId": "linking-texts--connectors-context-6",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "because",
+              "explanationVi": "Cần giúp là lý do gọi."
+            },
+            {
+              "id": "b",
+              "text": "however",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cần giúp là lý do gọi.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "I called _____ I needed help."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--connectors-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The road is busy. _____, the bus is on time.",
+      "translationVi": "However chuyển sang ý trái kỳ vọng.",
+      "solution": "The road is busy. However, the bus is on time.",
+      "contextFamilyId": "linking-texts--connectors-context-7",
+      "questions": [
+        {
+          "id": "linking-texts--connectors-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "However",
+              "explanationVi": "However chuyển sang ý trái kỳ vọng."
+            },
+            {
+              "id": "b",
+              "text": "Because",
+              "explanationVi": "Lựa chọn này không phù hợp. Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "However chuyển sang ý trái kỳ vọng.",
+          "hintVi": "Because nêu nguyên nhân; so nêu kết quả; but/however báo hiệu tương phản.",
+          "evidence": "The road is busy. _____, the bus is on time."
+        }
+      ]
+    }
+  ]
+}

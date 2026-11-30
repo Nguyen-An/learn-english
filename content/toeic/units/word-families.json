@@ -3,13 +3,12 @@
     "id": "word-families",
     "stageId": "building",
     "status": "ready",
-    "title": "Từ loại và họ từ",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: từ loại và họ từ.",
-    "order": 8,
+    "title": "Chọn từ trong câu",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 0,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Từ loại và họ từ.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Chọn từ trong câu",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "adjective-position",
@@ -18,94 +17,109 @@
     ],
     "vocabulary": [
       {
-        "term": "agenda",
-        "meaningVi": "chương trình họp",
-        "example": "The agenda lists three topics."
+        "term": "reservation",
+        "meaningVi": "đặt chỗ",
+        "example": "Please confirm your reservation."
       },
       {
-        "term": "minutes",
-        "meaningVi": "biên bản họp",
-        "example": "Please send the minutes after the meeting."
+        "term": "reliable",
+        "meaningVi": "đáng tin cậy",
+        "example": "We offer reliable service."
       },
       {
-        "term": "deadline",
-        "meaningVi": "hạn chót",
-        "example": "The deadline for comments is Friday."
+        "term": "assistant",
+        "meaningVi": "trợ lý",
+        "example": "The assistant replied quickly."
       },
       {
-        "term": "colleague",
-        "meaningVi": "đồng nghiệp",
-        "example": "A colleague will cover my shift."
+        "term": "shipment",
+        "meaningVi": "lô hàng",
+        "example": "The shipment will arrive tomorrow."
       },
       {
-        "term": "attachment",
-        "meaningVi": "tệp đính kèm",
-        "example": "The attachment contains the timetable."
+        "term": "solution",
+        "meaningVi": "giải pháp",
+        "example": "This is an effective solution."
       },
       {
-        "term": "approve",
-        "meaningVi": "phê duyệt",
-        "example": "A manager must approve the request."
+        "term": "instructions",
+        "meaningVi": "hướng dẫn",
+        "example": "Please read the instructions carefully."
       },
       {
-        "term": "revise",
-        "meaningVi": "chỉnh sửa",
-        "example": "We need to revise the final paragraph."
+        "term": "application",
+        "meaningVi": "đơn đăng ký",
+        "example": "We received your application."
+      },
+      {
+        "term": "delivery",
+        "meaningVi": "giao hàng",
+        "example": "The delivery is scheduled for Monday."
       },
       {
         "term": "confirm",
         "meaningVi": "xác nhận",
-        "example": "Please confirm your attendance."
+        "example": "Please confirm the address."
       },
       {
-        "term": "provisional",
-        "meaningVi": "tạm thời, chưa chốt",
-        "example": "The provisional date may change."
+        "term": "approval",
+        "meaningVi": "phê duyệt",
+        "example": "We need your approval."
       },
       {
-        "term": "recurring",
-        "meaningVi": "định kỳ, lặp lại",
-        "example": "Maintenance is a recurring cost."
+        "term": "efficient",
+        "meaningVi": "hiệu quả",
+        "example": "The new system is efficient."
       },
       {
-        "term": "email",
-        "meaningVi": "thư điện tử",
-        "example": "I need to write a polite email."
+        "term": "equipment",
+        "meaningVi": "thiết bị",
+        "example": "They will inspect the equipment."
       },
       {
-        "term": "subject line",
-        "meaningVi": "dòng tiêu đề",
-        "example": "I need to write a clear subject line."
+        "term": "suggestion",
+        "meaningVi": "đề xuất",
+        "example": "Her suggestion was helpful."
       },
       {
-        "term": "reply",
-        "meaningVi": "trả lời",
-        "example": "I need to reply to a customer's email."
+        "term": "decision",
+        "meaningVi": "quyết định",
+        "example": "The manager made a decision."
       },
       {
-        "term": "forward",
-        "meaningVi": "chuyển tiếp",
-        "example": "I need to forward the email to my manager."
+        "term": "invoice",
+        "meaningVi": "hóa đơn",
+        "example": "The invoice is overdue. Please pay it today."
       },
       {
-        "term": "request",
-        "meaningVi": "yêu cầu",
-        "example": "I need to send a request for information."
+        "term": "notify",
+        "meaningVi": "thông báo",
+        "example": "The meeting was canceled, so we should notify the guests."
       },
       {
-        "term": "available",
-        "meaningVi": "có thể tham gia, còn trống",
-        "example": "I need to check who is available tomorrow."
+        "term": "maintenance",
+        "meaningVi": "bảo trì",
+        "example": "The copier is broken. Contact the maintenance department."
       },
       {
-        "term": "out of office",
-        "meaningVi": "vắng mặt ở văn phòng",
-        "example": "I need to set an out of office reply."
+        "term": "fragile",
+        "meaningVi": "dễ vỡ",
+        "example": "The box is fragile. Handle it carefully."
       },
       {
-        "term": "work from home",
-        "meaningVi": "làm việc tại nhà",
-        "example": "I need to work from home on Fridays."
+        "term": "register",
+        "meaningVi": "đăng ký",
+        "example": "Only ten seats remain. Please register early."
+      },
+      {
+        "term": "expired",
+        "meaningVi": "hết hạn",
+        "example": "Your password has expired. Please reset it."
+      },
+      {
+        "term": "larger",
+        "meaningVi": "lớn hơn",
+        "example": "The room is too small. We need a larger one."
       }
     ],
     "strategies": [

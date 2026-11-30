@@ -1,0 +1,318 @@
+{
+  "id": "people-actions--pointing-existence",
+  "unitId": "people-actions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Giới thiệu người và vật",
+  "objective": "Giới thiệu người và vật",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-continuous",
+    "there-is-are",
+    "noun-plurals"
+  ],
+  "vocabulary": [
+    {
+      "term": "scanner",
+      "meaningVi": "máy quét",
+      "example": "This is the new scanner.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-1"
+      ]
+    },
+    {
+      "term": "spare keys",
+      "meaningVi": "chìa khóa dự phòng",
+      "example": "These are the spare keys.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-2"
+      ]
+    },
+    {
+      "term": "café",
+      "meaningVi": "quán cà phê",
+      "example": "There is a café downstairs.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-3"
+      ]
+    },
+    {
+      "term": "exits",
+      "meaningVi": "lối ra",
+      "example": "There are two exits.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-4"
+      ]
+    },
+    {
+      "term": "supervisor",
+      "meaningVi": "người giám sát",
+      "example": "That is my supervisor.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-5"
+      ]
+    },
+    {
+      "term": "visitor passes",
+      "meaningVi": "thẻ khách",
+      "example": "Those are the visitor passes.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-6"
+      ]
+    },
+    {
+      "term": "message",
+      "meaningVi": "tin nhắn",
+      "example": "There is a message for you.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pointing-existence-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "This is… / These are… / There is…",
+  "examples": [
+    {
+      "text": "That is a suitcase.",
+      "translationVi": "Kia là một va li.",
+      "noteVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+    },
+    {
+      "text": "There are two suitcases.",
+      "translationVi": "Có hai va li.",
+      "noteVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+    }
+  ],
+  "guided": [
+    {
+      "id": "people-actions--pointing-existence-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "_____ is the new scanner.",
+      "translationVi": "Scanner số ít dùng This.",
+      "solution": "This is the new scanner.",
+      "contextFamilyId": "people-actions--pointing-existence-context-1",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "This",
+              "explanationVi": "Scanner số ít dùng This."
+            },
+            {
+              "id": "b",
+              "text": "These",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Scanner số ít dùng This.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "_____ is the new scanner."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pointing-existence-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "_____ are the spare keys.",
+      "translationVi": "Keys số nhiều dùng These.",
+      "solution": "These are the spare keys.",
+      "contextFamilyId": "people-actions--pointing-existence-context-2",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "These",
+              "explanationVi": "Keys số nhiều dùng These."
+            },
+            {
+              "id": "b",
+              "text": "This",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Keys số nhiều dùng These.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "_____ are the spare keys."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "people-actions--pointing-existence-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "There _____ a café downstairs.",
+      "translationVi": "A café là số ít.",
+      "solution": "There is a café downstairs.",
+      "contextFamilyId": "people-actions--pointing-existence-context-3",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "A café là số ít."
+            },
+            {
+              "id": "b",
+              "text": "are",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "A café là số ít.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "There _____ a café downstairs."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pointing-existence-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "There _____ two exits.",
+      "translationVi": "Two exits là số nhiều.",
+      "solution": "There are two exits.",
+      "contextFamilyId": "people-actions--pointing-existence-context-4",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are",
+              "explanationVi": "Two exits là số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "is",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Two exits là số nhiều.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "There _____ two exits."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pointing-existence-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "_____ is my supervisor.",
+      "translationVi": "Một người giám sát dùng That.",
+      "solution": "That is my supervisor.",
+      "contextFamilyId": "people-actions--pointing-existence-context-5",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "That",
+              "explanationVi": "Một người giám sát dùng That."
+            },
+            {
+              "id": "b",
+              "text": "Those",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Một người giám sát dùng That.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "_____ is my supervisor."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pointing-existence-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "_____ are the visitor passes.",
+      "translationVi": "Passes là số nhiều.",
+      "solution": "Those are the visitor passes.",
+      "contextFamilyId": "people-actions--pointing-existence-context-6",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Those",
+              "explanationVi": "Passes là số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "That",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Passes là số nhiều.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "_____ are the visitor passes."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pointing-existence-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "There _____ a message for you.",
+      "translationVi": "A message là số ít.",
+      "solution": "There is a message for you.",
+      "contextFamilyId": "people-actions--pointing-existence-context-7",
+      "questions": [
+        {
+          "id": "people-actions--pointing-existence-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "A message là số ít."
+            },
+            {
+              "id": "b",
+              "text": "are",
+              "explanationVi": "Lựa chọn này không phù hợp. This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "A message là số ít.",
+          "hintVi": "This/that đi với số ít; these/those đi với số nhiều. There is/are diễn tả sự hiện diện.",
+          "evidence": "There _____ a message for you."
+        }
+      ]
+    }
+  ]
+}

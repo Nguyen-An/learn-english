@@ -1,0 +1,319 @@
+{
+  "id": "delivery-support--delivery-time",
+  "unitId": "delivery-support",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Theo dõi thời gian giao hàng",
+  "objective": "Theo dõi thời gian giao hàng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "past-simple",
+    "should-advice",
+    "passive-past"
+  ],
+  "vocabulary": [
+    {
+      "term": "Shipped",
+      "meaningVi": "đã gửi",
+      "example": "Shipped Monday; expected Wednesday. Dự kiến nhận: Wednesday",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-1"
+      ]
+    },
+    {
+      "term": "parcel",
+      "meaningVi": "bưu kiện",
+      "example": "The parcel is in transit. Tình trạng: đang vận chuyển",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-2"
+      ]
+    },
+    {
+      "term": "delayed",
+      "meaningVi": "bị trễ",
+      "example": "Delivery is delayed until Friday. Ngày mới: Friday",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-3"
+      ]
+    },
+    {
+      "term": "courier",
+      "meaningVi": "người giao hàng",
+      "example": "The courier will call before arrival. Trước khi đến sẽ gọi điện",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-4"
+      ]
+    },
+    {
+      "term": "Tracking",
+      "meaningVi": "theo dõi",
+      "example": "Tracking shows delivered at 10. Tình trạng: đã giao",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-5"
+      ]
+    },
+    {
+      "term": "package",
+      "meaningVi": "kiện hàng",
+      "example": "Collect the package from reception after noon. Lấy ở lễ tân",
+      "kind": "review",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-6"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "business days",
+      "meaningVi": "ngày làm việc",
+      "example": "Express shipping takes two business days. Thời lượng: 2 ngày làm việc",
+      "kind": "core",
+      "sourceIds": [
+        "delivery-support--delivery-time-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "shipped → in transit → delivered",
+  "examples": [
+    {
+      "text": "The order shipped yesterday and arrives tomorrow.",
+      "translationVi": "Đơn đã gửi hôm qua, ngày mai đến.",
+      "noteVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+    },
+    {
+      "text": "The package is delayed because of snow.",
+      "translationVi": "Kiện hàng bị trễ vì tuyết.",
+      "noteVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+    }
+  ],
+  "guided": [
+    {
+      "id": "delivery-support--delivery-time-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Shipped Monday; expected Wednesday. Dự kiến nhận: _____",
+      "translationVi": "Expected ghi ngày nhận dự kiến.",
+      "solution": "Shipped Monday; expected Wednesday. Dự kiến nhận: Wednesday",
+      "contextFamilyId": "delivery-support--delivery-time-context-1",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q1",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wednesday",
+              "explanationVi": "Expected ghi ngày nhận dự kiến."
+            },
+            {
+              "id": "b",
+              "text": "Monday",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Expected ghi ngày nhận dự kiến.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "Shipped Monday; expected Wednesday. Dự kiến nhận: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--delivery-time-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The parcel is in transit. Tình trạng: _____",
+      "translationVi": "In transit là đang trên đường.",
+      "solution": "The parcel is in transit. Tình trạng: đang vận chuyển",
+      "contextFamilyId": "delivery-support--delivery-time-context-2",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q2",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đang vận chuyển",
+              "explanationVi": "In transit là đang trên đường."
+            },
+            {
+              "id": "b",
+              "text": "đã nhận",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "In transit là đang trên đường.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "The parcel is in transit. Tình trạng: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "delivery-support--delivery-time-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Delivery is delayed until Friday. Ngày mới: _____",
+      "translationVi": "Until Friday nêu mốc trì hoãn.",
+      "solution": "Delivery is delayed until Friday. Ngày mới: Friday",
+      "contextFamilyId": "delivery-support--delivery-time-context-3",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q3",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Friday",
+              "explanationVi": "Until Friday nêu mốc trì hoãn."
+            },
+            {
+              "id": "b",
+              "text": "Thursday",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Until Friday nêu mốc trì hoãn.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "Delivery is delayed until Friday. Ngày mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--delivery-time-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The courier will call before arrival. Trước khi đến sẽ _____",
+      "translationVi": "Will call là hành động trước khi tới.",
+      "solution": "The courier will call before arrival. Trước khi đến sẽ gọi điện",
+      "contextFamilyId": "delivery-support--delivery-time-context-4",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q4",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gọi điện",
+              "explanationVi": "Will call là hành động trước khi tới."
+            },
+            {
+              "id": "b",
+              "text": "hủy đơn",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Will call là hành động trước khi tới.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "The courier will call before arrival. Trước khi đến sẽ _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--delivery-time-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Tracking shows delivered at 10. Tình trạng: _____",
+      "translationVi": "Delivered là đã giao.",
+      "solution": "Tracking shows delivered at 10. Tình trạng: đã giao",
+      "contextFamilyId": "delivery-support--delivery-time-context-5",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q5",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đã giao",
+              "explanationVi": "Delivered là đã giao."
+            },
+            {
+              "id": "b",
+              "text": "chưa gửi",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Delivered là đã giao.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "Tracking shows delivered at 10. Tình trạng: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--delivery-time-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Collect the package from reception after noon. Lấy ở _____",
+      "translationVi": "From reception chỉ nơi lấy.",
+      "solution": "Collect the package from reception after noon. Lấy ở lễ tân",
+      "contextFamilyId": "delivery-support--delivery-time-context-6",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q6",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lễ tân",
+              "explanationVi": "From reception chỉ nơi lấy."
+            },
+            {
+              "id": "b",
+              "text": "nhà ga",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "From reception chỉ nơi lấy.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "Collect the package from reception after noon. Lấy ở _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--delivery-time-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Express shipping takes two business days. Thời lượng: _____",
+      "translationVi": "Business days là ngày làm việc.",
+      "solution": "Express shipping takes two business days. Thời lượng: 2 ngày làm việc",
+      "contextFamilyId": "delivery-support--delivery-time-context-7",
+      "questions": [
+        {
+          "id": "delivery-support--delivery-time-q7",
+          "prompt": "Chọn thông tin giao hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 ngày làm việc",
+              "explanationVi": "Business days là ngày làm việc."
+            },
+            {
+              "id": "b",
+              "text": "2 tuần",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Business days là ngày làm việc.",
+          "hintVi": "Phân biệt ngày gửi hàng với ngày dự kiến nhận; expected chỉ dự kiến, không phải đã nhận.",
+          "evidence": "Express shipping takes two business days. Thời lượng: _____"
+        }
+      ]
+    }
+  ]
+}

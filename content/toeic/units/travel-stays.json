@@ -4,12 +4,11 @@
     "stageId": "building",
     "status": "ready",
     "title": "Du lịch và lưu trú",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: du lịch và lưu trú.",
-    "order": 13,
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 6,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Du lịch và lưu trú.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Du lịch và lưu trú",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "comparatives",
@@ -18,99 +17,104 @@
     ],
     "vocabulary": [
       {
-        "term": "reservation",
-        "meaningVi": "đặt chỗ",
-        "example": "Your reservation has been confirmed."
+        "term": "Check-in",
+        "meaningVi": "nhận phòng",
+        "example": "Check-in: July 6. Check-out: July 8. Ngày đến: July 6"
+      },
+      {
+        "term": "guests",
+        "meaningVi": "khách",
+        "example": "Reservation for two guests. Số khách: 2"
       },
       {
         "term": "departure",
-        "meaningVi": "sự khởi hành",
-        "example": "Check the departure time before travelling."
+        "meaningVi": "khởi hành",
+        "example": "Train departure: 8:20. Arrival: 10:15. Giờ đi: 8:20"
       },
       {
-        "term": "itinerary",
-        "meaningVi": "lịch trình chuyến đi",
-        "example": "The itinerary includes two site visits."
+        "term": "Booking code",
+        "meaningVi": "mã đặt chỗ",
+        "example": "Booking code: HT45. Mã đặt chỗ: HT45"
+      },
+      {
+        "term": "twin",
+        "meaningVi": "hai giường đơn",
+        "example": "Room type: twin. Loại phòng: hai giường đơn"
+      },
+      {
+        "term": "seat",
+        "meaningVi": "chỗ ngồi",
+        "example": "Your seat is 12A. Chỗ ngồi: 12A"
+      },
+      {
+        "term": "ID",
+        "meaningVi": "giấy tờ tùy thân",
+        "example": "The hotel requires ID at check-in. Cần mang giấy tờ tùy thân"
+      },
+      {
+        "term": "Breakfast",
+        "meaningVi": "bữa sáng",
+        "example": "Breakfast is included in the room rate. Bữa sáng đã gồm trong giá"
+      },
+      {
+        "term": "room rate",
+        "meaningVi": "giá phòng",
+        "example": "Breakfast is included in the room rate. Bữa sáng đã gồm trong giá"
+      },
+      {
+        "term": "lobby",
+        "meaningVi": "sảnh",
+        "example": "Wi-Fi is free in the lobby. Miễn phí tại sảnh"
+      },
+      {
+        "term": "gym",
+        "meaningVi": "phòng tập",
+        "example": "The gym opens at six. Giờ mở: six"
       },
       {
         "term": "shuttle",
         "meaningVi": "xe đưa đón",
-        "example": "The hotel shuttle leaves every hour."
+        "example": "The shuttle is delayed by 30 minutes. Tình trạng: chậm 30 phút"
       },
       {
-        "term": "fare",
-        "meaningVi": "giá vé phương tiện",
-        "example": "The return fare is six dollars."
+        "term": "checkout",
+        "meaningVi": "trả phòng",
+        "example": "Late checkout costs $20. Phí thêm: $20"
       },
       {
-        "term": "accommodation",
-        "meaningVi": "chỗ ở",
-        "example": "Accommodation is included in the package."
+        "term": "towels",
+        "meaningVi": "khăn",
+        "example": "Please request extra towels by phone. Cần gọi để lấy khăn thêm"
       },
       {
-        "term": "extension",
-        "meaningVi": "sự gia hạn",
-        "example": "Ask reception for an extension of your stay."
-      },
-      {
-        "term": "complimentary",
-        "meaningVi": "miễn phí đi kèm",
-        "example": "Guests receive a complimentary breakfast."
-      },
-      {
-        "term": "venue",
-        "meaningVi": "địa điểm tổ chức",
-        "example": "The venue has limited parking."
-      },
-      {
-        "term": "transfer",
-        "meaningVi": "chuyển, nhượng lại",
-        "example": "You may transfer your ticket to a colleague."
-      },
-      {
-        "term": "passport",
-        "meaningVi": "hộ chiếu",
-        "example": "I need to show my passport at the border."
-      },
-      {
-        "term": "boarding pass",
-        "meaningVi": "thẻ lên máy bay",
-        "example": "I need to show my boarding pass at the gate."
+        "term": "flight",
+        "meaningVi": "chuyến bay",
+        "example": "Your flight now leaves at 4, not 3. Giờ mới: 4"
       },
       {
         "term": "gate",
-        "meaningVi": "cửa ra máy bay",
-        "example": "I need to find the departure gate."
+        "meaningVi": "cửa lên máy bay",
+        "example": "The gate changed from B2 to C4. Cửa mới: C4"
       },
       {
-        "term": "luggage",
-        "meaningVi": "hành lý",
-        "example": "I need to collect my luggage after landing."
+        "term": "refund",
+        "meaningVi": "hoàn tiền",
+        "example": "Cancel by Monday for a full refund. Hạn hủy: Monday"
       },
       {
-        "term": "delayed",
-        "meaningVi": "bị hoãn",
-        "example": "I need to check whether the flight is delayed."
+        "term": "upgraded",
+        "meaningVi": "được nâng hạng",
+        "example": "We upgraded you to a larger room at no extra charge. Phí thêm: $0"
       },
       {
-        "term": "terminal",
-        "meaningVi": "nhà ga sân bay",
-        "example": "I need to find the international terminal."
+        "term": "travel dates",
+        "meaningVi": "ngày đi",
+        "example": "Please confirm the new travel dates by email. Cần gửi email xác nhận"
       },
       {
-        "term": "security",
-        "meaningVi": "an ninh",
-        "example": "I need to go through security before boarding."
-      },
-      {
-        "term": "baggage claim",
-        "meaningVi": "khu nhận hành lý",
-        "example": "I need to follow signs to baggage claim."
-      },
-      {
-        "term": "carry-on",
-        "meaningVi": "hành lý xách tay",
-        "example": "I need to pack medicine in my carry-on."
+        "term": "platform",
+        "meaningVi": "sân ga",
+        "example": "The booking remains valid; only the departure platform changed. Thay đổi: sân ga"
       }
     ],
     "strategies": [

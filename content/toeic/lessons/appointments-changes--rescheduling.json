@@ -1,0 +1,320 @@
+{
+  "id": "appointments-changes--rescheduling",
+  "unitId": "appointments-changes",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Hiểu yêu cầu đổi lịch",
+  "objective": "Hiểu yêu cầu đổi lịch",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "permission-requests",
+    "going-to"
+  ],
+  "vocabulary": [
+    {
+      "term": "interview",
+      "meaningVi": "phỏng vấn",
+      "example": "The interview is postponed from Monday to Wednesday. Ngày mới: Wednesday",
+      "kind": "review",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-1"
+      ],
+      "introducedIn": "numbers-calendar--dates-schedules"
+    },
+    {
+      "term": "canceled",
+      "meaningVi": "đã hủy",
+      "example": "We canceled the tour. No new date is set. Lịch mới: Chưa có",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-2"
+      ]
+    },
+    {
+      "term": "call",
+      "meaningVi": "cuộc gọi",
+      "example": "Please move the call from 2 to 4 p.m. Giờ mới: 4 p.m.",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-3"
+      ]
+    },
+    {
+      "term": "seminar",
+      "meaningVi": "hội thảo",
+      "example": "The seminar will start an hour later, at eleven. Giờ mới: eleven",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-4"
+      ]
+    },
+    {
+      "term": "dentist",
+      "meaningVi": "nha sĩ",
+      "example": "Our dentist is ill. We must reschedule. Lý do đổi: bác sĩ bị ốm",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-5"
+      ]
+    },
+    {
+      "term": "venue",
+      "meaningVi": "địa điểm",
+      "example": "The venue has changed to Hall B. Địa điểm mới: Hall B",
+      "kind": "core",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-6"
+      ]
+    },
+    {
+      "term": "meeting",
+      "meaningVi": "cuộc họp",
+      "example": "The meeting is brought forward from Friday to Thursday. Ngày mới: Thursday",
+      "kind": "review",
+      "sourceIds": [
+        "appointments-changes--rescheduling-task-7"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    }
+  ],
+  "explanation": [
+    "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "from old time → to new time",
+  "examples": [
+    {
+      "text": "The lecture is postponed until next week.",
+      "translationVi": "Bài giảng hoãn đến tuần sau.",
+      "noteVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+    },
+    {
+      "text": "The inspection is canceled; no new date is available.",
+      "translationVi": "Đợt kiểm tra bị hủy; chưa có ngày mới.",
+      "noteVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+    }
+  ],
+  "guided": [
+    {
+      "id": "appointments-changes--rescheduling-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The interview is postponed from Monday to Wednesday. Ngày mới: _____",
+      "translationVi": "To Wednesday chỉ lịch mới.",
+      "solution": "The interview is postponed from Monday to Wednesday. Ngày mới: Wednesday",
+      "contextFamilyId": "appointments-changes--rescheduling-context-1",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q1",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wednesday",
+              "explanationVi": "To Wednesday chỉ lịch mới."
+            },
+            {
+              "id": "b",
+              "text": "Monday",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "To Wednesday chỉ lịch mới.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "The interview is postponed from Monday to Wednesday. Ngày mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--rescheduling-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We canceled the tour. No new date is set. Lịch mới: _____",
+      "translationVi": "No new date is set nghĩa chưa chốt lại.",
+      "solution": "We canceled the tour. No new date is set. Lịch mới: Chưa có",
+      "contextFamilyId": "appointments-changes--rescheduling-context-2",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q2",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Chưa có",
+              "explanationVi": "No new date is set nghĩa chưa chốt lại."
+            },
+            {
+              "id": "b",
+              "text": "Ngày mai",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "No new date is set nghĩa chưa chốt lại.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "We canceled the tour. No new date is set. Lịch mới: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "appointments-changes--rescheduling-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Please move the call from 2 to 4 p.m. Giờ mới: _____",
+      "translationVi": "Move from 2 to 4 là đổi sang 4.",
+      "solution": "Please move the call from 2 to 4 p.m. Giờ mới: 4 p.m.",
+      "contextFamilyId": "appointments-changes--rescheduling-context-3",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q3",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "4 p.m.",
+              "explanationVi": "Move from 2 to 4 là đổi sang 4."
+            },
+            {
+              "id": "b",
+              "text": "2 p.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Move from 2 to 4 là đổi sang 4.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "Please move the call from 2 to 4 p.m. Giờ mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--rescheduling-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The seminar will start an hour later, at eleven. Giờ mới: _____",
+      "translationVi": "At eleven ghi rõ giờ mới.",
+      "solution": "The seminar will start an hour later, at eleven. Giờ mới: eleven",
+      "contextFamilyId": "appointments-changes--rescheduling-context-4",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q4",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "eleven",
+              "explanationVi": "At eleven ghi rõ giờ mới."
+            },
+            {
+              "id": "b",
+              "text": "ten",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "At eleven ghi rõ giờ mới.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "The seminar will start an hour later, at eleven. Giờ mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--rescheduling-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Our dentist is ill. We must reschedule. Lý do đổi: _____",
+      "translationVi": "Is ill là bị ốm.",
+      "solution": "Our dentist is ill. We must reschedule. Lý do đổi: bác sĩ bị ốm",
+      "contextFamilyId": "appointments-changes--rescheduling-context-5",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q5",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bác sĩ bị ốm",
+              "explanationVi": "Is ill là bị ốm."
+            },
+            {
+              "id": "b",
+              "text": "khách đến muộn",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Is ill là bị ốm.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "Our dentist is ill. We must reschedule. Lý do đổi: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--rescheduling-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The venue has changed to Hall B. Địa điểm mới: _____",
+      "translationVi": "Changed to chỉ điểm đến mới.",
+      "solution": "The venue has changed to Hall B. Địa điểm mới: Hall B",
+      "contextFamilyId": "appointments-changes--rescheduling-context-6",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q6",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hall B",
+              "explanationVi": "Changed to chỉ điểm đến mới."
+            },
+            {
+              "id": "b",
+              "text": "Hall A",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Changed to chỉ điểm đến mới.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "The venue has changed to Hall B. Địa điểm mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--rescheduling-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The meeting is brought forward from Friday to Thursday. Ngày mới: _____",
+      "translationVi": "Brought forward là chuyển sớm hơn.",
+      "solution": "The meeting is brought forward from Friday to Thursday. Ngày mới: Thursday",
+      "contextFamilyId": "appointments-changes--rescheduling-context-7",
+      "questions": [
+        {
+          "id": "appointments-changes--rescheduling-q7",
+          "prompt": "Chọn thông tin sau thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thursday",
+              "explanationVi": "Brought forward là chuyển sớm hơn."
+            },
+            {
+              "id": "b",
+              "text": "Friday",
+              "explanationVi": "Lựa chọn này không phù hợp. Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Brought forward là chuyển sớm hơn.",
+          "hintVi": "Moved/postponed/rescheduled báo hiệu đổi lịch; canceled là hủy, không tự có lịch mới.",
+          "evidence": "The meeting is brought forward from Friday to Thursday. Ngày mới: _____"
+        }
+      ]
+    }
+  ]
+}

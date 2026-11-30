@@ -1,0 +1,240 @@
+{
+  "id": "short-responses--who-where-when",
+  "unitId": "short-responses",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Trả lời Who, Where, When",
+  "objective": "Trả lời Who, Where, When",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "yes-no-questions",
+    "wh-questions",
+    "choice-questions"
+  ],
+  "vocabulary": [
+    {
+      "term": "tour",
+      "meaningVi": "chuyến tham quan",
+      "example": "Who will lead the tour? Ms. Lee.",
+      "kind": "core",
+      "sourceIds": [
+        "example-3"
+      ]
+    },
+    {
+      "term": "meeting",
+      "meaningVi": "cuộc họp",
+      "example": "Where is the meeting? In Room 4.",
+      "kind": "review",
+      "sourceIds": [
+        "example-4"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "store",
+      "meaningVi": "cửa hàng",
+      "example": "When does the store open? At nine.",
+      "kind": "review",
+      "sourceIds": [
+        "example-5"
+      ],
+      "introducedIn": "numbers-calendar--clock-times"
+    },
+    {
+      "term": "copier",
+      "meaningVi": "máy photocopy",
+      "example": "Who repairs the copier? Our technician.",
+      "kind": "core",
+      "sourceIds": [
+        "example-6"
+      ]
+    },
+    {
+      "term": "park",
+      "meaningVi": "đỗ xe",
+      "example": "Where can I park? Behind the building.",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "deadline",
+      "meaningVi": "hạn chót",
+      "example": "When is the deadline? Friday afternoon.",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "supplies",
+      "meaningVi": "vật tư",
+      "example": "Who ordered the supplies? The office assistant.",
+      "kind": "core",
+      "sourceIds": [
+        "example-9"
+      ]
+    }
+  ],
+  "explanation": [
+    "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "Who → person / Where → place / When → time",
+  "examples": [
+    {
+      "text": "Who is the guide? Mr. Kim.",
+      "translationVi": "Ai là hướng dẫn viên? Ông Kim.",
+      "noteVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "text": "Where is the guide? At the east gate.",
+      "translationVi": "Hướng dẫn viên ở đâu? Tại cổng phía đông.",
+      "noteVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "text": "Who will lead the tour? Ms. Lee.",
+      "translationVi": "Who yêu cầu tên người dẫn tour.",
+      "noteVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "text": "Where is the meeting? In Room 4.",
+      "translationVi": "Where hỏi địa điểm.",
+      "noteVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "text": "When does the store open? At nine.",
+      "translationVi": "cửa hàng",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Who repairs the copier? Our technician.",
+      "translationVi": "máy photocopy",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Where can I park? Behind the building.",
+      "translationVi": "đỗ xe",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "When is the deadline? Friday afternoon.",
+      "translationVi": "hạn chót",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Who ordered the supplies? The office assistant.",
+      "translationVi": "vật tư",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-responses--who-where-when-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Who will lead the tour? _____",
+      "translationVi": "Who yêu cầu tên người dẫn tour.",
+      "solution": "Who will lead the tour? Ms. Lee.",
+      "contextFamilyId": "short-responses--who-where-when-context-1",
+      "questions": [
+        {
+          "id": "short-responses--who-where-when-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ms. Lee.",
+              "explanationVi": "Who yêu cầu tên người dẫn tour."
+            },
+            {
+              "id": "b",
+              "text": "At ten.",
+              "explanationVi": "Lựa chọn này không phù hợp. Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Who yêu cầu tên người dẫn tour.",
+          "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian.",
+          "evidence": "Who will lead the tour? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-responses--who-where-when-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Where is the meeting? _____",
+      "translationVi": "Where hỏi địa điểm.",
+      "solution": "Where is the meeting? In Room 4.",
+      "contextFamilyId": "short-responses--who-where-when-context-2",
+      "questions": [
+        {
+          "id": "short-responses--who-where-when-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "In Room 4.",
+              "explanationVi": "Where hỏi địa điểm."
+            },
+            {
+              "id": "b",
+              "text": "On Monday.",
+              "explanationVi": "Lựa chọn này không phù hợp. Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Where hỏi địa điểm.",
+          "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian.",
+          "evidence": "Where is the meeting? _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-responses--who-where-when-listen-1",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-who-where-when-1",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "id": "short-responses--who-where-when-listen-2",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-who-where-when-2",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "id": "short-responses--who-where-when-listen-3",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-who-where-when-3",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "id": "short-responses--who-where-when-listen-4",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-who-where-when-4",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    },
+    {
+      "id": "short-responses--who-where-when-listen-5",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-who-where-when-5",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Who hỏi người, where hỏi nơi chốn, when hỏi thời gian."
+    }
+  ]
+}

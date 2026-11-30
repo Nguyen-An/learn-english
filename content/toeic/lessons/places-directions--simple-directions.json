@@ -1,0 +1,319 @@
+{
+  "id": "places-directions--simple-directions",
+  "unitId": "places-directions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Hiểu chỉ dẫn ngắn",
+  "objective": "Hiểu chỉ dẫn ngắn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "place-prepositions",
+    "position-prepositions",
+    "movement-prepositions"
+  ],
+  "vocabulary": [
+    {
+      "term": "bank",
+      "meaningVi": "ngân hàng",
+      "example": "Go straight and turn left at the bank. Rẽ về bên trái",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-1"
+      ]
+    },
+    {
+      "term": "lift",
+      "meaningVi": "thang máy",
+      "example": "Take the lift to the third floor. Đến tầng 3",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-2"
+      ]
+    },
+    {
+      "term": "pharmacy",
+      "meaningVi": "hiệu thuốc",
+      "example": "Turn right at the pharmacy. Rẽ tại hiệu thuốc",
+      "kind": "review",
+      "sourceIds": [
+        "places-directions--simple-directions-task-3"
+      ],
+      "introducedIn": "places-directions--relative-position"
+    },
+    {
+      "term": "reception",
+      "meaningVi": "lễ tân",
+      "example": "Walk past the café. Then stop at reception. Điểm cuối: reception",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-4"
+      ]
+    },
+    {
+      "term": "stairs",
+      "meaningVi": "cầu thang",
+      "example": "Use the stairs to reach the second floor. Đi bằng cầu thang bộ",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-5"
+      ]
+    },
+    {
+      "term": "corridor",
+      "meaningVi": "hành lang",
+      "example": "The exit is at the end of the corridor. Lối ra ở cuối hành lang",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-6"
+      ]
+    },
+    {
+      "term": "gate",
+      "meaningVi": "cổng",
+      "example": "Go through the gate, then turn right. Sau cổng: rẽ phải",
+      "kind": "core",
+      "sourceIds": [
+        "places-directions--simple-directions-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "Go straight → turn → destination",
+  "examples": [
+    {
+      "text": "Turn right after the traffic lights.",
+      "translationVi": "Rẽ phải sau đèn giao thông.",
+      "noteVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+    },
+    {
+      "text": "Go to the fifth floor by lift.",
+      "translationVi": "Đi thang máy lên tầng năm.",
+      "noteVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+    }
+  ],
+  "guided": [
+    {
+      "id": "places-directions--simple-directions-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Go straight and turn left at the bank. Rẽ về _____",
+      "translationVi": "Turn left là rẽ trái.",
+      "solution": "Go straight and turn left at the bank. Rẽ về bên trái",
+      "contextFamilyId": "places-directions--simple-directions-context-1",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q1",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bên trái",
+              "explanationVi": "Turn left là rẽ trái."
+            },
+            {
+              "id": "b",
+              "text": "bên phải",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Turn left là rẽ trái.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Go straight and turn left at the bank. Rẽ về _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--simple-directions-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Take the lift to the third floor. Đến tầng _____",
+      "translationVi": "Third là thứ ba.",
+      "solution": "Take the lift to the third floor. Đến tầng 3",
+      "contextFamilyId": "places-directions--simple-directions-context-2",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q2",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "3",
+              "explanationVi": "Third là thứ ba."
+            },
+            {
+              "id": "b",
+              "text": "1",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Third là thứ ba.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Take the lift to the third floor. Đến tầng _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "places-directions--simple-directions-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Turn right at the pharmacy. Rẽ tại _____",
+      "translationVi": "Pharmacy là mốc rẽ.",
+      "solution": "Turn right at the pharmacy. Rẽ tại hiệu thuốc",
+      "contextFamilyId": "places-directions--simple-directions-context-3",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q3",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hiệu thuốc",
+              "explanationVi": "Pharmacy là mốc rẽ."
+            },
+            {
+              "id": "b",
+              "text": "ngân hàng",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Pharmacy là mốc rẽ.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Turn right at the pharmacy. Rẽ tại _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--simple-directions-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Walk past the café. Then stop at reception. Điểm cuối: _____",
+      "translationVi": "Stop at reception là dừng tại lễ tân.",
+      "solution": "Walk past the café. Then stop at reception. Điểm cuối: reception",
+      "contextFamilyId": "places-directions--simple-directions-context-4",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q4",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reception",
+              "explanationVi": "Stop at reception là dừng tại lễ tân."
+            },
+            {
+              "id": "b",
+              "text": "café",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Stop at reception là dừng tại lễ tân.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Walk past the café. Then stop at reception. Điểm cuối: _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--simple-directions-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Use the stairs to reach the second floor. Đi bằng _____",
+      "translationVi": "Stairs là cầu thang bộ.",
+      "solution": "Use the stairs to reach the second floor. Đi bằng cầu thang bộ",
+      "contextFamilyId": "places-directions--simple-directions-context-5",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q5",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cầu thang bộ",
+              "explanationVi": "Stairs là cầu thang bộ."
+            },
+            {
+              "id": "b",
+              "text": "thang máy",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Stairs là cầu thang bộ.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Use the stairs to reach the second floor. Đi bằng _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--simple-directions-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The exit is at the end of the corridor. Lối ra ở _____",
+      "translationVi": "At the end là ở cuối.",
+      "solution": "The exit is at the end of the corridor. Lối ra ở cuối hành lang",
+      "contextFamilyId": "places-directions--simple-directions-context-6",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q6",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cuối hành lang",
+              "explanationVi": "At the end là ở cuối."
+            },
+            {
+              "id": "b",
+              "text": "giữa phòng",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "At the end là ở cuối.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "The exit is at the end of the corridor. Lối ra ở _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--simple-directions-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Go through the gate, then turn right. Sau cổng: _____",
+      "translationVi": "Then chỉ bước tiếp theo.",
+      "solution": "Go through the gate, then turn right. Sau cổng: rẽ phải",
+      "contextFamilyId": "places-directions--simple-directions-context-7",
+      "questions": [
+        {
+          "id": "places-directions--simple-directions-q7",
+          "prompt": "Chọn thông tin trong chỉ dẫn.",
+          "options": [
+            {
+              "id": "a",
+              "text": "rẽ phải",
+              "explanationVi": "Then chỉ bước tiếp theo."
+            },
+            {
+              "id": "b",
+              "text": "rẽ trái",
+              "explanationVi": "Lựa chọn này không phù hợp. Theo dõi từng động tác và điểm kết thúc; left/right khác nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Then chỉ bước tiếp theo.",
+          "hintVi": "Theo dõi từng động tác và điểm kết thúc; left/right khác nhau.",
+          "evidence": "Go through the gate, then turn right. Sau cổng: _____"
+        }
+      ]
+    }
+  ]
+}

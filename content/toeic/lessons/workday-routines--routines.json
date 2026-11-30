@@ -1,0 +1,309 @@
+{
+  "id": "workday-routines--routines",
+  "unitId": "workday-routines",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Nói về lịch làm việc thường lệ",
+  "objective": "Nói về lịch làm việc thường lệ",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-simple-verbs",
+    "present-contrast",
+    "frequency-adverbs"
+  ],
+  "vocabulary": [
+    {
+      "term": "shop",
+      "meaningVi": "cửa hàng",
+      "example": "The shop opens at nine every day.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-1"
+      ]
+    },
+    {
+      "term": "stock",
+      "meaningVi": "hàng tồn",
+      "example": "We check stock every Monday.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-2"
+      ]
+    },
+    {
+      "term": "train",
+      "meaningVi": "tàu",
+      "example": "He takes the train to work.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-3"
+      ]
+    },
+    {
+      "term": "orders",
+      "meaningVi": "đơn hàng",
+      "example": "They receive orders online.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-4"
+      ]
+    },
+    {
+      "term": "cleaner",
+      "meaningVi": "nhân viên vệ sinh",
+      "example": "The cleaner washes the floor each evening.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-5"
+      ]
+    },
+    {
+      "term": "team",
+      "meaningVi": "nhóm",
+      "example": "Our team meets at ten on Fridays.",
+      "kind": "core",
+      "sourceIds": [
+        "workday-routines--routines-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "She opens… / They open…",
+  "examples": [
+    {
+      "text": "The café serves breakfast daily.",
+      "translationVi": "Quán phục vụ bữa sáng hằng ngày.",
+      "noteVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+    },
+    {
+      "text": "We start work at eight.",
+      "translationVi": "Chúng tôi bắt đầu làm lúc tám giờ.",
+      "noteVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+    }
+  ],
+  "guided": [
+    {
+      "id": "workday-routines--routines-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The shop _____ at nine every day.",
+      "translationVi": "The shop là số ít; opens nói lịch thường lệ.",
+      "solution": "The shop opens at nine every day.",
+      "contextFamilyId": "workday-routines--routines-context-1",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "opens",
+              "explanationVi": "The shop là số ít; opens nói lịch thường lệ."
+            },
+            {
+              "id": "b",
+              "text": "open",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "The shop là số ít; opens nói lịch thường lệ.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "The shop _____ at nine every day."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--routines-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We _____ stock every Monday.",
+      "translationVi": "We dùng check nguyên mẫu.",
+      "solution": "We check stock every Monday.",
+      "contextFamilyId": "workday-routines--routines-context-2",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "check",
+              "explanationVi": "We dùng check nguyên mẫu."
+            },
+            {
+              "id": "b",
+              "text": "checks",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "We dùng check nguyên mẫu.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "We _____ stock every Monday."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "workday-routines--routines-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "He _____ the train to work.",
+      "translationVi": "He đi với takes.",
+      "solution": "He takes the train to work.",
+      "contextFamilyId": "workday-routines--routines-context-3",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "takes",
+              "explanationVi": "He đi với takes."
+            },
+            {
+              "id": "b",
+              "text": "take",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "He đi với takes.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "He _____ the train to work."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--routines-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "They _____ orders online.",
+      "translationVi": "They dùng receive.",
+      "solution": "They receive orders online.",
+      "contextFamilyId": "workday-routines--routines-context-4",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "receive",
+              "explanationVi": "They dùng receive."
+            },
+            {
+              "id": "b",
+              "text": "receives",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "They dùng receive.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "They _____ orders online."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--routines-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The cleaner _____ the floor each evening.",
+      "translationVi": "Chủ ngữ số ít dùng washes.",
+      "solution": "The cleaner washes the floor each evening.",
+      "contextFamilyId": "workday-routines--routines-context-5",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "washes",
+              "explanationVi": "Chủ ngữ số ít dùng washes."
+            },
+            {
+              "id": "b",
+              "text": "wash",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Chủ ngữ số ít dùng washes.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "The cleaner _____ the floor each evening."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--routines-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "I _____ emails before lunch.",
+      "translationVi": "I đi với answer.",
+      "solution": "I answer emails before lunch.",
+      "contextFamilyId": "workday-routines--routines-context-6",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "answer",
+              "explanationVi": "I đi với answer."
+            },
+            {
+              "id": "b",
+              "text": "answers",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "I đi với answer.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "I _____ emails before lunch."
+        }
+      ]
+    },
+    {
+      "id": "workday-routines--routines-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Our team _____ at ten on Fridays.",
+      "translationVi": "Our team ở đây xem như một đơn vị số ít.",
+      "solution": "Our team meets at ten on Fridays.",
+      "contextFamilyId": "workday-routines--routines-context-7",
+      "questions": [
+        {
+          "id": "workday-routines--routines-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "meets",
+              "explanationVi": "Our team ở đây xem như một đơn vị số ít."
+            },
+            {
+              "id": "b",
+              "text": "meet",
+              "explanationVi": "Lựa chọn này không phù hợp. Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Our team ở đây xem như một đơn vị số ít.",
+          "hintVi": "Hiện tại đơn diễn tả thói quen. He/she/it thường thêm s/es vào động từ.",
+          "evidence": "Our team _____ at ten on Fridays."
+        }
+      ]
+    }
+  ]
+}

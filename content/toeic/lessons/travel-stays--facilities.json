@@ -1,0 +1,319 @@
+{
+  "id": "travel-stays--facilities",
+  "unitId": "travel-stays",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Hiểu tiện ích và yêu cầu lưu trú",
+  "objective": "Hiểu tiện ích và yêu cầu lưu trú",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "comparatives",
+    "permission-requests",
+    "prepositions-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "Breakfast",
+      "meaningVi": "bữa sáng",
+      "example": "Breakfast is included in the room rate. Bữa sáng đã gồm trong giá",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-1"
+      ]
+    },
+    {
+      "term": "room rate",
+      "meaningVi": "giá phòng",
+      "example": "Breakfast is included in the room rate. Bữa sáng đã gồm trong giá",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-1"
+      ]
+    },
+    {
+      "term": "lobby",
+      "meaningVi": "sảnh",
+      "example": "Wi-Fi is free in the lobby. Miễn phí tại sảnh",
+      "kind": "review",
+      "sourceIds": [
+        "travel-stays--facilities-task-2"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "gym",
+      "meaningVi": "phòng tập",
+      "example": "The gym opens at six. Giờ mở: six",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-3"
+      ]
+    },
+    {
+      "term": "shuttle",
+      "meaningVi": "xe đưa đón",
+      "example": "Airport shuttle: book at reception. Đặt xe tại lễ tân",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-4"
+      ]
+    },
+    {
+      "term": "checkout",
+      "meaningVi": "trả phòng",
+      "example": "Late checkout costs $20. Phí thêm: $20",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-5"
+      ]
+    },
+    {
+      "term": "towels",
+      "meaningVi": "khăn",
+      "example": "Please request extra towels by phone. Cần gọi để lấy khăn thêm",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--facilities-task-6"
+      ]
+    }
+  ],
+  "explanation": [
+    "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "included / available / extra fee",
+  "examples": [
+    {
+      "text": "The room rate includes internet access.",
+      "translationVi": "Giá phòng gồm truy cập internet.",
+      "noteVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+    },
+    {
+      "text": "The laundry service costs extra.",
+      "translationVi": "Dịch vụ giặt là tính thêm.",
+      "noteVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+    }
+  ],
+  "guided": [
+    {
+      "id": "travel-stays--facilities-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Breakfast is included in the room rate. Bữa sáng _____",
+      "translationVi": "Included nghĩa là đã bao gồm.",
+      "solution": "Breakfast is included in the room rate. Bữa sáng đã gồm trong giá",
+      "contextFamilyId": "travel-stays--facilities-context-1",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q1",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đã gồm trong giá",
+              "explanationVi": "Included nghĩa là đã bao gồm."
+            },
+            {
+              "id": "b",
+              "text": "luôn trả thêm",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Included nghĩa là đã bao gồm.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "Breakfast is included in the room rate. Bữa sáng _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--facilities-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Wi-Fi is free in the lobby. Miễn phí tại _____",
+      "translationVi": "In the lobby giới hạn địa điểm.",
+      "solution": "Wi-Fi is free in the lobby. Miễn phí tại sảnh",
+      "contextFamilyId": "travel-stays--facilities-context-2",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q2",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sảnh",
+              "explanationVi": "In the lobby giới hạn địa điểm."
+            },
+            {
+              "id": "b",
+              "text": "mọi nơi trong thành phố",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "In the lobby giới hạn địa điểm.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "Wi-Fi is free in the lobby. Miễn phí tại _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "travel-stays--facilities-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The gym opens at six. Giờ mở: _____",
+      "translationVi": "Opens at six nêu giờ mở.",
+      "solution": "The gym opens at six. Giờ mở: six",
+      "contextFamilyId": "travel-stays--facilities-context-3",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q3",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "six",
+              "explanationVi": "Opens at six nêu giờ mở."
+            },
+            {
+              "id": "b",
+              "text": "seven",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Opens at six nêu giờ mở.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "The gym opens at six. Giờ mở: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--facilities-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Airport shuttle: book at reception. Đặt xe tại _____",
+      "translationVi": "Book at reception là nơi đặt.",
+      "solution": "Airport shuttle: book at reception. Đặt xe tại lễ tân",
+      "contextFamilyId": "travel-stays--facilities-context-4",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q4",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lễ tân",
+              "explanationVi": "Book at reception là nơi đặt."
+            },
+            {
+              "id": "b",
+              "text": "nhà ga",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Book at reception là nơi đặt.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "Airport shuttle: book at reception. Đặt xe tại _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--facilities-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Late checkout costs $20. Phí thêm: _____",
+      "translationVi": "Costs $20 chỉ khoản phải trả thêm.",
+      "solution": "Late checkout costs $20. Phí thêm: $20",
+      "contextFamilyId": "travel-stays--facilities-context-5",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q5",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$20",
+              "explanationVi": "Costs $20 chỉ khoản phải trả thêm."
+            },
+            {
+              "id": "b",
+              "text": "$0",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Costs $20 chỉ khoản phải trả thêm.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "Late checkout costs $20. Phí thêm: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--facilities-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Please request extra towels by phone. Cần gọi để lấy _____",
+      "translationVi": "Extra towels là khăn bổ sung.",
+      "solution": "Please request extra towels by phone. Cần gọi để lấy khăn thêm",
+      "contextFamilyId": "travel-stays--facilities-context-6",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q6",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "khăn thêm",
+              "explanationVi": "Extra towels là khăn bổ sung."
+            },
+            {
+              "id": "b",
+              "text": "vé tàu",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Extra towels là khăn bổ sung.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "Please request extra towels by phone. Cần gọi để lấy _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--facilities-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The pool is closed for maintenance. Lý do đóng: _____",
+      "translationVi": "For maintenance là để bảo trì.",
+      "solution": "The pool is closed for maintenance. Lý do đóng: bảo trì",
+      "contextFamilyId": "travel-stays--facilities-context-7",
+      "questions": [
+        {
+          "id": "travel-stays--facilities-q7",
+          "prompt": "Chọn thông tin dịch vụ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bảo trì",
+              "explanationVi": "For maintenance là để bảo trì."
+            },
+            {
+              "id": "b",
+              "text": "hết vé",
+              "explanationVi": "Lựa chọn này không phù hợp. Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "For maintenance là để bảo trì.",
+          "hintVi": "Included là đã gồm trong giá; extra fee là phí thêm. Kiểm tra thời gian và nơi cung cấp dịch vụ.",
+          "evidence": "The pool is closed for maintenance. Lý do đóng: _____"
+        }
+      ]
+    }
+  ]
+}

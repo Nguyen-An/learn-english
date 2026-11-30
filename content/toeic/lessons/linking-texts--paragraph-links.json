@@ -1,0 +1,323 @@
+{
+  "id": "linking-texts--paragraph-links",
+  "unitId": "linking-texts",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Theo dõi ý trong đoạn ngắn",
+  "objective": "Theo dõi ý trong đoạn ngắn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "because-so",
+    "although",
+    "relative-who"
+  ],
+  "vocabulary": [
+    {
+      "term": "entrance",
+      "meaningVi": "lối vào",
+      "example": "The entrance is being repaired. It will reopen on Friday.. Please use the rear door.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-1"
+      ],
+      "introducedIn": "places-directions--relative-position"
+    },
+    {
+      "term": "receipt",
+      "meaningVi": "biên lai",
+      "example": "Your order is ready. You can collect it at the desk.. Bring your receipt.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-2"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "waiting list",
+      "meaningVi": "danh sách chờ",
+      "example": "The workshop is full. Please join the waiting list.. We will contact you if a place opens.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-3"
+      ]
+    },
+    {
+      "term": "address",
+      "meaningVi": "địa chỉ",
+      "example": "We have moved offices. Our new address is 8 King Street.. Update your records.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-4"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "stairs",
+      "meaningVi": "cầu thang",
+      "example": "The lift is out of service. Please use the stairs.. We apologize for the inconvenience.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-5"
+      ],
+      "introducedIn": "places-directions--simple-directions"
+    },
+    {
+      "term": "payment",
+      "meaningVi": "thanh toán",
+      "example": "Your payment was received. No further payment is required.. Thank you for your purchase.",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-6"
+      ]
+    },
+    {
+      "term": "umbrella",
+      "meaningVi": "ô",
+      "example": "The event is outdoors. Please bring an umbrella.. Rain is expected.",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--paragraph-links-task-7"
+      ],
+      "introducedIn": "people-actions--plural-nouns"
+    }
+  ],
+  "explanation": [
+    "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "topic → detail → action",
+  "examples": [
+    {
+      "text": "The room is unavailable. Please choose another date.",
+      "translationVi": "Phòng không còn trống. Hãy chọn ngày khác.",
+      "noteVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+    },
+    {
+      "text": "Your subscription expires soon. Renew it online.",
+      "translationVi": "Đăng ký sắp hết hạn. Hãy gia hạn trực tuyến.",
+      "noteVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+    }
+  ],
+  "guided": [
+    {
+      "id": "linking-texts--paragraph-links-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The entrance is being repaired. _____. Please use the rear door.",
+      "translationVi": "Câu nói khi mở lại lối vào liên kết với việc sửa.",
+      "solution": "The entrance is being repaired. It will reopen on Friday.. Please use the rear door.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-1",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "It will reopen on Friday.",
+              "explanationVi": "Câu nói khi mở lại lối vào liên kết với việc sửa."
+            },
+            {
+              "id": "b",
+              "text": "Lunch costs $8.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Câu nói khi mở lại lối vào liên kết với việc sửa.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "The entrance is being repaired. _____. Please use the rear door."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--paragraph-links-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Your order is ready. _____. Bring your receipt.",
+      "translationVi": "Câu nhận hàng nối với order và receipt.",
+      "solution": "Your order is ready. You can collect it at the desk.. Bring your receipt.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-2",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "You can collect it at the desk.",
+              "explanationVi": "Câu nhận hàng nối với order và receipt."
+            },
+            {
+              "id": "b",
+              "text": "The hotel has a pool.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Câu nhận hàng nối với order và receipt.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "Your order is ready. _____. Bring your receipt."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "linking-texts--paragraph-links-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The workshop is full. _____. We will contact you if a place opens.",
+      "translationVi": "Danh sách chờ phù hợp khi hết chỗ.",
+      "solution": "The workshop is full. Please join the waiting list.. We will contact you if a place opens.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-3",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Please join the waiting list.",
+              "explanationVi": "Danh sách chờ phù hợp khi hết chỗ."
+            },
+            {
+              "id": "b",
+              "text": "Please park behind the bank.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Danh sách chờ phù hợp khi hết chỗ.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "The workshop is full. _____. We will contact you if a place opens."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--paragraph-links-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "We have moved offices. _____. Update your records.",
+      "translationVi": "Địa chỉ mới giải thích yêu cầu cập nhật.",
+      "solution": "We have moved offices. Our new address is 8 King Street.. Update your records.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-4",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Our new address is 8 King Street.",
+              "explanationVi": "Địa chỉ mới giải thích yêu cầu cập nhật."
+            },
+            {
+              "id": "b",
+              "text": "The train leaves at six.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Địa chỉ mới giải thích yêu cầu cập nhật.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "We have moved offices. _____. Update your records."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--paragraph-links-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The lift is out of service. _____. We apologize for the inconvenience.",
+      "translationVi": "Chỉ dẫn cầu thang liên quan thang máy hỏng.",
+      "solution": "The lift is out of service. Please use the stairs.. We apologize for the inconvenience.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-5",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Please use the stairs.",
+              "explanationVi": "Chỉ dẫn cầu thang liên quan thang máy hỏng."
+            },
+            {
+              "id": "b",
+              "text": "Your invoice is attached.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Chỉ dẫn cầu thang liên quan thang máy hỏng.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "The lift is out of service. _____. We apologize for the inconvenience."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--paragraph-links-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Your payment was received. _____. Thank you for your purchase.",
+      "translationVi": "Không cần trả thêm nối với thanh toán đã nhận.",
+      "solution": "Your payment was received. No further payment is required.. Thank you for your purchase.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-6",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "No further payment is required.",
+              "explanationVi": "Không cần trả thêm nối với thanh toán đã nhận."
+            },
+            {
+              "id": "b",
+              "text": "The meeting room is upstairs.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Không cần trả thêm nối với thanh toán đã nhận.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "Your payment was received. _____. Thank you for your purchase."
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--paragraph-links-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The event is outdoors. _____. Rain is expected.",
+      "translationVi": "Ô phù hợp sự kiện ngoài trời có mưa.",
+      "solution": "The event is outdoors. Please bring an umbrella.. Rain is expected.",
+      "contextFamilyId": "linking-texts--paragraph-links-context-7",
+      "questions": [
+        {
+          "id": "linking-texts--paragraph-links-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Please bring an umbrella.",
+              "explanationVi": "Ô phù hợp sự kiện ngoài trời có mưa."
+            },
+            {
+              "id": "b",
+              "text": "Please print the invoice.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Ô phù hợp sự kiện ngoài trời có mưa.",
+          "hintVi": "Đọc câu trước và sau chỗ trống để chọn ý liên kết; tránh câu lạc chủ đề.",
+          "evidence": "The event is outdoors. _____. Rain is expected."
+        }
+      ]
+    }
+  ]
+}

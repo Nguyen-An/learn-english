@@ -1,12 +1,14 @@
+import {canAccessStage} from './access';
 import {useEffect,useRef,useState} from 'react';
 import {Link,useNavigate} from 'react-router-dom';
 import type {ToeicGroup} from './schema';
 import {optionOrders,saveToeicResult,type ToeicResult} from './selection';
 import {parts} from './content';
 export function SourceView({group,showTranscript=false,feedback=false}:{group:ToeicGroup;showTranscript?:boolean;feedback?:boolean}){
+ if(!canAccessStage(group.stageId))return <p>Chặng này đang tạm khóa.</p>;
  return <div className="toeic-sources">{group.image&&<figure><img src={group.image.src} alt={group.image.alt}/><figcaption>Hình minh họa biên soạn cho luyện tập; không phải ảnh đề thi.</figcaption>{feedback&&<p>{group.image.description}</p>}</figure>}{group.documents.map(d=><article className={'toeic-document '+d.kind} key={d.id}><h3>{d.title}</h3><p>{feedback&&group.part===6?d.body.replace(/\[\[(\d+)\]\]/g,(_,n)=>{const q=group.questions[Number(n)-1];return q?.options.find(o=>o.id===q.correctOptionId)?.text??_;}):feedback&&group.part===5?d.body.replace('_____',group.questions[0].options.find(o=>o.id===group.questions[0].correctOptionId)?.text??'_____'):d.body}</p></article>)}{showTranscript&&group.audio&&<details open={feedback}><summary>Transcript và giải thích nội dung</summary><p className="toeic-transcript">{group.audio.transcript}</p><p className="muted">{group.audio.translationVi}</p></details>}</div>;
 }
-export function ToeicSession({groups,mode,diagnostic=false,onExit}:{groups:ToeicGroup[];mode:'learn'|'timed';diagnostic?:boolean;onExit:()=>void}){
+function OpenToeicSession({groups,mode,diagnostic=false,onExit}:{groups:ToeicGroup[];mode:'learn'|'timed';diagnostic?:boolean;onExit:()=>void}){
  const navigate=useNavigate();const [index,setIndex]=useState(0),[answers,setAnswers]=useState<Record<string,string>>({}),[checked,setChecked]=useState(false),[elapsed,setElapsed]=useState(0),[askFinish,setAskFinish]=useState(false);
  const [played,setPlayed]=useState(false),[audioError,setAudioError]=useState(''),[playing,setPlaying]=useState(false);
  const audio=useRef<HTMLAudioElement>(null),heading=useRef<HTMLHeadingElement>(null),finished=useRef(false),started=useRef(Date.now()),answerRef=useRef(answers);
@@ -28,3 +30,5 @@ export function ToeicSession({groups,mode,diagnostic=false,onExit}:{groups:Toeic
  {askFinish&&<section className="toeic-confirm" onKeyDown={e=>{if(e.key==='Escape'){setAskFinish(false);return;}if(e.key==='Tab'){const buttons=e.currentTarget.querySelectorAll<HTMLButtonElement>('button');const first=buttons[0],last=buttons[buttons.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}}} role="dialog" aria-modal="true" aria-label="Kết thúc lượt TOEIC"><h2>Kết thúc và xem kết quả?</h2><p>Câu chưa trả lời được ghi nhận riêng. Bạn có thể ở lại để làm tiếp.</p><button className="button primary" onClick={()=>finish()}>Kết thúc và chấm bài</button><button className="button secondary" autoFocus onClick={()=>setAskFinish(false)}>Tiếp tục làm</button></section>}
  </div>;
 }
+
+export function ToeicSession(props:Parameters<typeof OpenToeicSession>[0]){if(props.groups.some(g=>!canAccessStage(g.stageId)))return <div className="wrap inner"><h1>Chặng này đang tạm khóa</h1><Link to="/toeic">Về lộ trình</Link></div>;return <OpenToeicSession {...props}/>;}

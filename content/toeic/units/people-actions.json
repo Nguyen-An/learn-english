@@ -3,13 +3,12 @@
     "id": "people-actions",
     "stageId": "foundation",
     "status": "ready",
-    "title": "Người, đồ vật và hành động",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: người, đồ vật và hành động.",
+    "title": "Người, vật và số lượng",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
     "order": 1,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Người, đồ vật và hành động.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Người, vật và số lượng",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "present-continuous",
@@ -18,94 +17,109 @@
     ],
     "vocabulary": [
       {
-        "term": "agenda",
-        "meaningVi": "chương trình họp",
-        "example": "The agenda lists three topics."
+        "term": "chairs",
+        "meaningVi": "ghế",
+        "example": "We need two chairs."
       },
       {
-        "term": "minutes",
-        "meaningVi": "biên bản họp",
-        "example": "Please send the minutes after the meeting."
+        "term": "folder",
+        "meaningVi": "bìa hồ sơ",
+        "example": "There is a folder on the desk."
       },
       {
-        "term": "deadline",
-        "meaningVi": "hạn chót",
-        "example": "The deadline for comments is Friday."
+        "term": "pens",
+        "meaningVi": "bút",
+        "example": "Please bring three pens."
+      },
+      {
+        "term": "umbrella",
+        "meaningVi": "ô",
+        "example": "She has an umbrella."
+      },
+      {
+        "term": "rooms",
+        "meaningVi": "phòng",
+        "example": "The hotel has four rooms."
+      },
+      {
+        "term": "sandwich",
+        "meaningVi": "bánh mì kẹp",
+        "example": "I ordered one sandwich."
+      },
+      {
+        "term": "visitors",
+        "meaningVi": "khách",
+        "example": "Six visitors are waiting."
+      },
+      {
+        "term": "front desk",
+        "meaningVi": "quầy lễ tân",
+        "example": "They work at the front desk."
+      },
+      {
+        "term": "badge",
+        "meaningVi": "thẻ nhân viên",
+        "example": "This is my badge."
+      },
+      {
+        "term": "office",
+        "meaningVi": "văn phòng",
+        "example": "Our office is upstairs."
+      },
+      {
+        "term": "parcels",
+        "meaningVi": "bưu kiện",
+        "example": "We deliver the parcels."
+      },
+      {
+        "term": "reservation",
+        "meaningVi": "đặt chỗ",
+        "example": "Please check your reservation."
       },
       {
         "term": "colleague",
         "meaningVi": "đồng nghiệp",
-        "example": "A colleague will cover my shift."
+        "example": "Her colleague is on leave."
       },
       {
-        "term": "attachment",
-        "meaningVi": "tệp đính kèm",
-        "example": "The attachment contains the timetable."
+        "term": "employees",
+        "meaningVi": "nhân viên",
+        "example": "They are new employees."
       },
       {
-        "term": "approve",
-        "meaningVi": "phê duyệt",
-        "example": "A manager must approve the request."
+        "term": "scanner",
+        "meaningVi": "máy quét",
+        "example": "This is the new scanner."
       },
       {
-        "term": "revise",
-        "meaningVi": "chỉnh sửa",
-        "example": "We need to revise the final paragraph."
+        "term": "spare keys",
+        "meaningVi": "chìa khóa dự phòng",
+        "example": "These are the spare keys."
       },
       {
-        "term": "confirm",
-        "meaningVi": "xác nhận",
-        "example": "Please confirm your attendance."
+        "term": "café",
+        "meaningVi": "quán cà phê",
+        "example": "There is a café downstairs."
       },
       {
-        "term": "provisional",
-        "meaningVi": "tạm thời, chưa chốt",
-        "example": "The provisional date may change."
+        "term": "exits",
+        "meaningVi": "lối ra",
+        "example": "There are two exits."
       },
       {
-        "term": "recurring",
-        "meaningVi": "định kỳ, lặp lại",
-        "example": "Maintenance is a recurring cost."
+        "term": "supervisor",
+        "meaningVi": "người giám sát",
+        "example": "That is my supervisor."
       },
       {
-        "term": "email",
-        "meaningVi": "thư điện tử",
-        "example": "I need to write a polite email."
+        "term": "visitor passes",
+        "meaningVi": "thẻ khách",
+        "example": "Those are the visitor passes."
       },
       {
-        "term": "subject line",
-        "meaningVi": "dòng tiêu đề",
-        "example": "I need to write a clear subject line."
-      },
-      {
-        "term": "reply",
-        "meaningVi": "trả lời",
-        "example": "I need to reply to a customer's email."
-      },
-      {
-        "term": "forward",
-        "meaningVi": "chuyển tiếp",
-        "example": "I need to forward the email to my manager."
-      },
-      {
-        "term": "request",
-        "meaningVi": "yêu cầu",
-        "example": "I need to send a request for information."
-      },
-      {
-        "term": "available",
-        "meaningVi": "có thể tham gia, còn trống",
-        "example": "I need to check who is available tomorrow."
-      },
-      {
-        "term": "out of office",
-        "meaningVi": "vắng mặt ở văn phòng",
-        "example": "I need to set an out of office reply."
-      },
-      {
-        "term": "work from home",
-        "meaningVi": "làm việc tại nhà",
-        "example": "I need to work from home on Fridays."
+        "term": "message",
+        "meaningVi": "tin nhắn",
+        "example": "There is a message for you."
       }
     ],
     "strategies": [

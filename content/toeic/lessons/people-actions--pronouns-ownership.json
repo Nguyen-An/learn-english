@@ -1,0 +1,319 @@
+{
+  "id": "people-actions--pronouns-ownership",
+  "unitId": "people-actions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Người thực hiện và sự sở hữu",
+  "objective": "Người thực hiện và sự sở hữu",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "present-continuous",
+    "there-is-are",
+    "noun-plurals"
+  ],
+  "vocabulary": [
+    {
+      "term": "front desk",
+      "meaningVi": "quầy lễ tân",
+      "example": "They work at the front desk.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-1"
+      ]
+    },
+    {
+      "term": "badge",
+      "meaningVi": "thẻ nhân viên",
+      "example": "This is my badge.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-2"
+      ]
+    },
+    {
+      "term": "office",
+      "meaningVi": "văn phòng",
+      "example": "Our office is upstairs.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-3"
+      ]
+    },
+    {
+      "term": "parcels",
+      "meaningVi": "bưu kiện",
+      "example": "We deliver the parcels.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-4"
+      ]
+    },
+    {
+      "term": "reservation",
+      "meaningVi": "đặt chỗ",
+      "example": "Please check your reservation.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-5"
+      ]
+    },
+    {
+      "term": "colleague",
+      "meaningVi": "đồng nghiệp",
+      "example": "Her colleague is on leave.",
+      "kind": "review",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-6"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "employees",
+      "meaningVi": "nhân viên",
+      "example": "They are new employees.",
+      "kind": "core",
+      "sourceIds": [
+        "people-actions--pronouns-ownership-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "They work. / Their office.",
+  "examples": [
+    {
+      "text": "We inspect the rooms.",
+      "translationVi": "Chúng tôi kiểm tra phòng.",
+      "noteVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+    },
+    {
+      "text": "Our rooms are clean.",
+      "translationVi": "Phòng của chúng tôi sạch.",
+      "noteVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+    }
+  ],
+  "guided": [
+    {
+      "id": "people-actions--pronouns-ownership-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "_____ work at the front desk.",
+      "translationVi": "They là chủ ngữ thực hiện work.",
+      "solution": "They work at the front desk.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-1",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "They",
+              "explanationVi": "They là chủ ngữ thực hiện work."
+            },
+            {
+              "id": "b",
+              "text": "Their",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "They là chủ ngữ thực hiện work.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "_____ work at the front desk."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pronouns-ownership-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "This is _____ badge.",
+      "translationVi": "My đứng trước danh từ badge.",
+      "solution": "This is my badge.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-2",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "my",
+              "explanationVi": "My đứng trước danh từ badge."
+            },
+            {
+              "id": "b",
+              "text": "I",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "My đứng trước danh từ badge.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "This is _____ badge."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "people-actions--pronouns-ownership-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "_____ office is upstairs.",
+      "translationVi": "Our chỉ văn phòng của chúng tôi.",
+      "solution": "Our office is upstairs.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-3",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Our",
+              "explanationVi": "Our chỉ văn phòng của chúng tôi."
+            },
+            {
+              "id": "b",
+              "text": "We",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Our chỉ văn phòng của chúng tôi.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "_____ office is upstairs."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pronouns-ownership-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "_____ deliver the parcels.",
+      "translationVi": "We là chủ ngữ của deliver.",
+      "solution": "We deliver the parcels.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-4",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "We",
+              "explanationVi": "We là chủ ngữ của deliver."
+            },
+            {
+              "id": "b",
+              "text": "Our",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "We là chủ ngữ của deliver.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "_____ deliver the parcels."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pronouns-ownership-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Please check _____ reservation.",
+      "translationVi": "Your đứng trước reservation.",
+      "solution": "Please check your reservation.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-5",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "your",
+              "explanationVi": "Your đứng trước reservation."
+            },
+            {
+              "id": "b",
+              "text": "you",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Your đứng trước reservation.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "Please check _____ reservation."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pronouns-ownership-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "_____ colleague is on leave.",
+      "translationVi": "Her chỉ đồng nghiệp của cô ấy.",
+      "solution": "Her colleague is on leave.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-6",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her",
+              "explanationVi": "Her chỉ đồng nghiệp của cô ấy."
+            },
+            {
+              "id": "b",
+              "text": "She",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Her chỉ đồng nghiệp của cô ấy.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "_____ colleague is on leave."
+        }
+      ]
+    },
+    {
+      "id": "people-actions--pronouns-ownership-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "_____ are new employees.",
+      "translationVi": "They là chủ ngữ trước are.",
+      "solution": "They are new employees.",
+      "contextFamilyId": "people-actions--pronouns-ownership-context-7",
+      "questions": [
+        {
+          "id": "people-actions--pronouns-ownership-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "They",
+              "explanationVi": "They là chủ ngữ trước are."
+            },
+            {
+              "id": "b",
+              "text": "Their",
+              "explanationVi": "Lựa chọn này không phù hợp. I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "They là chủ ngữ trước are.",
+          "hintVi": "I/we/they làm chủ ngữ; my/our/their đứng trước danh từ để chỉ sở hữu.",
+          "evidence": "_____ are new employees."
+        }
+      ]
+    }
+  ]
+}

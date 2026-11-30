@@ -1,0 +1,319 @@
+{
+  "id": "word-families--form-or-meaning",
+  "unitId": "word-families",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Kiểm tra dạng từ và nghĩa",
+  "objective": "Kiểm tra dạng từ và nghĩa",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "adjective-position",
+    "manner-adverbs",
+    "verb-patterns-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "invoice",
+      "meaningVi": "hóa đơn",
+      "example": "The invoice is overdue. Please pay it today.",
+      "kind": "review",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-1"
+      ],
+      "introducedIn": "short-responses--yes-no"
+    },
+    {
+      "term": "notify",
+      "meaningVi": "thông báo",
+      "example": "The meeting was canceled, so we should notify the guests.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-2"
+      ]
+    },
+    {
+      "term": "maintenance",
+      "meaningVi": "bảo trì",
+      "example": "The copier is broken. Contact the maintenance department.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-3"
+      ]
+    },
+    {
+      "term": "fragile",
+      "meaningVi": "dễ vỡ",
+      "example": "The box is fragile. Handle it carefully.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-4"
+      ]
+    },
+    {
+      "term": "register",
+      "meaningVi": "đăng ký",
+      "example": "Only ten seats remain. Please register early.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-5"
+      ]
+    },
+    {
+      "term": "expired",
+      "meaningVi": "hết hạn",
+      "example": "Your password has expired. Please reset it.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-6"
+      ]
+    },
+    {
+      "term": "larger",
+      "meaningVi": "lớn hơn",
+      "example": "The room is too small. We need a larger one.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--form-or-meaning-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "position → form → meaning",
+  "examples": [
+    {
+      "text": "The scanner is faulty; please replace it.",
+      "translationVi": "Máy quét lỗi; hãy thay nó.",
+      "noteVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+    },
+    {
+      "text": "Please complete the form carefully.",
+      "translationVi": "Hãy điền biểu mẫu cẩn thận.",
+      "noteVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+    }
+  ],
+  "guided": [
+    {
+      "id": "word-families--form-or-meaning-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The invoice is overdue. Please _____ it today.",
+      "translationVi": "Overdue cho biết đã quá hạn thanh toán; yêu cầu pay.",
+      "solution": "The invoice is overdue. Please pay it today.",
+      "contextFamilyId": "word-families--form-or-meaning-context-1",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "pay",
+              "explanationVi": "Overdue cho biết đã quá hạn thanh toán; yêu cầu pay."
+            },
+            {
+              "id": "b",
+              "text": "print",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Overdue cho biết đã quá hạn thanh toán; yêu cầu pay.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "The invoice is overdue. Please _____ it today."
+        }
+      ]
+    },
+    {
+      "id": "word-families--form-or-meaning-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The meeting was canceled, so we should _____ the guests.",
+      "translationVi": "Cần thông báo khách về việc hủy.",
+      "solution": "The meeting was canceled, so we should notify the guests.",
+      "contextFamilyId": "word-families--form-or-meaning-context-2",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "notify",
+              "explanationVi": "Cần thông báo khách về việc hủy."
+            },
+            {
+              "id": "b",
+              "text": "hire",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cần thông báo khách về việc hủy.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "The meeting was canceled, so we should _____ the guests."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "word-families--form-or-meaning-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The copier is broken. Contact the _____ department.",
+      "translationVi": "Bộ phận bảo trì xử lý máy hỏng.",
+      "solution": "The copier is broken. Contact the maintenance department.",
+      "contextFamilyId": "word-families--form-or-meaning-context-3",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "maintenance",
+              "explanationVi": "Bộ phận bảo trì xử lý máy hỏng."
+            },
+            {
+              "id": "b",
+              "text": "marketing",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Bộ phận bảo trì xử lý máy hỏng.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "The copier is broken. Contact the _____ department."
+        }
+      ]
+    },
+    {
+      "id": "word-families--form-or-meaning-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The box is fragile. Handle it _____.",
+      "translationVi": "Cần trạng từ chỉ cách xử lý cẩn thận.",
+      "solution": "The box is fragile. Handle it carefully.",
+      "contextFamilyId": "word-families--form-or-meaning-context-4",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "carefully",
+              "explanationVi": "Cần trạng từ chỉ cách xử lý cẩn thận."
+            },
+            {
+              "id": "b",
+              "text": "careful",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cần trạng từ chỉ cách xử lý cẩn thận.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "The box is fragile. Handle it _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--form-or-meaning-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Only ten seats remain. Please _____ early.",
+      "translationVi": "Sau please cần động từ register.",
+      "solution": "Only ten seats remain. Please register early.",
+      "contextFamilyId": "word-families--form-or-meaning-context-5",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "register",
+              "explanationVi": "Sau please cần động từ register."
+            },
+            {
+              "id": "b",
+              "text": "registration",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Sau please cần động từ register.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "Only ten seats remain. Please _____ early."
+        }
+      ]
+    },
+    {
+      "id": "word-families--form-or-meaning-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Your password has expired. Please _____ it.",
+      "translationVi": "Reset là đặt lại mật khẩu đã hết hạn.",
+      "solution": "Your password has expired. Please reset it.",
+      "contextFamilyId": "word-families--form-or-meaning-context-6",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reset",
+              "explanationVi": "Reset là đặt lại mật khẩu đã hết hạn."
+            },
+            {
+              "id": "b",
+              "text": "deliver",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Reset là đặt lại mật khẩu đã hết hạn.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "Your password has expired. Please _____ it."
+        }
+      ]
+    },
+    {
+      "id": "word-families--form-or-meaning-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The room is too small. We need a _____ one.",
+      "translationVi": "So sánh hai lựa chọn dùng larger.",
+      "solution": "The room is too small. We need a larger one.",
+      "contextFamilyId": "word-families--form-or-meaning-context-7",
+      "questions": [
+        {
+          "id": "word-families--form-or-meaning-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "larger",
+              "explanationVi": "So sánh hai lựa chọn dùng larger."
+            },
+            {
+              "id": "b",
+              "text": "largest",
+              "explanationVi": "Lựa chọn này không phù hợp. Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "So sánh hai lựa chọn dùng larger.",
+          "hintVi": "Một đáp án phải đúng cả ngữ pháp lẫn nghĩa của ngữ cảnh, không chỉ có hậu tố quen thuộc.",
+          "evidence": "The room is too small. We need a _____ one."
+        }
+      ]
+    }
+  ]
+}

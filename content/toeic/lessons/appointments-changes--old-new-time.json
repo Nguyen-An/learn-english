@@ -1,0 +1,217 @@
+{
+  "id": "appointments-changes--old-new-time",
+  "unitId": "appointments-changes",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Phân biệt lịch hẹn cũ và mới",
+  "objective": "Phân biệt lịch hẹn cũ và mới",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "permission-requests",
+    "going-to"
+  ],
+  "vocabulary": [
+    {
+      "term": "appointment",
+      "meaningVi": "lịch hẹn",
+      "example": "Our appointment was at 9; it is now at 11. Giờ mới: 11",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "numbers-calendar--clock-times"
+    },
+    {
+      "term": "Room",
+      "meaningVi": "phòng",
+      "example": "The meeting moves from Room 3 to Room 8. Phòng mới: Room 8",
+      "kind": "core",
+      "sourceIds": [
+        "example-4"
+      ]
+    },
+    {
+      "term": "delivery",
+      "meaningVi": "giao hàng",
+      "example": "Friday delivery is now on Monday. Ngày mới: Monday",
+      "kind": "review",
+      "sourceIds": [
+        "example-5"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "session",
+      "meaningVi": "buổi học",
+      "example": "The session was at noon; it now starts at 1. Giờ cũ: noon",
+      "kind": "core",
+      "sourceIds": [
+        "example-6"
+      ]
+    },
+    {
+      "term": "link",
+      "meaningVi": "đường dẫn",
+      "example": "The call remains at 2, but use the new link. Thay đổi: đường dẫn",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "reply",
+      "meaningVi": "trả lời",
+      "example": "We moved the visit to Tuesday. Please reply today. Việc cần làm: trả lời hôm nay",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "venue",
+      "meaningVi": "địa điểm",
+      "example": "The venue is unchanged; the start time is 10 instead of 9. Giờ mới: 10",
+      "kind": "review",
+      "sourceIds": [
+        "example-9"
+      ],
+      "introducedIn": "appointments-changes--rescheduling"
+    }
+  ],
+  "explanation": [
+    "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "old → revised → next action",
+  "examples": [
+    {
+      "text": "Our call was at five; it is now at six.",
+      "translationVi": "Cuộc gọi trước là năm giờ; giờ đổi sang sáu giờ.",
+      "noteVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    },
+    {
+      "text": "The date remains the same, but the room has changed.",
+      "translationVi": "Ngày giữ nguyên nhưng phòng đã đổi.",
+      "noteVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    },
+    {
+      "text": "Our appointment was at 9; it is now at 11. Giờ mới: 11",
+      "translationVi": "Now at 11 thay thế 9 giờ.",
+      "noteVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    },
+    {
+      "text": "The meeting moves from Room 3 to Room 8. Phòng mới: Room 8",
+      "translationVi": "To Room 8 là phòng sau khi chuyển.",
+      "noteVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    },
+    {
+      "text": "Friday delivery is now on Monday. Ngày mới: Monday",
+      "translationVi": "giao hàng",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The session was at noon; it now starts at 1. Giờ cũ: noon",
+      "translationVi": "buổi học",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The call remains at 2, but use the new link. Thay đổi: đường dẫn",
+      "translationVi": "đường dẫn",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "We moved the visit to Tuesday. Please reply today. Việc cần làm: trả lời hôm nay",
+      "translationVi": "trả lời",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The venue is unchanged; the start time is 10 instead of 9. Giờ mới: 10",
+      "translationVi": "địa điểm",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "appointments-changes--old-new-time-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Our appointment was at 9; it is now at 11. Giờ mới: _____",
+      "translationVi": "Now at 11 thay thế 9 giờ.",
+      "solution": "Our appointment was at 9; it is now at 11. Giờ mới: 11",
+      "contextFamilyId": "appointments-changes--old-new-time-context-1",
+      "questions": [
+        {
+          "id": "appointments-changes--old-new-time-q1",
+          "prompt": "Chọn đúng mốc hoặc yêu cầu được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "11",
+              "explanationVi": "Now at 11 thay thế 9 giờ."
+            },
+            {
+              "id": "b",
+              "text": "9",
+              "explanationVi": "Lựa chọn này không phù hợp. Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Now at 11 thay thế 9 giờ.",
+          "hintVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm.",
+          "evidence": "Our appointment was at 9; it is now at 11. Giờ mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "appointments-changes--old-new-time-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The meeting moves from Room 3 to Room 8. Phòng mới: _____",
+      "translationVi": "To Room 8 là phòng sau khi chuyển.",
+      "solution": "The meeting moves from Room 3 to Room 8. Phòng mới: Room 8",
+      "contextFamilyId": "appointments-changes--old-new-time-context-2",
+      "questions": [
+        {
+          "id": "appointments-changes--old-new-time-q2",
+          "prompt": "Chọn đúng mốc hoặc yêu cầu được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Room 8",
+              "explanationVi": "To Room 8 là phòng sau khi chuyển."
+            },
+            {
+              "id": "b",
+              "text": "Room 3",
+              "explanationVi": "Lựa chọn này không phù hợp. Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "To Room 8 là phòng sau khi chuyển.",
+          "hintVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm.",
+          "evidence": "The meeting moves from Room 3 to Room 8. Phòng mới: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "appointments-changes--old-new-time-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "appointments-changes-reading",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    },
+    {
+      "id": "appointments-changes--old-new-time-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "appointments-changes-dialogue",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Ghi cặp cũ → mới; chọn thông tin đã thay thế, đồng thời kiểm tra nơi họp và việc cần làm."
+    }
+  ]
+}

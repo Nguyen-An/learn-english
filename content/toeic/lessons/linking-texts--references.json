@@ -1,0 +1,321 @@
+{
+  "id": "linking-texts--references",
+  "unitId": "linking-texts",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Tìm từ được nhắc lại",
+  "objective": "Tìm từ được nhắc lại",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "because-so",
+    "although",
+    "relative-who"
+  ],
+  "vocabulary": [
+    {
+      "term": "scanner",
+      "meaningVi": "máy quét",
+      "example": "The scanner arrived. It works well. It chỉ the scanner",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--references-task-1"
+      ],
+      "introducedIn": "people-actions--pointing-existence"
+    },
+    {
+      "term": "guests",
+      "meaningVi": "khách",
+      "example": "The guests called. They need a taxi. They chỉ the guests",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--references-task-2"
+      ],
+      "introducedIn": "workday-routines--actions-now"
+    },
+    {
+      "term": "confusion",
+      "meaningVi": "sự nhầm lẫn",
+      "example": "We changed the date. This caused confusion. This chỉ việc đổi ngày",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--references-task-3"
+      ]
+    },
+    {
+      "term": "forms",
+      "meaningVi": "biểu mẫu",
+      "example": "The forms are ready. Please sign them. Them chỉ the forms",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--references-task-4"
+      ]
+    },
+    {
+      "term": "trainer",
+      "meaningVi": "người đào tạo",
+      "example": "Ms. Lee is our trainer. She starts tomorrow. She chỉ Ms. Lee",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--references-task-5"
+      ]
+    },
+    {
+      "term": "invoice",
+      "meaningVi": "hóa đơn",
+      "example": "I sent an invoice. Did you receive it? It chỉ an invoice",
+      "kind": "review",
+      "sourceIds": [
+        "linking-texts--references-task-6"
+      ],
+      "introducedIn": "short-responses--yes-no"
+    },
+    {
+      "term": "tracking number",
+      "meaningVi": "mã theo dõi",
+      "example": "The parcel is late. Its tracking number is AB7. Its chỉ của kiện hàng",
+      "kind": "core",
+      "sourceIds": [
+        "linking-texts--references-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "noun → it/they/this",
+  "examples": [
+    {
+      "text": "The envelopes arrived. They are on my desk.",
+      "translationVi": "Phong bì đã đến. Chúng ở trên bàn tôi.",
+      "noteVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+    },
+    {
+      "text": "The hotel changed its rates.",
+      "translationVi": "Khách sạn đã thay đổi giá của mình.",
+      "noteVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+    }
+  ],
+  "guided": [
+    {
+      "id": "linking-texts--references-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The scanner arrived. It works well. It chỉ _____",
+      "translationVi": "It chỉ máy quét số ít.",
+      "solution": "The scanner arrived. It works well. It chỉ the scanner",
+      "contextFamilyId": "linking-texts--references-context-1",
+      "questions": [
+        {
+          "id": "linking-texts--references-q1",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the scanner",
+              "explanationVi": "It chỉ máy quét số ít."
+            },
+            {
+              "id": "b",
+              "text": "the staff",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "It chỉ máy quét số ít.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "The scanner arrived. It works well. It chỉ _____"
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--references-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The guests called. They need a taxi. They chỉ _____",
+      "translationVi": "They chỉ nhóm khách số nhiều.",
+      "solution": "The guests called. They need a taxi. They chỉ the guests",
+      "contextFamilyId": "linking-texts--references-context-2",
+      "questions": [
+        {
+          "id": "linking-texts--references-q2",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the guests",
+              "explanationVi": "They chỉ nhóm khách số nhiều."
+            },
+            {
+              "id": "b",
+              "text": "a taxi",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "They chỉ nhóm khách số nhiều.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "The guests called. They need a taxi. They chỉ _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "linking-texts--references-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "We changed the date. This caused confusion. This chỉ _____",
+      "translationVi": "This tóm tắt hành động vừa nêu.",
+      "solution": "We changed the date. This caused confusion. This chỉ việc đổi ngày",
+      "contextFamilyId": "linking-texts--references-context-3",
+      "questions": [
+        {
+          "id": "linking-texts--references-q3",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "việc đổi ngày",
+              "explanationVi": "This tóm tắt hành động vừa nêu."
+            },
+            {
+              "id": "b",
+              "text": "việc mua vé",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "This tóm tắt hành động vừa nêu.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "We changed the date. This caused confusion. This chỉ _____"
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--references-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The forms are ready. Please sign them. Them chỉ _____",
+      "translationVi": "Them là tân ngữ số nhiều cho forms.",
+      "solution": "The forms are ready. Please sign them. Them chỉ the forms",
+      "contextFamilyId": "linking-texts--references-context-4",
+      "questions": [
+        {
+          "id": "linking-texts--references-q4",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the forms",
+              "explanationVi": "Them là tân ngữ số nhiều cho forms."
+            },
+            {
+              "id": "b",
+              "text": "the desk",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Them là tân ngữ số nhiều cho forms.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "The forms are ready. Please sign them. Them chỉ _____"
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--references-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Ms. Lee is our trainer. She starts tomorrow. She chỉ _____",
+      "translationVi": "She chỉ người đào tạo.",
+      "solution": "Ms. Lee is our trainer. She starts tomorrow. She chỉ Ms. Lee",
+      "contextFamilyId": "linking-texts--references-context-5",
+      "questions": [
+        {
+          "id": "linking-texts--references-q5",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ms. Lee",
+              "explanationVi": "She chỉ người đào tạo."
+            },
+            {
+              "id": "b",
+              "text": "tomorrow",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "She chỉ người đào tạo.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "Ms. Lee is our trainer. She starts tomorrow. She chỉ _____"
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--references-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "I sent an invoice. Did you receive it? It chỉ _____",
+      "translationVi": "It thay cho hóa đơn.",
+      "solution": "I sent an invoice. Did you receive it? It chỉ an invoice",
+      "contextFamilyId": "linking-texts--references-context-6",
+      "questions": [
+        {
+          "id": "linking-texts--references-q6",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "an invoice",
+              "explanationVi": "It thay cho hóa đơn."
+            },
+            {
+              "id": "b",
+              "text": "I",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "It thay cho hóa đơn.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "I sent an invoice. Did you receive it? It chỉ _____"
+        }
+      ]
+    },
+    {
+      "id": "linking-texts--references-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The parcel is late. Its tracking number is AB7. Its chỉ _____",
+      "translationVi": "Its là sở hữu của parcel.",
+      "solution": "The parcel is late. Its tracking number is AB7. Its chỉ của kiện hàng",
+      "contextFamilyId": "linking-texts--references-context-7",
+      "questions": [
+        {
+          "id": "linking-texts--references-q7",
+          "prompt": "Chọn đối tượng được nhắc lại.",
+          "options": [
+            {
+              "id": "a",
+              "text": "của kiện hàng",
+              "explanationVi": "Its là sở hữu của parcel."
+            },
+            {
+              "id": "b",
+              "text": "của tài xế",
+              "explanationVi": "Lựa chọn này không phù hợp. It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Its là sở hữu của parcel.",
+          "hintVi": "It/they/this phải có đối tượng phù hợp về số và nghĩa trong các câu trước.",
+          "evidence": "The parcel is late. Its tracking number is AB7. Its chỉ _____"
+        }
+      ]
+    }
+  ]
+}

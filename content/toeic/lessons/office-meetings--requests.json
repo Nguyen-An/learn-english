@@ -1,0 +1,319 @@
+{
+  "id": "office-meetings--requests",
+  "unitId": "office-meetings",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Hiểu lời đề nghị trong văn phòng",
+  "objective": "Hiểu lời đề nghị trong văn phòng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "must-have-to",
+    "there-is-are",
+    "to-infinitive"
+  ],
+  "vocabulary": [
+    {
+      "term": "agenda",
+      "meaningVi": "chương trình họp",
+      "example": "Please print the agenda before the meeting. Cần in chương trình họp",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-1"
+      ]
+    },
+    {
+      "term": "reserve",
+      "meaningVi": "đặt trước",
+      "example": "Could you reserve a room for six people? Cần đặt phòng cho sáu người",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-2"
+      ]
+    },
+    {
+      "term": "minutes",
+      "meaningVi": "biên bản họp",
+      "example": "Send the minutes by Friday. Hạn gửi: Friday",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-3"
+      ]
+    },
+    {
+      "term": "projector",
+      "meaningVi": "máy chiếu",
+      "example": "Please check the projector now. Kiểm tra máy chiếu",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-4"
+      ]
+    },
+    {
+      "term": "report",
+      "meaningVi": "báo cáo",
+      "example": "Could you share the report with the team? Cần chia sẻ báo cáo",
+      "kind": "review",
+      "sourceIds": [
+        "office-meetings--requests-task-5"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "attendance sheet",
+      "meaningVi": "danh sách tham dự",
+      "example": "Please sign the attendance sheet. Cần ký danh sách tham dự",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-6"
+      ]
+    },
+    {
+      "term": "markers",
+      "meaningVi": "bút viết bảng",
+      "example": "Ask reception for spare markers. Lấy bút từ lễ tân",
+      "kind": "core",
+      "sourceIds": [
+        "office-meetings--requests-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "request → action → deadline",
+  "examples": [
+    {
+      "text": "Could you update the contact list?",
+      "translationVi": "Bạn cập nhật danh sách liên hệ được không?",
+      "noteVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+    },
+    {
+      "text": "Please bring an adapter to the briefing.",
+      "translationVi": "Hãy mang bộ chuyển đổi đến buổi phổ biến.",
+      "noteVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+    }
+  ],
+  "guided": [
+    {
+      "id": "office-meetings--requests-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Please print the agenda before the meeting. Cần _____",
+      "translationVi": "Print the agenda là yêu cầu chính.",
+      "solution": "Please print the agenda before the meeting. Cần in chương trình họp",
+      "contextFamilyId": "office-meetings--requests-context-1",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q1",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "in chương trình họp",
+              "explanationVi": "Print the agenda là yêu cầu chính."
+            },
+            {
+              "id": "b",
+              "text": "hủy cuộc họp",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Print the agenda là yêu cầu chính.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Please print the agenda before the meeting. Cần _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--requests-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Could you reserve a room for six people? Cần _____",
+      "translationVi": "Reserve a room là đặt phòng họp.",
+      "solution": "Could you reserve a room for six people? Cần đặt phòng cho sáu người",
+      "contextFamilyId": "office-meetings--requests-context-2",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q2",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "đặt phòng cho sáu người",
+              "explanationVi": "Reserve a room là đặt phòng họp."
+            },
+            {
+              "id": "b",
+              "text": "gọi sáu taxi",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Reserve a room là đặt phòng họp.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Could you reserve a room for six people? Cần _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "office-meetings--requests-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Send the minutes by Friday. Hạn gửi: _____",
+      "translationVi": "By Friday là chậm nhất thứ Sáu.",
+      "solution": "Send the minutes by Friday. Hạn gửi: Friday",
+      "contextFamilyId": "office-meetings--requests-context-3",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q3",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Friday",
+              "explanationVi": "By Friday là chậm nhất thứ Sáu."
+            },
+            {
+              "id": "b",
+              "text": "Monday",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "By Friday là chậm nhất thứ Sáu.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Send the minutes by Friday. Hạn gửi: _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--requests-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Please check the projector now. Kiểm tra _____",
+      "translationVi": "Projector là máy chiếu.",
+      "solution": "Please check the projector now. Kiểm tra máy chiếu",
+      "contextFamilyId": "office-meetings--requests-context-4",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q4",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "máy chiếu",
+              "explanationVi": "Projector là máy chiếu."
+            },
+            {
+              "id": "b",
+              "text": "máy bán hàng",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Projector là máy chiếu.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Please check the projector now. Kiểm tra _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--requests-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Could you share the report with the team? Cần _____",
+      "translationVi": "Share the report là việc được nhờ.",
+      "solution": "Could you share the report with the team? Cần chia sẻ báo cáo",
+      "contextFamilyId": "office-meetings--requests-context-5",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q5",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "chia sẻ báo cáo",
+              "explanationVi": "Share the report là việc được nhờ."
+            },
+            {
+              "id": "b",
+              "text": "đổi lịch nghỉ",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Share the report là việc được nhờ.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Could you share the report with the team? Cần _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--requests-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Please sign the attendance sheet. Cần ký _____",
+      "translationVi": "Attendance sheet ghi người tham gia.",
+      "solution": "Please sign the attendance sheet. Cần ký danh sách tham dự",
+      "contextFamilyId": "office-meetings--requests-context-6",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q6",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "danh sách tham dự",
+              "explanationVi": "Attendance sheet ghi người tham gia."
+            },
+            {
+              "id": "b",
+              "text": "hợp đồng thuê",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Attendance sheet ghi người tham gia.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Please sign the attendance sheet. Cần ký _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--requests-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Ask reception for spare markers. Lấy bút từ _____",
+      "translationVi": "Ask reception chỉ nơi cần hỏi.",
+      "solution": "Ask reception for spare markers. Lấy bút từ lễ tân",
+      "contextFamilyId": "office-meetings--requests-context-7",
+      "questions": [
+        {
+          "id": "office-meetings--requests-q7",
+          "prompt": "Chọn yêu cầu đúng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lễ tân",
+              "explanationVi": "Ask reception chỉ nơi cần hỏi."
+            },
+            {
+              "id": "b",
+              "text": "kế toán",
+              "explanationVi": "Lựa chọn này không phù hợp. Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Ask reception chỉ nơi cần hỏi.",
+          "hintVi": "Please/could you thường mở đầu yêu cầu. Tìm động từ hành động và thời hạn.",
+          "evidence": "Ask reception for spare markers. Lấy bút từ _____"
+        }
+      ]
+    }
+  ]
+}

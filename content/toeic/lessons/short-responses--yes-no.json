@@ -1,0 +1,241 @@
+{
+  "id": "short-responses--yes-no",
+  "unitId": "short-responses",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Trả lời câu hỏi Có/Không",
+  "objective": "Trả lời câu hỏi Có/Không",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "yes-no-questions",
+    "wh-questions",
+    "choice-questions"
+  ],
+  "vocabulary": [
+    {
+      "term": "office",
+      "meaningVi": "văn phòng",
+      "example": "Is the office open? Yes, until five.",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "people-actions--pronouns-ownership"
+    },
+    {
+      "term": "bag",
+      "meaningVi": "túi",
+      "example": "Do you need a bag? No, thank you.",
+      "kind": "core",
+      "sourceIds": [
+        "example-4"
+      ]
+    },
+    {
+      "term": "card",
+      "meaningVi": "thẻ",
+      "example": "Can I pay by card? Yes, we accept cards.",
+      "kind": "core",
+      "sourceIds": [
+        "example-5"
+      ]
+    },
+    {
+      "term": "tickets",
+      "meaningVi": "vé",
+      "example": "Are the tickets ready? Yes, here they are.",
+      "kind": "review",
+      "sourceIds": [
+        "example-6"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "station",
+      "meaningVi": "nhà ga",
+      "example": "Does this bus stop at the station? Yes, it does.",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "fee",
+      "meaningVi": "phí",
+      "example": "Is there a fee? No, it is free.",
+      "kind": "review",
+      "sourceIds": [
+        "example-8"
+      ],
+      "introducedIn": "numbers-calendar--numbers-prices"
+    },
+    {
+      "term": "invoice",
+      "meaningVi": "hóa đơn",
+      "example": "Can you send the invoice today? Yes, this afternoon.",
+      "kind": "core",
+      "sourceIds": [
+        "example-9"
+      ]
+    }
+  ],
+  "explanation": [
+    "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "Is…? / Do…? / Can…?",
+  "examples": [
+    {
+      "text": "Is the museum open? Yes, until six.",
+      "translationVi": "Bảo tàng mở cửa chứ? Có, đến sáu giờ.",
+      "noteVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "text": "Can you help me? Sure, what do you need?",
+      "translationVi": "Bạn giúp tôi được không? Được, bạn cần gì?",
+      "noteVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "text": "Is the office open? Yes, until five.",
+      "translationVi": "Câu trả lời xác nhận văn phòng mở đến 5 giờ.",
+      "noteVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "text": "Do you need a bag? No, thank you.",
+      "translationVi": "Người nói từ chối túi.",
+      "noteVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "text": "Can I pay by card? Yes, we accept cards.",
+      "translationVi": "thẻ",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Are the tickets ready? Yes, here they are.",
+      "translationVi": "vé",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Does this bus stop at the station? Yes, it does.",
+      "translationVi": "nhà ga",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Is there a fee? No, it is free.",
+      "translationVi": "phí",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    },
+    {
+      "text": "Can you send the invoice today? Yes, this afternoon.",
+      "translationVi": "hóa đơn",
+      "noteVi": "Ngữ cảnh chuẩn bị."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-responses--yes-no-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Is the office open? _____",
+      "translationVi": "Câu trả lời xác nhận văn phòng mở đến 5 giờ.",
+      "solution": "Is the office open? Yes, until five.",
+      "contextFamilyId": "short-responses--yes-no-context-1",
+      "questions": [
+        {
+          "id": "short-responses--yes-no-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes, until five.",
+              "explanationVi": "Câu trả lời xác nhận văn phòng mở đến 5 giờ."
+            },
+            {
+              "id": "b",
+              "text": "At the bus stop.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Câu trả lời xác nhận văn phòng mở đến 5 giờ.",
+          "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ.",
+          "evidence": "Is the office open? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-responses--yes-no-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Do you need a bag? _____",
+      "translationVi": "Người nói từ chối túi.",
+      "solution": "Do you need a bag? No, thank you.",
+      "contextFamilyId": "short-responses--yes-no-context-2",
+      "questions": [
+        {
+          "id": "short-responses--yes-no-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "No, thank you.",
+              "explanationVi": "Người nói từ chối túi."
+            },
+            {
+              "id": "b",
+              "text": "In the meeting room.",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Người nói từ chối túi.",
+          "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ.",
+          "evidence": "Do you need a bag? _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-responses--yes-no-listen-1",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-yes-no-1",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "id": "short-responses--yes-no-listen-2",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-yes-no-2",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "id": "short-responses--yes-no-listen-3",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-yes-no-3",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "id": "short-responses--yes-no-listen-4",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-yes-no-4",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    },
+    {
+      "id": "short-responses--yes-no-listen-5",
+      "type": "reference",
+      "title": "Nghe câu hỏi và lời đáp",
+      "groupId": "guided-yes-no-5",
+      "instructionVi": "Nghe câu hỏi và ba lời đáp. Chọn A, B hoặc C.",
+      "hintVi": "Đọc ý nghĩa câu hỏi trước. Lời đáp phải liên quan đến việc được hỏi, không chỉ trùng một từ."
+    }
+  ]
+}

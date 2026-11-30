@@ -1,0 +1,318 @@
+{
+  "id": "orders-payments--placing-order",
+  "unitId": "orders-payments",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Hiểu thông tin đặt hàng",
+  "objective": "Hiểu thông tin đặt hàng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "countable-nouns",
+    "much-many",
+    "passive-present"
+  ],
+  "vocabulary": [
+    {
+      "term": "folders",
+      "meaningVi": "bìa hồ sơ",
+      "example": "Please order five blue folders. Số lượng: five",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-1"
+      ]
+    },
+    {
+      "term": "paper",
+      "meaningVi": "giấy",
+      "example": "We need two boxes of paper. Mặt hàng: paper",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-2"
+      ]
+    },
+    {
+      "term": "express delivery",
+      "meaningVi": "giao nhanh",
+      "example": "The customer requested express delivery. Yêu cầu: giao nhanh",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-3"
+      ]
+    },
+    {
+      "term": "desks",
+      "meaningVi": "bàn",
+      "example": "Order 12 desks, not 20. Số lượng: 12",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-4"
+      ]
+    },
+    {
+      "term": "out of stock",
+      "meaningVi": "hết hàng",
+      "example": "The red chair is out of stock. Tình trạng: hết hàng",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-5"
+      ]
+    },
+    {
+      "term": "medium",
+      "meaningVi": "cỡ vừa",
+      "example": "Please replace the small size with medium. Cỡ mới: medium",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-6"
+      ]
+    },
+    {
+      "term": "purchase order",
+      "meaningVi": "đơn mua hàng",
+      "example": "Our purchase order number is PO31. Mã: PO31",
+      "kind": "core",
+      "sourceIds": [
+        "orders-payments--placing-order-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "item → quantity → request",
+  "examples": [
+    {
+      "text": "Order six cartons of envelopes.",
+      "translationVi": "Đặt sáu thùng phong bì.",
+      "noteVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+    },
+    {
+      "text": "Please specify the model and color.",
+      "translationVi": "Hãy ghi rõ mẫu và màu.",
+      "noteVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+    }
+  ],
+  "guided": [
+    {
+      "id": "orders-payments--placing-order-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Please order five blue folders. Số lượng: _____",
+      "translationVi": "Five là số lượng; blue là màu.",
+      "solution": "Please order five blue folders. Số lượng: five",
+      "contextFamilyId": "orders-payments--placing-order-context-1",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q1",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "five",
+              "explanationVi": "Five là số lượng; blue là màu."
+            },
+            {
+              "id": "b",
+              "text": "blue",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Five là số lượng; blue là màu.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "Please order five blue folders. Số lượng: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--placing-order-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We need two boxes of paper. Mặt hàng: _____",
+      "translationVi": "Paper là giấy cần mua.",
+      "solution": "We need two boxes of paper. Mặt hàng: paper",
+      "contextFamilyId": "orders-payments--placing-order-context-2",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q2",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "paper",
+              "explanationVi": "Paper là giấy cần mua."
+            },
+            {
+              "id": "b",
+              "text": "pens",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Paper là giấy cần mua.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "We need two boxes of paper. Mặt hàng: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "orders-payments--placing-order-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The customer requested express delivery. Yêu cầu: _____",
+      "translationVi": "Express delivery là giao nhanh.",
+      "solution": "The customer requested express delivery. Yêu cầu: giao nhanh",
+      "contextFamilyId": "orders-payments--placing-order-context-3",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q3",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "giao nhanh",
+              "explanationVi": "Express delivery là giao nhanh."
+            },
+            {
+              "id": "b",
+              "text": "giao tháng sau",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Express delivery là giao nhanh.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "The customer requested express delivery. Yêu cầu: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--placing-order-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Order 12 desks, not 20. Số lượng: _____",
+      "translationVi": "Not 20 loại bỏ con số 20.",
+      "solution": "Order 12 desks, not 20. Số lượng: 12",
+      "contextFamilyId": "orders-payments--placing-order-context-4",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q4",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12",
+              "explanationVi": "Not 20 loại bỏ con số 20."
+            },
+            {
+              "id": "b",
+              "text": "20",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Not 20 loại bỏ con số 20.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "Order 12 desks, not 20. Số lượng: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--placing-order-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The red chair is out of stock. Tình trạng: _____",
+      "translationVi": "Out of stock là hết hàng.",
+      "solution": "The red chair is out of stock. Tình trạng: hết hàng",
+      "contextFamilyId": "orders-payments--placing-order-context-5",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q5",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hết hàng",
+              "explanationVi": "Out of stock là hết hàng."
+            },
+            {
+              "id": "b",
+              "text": "đã giao",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Out of stock là hết hàng.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "The red chair is out of stock. Tình trạng: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--placing-order-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Please replace the small size with medium. Cỡ mới: _____",
+      "translationVi": "With medium là thay bằng cỡ vừa.",
+      "solution": "Please replace the small size with medium. Cỡ mới: medium",
+      "contextFamilyId": "orders-payments--placing-order-context-6",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q6",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "medium",
+              "explanationVi": "With medium là thay bằng cỡ vừa."
+            },
+            {
+              "id": "b",
+              "text": "small",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "With medium là thay bằng cỡ vừa.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "Please replace the small size with medium. Cỡ mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--placing-order-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Our purchase order number is PO31. Mã: _____",
+      "translationVi": "Purchase order number là mã đơn mua.",
+      "solution": "Our purchase order number is PO31. Mã: PO31",
+      "contextFamilyId": "orders-payments--placing-order-context-7",
+      "questions": [
+        {
+          "id": "orders-payments--placing-order-q7",
+          "prompt": "Chọn thông tin đặt hàng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "PO31",
+              "explanationVi": "Purchase order number là mã đơn mua."
+            },
+            {
+              "id": "b",
+              "text": "31 đô",
+              "explanationVi": "Lựa chọn này không phù hợp. Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Purchase order number là mã đơn mua.",
+          "hintVi": "Đối chiếu tên hàng, số lượng và yêu cầu; phân biệt order với shipment.",
+          "evidence": "Our purchase order number is PO31. Mã: _____"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
+import {validateGuidedCourse} from './guided-course.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {stageSchema,unitBankSchema,unitSummarySchema,groupSummarySchema,validateToeic} from '../src/toeic/schema.ts';
+import {stageSchema,groupSchema,unitBankSchema,unitSummarySchema,groupSummarySchema,validateToeic} from '../src/toeic/schema.ts';
 const root=path.resolve(import.meta.dirname,'..'),base=path.join(root,'content/toeic');
 const read=name=>JSON.parse(fs.readFileSync(path.join(base,name),'utf8'));
 const stages=read('stages.json').map(s=>stageSchema.parse(s));
@@ -32,3 +33,12 @@ for(const bank of banks){
  }
 }
 console.log(`TOEIC OK: ${stages.length} learning branches, ${banks.length} units, ${groups.reduce((n,g)=>n+g.questionCount,0)} questions, ${audioManifest.length} audio files.`);
+
+const guided=validateGuidedCourse(read('source/guided-course.json'),banks,stages,grammarIds);
+for(const l of guided.lessons)if(JSON.stringify(l)!==JSON.stringify(read('lessons/'+l.id+'.json')))throw new Error('Stale guided lesson '+l.id);
+if(JSON.stringify(guided.units)!==JSON.stringify(read('learning-units.json')))throw new Error('Stale learning units');
+const expectedLessons=guided.lessons.map(({id,unitId,stageId,version,order,title,objective,minutes,vocabulary,practice})=>({id,unitId,stageId,version,order,title,objective,minutes,coreWordCount:vocabulary.filter(w=>w.kind==='core').length,practiceCount:guided.count(practice)}));
+if(JSON.stringify(expectedLessons)!==JSON.stringify(read('lesson-manifest.json')))throw new Error('Stale lesson manifest');
+console.log(`Guided TOEIC OK: ${guided.lessons.length} lessons, ${guided.units.length} reviews.`);
+
+for(const sourceGroup of read('source/guided-listening.json')){const expected=groupSchema.parse(sourceGroup),actual=banks.flatMap(b=>b.groups).find(g=>g.id===expected.id);if(JSON.stringify(expected)!==JSON.stringify(actual))throw new Error('Stale guided listening source '+expected.id);}

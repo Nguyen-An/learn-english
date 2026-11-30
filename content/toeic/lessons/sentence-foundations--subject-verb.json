@@ -1,0 +1,309 @@
+{
+  "id": "sentence-foundations--subject-verb",
+  "unitId": "sentence-foundations",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Tìm chủ ngữ và động từ",
+  "objective": "Tìm chủ ngữ và động từ",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "word-order",
+    "present-be",
+    "subject-object-pronouns"
+  ],
+  "vocabulary": [
+    {
+      "term": "receptionist",
+      "meaningVi": "nhân viên lễ tân",
+      "example": "The receptionist greets visitors. Chủ ngữ là The receptionist",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-1"
+      ]
+    },
+    {
+      "term": "printer",
+      "meaningVi": "máy in",
+      "example": "The printer works well. Động từ là works",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-2"
+      ]
+    },
+    {
+      "term": "manager",
+      "meaningVi": "người quản lý",
+      "example": "Our manager signs the form. Chủ ngữ là Our manager",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-3"
+      ]
+    },
+    {
+      "term": "form",
+      "meaningVi": "biểu mẫu",
+      "example": "Our manager signs the form. Chủ ngữ là Our manager",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-3"
+      ]
+    },
+    {
+      "term": "customers",
+      "meaningVi": "khách hàng",
+      "example": "Two customers wait outside. Chủ ngữ là Two customers",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-5"
+      ]
+    },
+    {
+      "term": "colleague",
+      "meaningVi": "đồng nghiệp",
+      "example": "My colleague checks the list. Động từ là checks",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--subject-verb-task-6"
+      ]
+    }
+  ],
+  "explanation": [
+    "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "Ai/cái gì + làm gì/như thế nào",
+  "examples": [
+    {
+      "text": "The security officer checks tickets.",
+      "translationVi": "Nhân viên an ninh kiểm tra vé.",
+      "noteVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+    },
+    {
+      "text": "The lights are bright.",
+      "translationVi": "Đèn sáng.",
+      "noteVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+    }
+  ],
+  "guided": [
+    {
+      "id": "sentence-foundations--subject-verb-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The receptionist greets visitors. Chủ ngữ là _____",
+      "translationVi": "Nhân viên lễ tân thực hiện hành động chào khách.",
+      "solution": "The receptionist greets visitors. Chủ ngữ là The receptionist",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-1",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q1",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The receptionist",
+              "explanationVi": "Nhân viên lễ tân thực hiện hành động chào khách."
+            },
+            {
+              "id": "b",
+              "text": "visitors",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Nhân viên lễ tân thực hiện hành động chào khách.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "The receptionist greets visitors. Chủ ngữ là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--subject-verb-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The printer works well. Động từ là _____",
+      "translationVi": "Works là hành động; printer là máy in.",
+      "solution": "The printer works well. Động từ là works",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-2",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q2",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "works",
+              "explanationVi": "Works là hành động; printer là máy in."
+            },
+            {
+              "id": "b",
+              "text": "printer",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Works là hành động; printer là máy in.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "The printer works well. Động từ là _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "sentence-foundations--subject-verb-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Our manager signs the form. Chủ ngữ là _____",
+      "translationVi": "Người quản lý ký biểu mẫu; biểu mẫu nhận hành động.",
+      "solution": "Our manager signs the form. Chủ ngữ là Our manager",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-3",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q3",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Our manager",
+              "explanationVi": "Người quản lý ký biểu mẫu; biểu mẫu nhận hành động."
+            },
+            {
+              "id": "b",
+              "text": "the form",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Người quản lý ký biểu mẫu; biểu mẫu nhận hành động.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "Our manager signs the form. Chủ ngữ là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--subject-verb-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The bus arrives at noon. Động từ là _____",
+      "translationVi": "Arrives diễn tả xe buýt đến; noon là thời gian.",
+      "solution": "The bus arrives at noon. Động từ là arrives",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-4",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q4",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "arrives",
+              "explanationVi": "Arrives diễn tả xe buýt đến; noon là thời gian."
+            },
+            {
+              "id": "b",
+              "text": "noon",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Arrives diễn tả xe buýt đến; noon là thời gian.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "The bus arrives at noon. Động từ là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--subject-verb-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Two customers wait outside. Chủ ngữ là _____",
+      "translationVi": "Hai khách hàng đang chờ; outside chỉ vị trí.",
+      "solution": "Two customers wait outside. Chủ ngữ là Two customers",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-5",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q5",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Two customers",
+              "explanationVi": "Hai khách hàng đang chờ; outside chỉ vị trí."
+            },
+            {
+              "id": "b",
+              "text": "outside",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Hai khách hàng đang chờ; outside chỉ vị trí.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "Two customers wait outside. Chủ ngữ là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--subject-verb-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "My colleague checks the list. Động từ là _____",
+      "translationVi": "Checks diễn tả kiểm tra danh sách.",
+      "solution": "My colleague checks the list. Động từ là checks",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-6",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q6",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "checks",
+              "explanationVi": "Checks diễn tả kiểm tra danh sách."
+            },
+            {
+              "id": "b",
+              "text": "list",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Checks diễn tả kiểm tra danh sách.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "My colleague checks the list. Động từ là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--subject-verb-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The office is quiet. Động từ là _____",
+      "translationVi": "Is nối chủ ngữ với tính từ quiet.",
+      "solution": "The office is quiet. Động từ là is",
+      "contextFamilyId": "sentence-foundations--subject-verb-context-7",
+      "questions": [
+        {
+          "id": "sentence-foundations--subject-verb-q7",
+          "prompt": "Chọn thành phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is",
+              "explanationVi": "Is nối chủ ngữ với tính từ quiet."
+            },
+            {
+              "id": "b",
+              "text": "quiet",
+              "explanationVi": "Lựa chọn này không phù hợp. Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Is nối chủ ngữ với tính từ quiet.",
+          "hintVi": "Chủ ngữ cho biết ai hoặc cái gì; động từ cho biết hành động hay trạng thái.",
+          "evidence": "The office is quiet. Động từ là _____"
+        }
+      ]
+    }
+  ]
+}

@@ -6,15 +6,15 @@ import {MemoryRouter} from 'react-router-dom';
 import App from '../App';
 afterEach(cleanup);
 describe('TOEIC navigation and setup',()=>{
- it('opens all score branches and a unit with vocabulary and foundation links',async()=>{
+ it('opens the guided course with three focused lessons',async()=>{
   const user=userEvent.setup();render(<MemoryRouter initialEntries={['/toeic']}><App/></MemoryRouter>);
   expect(await screen.findByRole('heading',{name:'Lộ trình TOEIC'})).toBeTruthy();
   await user.click(screen.getByRole('link',{name:/CHẶNG 1 Nền tảng/}));
   expect(await screen.findByRole('heading',{name:'Nền tảng → 350'})).toBeTruthy();
-  await user.click(screen.getByRole('link',{name:/Nhận diện cấu tạo câu/}));
-  expect(await screen.findByRole('heading',{name:'Từ và cụm từ trọng tâm'})).toBeTruthy();
-  expect(screen.getByRole('link',{name:/Trật tự từ trong câu/})).toBeTruthy();
-  expect(screen.getByRole('link',{name:'Học và luyện cụm này'})).toBeTruthy();
+  await user.click(screen.getByRole('link',{name:/Hiểu một câu đơn/}));
+  expect(await screen.findByRole('heading',{name:'Hiểu một câu đơn'})).toBeTruthy();
+  expect(screen.getByRole('link',{name:/Tìm chủ ngữ và động từ/})).toBeTruthy();
+  expect(screen.getByRole('link',{name:/Bắt đầu bài 1/})).toBeTruthy();
  });
  it('filters a Part and starts a whole text-completion group',async()=>{
   const user=userEvent.setup();render(<MemoryRouter initialEntries={['/toeic/parts/6']}><App/></MemoryRouter>);

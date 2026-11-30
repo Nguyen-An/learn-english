@@ -7,10 +7,10 @@ import {selectGroups,diagnosticGroups,optionOrders,stageSuggestion,summarizeToei
 const grammarIds=new Set(grammarLessons.map(l=>l.id));
 describe('TOEIC curriculum and assessment integrity',()=>{
  it('covers all branches and Parts with source evidence and valid grammar references',()=>{
-  expect(stages.map(s=>units.filter(u=>u.stageId===s.id).length)).toEqual([8,8,8,6,6]);
+  expect(stages.map(s=>units.filter(u=>u.stageId===s.id).length)).toEqual([8,8,0,0,0]);
   expect(()=>validateToeic(stages,toeicBanks,grammarIds)).not.toThrow();
   expect(new Set(groupSummaries.map(g=>g.part))).toEqual(new Set([1,2,3,4,5,6,7]));
-  expect(toeicBanks.reduce((n,b)=>n+b.groups.reduce((s,g)=>s+g.questions.length,0),0)).toBe(1257);
+  expect(toeicBanks.reduce((n,b)=>n+b.groups.reduce((s,g)=>s+g.questions.length,0),0)).toBe(1272);
   for(const b of toeicBanks){expect(b.unit.vocabulary.length).toBeGreaterThanOrEqual(15);expect(b.groups.some(g=>g.part<=4)).toBe(true);expect(b.groups.some(g=>g.part>=5)).toBe(true);}
  });
  it('rejects missing audio and fabricated evidence before publication',()=>{
@@ -40,17 +40,17 @@ describe('TOEIC curriculum and assessment integrity',()=>{
  });
  it('samples listening and reading from different checkpoint contexts at each stage',()=>{
   const selected=diagnosticGroups(groupSummaries,stages.map(s=>s.id));
-  expect(selected).toHaveLength(10);expect(selected.reduce((n,g)=>n+g.questionCount,0)).toBe(30);
+  expect(selected).toHaveLength(4);expect(selected.reduce((n,g)=>n+g.questionCount,0)).toBe(12);
   expect(new Set(selected.map(g=>g.contextFamilyId)).size).toBe(selected.length);
-  for(const s of stages){const section=selected.filter(g=>g.stageId===s.id);expect(section.some(g=>g.part<=4)).toBe(true);expect(section.some(g=>g.part>=5)).toBe(true);}
+  for(const s of stages.filter(s=>s.availability==='open')){const section=selected.filter(g=>g.stageId===s.id);expect(section.some(g=>g.part<=4)).toBe(true);expect(section.some(g=>g.part>=5)).toBe(true);}
  });
  it('reports unanswered items separately and does not suggest a stage without enough answers',()=>{
   const ids=diagnosticGroups(groupSummaries,stages.map(s=>s.id)).map(g=>g.id);
   const groups=ids.map(id=>toeicBanks.flatMap(b=>b.groups).find(g=>g.id===id)!);
   const result:ToeicResult={groups,answers:{},elapsed:10,mode:'timed',diagnostic:true,expired:false};
-  expect(summarizeToeic(result).unanswered).toBe(30);expect(stageSuggestion(result,stages.map(s=>s.id))).toBeNull();
+  expect(summarizeToeic(result).unanswered).toBe(12);expect(stageSuggestion(result,stages.map(s=>s.id))).toBeNull();
   result.answers=Object.fromEntries(groups.flatMap(g=>g.questions.map(q=>[q.id,q.correctOptionId])));
-  expect(stageSuggestion(result,stages.map(s=>s.id))).toBe('precision');
-  expect(summarizeToeic(result).correct).toBe(30);
+  expect(stageSuggestion(result,stages.map(s=>s.id))).toBe('building');
+  expect(summarizeToeic(result).correct).toBe(12);
  });
 });

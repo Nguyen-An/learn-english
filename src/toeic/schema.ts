@@ -1,6 +1,6 @@
 import {z} from 'zod';
 const text=z.string().trim().min(1);
-export const stageSchema=z.object({id:text,title:text,band:text,order:z.number().int(),parent:text.optional(),description:text,objectives:z.array(text).min(1)});
+export const stageSchema=z.object({id:text,title:text,band:text,order:z.number().int(),availability:z.enum(['open','locked']).default('locked'),lockReason:text.optional(),parent:text.optional(),description:text,objectives:z.array(text).min(1)});
 export const skillIds=['word-class','verb-form','prepositions','vocabulary','detail','purpose','next-action','paraphrase','inference','cross-reference','visual-detail','question-response','cohesion','time-management'] as const;
 export const skillSchema=z.enum(skillIds);
 export const unitSchema=z.object({id:text,stageId:text,status:z.enum(['draft','reviewed','ready']).default('draft'),title:text,description:text,order:z.number().int(),objectives:z.array(text).min(1),grammarLessonIds:z.array(text),vocabulary:z.array(z.object({term:text,meaningVi:text,example:text})).min(1),strategies:z.array(text).min(1)});

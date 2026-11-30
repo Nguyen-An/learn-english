@@ -1,0 +1,321 @@
+{
+  "id": "short-notices--work-schedules",
+  "unitId": "short-notices",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Đọc lịch làm việc ngắn",
+  "objective": "Đọc lịch làm việc ngắn",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "imperatives-lets",
+    "some-any",
+    "much-many"
+  ],
+  "vocabulary": [
+    {
+      "term": "Monday",
+      "meaningVi": "thứ Hai",
+      "example": "Monday: Anna 9–12; Ben 12–5. Ai làm buổi sáng? Anna",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--work-schedules-task-1"
+      ]
+    },
+    {
+      "term": "Training",
+      "meaningVi": "đào tạo",
+      "example": "Tuesday: Cleaning 8 a.m.; Training 10 a.m. Đào tạo lúc 10 a.m.",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--work-schedules-task-2"
+      ],
+      "introducedIn": "numbers-calendar--dates-schedules"
+    },
+    {
+      "term": "off",
+      "meaningVi": "nghỉ",
+      "example": "Wednesday: Leo is off; Mia works 9–5. Ai nghỉ? Leo",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--work-schedules-task-3"
+      ]
+    },
+    {
+      "term": "meeting",
+      "meaningVi": "cuộc họp",
+      "example": "Thursday: Sales meeting 2–3 p.m. Kết thúc lúc 3 p.m.",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--work-schedules-task-4"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "Store",
+      "meaningVi": "cửa hàng",
+      "example": "Friday: Store opens 10 a.m., closes 6 p.m. Mở lúc 10 a.m.",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--work-schedules-task-5"
+      ],
+      "introducedIn": "numbers-calendar--clock-times"
+    },
+    {
+      "term": "Support desk",
+      "meaningVi": "quầy hỗ trợ",
+      "example": "Saturday: Support desk open until noon. Đóng lúc noon",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--work-schedules-task-6"
+      ]
+    },
+    {
+      "term": "staff",
+      "meaningVi": "nhân viên",
+      "example": "Sunday: All staff on leave. Ai làm việc? Không ai trong lịch này",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--work-schedules-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "person → day → shift",
+  "examples": [
+    {
+      "text": "Tuesday: Jack works from 8 to 4.",
+      "translationVi": "Thứ Ba: Jack làm từ 8 đến 4.",
+      "noteVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+    },
+    {
+      "text": "Wednesday: Jack is off.",
+      "translationVi": "Thứ Tư: Jack nghỉ.",
+      "noteVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-notices--work-schedules-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Monday: Anna 9–12; Ben 12–5. Ai làm buổi sáng? _____",
+      "translationVi": "Anna làm từ 9 đến 12.",
+      "solution": "Monday: Anna 9–12; Ben 12–5. Ai làm buổi sáng? Anna",
+      "contextFamilyId": "short-notices--work-schedules-context-1",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q1",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Anna",
+              "explanationVi": "Anna làm từ 9 đến 12."
+            },
+            {
+              "id": "b",
+              "text": "Ben",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Anna làm từ 9 đến 12.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Monday: Anna 9–12; Ben 12–5. Ai làm buổi sáng? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--work-schedules-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Tuesday: Cleaning 8 a.m.; Training 10 a.m. Đào tạo lúc _____",
+      "translationVi": "Training ghi 10 giờ sáng.",
+      "solution": "Tuesday: Cleaning 8 a.m.; Training 10 a.m. Đào tạo lúc 10 a.m.",
+      "contextFamilyId": "short-notices--work-schedules-context-2",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q2",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "10 a.m.",
+              "explanationVi": "Training ghi 10 giờ sáng."
+            },
+            {
+              "id": "b",
+              "text": "8 a.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Training ghi 10 giờ sáng.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Tuesday: Cleaning 8 a.m.; Training 10 a.m. Đào tạo lúc _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-notices--work-schedules-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Wednesday: Leo is off; Mia works 9–5. Ai nghỉ? _____",
+      "translationVi": "Is off nghĩa là nghỉ.",
+      "solution": "Wednesday: Leo is off; Mia works 9–5. Ai nghỉ? Leo",
+      "contextFamilyId": "short-notices--work-schedules-context-3",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q3",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Leo",
+              "explanationVi": "Is off nghĩa là nghỉ."
+            },
+            {
+              "id": "b",
+              "text": "Mia",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Is off nghĩa là nghỉ.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Wednesday: Leo is off; Mia works 9–5. Ai nghỉ? _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--work-schedules-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Thursday: Sales meeting 2–3 p.m. Kết thúc lúc _____",
+      "translationVi": "Mốc sau dấu gạch là giờ kết thúc.",
+      "solution": "Thursday: Sales meeting 2–3 p.m. Kết thúc lúc 3 p.m.",
+      "contextFamilyId": "short-notices--work-schedules-context-4",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q4",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "3 p.m.",
+              "explanationVi": "Mốc sau dấu gạch là giờ kết thúc."
+            },
+            {
+              "id": "b",
+              "text": "2 p.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Mốc sau dấu gạch là giờ kết thúc.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Thursday: Sales meeting 2–3 p.m. Kết thúc lúc _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--work-schedules-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Friday: Store opens 10 a.m., closes 6 p.m. Mở lúc _____",
+      "translationVi": "Opens chỉ giờ mở.",
+      "solution": "Friday: Store opens 10 a.m., closes 6 p.m. Mở lúc 10 a.m.",
+      "contextFamilyId": "short-notices--work-schedules-context-5",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q5",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "10 a.m.",
+              "explanationVi": "Opens chỉ giờ mở."
+            },
+            {
+              "id": "b",
+              "text": "6 p.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Opens chỉ giờ mở.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Friday: Store opens 10 a.m., closes 6 p.m. Mở lúc _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--work-schedules-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Saturday: Support desk open until noon. Đóng lúc _____",
+      "translationVi": "Until noon là đến giữa trưa.",
+      "solution": "Saturday: Support desk open until noon. Đóng lúc noon",
+      "contextFamilyId": "short-notices--work-schedules-context-6",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q6",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "noon",
+              "explanationVi": "Until noon là đến giữa trưa."
+            },
+            {
+              "id": "b",
+              "text": "midnight",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Until noon là đến giữa trưa.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Saturday: Support desk open until noon. Đóng lúc _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--work-schedules-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Sunday: All staff on leave. Ai làm việc? _____",
+      "translationVi": "All staff on leave nghĩa là toàn bộ nghỉ phép.",
+      "solution": "Sunday: All staff on leave. Ai làm việc? Không ai trong lịch này",
+      "contextFamilyId": "short-notices--work-schedules-context-7",
+      "questions": [
+        {
+          "id": "short-notices--work-schedules-q7",
+          "prompt": "Đọc lịch rồi chọn thông tin.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Không ai trong lịch này",
+              "explanationVi": "All staff on leave nghĩa là toàn bộ nghỉ phép."
+            },
+            {
+              "id": "b",
+              "text": "Toàn bộ nhân viên",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm tên người, ca làm và ngày; không dùng lịch của người khác."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "All staff on leave nghĩa là toàn bộ nghỉ phép.",
+          "hintVi": "Tìm tên người, ca làm và ngày; không dùng lịch của người khác.",
+          "evidence": "Sunday: All staff on leave. Ai làm việc? _____"
+        }
+      ]
+    }
+  ]
+}

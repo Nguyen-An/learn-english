@@ -1,0 +1,218 @@
+{
+  "id": "travel-stays--booking-changes",
+  "unitId": "travel-stays",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Xử lý thay đổi chuyến đi và đặt phòng",
+  "objective": "Xử lý thay đổi chuyến đi và đặt phòng",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "comparatives",
+    "permission-requests",
+    "prepositions-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "flight",
+      "meaningVi": "chuyến bay",
+      "example": "Your flight now leaves at 4, not 3. Giờ mới: 4",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "linking-texts--connectors"
+    },
+    {
+      "term": "gate",
+      "meaningVi": "cửa lên máy bay",
+      "example": "The gate changed from B2 to C4. Cửa mới: C4",
+      "kind": "review",
+      "sourceIds": [
+        "example-4"
+      ],
+      "introducedIn": "places-directions--simple-directions"
+    },
+    {
+      "term": "refund",
+      "meaningVi": "hoàn tiền",
+      "example": "Cancel by Monday for a full refund. Hạn hủy: Monday",
+      "kind": "review",
+      "sourceIds": [
+        "example-5"
+      ],
+      "introducedIn": "delivery-support--returns-support"
+    },
+    {
+      "term": "upgraded",
+      "meaningVi": "được nâng hạng",
+      "example": "We upgraded you to a larger room at no extra charge. Phí thêm: $0",
+      "kind": "core",
+      "sourceIds": [
+        "example-6"
+      ]
+    },
+    {
+      "term": "shuttle",
+      "meaningVi": "xe đưa đón",
+      "example": "The shuttle is delayed by 30 minutes. Tình trạng: chậm 30 phút",
+      "kind": "review",
+      "sourceIds": [
+        "example-7"
+      ],
+      "introducedIn": "travel-stays--facilities"
+    },
+    {
+      "term": "travel dates",
+      "meaningVi": "ngày đi",
+      "example": "Please confirm the new travel dates by email. Cần gửi email xác nhận",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "platform",
+      "meaningVi": "sân ga",
+      "example": "The booking remains valid; only the departure platform changed. Thay đổi: sân ga",
+      "kind": "core",
+      "sourceIds": [
+        "example-9"
+      ]
+    }
+  ],
+  "explanation": [
+    "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "original → revised → fee/action",
+  "examples": [
+    {
+      "text": "The departure time has changed to 7:40.",
+      "translationVi": "Giờ khởi hành đổi sang 7:40.",
+      "noteVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    },
+    {
+      "text": "There is no charge for changing the booking.",
+      "translationVi": "Không mất phí thay đổi đặt chỗ.",
+      "noteVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    },
+    {
+      "text": "Your flight now leaves at 4, not 3. Giờ mới: 4",
+      "translationVi": "Now leaves at 4 thay thế 3.",
+      "noteVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    },
+    {
+      "text": "The gate changed from B2 to C4. Cửa mới: C4",
+      "translationVi": "To C4 nêu cửa mới.",
+      "noteVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    },
+    {
+      "text": "Cancel by Monday for a full refund. Hạn hủy: Monday",
+      "translationVi": "hoàn tiền",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "We upgraded you to a larger room at no extra charge. Phí thêm: $0",
+      "translationVi": "được nâng hạng",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The shuttle is delayed by 30 minutes. Tình trạng: chậm 30 phút",
+      "translationVi": "xe đưa đón",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Please confirm the new travel dates by email. Cần gửi email xác nhận",
+      "translationVi": "ngày đi",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The booking remains valid; only the departure platform changed. Thay đổi: sân ga",
+      "translationVi": "sân ga",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "travel-stays--booking-changes-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Your flight now leaves at 4, not 3. Giờ mới: _____",
+      "translationVi": "Now leaves at 4 thay thế 3.",
+      "solution": "Your flight now leaves at 4, not 3. Giờ mới: 4",
+      "contextFamilyId": "travel-stays--booking-changes-context-1",
+      "questions": [
+        {
+          "id": "travel-stays--booking-changes-q1",
+          "prompt": "Chọn thông tin thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "4",
+              "explanationVi": "Now leaves at 4 thay thế 3."
+            },
+            {
+              "id": "b",
+              "text": "3",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Now leaves at 4 thay thế 3.",
+          "hintVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí.",
+          "evidence": "Your flight now leaves at 4, not 3. Giờ mới: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--booking-changes-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The gate changed from B2 to C4. Cửa mới: _____",
+      "translationVi": "To C4 nêu cửa mới.",
+      "solution": "The gate changed from B2 to C4. Cửa mới: C4",
+      "contextFamilyId": "travel-stays--booking-changes-context-2",
+      "questions": [
+        {
+          "id": "travel-stays--booking-changes-q2",
+          "prompt": "Chọn thông tin thay đổi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "C4",
+              "explanationVi": "To C4 nêu cửa mới."
+            },
+            {
+              "id": "b",
+              "text": "B2",
+              "explanationVi": "Lựa chọn này không phù hợp. Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "To C4 nêu cửa mới.",
+          "hintVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí.",
+          "evidence": "The gate changed from B2 to C4. Cửa mới: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "travel-stays--booking-changes-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "travel-stays-reading",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    },
+    {
+      "id": "travel-stays--booking-changes-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "travel-stays-dialogue",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Đọc chính sách trước khi đổi; phân biệt thay đổi giờ, địa điểm, loại phòng và khoản phí."
+    }
+  ]
+}

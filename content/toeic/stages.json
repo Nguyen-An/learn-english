@@ -8,7 +8,8 @@
     "objectives": [
       "Hiểu câu đơn và thông tin trực tiếp.",
       "Luyện nghe và đọc theo Part; tự chọn nội dung cần ôn."
-    ]
+    ],
+    "availability": "open"
   },
   {
     "id": "building",
@@ -19,7 +20,8 @@
     "objectives": [
       "Hiểu thông báo, email và hội thoại ngắn.",
       "Luyện nghe và đọc theo Part; tự chọn nội dung cần ôn."
-    ]
+    ],
+    "availability": "open"
   },
   {
     "id": "developing",
@@ -30,7 +32,9 @@
     "objectives": [
       "Nhận diện diễn đạt tương đương và kết nối thông tin.",
       "Luyện nghe và đọc theo Part; tự chọn nội dung cần ôn."
-    ]
+    ],
+    "availability": "locked",
+    "lockReason": "Tạm khóa để tập trung hoàn thiện hai chặng đầu."
   },
   {
     "id": "confident",
@@ -42,7 +46,9 @@
       "Suy luận có bằng chứng và xử lý nhiều nguồn.",
       "Luyện nghe và đọc theo Part; tự chọn nội dung cần ôn."
     ],
-    "parent": "advanced"
+    "parent": "advanced",
+    "availability": "locked",
+    "lockReason": "Tạm khóa để tập trung hoàn thiện hai chặng đầu."
   },
   {
     "id": "precision",
@@ -54,6 +60,8 @@
       "Tăng độ chính xác, sắc thái và tốc độ xử lý.",
       "Luyện nghe và đọc theo Part; tự chọn nội dung cần ôn."
     ],
-    "parent": "advanced"
+    "parent": "advanced",
+    "availability": "locked",
+    "lockReason": "Tạm khóa để tập trung hoàn thiện hai chặng đầu."
   }
 ]

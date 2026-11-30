@@ -1,0 +1,320 @@
+{
+  "id": "word-families--word-families",
+  "unitId": "word-families",
+  "stageId": "building",
+  "version": 1,
+  "order": 2,
+  "title": "Phân biệt các từ cùng gốc",
+  "objective": "Phân biệt các từ cùng gốc",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "adjective-position",
+    "manner-adverbs",
+    "verb-patterns-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "delivery",
+      "meaningVi": "giao hàng",
+      "example": "The delivery is scheduled for Monday.",
+      "kind": "review",
+      "sourceIds": [
+        "word-families--word-families-task-1"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "confirm",
+      "meaningVi": "xác nhận",
+      "example": "Please confirm the address.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-families-task-2"
+      ]
+    },
+    {
+      "term": "approval",
+      "meaningVi": "phê duyệt",
+      "example": "We need your approval.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-families-task-3"
+      ]
+    },
+    {
+      "term": "efficient",
+      "meaningVi": "hiệu quả",
+      "example": "The new system is efficient.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-families-task-4"
+      ]
+    },
+    {
+      "term": "equipment",
+      "meaningVi": "thiết bị",
+      "example": "They will inspect the equipment.",
+      "kind": "review",
+      "sourceIds": [
+        "word-families--word-families-task-5"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "suggestion",
+      "meaningVi": "đề xuất",
+      "example": "Her suggestion was helpful.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-families-task-6"
+      ]
+    },
+    {
+      "term": "decision",
+      "meaningVi": "quyết định",
+      "example": "The manager made a decision.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-families-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "deliver → delivery / decide → decision",
+  "examples": [
+    {
+      "text": "Please arrange a delivery.",
+      "translationVi": "Hãy sắp xếp giao hàng.",
+      "noteVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+    },
+    {
+      "text": "The arrangement is convenient.",
+      "translationVi": "Sự sắp xếp thuận tiện.",
+      "noteVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+    }
+  ],
+  "guided": [
+    {
+      "id": "word-families--word-families-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The _____ is scheduled for Monday.",
+      "translationVi": "The cần danh từ delivery.",
+      "solution": "The delivery is scheduled for Monday.",
+      "contextFamilyId": "word-families--word-families-context-1",
+      "questions": [
+        {
+          "id": "word-families--word-families-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "delivery",
+              "explanationVi": "The cần danh từ delivery."
+            },
+            {
+              "id": "b",
+              "text": "deliver",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "The cần danh từ delivery.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "The _____ is scheduled for Monday."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-families-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Please _____ the address.",
+      "translationVi": "Sau please cần động từ confirm.",
+      "solution": "Please confirm the address.",
+      "contextFamilyId": "word-families--word-families-context-2",
+      "questions": [
+        {
+          "id": "word-families--word-families-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "confirm",
+              "explanationVi": "Sau please cần động từ confirm."
+            },
+            {
+              "id": "b",
+              "text": "confirmation",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Sau please cần động từ confirm.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "Please _____ the address."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "word-families--word-families-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "We need your _____.",
+      "translationVi": "Your cần danh từ approval.",
+      "solution": "We need your approval.",
+      "contextFamilyId": "word-families--word-families-context-3",
+      "questions": [
+        {
+          "id": "word-families--word-families-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "approval",
+              "explanationVi": "Your cần danh từ approval."
+            },
+            {
+              "id": "b",
+              "text": "approve",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Your cần danh từ approval.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "We need your _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-families-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The new system is _____.",
+      "translationVi": "Sau is mô tả tính chất: efficient.",
+      "solution": "The new system is efficient.",
+      "contextFamilyId": "word-families--word-families-context-4",
+      "questions": [
+        {
+          "id": "word-families--word-families-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "efficient",
+              "explanationVi": "Sau is mô tả tính chất: efficient."
+            },
+            {
+              "id": "b",
+              "text": "efficiency",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Sau is mô tả tính chất: efficient.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "The new system is _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-families-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "They will _____ the equipment.",
+      "translationVi": "Sau will cần động từ inspect.",
+      "solution": "They will inspect the equipment.",
+      "contextFamilyId": "word-families--word-families-context-5",
+      "questions": [
+        {
+          "id": "word-families--word-families-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "inspect",
+              "explanationVi": "Sau will cần động từ inspect."
+            },
+            {
+              "id": "b",
+              "text": "inspection",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Sau will cần động từ inspect.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "They will _____ the equipment."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-families-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Her _____ was helpful.",
+      "translationVi": "Her cần danh từ suggestion.",
+      "solution": "Her suggestion was helpful.",
+      "contextFamilyId": "word-families--word-families-context-6",
+      "questions": [
+        {
+          "id": "word-families--word-families-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "suggestion",
+              "explanationVi": "Her cần danh từ suggestion."
+            },
+            {
+              "id": "b",
+              "text": "suggest",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Her cần danh từ suggestion.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "Her _____ was helpful."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-families-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The manager made a _____.",
+      "translationVi": "Made a decision là đưa ra quyết định.",
+      "solution": "The manager made a decision.",
+      "contextFamilyId": "word-families--word-families-context-7",
+      "questions": [
+        {
+          "id": "word-families--word-families-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "decision",
+              "explanationVi": "Made a decision là đưa ra quyết định."
+            },
+            {
+              "id": "b",
+              "text": "decide",
+              "explanationVi": "Lựa chọn này không phù hợp. Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Made a decision là đưa ra quyết định.",
+          "hintVi": "Xác định vị trí cần danh từ, động từ hay tính từ trước khi chọn từ cùng gốc.",
+          "evidence": "The manager made a _____."
+        }
+      ]
+    }
+  ]
+}

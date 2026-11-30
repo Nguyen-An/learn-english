@@ -1,0 +1,320 @@
+{
+  "id": "numbers-calendar--clock-times",
+  "unitId": "numbers-calendar",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Đọc giờ và buổi trong ngày",
+  "objective": "Đọc giờ và buổi trong ngày",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "how-much-many",
+    "demonstratives"
+  ],
+  "vocabulary": [
+    {
+      "term": "briefing",
+      "meaningVi": "buổi phổ biến ngắn",
+      "example": "The briefing starts at half past nine in the morning. 9:30 a.m.",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-1"
+      ]
+    },
+    {
+      "term": "café",
+      "meaningVi": "quán cà phê",
+      "example": "The café closes at 6 p.m. Buổi tối lúc 6 giờ",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-2"
+      ],
+      "introducedIn": "people-actions--pointing-existence"
+    },
+    {
+      "term": "train",
+      "meaningVi": "tàu",
+      "example": "The train leaves at quarter past ten in the morning. 10:15 a.m.",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-3"
+      ],
+      "introducedIn": "workday-routines--routines"
+    },
+    {
+      "term": "lunch",
+      "meaningVi": "bữa trưa",
+      "example": "Lunch begins at noon. 12:00 trưa",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-4"
+      ]
+    },
+    {
+      "term": "appointment",
+      "meaningVi": "lịch hẹn",
+      "example": "The appointment is at 2:45 p.m. 2 giờ 45 chiều",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-5"
+      ]
+    },
+    {
+      "term": "store",
+      "meaningVi": "cửa hàng",
+      "example": "The store opens at 8 a.m. 8 giờ sáng",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-6"
+      ]
+    },
+    {
+      "term": "shift",
+      "meaningVi": "ca làm",
+      "example": "The shift ends at midnight. 12 giờ đêm",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--clock-times-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "9 a.m. / 2:30 p.m.",
+  "examples": [
+    {
+      "text": "A quarter past four is 4:15.",
+      "translationVi": "Hơn bốn giờ 15 phút là 4:15.",
+      "noteVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+    },
+    {
+      "text": "The flight leaves at 7 p.m., in the evening.",
+      "translationVi": "Chuyến bay rời đi lúc 7 giờ tối.",
+      "noteVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+    }
+  ],
+  "guided": [
+    {
+      "id": "numbers-calendar--clock-times-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The briefing starts at half past nine in the morning. _____",
+      "translationVi": "In the morning xác định buổi sáng.",
+      "solution": "The briefing starts at half past nine in the morning. 9:30 a.m.",
+      "contextFamilyId": "numbers-calendar--clock-times-context-1",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q1",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "9:30 a.m.",
+              "explanationVi": "In the morning xác định buổi sáng."
+            },
+            {
+              "id": "b",
+              "text": "9:30 p.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "In the morning xác định buổi sáng.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The briefing starts at half past nine in the morning. _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--clock-times-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The café closes at 6 p.m. _____",
+      "translationVi": "P.m. chỉ thời gian sau trưa.",
+      "solution": "The café closes at 6 p.m. Buổi tối lúc 6 giờ",
+      "contextFamilyId": "numbers-calendar--clock-times-context-2",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q2",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Buổi tối lúc 6 giờ",
+              "explanationVi": "P.m. chỉ thời gian sau trưa."
+            },
+            {
+              "id": "b",
+              "text": "Buổi sáng lúc 6 giờ",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "P.m. chỉ thời gian sau trưa.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The café closes at 6 p.m. _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "numbers-calendar--clock-times-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The train leaves at quarter past ten in the morning. _____",
+      "translationVi": "Quarter past nghĩa là hơn 15 phút.",
+      "solution": "The train leaves at quarter past ten in the morning. 10:15 a.m.",
+      "contextFamilyId": "numbers-calendar--clock-times-context-3",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q3",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "10:15 a.m.",
+              "explanationVi": "Quarter past nghĩa là hơn 15 phút."
+            },
+            {
+              "id": "b",
+              "text": "10:45 a.m.",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Quarter past nghĩa là hơn 15 phút.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The train leaves at quarter past ten in the morning. _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--clock-times-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Lunch begins at noon. _____",
+      "translationVi": "Noon là giữa trưa.",
+      "solution": "Lunch begins at noon. 12:00 trưa",
+      "contextFamilyId": "numbers-calendar--clock-times-context-4",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q4",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12:00 trưa",
+              "explanationVi": "Noon là giữa trưa."
+            },
+            {
+              "id": "b",
+              "text": "12:00 đêm",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Noon là giữa trưa.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "Lunch begins at noon. _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--clock-times-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The appointment is at 2:45 p.m. _____",
+      "translationVi": "P.m. là buổi chiều trong ngữ cảnh này.",
+      "solution": "The appointment is at 2:45 p.m. 2 giờ 45 chiều",
+      "contextFamilyId": "numbers-calendar--clock-times-context-5",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q5",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 giờ 45 chiều",
+              "explanationVi": "P.m. là buổi chiều trong ngữ cảnh này."
+            },
+            {
+              "id": "b",
+              "text": "2 giờ 45 sáng",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "P.m. là buổi chiều trong ngữ cảnh này.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The appointment is at 2:45 p.m. _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--clock-times-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The store opens at 8 a.m. _____",
+      "translationVi": "A.m. chỉ trước trưa.",
+      "solution": "The store opens at 8 a.m. 8 giờ sáng",
+      "contextFamilyId": "numbers-calendar--clock-times-context-6",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q6",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "8 giờ sáng",
+              "explanationVi": "A.m. chỉ trước trưa."
+            },
+            {
+              "id": "b",
+              "text": "8 giờ tối",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "A.m. chỉ trước trưa.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The store opens at 8 a.m. _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--clock-times-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The shift ends at midnight. _____",
+      "translationVi": "Midnight là nửa đêm.",
+      "solution": "The shift ends at midnight. 12 giờ đêm",
+      "contextFamilyId": "numbers-calendar--clock-times-context-7",
+      "questions": [
+        {
+          "id": "numbers-calendar--clock-times-q7",
+          "prompt": "Chọn giờ tương ứng.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12 giờ đêm",
+              "explanationVi": "Midnight là nửa đêm."
+            },
+            {
+              "id": "b",
+              "text": "12 giờ trưa",
+              "explanationVi": "Lựa chọn này không phù hợp. A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Midnight là nửa đêm.",
+          "hintVi": "A.m. là trước trưa, p.m. là sau trưa. Half past là hơn 30 phút; quarter past là hơn 15 phút.",
+          "evidence": "The shift ends at midnight. _____"
+        }
+      ]
+    }
+  ]
+}

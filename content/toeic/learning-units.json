@@ -1,0 +1,2256 @@
+[
+  {
+    "id": "sentence-foundations",
+    "stageId": "foundation",
+    "title": "Hiểu một câu đơn",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 0,
+    "isStageReview": false,
+    "objective": "Hiểu một câu đơn",
+    "lessonIds": [
+      "sentence-foundations--subject-verb",
+      "sentence-foundations--objects-complements",
+      "sentence-foundations--sentence-order"
+    ],
+    "review": [
+      {
+        "id": "sentence-foundations-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "The guard checks the gate. The gate is secure.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "The guard checks the gate. The gate is secure.",
+        "contextFamilyId": "sentence-foundations-review-1",
+        "questions": [
+          {
+            "id": "sentence-foundations-review-1-q0",
+            "prompt": "Chủ ngữ của câu đầu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "The guard",
+                "explanationVi": "The guard thực hiện hành động."
+              },
+              {
+                "id": "b",
+                "text": "the gate",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. The guard thực hiện hành động."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "The guard thực hiện hành động.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "The guard"
+          },
+          {
+            "id": "sentence-foundations-review-1-q1",
+            "prompt": "Động từ câu đầu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "checks",
+                "explanationVi": "Checks là hành động kiểm tra."
+              },
+              {
+                "id": "b",
+                "text": "guard",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Checks là hành động kiểm tra."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Checks là hành động kiểm tra.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "checks"
+          },
+          {
+            "id": "sentence-foundations-review-1-q2",
+            "prompt": "Từ mô tả trạng thái cổng?",
+            "options": [
+              {
+                "id": "a",
+                "text": "secure",
+                "explanationVi": "Secure đứng sau is, mô tả an toàn."
+              },
+              {
+                "id": "b",
+                "text": "checks",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Secure đứng sau is, mô tả an toàn."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Secure đứng sau is, mô tả an toàn.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "secure"
+          }
+        ]
+      },
+      {
+        "id": "sentence-foundations-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "Our driver carries the bags. His van is clean.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Our driver carries the bags. His van is clean.",
+        "contextFamilyId": "sentence-foundations-review-2",
+        "questions": [
+          {
+            "id": "sentence-foundations-review-2-q0",
+            "prompt": "Tân ngữ câu đầu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "the bags",
+                "explanationVi": "Túi là vật được mang."
+              },
+              {
+                "id": "b",
+                "text": "Our driver",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Túi là vật được mang."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Túi là vật được mang.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "the bags"
+          },
+          {
+            "id": "sentence-foundations-review-2-q1",
+            "prompt": "Động từ nối ở câu sau?",
+            "options": [
+              {
+                "id": "a",
+                "text": "is",
+                "explanationVi": "Is nối van và clean."
+              },
+              {
+                "id": "b",
+                "text": "clean",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Is nối van và clean."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Is nối van và clean.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "is"
+          },
+          {
+            "id": "sentence-foundations-review-2-q2",
+            "prompt": "Câu nào đúng trật tự?",
+            "options": [
+              {
+                "id": "a",
+                "text": "His van is clean.",
+                "explanationVi": "Be đứng trước tính từ."
+              },
+              {
+                "id": "b",
+                "text": "His van clean is.",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Be đứng trước tính từ."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Be đứng trước tính từ.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "His van is clean."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-actions",
+    "stageId": "foundation",
+    "title": "Người, vật và số lượng",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 1,
+    "isStageReview": false,
+    "objective": "Người, vật và số lượng",
+    "lessonIds": [
+      "people-actions--plural-nouns",
+      "people-actions--pronouns-ownership",
+      "people-actions--pointing-existence"
+    ],
+    "review": [
+      {
+        "id": "people-actions-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "There are four desks. These desks belong to our team.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "There are four desks. These desks belong to our team.",
+        "contextFamilyId": "people-actions-review-1",
+        "questions": [
+          {
+            "id": "people-actions-review-1-q0",
+            "prompt": "Có bao nhiêu bàn?",
+            "options": [
+              {
+                "id": "a",
+                "text": "4",
+                "explanationVi": "Four là bốn."
+              },
+              {
+                "id": "b",
+                "text": "1",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Four là bốn."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Four là bốn.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "four desks"
+          },
+          {
+            "id": "people-actions-review-1-q1",
+            "prompt": "Vì sao dùng are?",
+            "options": [
+              {
+                "id": "a",
+                "text": "desks số nhiều",
+                "explanationVi": "Four desks là số nhiều."
+              },
+              {
+                "id": "b",
+                "text": "desks số ít",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Four desks là số nhiều."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Four desks là số nhiều.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "four desks"
+          },
+          {
+            "id": "people-actions-review-1-q2",
+            "prompt": "Our chỉ gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "sở hữu của chúng tôi",
+                "explanationVi": "Our đứng trước team."
+              },
+              {
+                "id": "b",
+                "text": "chủ ngữ I",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Our đứng trước team."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Our đứng trước team.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "our team"
+          }
+        ]
+      },
+      {
+        "id": "people-actions-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "This is a visitor badge. Two employees need their badges.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "This is a visitor badge. Two employees need their badges.",
+        "contextFamilyId": "people-actions-review-2",
+        "questions": [
+          {
+            "id": "people-actions-review-2-q0",
+            "prompt": "This chỉ số nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "số ít",
+                "explanationVi": "A badge là một thẻ."
+              },
+              {
+                "id": "b",
+                "text": "số nhiều",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. A badge là một thẻ."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "A badge là một thẻ.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "a visitor badge"
+          },
+          {
+            "id": "people-actions-review-2-q1",
+            "prompt": "Danh từ số nhiều?",
+            "options": [
+              {
+                "id": "a",
+                "text": "employees",
+                "explanationVi": "Two employees là hai nhân viên."
+              },
+              {
+                "id": "b",
+                "text": "badge",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Two employees là hai nhân viên."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Two employees là hai nhân viên.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "employees"
+          },
+          {
+            "id": "people-actions-review-2-q2",
+            "prompt": "Their chỉ gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "sở hữu của họ",
+                "explanationVi": "Their đứng trước badges."
+              },
+              {
+                "id": "b",
+                "text": "một hành động",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Their đứng trước badges."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Their đứng trước badges.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "their badges"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workday-routines",
+    "stageId": "foundation",
+    "title": "Hành động và trạng thái",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 2,
+    "isStageReview": false,
+    "objective": "Hành động và trạng thái",
+    "lessonIds": [
+      "workday-routines--be-or-verb",
+      "workday-routines--routines",
+      "workday-routines--actions-now"
+    ],
+    "review": [
+      {
+        "id": "workday-routines-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "The bakery opens at seven daily. Today, the baker is preparing a large order.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "The bakery opens at seven daily. Today, the baker is preparing a large order.",
+        "contextFamilyId": "workday-routines-review-1",
+        "questions": [
+          {
+            "id": "workday-routines-review-1-q0",
+            "prompt": "Lịch thường lệ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "opens at seven",
+                "explanationVi": "Daily là thường lệ."
+              },
+              {
+                "id": "b",
+                "text": "is preparing",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Daily là thường lệ."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Daily là thường lệ.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "opens at seven daily"
+          },
+          {
+            "id": "workday-routines-review-1-q1",
+            "prompt": "Hành động đang diễn ra?",
+            "options": [
+              {
+                "id": "a",
+                "text": "is preparing",
+                "explanationVi": "Today và is preparing chỉ việc hiện tại."
+              },
+              {
+                "id": "b",
+                "text": "opens",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Today và is preparing chỉ việc hiện tại."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Today và is preparing chỉ việc hiện tại.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "is preparing"
+          },
+          {
+            "id": "workday-routines-review-1-q2",
+            "prompt": "Chủ ngữ số ít dùng gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "opens",
+                "explanationVi": "The bakery là số ít."
+              },
+              {
+                "id": "b",
+                "text": "open",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. The bakery là số ít."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "The bakery là số ít.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "The bakery opens"
+          }
+        ]
+      },
+      {
+        "id": "workday-routines-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "Our drivers are busy now. They deliver food every day. One driver is loading a van.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Our drivers are busy now. They deliver food every day. One driver is loading a van.",
+        "contextFamilyId": "workday-routines-review-2",
+        "questions": [
+          {
+            "id": "workday-routines-review-2-q0",
+            "prompt": "Trạng thái hiện tại?",
+            "options": [
+              {
+                "id": "a",
+                "text": "are busy",
+                "explanationVi": "Busy là tính từ đi với are."
+              },
+              {
+                "id": "b",
+                "text": "deliver",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Busy là tính từ đi với are."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Busy là tính từ đi với are.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "are busy"
+          },
+          {
+            "id": "workday-routines-review-2-q1",
+            "prompt": "Thói quen?",
+            "options": [
+              {
+                "id": "a",
+                "text": "deliver food every day",
+                "explanationVi": "Every day chỉ thường lệ."
+              },
+              {
+                "id": "b",
+                "text": "is loading",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Every day chỉ thường lệ."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Every day chỉ thường lệ.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "deliver food every day"
+          },
+          {
+            "id": "workday-routines-review-2-q2",
+            "prompt": "Động từ sau is?",
+            "options": [
+              {
+                "id": "a",
+                "text": "loading",
+                "explanationVi": "Is + V-ing."
+              },
+              {
+                "id": "b",
+                "text": "loads",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Is + V-ing."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Is + V-ing.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "is loading"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "numbers-calendar",
+    "stageId": "foundation",
+    "title": "Số, giờ và lịch",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 3,
+    "isStageReview": false,
+    "objective": "Số, giờ và lịch",
+    "lessonIds": [
+      "numbers-calendar--numbers-prices",
+      "numbers-calendar--clock-times",
+      "numbers-calendar--dates-schedules"
+    ],
+    "review": [
+      {
+        "id": "numbers-calendar-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "Training is on August 14 at quarter past two in the afternoon. The fee is $18 per person.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Training is on August 14 at quarter past two in the afternoon. The fee is $18 per person.",
+        "contextFamilyId": "numbers-calendar-review-1",
+        "questions": [
+          {
+            "id": "numbers-calendar-review-1-q0",
+            "prompt": "Ngày học?",
+            "options": [
+              {
+                "id": "a",
+                "text": "August 14",
+                "explanationVi": "Lịch ghi August 14."
+              },
+              {
+                "id": "b",
+                "text": "August 4",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Lịch ghi August 14."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Lịch ghi August 14.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "August 14"
+          },
+          {
+            "id": "numbers-calendar-review-1-q1",
+            "prompt": "Giờ học?",
+            "options": [
+              {
+                "id": "a",
+                "text": "2:15 p.m.",
+                "explanationVi": "Quarter past là hơn 15 phút; afternoon là chiều."
+              },
+              {
+                "id": "b",
+                "text": "2:45 a.m.",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Quarter past là hơn 15 phút; afternoon là chiều."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Quarter past là hơn 15 phút; afternoon là chiều.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "quarter past two in the afternoon"
+          },
+          {
+            "id": "numbers-calendar-review-1-q2",
+            "prompt": "Hai người trả?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$36",
+                "explanationVi": "2 nhân 18 là 36."
+              },
+              {
+                "id": "b",
+                "text": "$18",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. 2 nhân 18 là 36."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "2 nhân 18 là 36.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "$18 per person"
+          }
+        ]
+      },
+      {
+        "id": "numbers-calendar-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "The shop opens at 9 a.m. on Saturday. Order three boxes at $7 each by Friday.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "The shop opens at 9 a.m. on Saturday. Order three boxes at $7 each by Friday.",
+        "contextFamilyId": "numbers-calendar-review-2",
+        "questions": [
+          {
+            "id": "numbers-calendar-review-2-q0",
+            "prompt": "Shop mở lúc nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "9 giờ sáng thứ Bảy",
+                "explanationVi": "A.m. là sáng, on Saturday là thứ Bảy."
+              },
+              {
+                "id": "b",
+                "text": "9 giờ tối thứ Sáu",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. A.m. là sáng, on Saturday là thứ Bảy."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "A.m. là sáng, on Saturday là thứ Bảy.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "9 a.m. on Saturday"
+          },
+          {
+            "id": "numbers-calendar-review-2-q1",
+            "prompt": "Tổng ba hộp?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$21",
+                "explanationVi": "3 nhân 7 là 21."
+              },
+              {
+                "id": "b",
+                "text": "$7",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. 3 nhân 7 là 21."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "3 nhân 7 là 21.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "three boxes at $7 each"
+          },
+          {
+            "id": "numbers-calendar-review-2-q2",
+            "prompt": "Hạn đặt?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Friday",
+                "explanationVi": "By Friday là hạn đặt."
+              },
+              {
+                "id": "b",
+                "text": "Saturday",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. By Friday là hạn đặt."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "By Friday là hạn đặt.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "by Friday"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "short-responses",
+    "stageId": "foundation",
+    "title": "Câu hỏi và lời đáp",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 4,
+    "isStageReview": false,
+    "objective": "Câu hỏi và lời đáp",
+    "lessonIds": [
+      "short-responses--who-where-when",
+      "short-responses--what-how",
+      "short-responses--yes-no"
+    ],
+    "review": [
+      {
+        "id": "short-responses-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "Who can help me? Ask the supervisor. Where is she? In the stockroom. When is she free? After lunch.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Who can help me? Ask the supervisor. Where is she? In the stockroom. When is she free? After lunch.",
+        "contextFamilyId": "short-responses-review-1",
+        "questions": [
+          {
+            "id": "short-responses-review-1-q0",
+            "prompt": "Ai giúp?",
+            "options": [
+              {
+                "id": "a",
+                "text": "the supervisor",
+                "explanationVi": "Who hỏi người."
+              },
+              {
+                "id": "b",
+                "text": "After lunch",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Who hỏi người."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Who hỏi người.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "the supervisor"
+          },
+          {
+            "id": "short-responses-review-1-q1",
+            "prompt": "Ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "In the stockroom",
+                "explanationVi": "Where hỏi nơi."
+              },
+              {
+                "id": "b",
+                "text": "After lunch",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Where hỏi nơi."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Where hỏi nơi.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "In the stockroom"
+          },
+          {
+            "id": "short-responses-review-1-q2",
+            "prompt": "Khi nào rảnh?",
+            "options": [
+              {
+                "id": "a",
+                "text": "After lunch",
+                "explanationVi": "When hỏi thời gian."
+              },
+              {
+                "id": "b",
+                "text": "the supervisor",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. When hỏi thời gian."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "When hỏi thời gian.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "After lunch"
+          }
+        ]
+      },
+      {
+        "id": "short-responses-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "How much is the pass? Six dollars. Can I pay in cash? Yes, of course. What should I bring? Your ID.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "How much is the pass? Six dollars. Can I pay in cash? Yes, of course. What should I bring? Your ID.",
+        "contextFamilyId": "short-responses-review-2",
+        "questions": [
+          {
+            "id": "short-responses-review-2-q0",
+            "prompt": "Giá bao nhiêu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Six dollars",
+                "explanationVi": "How much hỏi giá."
+              },
+              {
+                "id": "b",
+                "text": "Six hours",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. How much hỏi giá."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "How much hỏi giá.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "Six dollars"
+          },
+          {
+            "id": "short-responses-review-2-q1",
+            "prompt": "Trả tiền mặt được không?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Có",
+                "explanationVi": "Yes, of course xác nhận được."
+              },
+              {
+                "id": "b",
+                "text": "Không",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Yes, of course xác nhận được."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Yes, of course xác nhận được.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "Yes, of course"
+          },
+          {
+            "id": "short-responses-review-2-q2",
+            "prompt": "Cần mang gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Your ID",
+                "explanationVi": "What hỏi vật cần mang."
+              },
+              {
+                "id": "b",
+                "text": "A ticket",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. What hỏi vật cần mang."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "What hỏi vật cần mang.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "Your ID"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "places-directions",
+    "stageId": "foundation",
+    "title": "Địa điểm và mô tả",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 5,
+    "isStageReview": false,
+    "objective": "Địa điểm và mô tả",
+    "lessonIds": [
+      "places-directions--relative-position",
+      "places-directions--simple-directions",
+      "places-directions--picture-descriptions"
+    ],
+    "review": [
+      {
+        "id": "places-directions-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "The post office is opposite the library. Walk straight, then turn left at the bakery. The entrance is beside a sign.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "The post office is opposite the library. Walk straight, then turn left at the bakery. The entrance is beside a sign.",
+        "contextFamilyId": "places-directions-review-1",
+        "questions": [
+          {
+            "id": "places-directions-review-1-q0",
+            "prompt": "Bưu điện ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "đối diện thư viện",
+                "explanationVi": "Opposite là đối diện."
+              },
+              {
+                "id": "b",
+                "text": "sau thư viện",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Opposite là đối diện."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Opposite là đối diện.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "opposite the library"
+          },
+          {
+            "id": "places-directions-review-1-q1",
+            "prompt": "Rẽ hướng nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "trái",
+                "explanationVi": "Turn left là rẽ trái."
+              },
+              {
+                "id": "b",
+                "text": "phải",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Turn left là rẽ trái."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Turn left là rẽ trái.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "turn left"
+          },
+          {
+            "id": "places-directions-review-1-q2",
+            "prompt": "Lối vào ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "cạnh biển báo",
+                "explanationVi": "Beside là bên cạnh."
+              },
+              {
+                "id": "b",
+                "text": "dưới biển báo",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Beside là bên cạnh."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Beside là bên cạnh.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "beside a sign"
+          }
+        ]
+      },
+      {
+        "id": "places-directions-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "The lift is behind reception. Take it to floor four. The training room is between the kitchen and the lounge.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "The lift is behind reception. Take it to floor four. The training room is between the kitchen and the lounge.",
+        "contextFamilyId": "places-directions-review-2",
+        "questions": [
+          {
+            "id": "places-directions-review-2-q0",
+            "prompt": "Thang máy ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "sau lễ tân",
+                "explanationVi": "Behind là phía sau."
+              },
+              {
+                "id": "b",
+                "text": "trước lễ tân",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Behind là phía sau."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Behind là phía sau.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "behind reception"
+          },
+          {
+            "id": "places-directions-review-2-q1",
+            "prompt": "Đến tầng nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "4",
+                "explanationVi": "Floor four là tầng 4."
+              },
+              {
+                "id": "b",
+                "text": "2",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Floor four là tầng 4."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Floor four là tầng 4.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "floor four"
+          },
+          {
+            "id": "places-directions-review-2-q2",
+            "prompt": "Phòng học ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "giữa bếp và phòng chờ",
+                "explanationVi": "Between là ở giữa."
+              },
+              {
+                "id": "b",
+                "text": "bên trong bếp",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Between là ở giữa."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Between là ở giữa.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "between the kitchen and the lounge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "short-notices",
+    "stageId": "foundation",
+    "title": "Thông tin hằng ngày",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 6,
+    "isStageReview": false,
+    "objective": "Thông tin hằng ngày",
+    "lessonIds": [
+      "short-notices--work-schedules",
+      "short-notices--short-messages",
+      "short-notices--signs-notices"
+    ],
+    "review": [
+      {
+        "id": "short-notices-review-1",
+        "type": "authored",
+        "title": "Tình huống ôn tập 1",
+        "source": "Notice to guests: The café is closed on Thursday for repairs. Breakfast is served in Room 9 from 7 to 10 a.m.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Notice to guests: The café is closed on Thursday for repairs. Breakfast is served in Room 9 from 7 to 10 a.m.",
+        "contextFamilyId": "short-notices-review-1",
+        "questions": [
+          {
+            "id": "short-notices-review-1-q0",
+            "prompt": "Ai nhận thông báo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "guests",
+                "explanationVi": "Notice to guests nêu người nhận."
+              },
+              {
+                "id": "b",
+                "text": "drivers",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Notice to guests nêu người nhận."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Notice to guests nêu người nhận.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "guests"
+          },
+          {
+            "id": "short-notices-review-1-q1",
+            "prompt": "Vì sao đóng café?",
+            "options": [
+              {
+                "id": "a",
+                "text": "repairs",
+                "explanationVi": "For repairs là để sửa chữa."
+              },
+              {
+                "id": "b",
+                "text": "training",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. For repairs là để sửa chữa."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "For repairs là để sửa chữa.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "for repairs"
+          },
+          {
+            "id": "short-notices-review-1-q2",
+            "prompt": "Ăn sáng ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Room 9",
+                "explanationVi": "Served in Room 9 chỉ nơi phục vụ."
+              },
+              {
+                "id": "b",
+                "text": "café",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Served in Room 9 chỉ nơi phục vụ."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Served in Room 9 chỉ nơi phục vụ.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "Room 9"
+          }
+        ]
+      },
+      {
+        "id": "short-notices-review-2",
+        "type": "authored",
+        "title": "Tình huống ôn tập 2",
+        "source": "Hi Nina, please bring the updated list to the front desk before 4 p.m. Only staff may use the side door.",
+        "translationVi": "Đọc lại thông báo và đối chiếu từng thông tin được hỏi.",
+        "solution": "Hi Nina, please bring the updated list to the front desk before 4 p.m. Only staff may use the side door.",
+        "contextFamilyId": "short-notices-review-2",
+        "questions": [
+          {
+            "id": "short-notices-review-2-q0",
+            "prompt": "Cần mang gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "updated list",
+                "explanationVi": "Bring the updated list là yêu cầu."
+              },
+              {
+                "id": "b",
+                "text": "a receipt",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Bring the updated list là yêu cầu."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Bring the updated list là yêu cầu.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "updated list"
+          },
+          {
+            "id": "short-notices-review-2-q1",
+            "prompt": "Hạn lúc nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "trước 4 chiều",
+                "explanationVi": "Before 4 p.m. là trước 4 chiều."
+              },
+              {
+                "id": "b",
+                "text": "sau 4 sáng",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Before 4 p.m. là trước 4 chiều."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Before 4 p.m. là trước 4 chiều.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "before 4 p.m."
+          },
+          {
+            "id": "short-notices-review-2-q2",
+            "prompt": "Ai dùng cửa phụ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "staff",
+                "explanationVi": "Only staff giới hạn nhân viên."
+              },
+              {
+                "id": "b",
+                "text": "mọi khách",
+                "explanationVi": "Không phù hợp với thông tin đã nêu. Only staff giới hạn nhân viên."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Only staff giới hạn nhân viên.",
+            "hintVi": "Tìm câu chứa thông tin được hỏi; chú ý ngày, giờ, hành động và sự thay đổi.",
+            "evidence": "Only staff"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-families",
+    "stageId": "building",
+    "title": "Chọn từ trong câu",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 0,
+    "isStageReview": false,
+    "objective": "Chọn từ trong câu",
+    "lessonIds": [
+      "word-families--word-position",
+      "word-families--word-families",
+      "word-families--form-or-meaning"
+    ],
+    "review": [
+      {
+        "id": "word-families-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "word-families-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "word-families-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "Please confirm your registration by June 9. The training is free. A confirmation email will arrive within two days. Contact the training desk if it does not arrive.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "Please confirm your registration by June 9. The training is free. A confirmation email will arrive within two days. Contact the training desk if it does not arrive.",
+        "contextFamilyId": "word-families-review-notice",
+        "questions": [
+          {
+            "id": "word-families-review-notice-q0",
+            "prompt": "Sau your cần từ loại nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Danh từ",
+                "explanationVi": "Dẫn chứng trong nguồn: registration"
+              },
+              {
+                "id": "b",
+                "text": "Động từ",
+                "explanationVi": "Không phù hợp với thông tin: registration"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: registration",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "registration"
+          },
+          {
+            "id": "word-families-review-notice-q1",
+            "prompt": "Hạn xác nhận?",
+            "options": [
+              {
+                "id": "a",
+                "text": "June 9",
+                "explanationVi": "Dẫn chứng trong nguồn: June 9"
+              },
+              {
+                "id": "b",
+                "text": "June 19",
+                "explanationVi": "Không phù hợp với thông tin: June 9"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: June 9",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "June 9"
+          },
+          {
+            "id": "word-families-review-notice-q2",
+            "prompt": "Chi phí?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Miễn phí",
+                "explanationVi": "Dẫn chứng trong nguồn: free"
+              },
+              {
+                "id": "b",
+                "text": "Hai đô",
+                "explanationVi": "Không phù hợp với thông tin: free"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: free",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "free"
+          },
+          {
+            "id": "word-families-review-notice-q3",
+            "prompt": "Chờ email bao lâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Hai ngày",
+                "explanationVi": "Dẫn chứng trong nguồn: within two days"
+              },
+              {
+                "id": "b",
+                "text": "Chín ngày",
+                "explanationVi": "Không phù hợp với thông tin: within two days"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: within two days",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "within two days"
+          },
+          {
+            "id": "word-families-review-notice-q4",
+            "prompt": "Email không đến thì làm gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Liên hệ quầy đào tạo",
+                "explanationVi": "Dẫn chứng trong nguồn: Contact the training desk"
+              },
+              {
+                "id": "b",
+                "text": "Đăng ký lần nữa",
+                "explanationVi": "Không phù hợp với thông tin: Contact the training desk"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Contact the training desk",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Contact the training desk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "linking-texts",
+    "stageId": "building",
+    "title": "Liên kết các ý",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 1,
+    "isStageReview": false,
+    "objective": "Liên kết các ý",
+    "lessonIds": [
+      "linking-texts--connectors",
+      "linking-texts--references",
+      "linking-texts--paragraph-links"
+    ],
+    "review": [
+      {
+        "id": "linking-texts-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "linking-texts-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "linking-texts-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "The bridge is closed because of repairs. Therefore, the bus will use Oak Road. This change lasts until Sunday. Passengers should allow ten extra minutes. The usual route returns on Monday.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "The bridge is closed because of repairs. Therefore, the bus will use Oak Road. This change lasts until Sunday. Passengers should allow ten extra minutes. The usual route returns on Monday.",
+        "contextFamilyId": "linking-texts-review-notice",
+        "questions": [
+          {
+            "id": "linking-texts-review-notice-q0",
+            "prompt": "Nguyên nhân đổi tuyến?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sửa cầu",
+                "explanationVi": "Dẫn chứng trong nguồn: because of repairs"
+              },
+              {
+                "id": "b",
+                "text": "Mưa",
+                "explanationVi": "Không phù hợp với thông tin: because of repairs"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: because of repairs",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "because of repairs"
+          },
+          {
+            "id": "linking-texts-review-notice-q1",
+            "prompt": "Therefore nối ý gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Kết quả",
+                "explanationVi": "Dẫn chứng trong nguồn: Therefore"
+              },
+              {
+                "id": "b",
+                "text": "Tương phản",
+                "explanationVi": "Không phù hợp với thông tin: Therefore"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Therefore",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Therefore"
+          },
+          {
+            "id": "linking-texts-review-notice-q2",
+            "prompt": "This change chỉ gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Đổi tuyến xe buýt",
+                "explanationVi": "Dẫn chứng trong nguồn: the bus will use Oak Road"
+              },
+              {
+                "id": "b",
+                "text": "Đổi giá vé",
+                "explanationVi": "Không phù hợp với thông tin: the bus will use Oak Road"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: the bus will use Oak Road",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "the bus will use Oak Road"
+          },
+          {
+            "id": "linking-texts-review-notice-q3",
+            "prompt": "Cần thêm thời gian?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Mười phút",
+                "explanationVi": "Dẫn chứng trong nguồn: ten extra minutes"
+              },
+              {
+                "id": "b",
+                "text": "Một giờ",
+                "explanationVi": "Không phù hợp với thông tin: ten extra minutes"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: ten extra minutes",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "ten extra minutes"
+          },
+          {
+            "id": "linking-texts-review-notice-q4",
+            "prompt": "Trở lại tuyến cũ lúc nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Monday",
+                "explanationVi": "Dẫn chứng trong nguồn: on Monday"
+              },
+              {
+                "id": "b",
+                "text": "Sunday",
+                "explanationVi": "Không phù hợp với thông tin: on Monday"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: on Monday",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "on Monday"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appointments-changes",
+    "stageId": "building",
+    "title": "Lịch hẹn và thay đổi",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 2,
+    "isStageReview": false,
+    "objective": "Lịch hẹn và thay đổi",
+    "lessonIds": [
+      "appointments-changes--asking-confirming",
+      "appointments-changes--rescheduling",
+      "appointments-changes--old-new-time"
+    ],
+    "review": [
+      {
+        "id": "appointments-changes-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "appointments-changes-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "appointments-changes-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "Your consultation was scheduled for Tuesday at 10. It has moved to Friday at 2 because the specialist is away. Room 7 is unchanged. Please confirm by phone before Wednesday.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "Your consultation was scheduled for Tuesday at 10. It has moved to Friday at 2 because the specialist is away. Room 7 is unchanged. Please confirm by phone before Wednesday.",
+        "contextFamilyId": "appointments-changes-review-notice",
+        "questions": [
+          {
+            "id": "appointments-changes-review-notice-q0",
+            "prompt": "Ngày mới?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Friday",
+                "explanationVi": "Dẫn chứng trong nguồn: Friday at 2"
+              },
+              {
+                "id": "b",
+                "text": "Tuesday",
+                "explanationVi": "Không phù hợp với thông tin: Friday at 2"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Friday at 2",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Friday at 2"
+          },
+          {
+            "id": "appointments-changes-review-notice-q1",
+            "prompt": "Giờ cũ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "10",
+                "explanationVi": "Dẫn chứng trong nguồn: Tuesday at 10"
+              },
+              {
+                "id": "b",
+                "text": "2",
+                "explanationVi": "Không phù hợp với thông tin: Tuesday at 10"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Tuesday at 10",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Tuesday at 10"
+          },
+          {
+            "id": "appointments-changes-review-notice-q2",
+            "prompt": "Lý do đổi?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Chuyên gia đi vắng",
+                "explanationVi": "Dẫn chứng trong nguồn: specialist is away"
+              },
+              {
+                "id": "b",
+                "text": "Phòng hỏng",
+                "explanationVi": "Không phù hợp với thông tin: specialist is away"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: specialist is away",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "specialist is away"
+          },
+          {
+            "id": "appointments-changes-review-notice-q3",
+            "prompt": "Phòng mới?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Vẫn Room 7",
+                "explanationVi": "Dẫn chứng trong nguồn: Room 7 is unchanged"
+              },
+              {
+                "id": "b",
+                "text": "Room 2",
+                "explanationVi": "Không phù hợp với thông tin: Room 7 is unchanged"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Room 7 is unchanged",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Room 7 is unchanged"
+          },
+          {
+            "id": "appointments-changes-review-notice-q4",
+            "prompt": "Cần làm gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Gọi xác nhận trước thứ Tư",
+                "explanationVi": "Dẫn chứng trong nguồn: confirm by phone before Wednesday"
+              },
+              {
+                "id": "b",
+                "text": "Đến ngay thứ Tư",
+                "explanationVi": "Không phù hợp với thông tin: confirm by phone before Wednesday"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: confirm by phone before Wednesday",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "confirm by phone before Wednesday"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "office-meetings",
+    "stageId": "building",
+    "title": "Văn phòng và cuộc họp",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 3,
+    "isStageReview": false,
+    "objective": "Văn phòng và cuộc họp",
+    "lessonIds": [
+      "office-meetings--requests",
+      "office-meetings--internal-notices",
+      "office-meetings--purpose-next"
+    ],
+    "review": [
+      {
+        "id": "office-meetings-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "office-meetings-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "office-meetings-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "To: Sales staff. The monthly briefing is in Room 12 on Thursday at 3 p.m. Bring the revised forecast. Send any agenda suggestions to Helen by Tuesday. Minutes will be shared afterward.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "To: Sales staff. The monthly briefing is in Room 12 on Thursday at 3 p.m. Bring the revised forecast. Send any agenda suggestions to Helen by Tuesday. Minutes will be shared afterward.",
+        "contextFamilyId": "office-meetings-review-notice",
+        "questions": [
+          {
+            "id": "office-meetings-review-notice-q0",
+            "prompt": "Ai nhận thông báo?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nhân viên bán hàng",
+                "explanationVi": "Dẫn chứng trong nguồn: Sales staff"
+              },
+              {
+                "id": "b",
+                "text": "Khách lưu trú",
+                "explanationVi": "Không phù hợp với thông tin: Sales staff"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Sales staff",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Sales staff"
+          },
+          {
+            "id": "office-meetings-review-notice-q1",
+            "prompt": "Họp ở đâu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Room 12",
+                "explanationVi": "Dẫn chứng trong nguồn: Room 12"
+              },
+              {
+                "id": "b",
+                "text": "Room 3",
+                "explanationVi": "Không phù hợp với thông tin: Room 12"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Room 12",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Room 12"
+          },
+          {
+            "id": "office-meetings-review-notice-q2",
+            "prompt": "Mang gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Dự báo đã sửa",
+                "explanationVi": "Dẫn chứng trong nguồn: revised forecast"
+              },
+              {
+                "id": "b",
+                "text": "Thực đơn",
+                "explanationVi": "Không phù hợp với thông tin: revised forecast"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: revised forecast",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "revised forecast"
+          },
+          {
+            "id": "office-meetings-review-notice-q3",
+            "prompt": "Hạn góp ý?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tuesday",
+                "explanationVi": "Dẫn chứng trong nguồn: by Tuesday"
+              },
+              {
+                "id": "b",
+                "text": "Thursday",
+                "explanationVi": "Không phù hợp với thông tin: by Tuesday"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: by Tuesday",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "by Tuesday"
+          },
+          {
+            "id": "office-meetings-review-notice-q4",
+            "prompt": "Sau họp sẽ nhận gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Biên bản họp",
+                "explanationVi": "Dẫn chứng trong nguồn: Minutes will be shared afterward"
+              },
+              {
+                "id": "b",
+                "text": "Vé tàu",
+                "explanationVi": "Không phù hợp với thông tin: Minutes will be shared afterward"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Minutes will be shared afterward",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Minutes will be shared afterward"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orders-payments",
+    "stageId": "building",
+    "title": "Mua hàng và thanh toán",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 4,
+    "isStageReview": false,
+    "objective": "Mua hàng và thanh toán",
+    "lessonIds": [
+      "orders-payments--placing-order",
+      "orders-payments--quantity-price",
+      "orders-payments--invoice-payment"
+    ],
+    "review": [
+      {
+        "id": "orders-payments-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "orders-payments-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "orders-payments-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "Order PO72 contains eight lamps at $15 each. Delivery costs $10. The total invoice is $130, due on September 20. Pay by bank transfer and include PO72 in the reference. No deposit has been paid.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "Order PO72 contains eight lamps at $15 each. Delivery costs $10. The total invoice is $130, due on September 20. Pay by bank transfer and include PO72 in the reference. No deposit has been paid.",
+        "contextFamilyId": "orders-payments-review-notice",
+        "questions": [
+          {
+            "id": "orders-payments-review-notice-q0",
+            "prompt": "Số đèn?",
+            "options": [
+              {
+                "id": "a",
+                "text": "8",
+                "explanationVi": "Dẫn chứng trong nguồn: eight lamps"
+              },
+              {
+                "id": "b",
+                "text": "15",
+                "explanationVi": "Không phù hợp với thông tin: eight lamps"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: eight lamps",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "eight lamps"
+          },
+          {
+            "id": "orders-payments-review-notice-q1",
+            "prompt": "Đơn giá?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$15",
+                "explanationVi": "Dẫn chứng trong nguồn: $15 each"
+              },
+              {
+                "id": "b",
+                "text": "$130",
+                "explanationVi": "Không phù hợp với thông tin: $15 each"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: $15 each",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "$15 each"
+          },
+          {
+            "id": "orders-payments-review-notice-q2",
+            "prompt": "Tổng tiền?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$130",
+                "explanationVi": "Dẫn chứng trong nguồn: total invoice is $130"
+              },
+              {
+                "id": "b",
+                "text": "$120",
+                "explanationVi": "Không phù hợp với thông tin: total invoice is $130"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: total invoice is $130",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "total invoice is $130"
+          },
+          {
+            "id": "orders-payments-review-notice-q3",
+            "prompt": "Hạn trả?",
+            "options": [
+              {
+                "id": "a",
+                "text": "September 20",
+                "explanationVi": "Dẫn chứng trong nguồn: September 20"
+              },
+              {
+                "id": "b",
+                "text": "September 2",
+                "explanationVi": "Không phù hợp với thông tin: September 20"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: September 20",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "September 20"
+          },
+          {
+            "id": "orders-payments-review-notice-q4",
+            "prompt": "Thanh toán thế nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Chuyển khoản kèm PO72",
+                "explanationVi": "Dẫn chứng trong nguồn: Pay by bank transfer and include PO72"
+              },
+              {
+                "id": "b",
+                "text": "Tiền mặt tại quầy",
+                "explanationVi": "Không phù hợp với thông tin: Pay by bank transfer and include PO72"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Pay by bank transfer and include PO72",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Pay by bank transfer and include PO72"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delivery-support",
+    "stageId": "building",
+    "title": "Giao hàng và hỗ trợ",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 5,
+    "isStageReview": false,
+    "objective": "Giao hàng và hỗ trợ",
+    "lessonIds": [
+      "delivery-support--delivery-time",
+      "delivery-support--reporting-problems",
+      "delivery-support--returns-support"
+    ],
+    "review": [
+      {
+        "id": "delivery-support-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "delivery-support-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "delivery-support-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "Parcel TR61 was expected on Monday but will arrive Thursday. The courier needs a signature. If the item is damaged, send a photo to support within seven days. Keep the packaging until support replies.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "Parcel TR61 was expected on Monday but will arrive Thursday. The courier needs a signature. If the item is damaged, send a photo to support within seven days. Keep the packaging until support replies.",
+        "contextFamilyId": "delivery-support-review-notice",
+        "questions": [
+          {
+            "id": "delivery-support-review-notice-q0",
+            "prompt": "Ngày nhận mới?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Thursday",
+                "explanationVi": "Dẫn chứng trong nguồn: will arrive Thursday"
+              },
+              {
+                "id": "b",
+                "text": "Monday",
+                "explanationVi": "Không phù hợp với thông tin: will arrive Thursday"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: will arrive Thursday",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "will arrive Thursday"
+          },
+          {
+            "id": "delivery-support-review-notice-q1",
+            "prompt": "Người giao cần gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Chữ ký",
+                "explanationVi": "Dẫn chứng trong nguồn: needs a signature"
+              },
+              {
+                "id": "b",
+                "text": "Thẻ ngân hàng",
+                "explanationVi": "Không phù hợp với thông tin: needs a signature"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: needs a signature",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "needs a signature"
+          },
+          {
+            "id": "delivery-support-review-notice-q2",
+            "prompt": "Bằng chứng khi hàng hỏng?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ảnh",
+                "explanationVi": "Dẫn chứng trong nguồn: send a photo"
+              },
+              {
+                "id": "b",
+                "text": "Vé tàu",
+                "explanationVi": "Không phù hợp với thông tin: send a photo"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: send a photo",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "send a photo"
+          },
+          {
+            "id": "delivery-support-review-notice-q3",
+            "prompt": "Hạn báo lỗi?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Bảy ngày",
+                "explanationVi": "Dẫn chứng trong nguồn: within seven days"
+              },
+              {
+                "id": "b",
+                "text": "Ba mươi ngày",
+                "explanationVi": "Không phù hợp với thông tin: within seven days"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: within seven days",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "within seven days"
+          },
+          {
+            "id": "delivery-support-review-notice-q4",
+            "prompt": "Giữ lại gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Bao bì",
+                "explanationVi": "Dẫn chứng trong nguồn: Keep the packaging"
+              },
+              {
+                "id": "b",
+                "text": "Vé xe",
+                "explanationVi": "Không phù hợp với thông tin: Keep the packaging"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Keep the packaging",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Keep the packaging"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "travel-stays",
+    "stageId": "building",
+    "title": "Du lịch và lưu trú",
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 6,
+    "isStageReview": false,
+    "objective": "Du lịch và lưu trú",
+    "lessonIds": [
+      "travel-stays--bookings",
+      "travel-stays--facilities",
+      "travel-stays--booking-changes"
+    ],
+    "review": [
+      {
+        "id": "travel-stays-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo mới",
+        "groupId": "travel-stays-talk",
+        "instructionVi": "Nghe trọn thông báo, tìm đối tượng, thay đổi và việc cần làm.",
+        "hintVi": "Chú ý revised arrangement và hành động được yêu cầu."
+      },
+      {
+        "id": "travel-stays-review-notice",
+        "type": "authored",
+        "title": "Đọc tình huống mới",
+        "source": "Booking ZH38 is for two nights, October 3–5. Breakfast is included. The airport shuttle costs $12 and must be reserved a day ahead. Check-out is at 11 a.m.; late check-out is unavailable.",
+        "translationVi": "Đọc thông tin và đối chiếu từng chi tiết được hỏi.",
+        "solution": "Booking ZH38 is for two nights, October 3–5. Breakfast is included. The airport shuttle costs $12 and must be reserved a day ahead. Check-out is at 11 a.m.; late check-out is unavailable.",
+        "contextFamilyId": "travel-stays-review-notice",
+        "questions": [
+          {
+            "id": "travel-stays-review-notice-q0",
+            "prompt": "Số đêm?",
+            "options": [
+              {
+                "id": "a",
+                "text": "2",
+                "explanationVi": "Dẫn chứng trong nguồn: two nights"
+              },
+              {
+                "id": "b",
+                "text": "3",
+                "explanationVi": "Không phù hợp với thông tin: two nights"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: two nights",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "two nights"
+          },
+          {
+            "id": "travel-stays-review-notice-q1",
+            "prompt": "Ngày đi?",
+            "options": [
+              {
+                "id": "a",
+                "text": "October 5",
+                "explanationVi": "Dẫn chứng trong nguồn: October 3–5"
+              },
+              {
+                "id": "b",
+                "text": "October 3",
+                "explanationVi": "Không phù hợp với thông tin: October 3–5"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: October 3–5",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "October 3–5"
+          },
+          {
+            "id": "travel-stays-review-notice-q2",
+            "prompt": "Bữa sáng?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Đã gồm trong giá",
+                "explanationVi": "Dẫn chứng trong nguồn: Breakfast is included"
+              },
+              {
+                "id": "b",
+                "text": "Tính thêm 12 đô",
+                "explanationVi": "Không phù hợp với thông tin: Breakfast is included"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: Breakfast is included",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "Breakfast is included"
+          },
+          {
+            "id": "travel-stays-review-notice-q3",
+            "prompt": "Giá xe sân bay?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$12",
+                "explanationVi": "Dẫn chứng trong nguồn: shuttle costs $12"
+              },
+              {
+                "id": "b",
+                "text": "$0",
+                "explanationVi": "Không phù hợp với thông tin: shuttle costs $12"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: shuttle costs $12",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "shuttle costs $12"
+          },
+          {
+            "id": "travel-stays-review-notice-q4",
+            "prompt": "Trả phòng lúc?",
+            "options": [
+              {
+                "id": "a",
+                "text": "11 a.m.",
+                "explanationVi": "Dẫn chứng trong nguồn: 11 a.m."
+              },
+              {
+                "id": "b",
+                "text": "11 p.m.",
+                "explanationVi": "Không phù hợp với thông tin: 11 a.m."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng trong nguồn: 11 a.m.",
+            "hintVi": "Tìm cụm từ tương ứng và phân biệt thông tin cũ với mới.",
+            "evidence": "11 a.m."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foundation-application",
+    "stageId": "foundation",
+    "title": "Ôn cuối chặng 1",
+    "description": "Vận dụng kiến thức trong tình huống mới; có giải thích khi hoàn tất từng nhóm.",
+    "order": 7,
+    "isStageReview": true,
+    "objective": "Kết nối kiến thức của chặng qua nghe và đọc.",
+    "lessonIds": [],
+    "review": [
+      {
+        "id": "foundation-application-mixed-basics",
+        "type": "authored",
+        "title": "Vận dụng kiến thức câu đơn và thông báo",
+        "source": "Our guide welcomes guests. Three visitors are waiting near the gate. Their tour starts on Friday at 8:30 a.m. A ticket costs $6. Please bring water. The café is closed today.",
+        "translationVi": "Một thông báo ngắn về chuyến tham quan.",
+        "solution": "Our guide welcomes guests. Three visitors are waiting near the gate. Their tour starts on Friday at 8:30 a.m. A ticket costs $6. Please bring water. The café is closed today.",
+        "contextFamilyId": "foundation-application-mixed-basics",
+        "questions": [
+          {
+            "id": "foundation-application-mixed-basics-q0",
+            "prompt": "Chủ ngữ câu đầu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Our guide",
+                "explanationVi": "Dẫn chứng: Our guide"
+              },
+              {
+                "id": "b",
+                "text": "guests",
+                "explanationVi": "Đối chiếu lại: Our guide"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng: Our guide",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "Our guide"
+          },
+          {
+            "id": "foundation-application-mixed-basics-q1",
+            "prompt": "Hành động đang diễn ra?",
+            "options": [
+              {
+                "id": "a",
+                "text": "are waiting",
+                "explanationVi": "Dẫn chứng: are waiting"
+              },
+              {
+                "id": "b",
+                "text": "starts",
+                "explanationVi": "Đối chiếu lại: are waiting"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng: are waiting",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "are waiting"
+          },
+          {
+            "id": "foundation-application-mixed-basics-q2",
+            "prompt": "Their chỉ ai?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Three visitors",
+                "explanationVi": "Dẫn chứng: Three visitors"
+              },
+              {
+                "id": "b",
+                "text": "the café",
+                "explanationVi": "Đối chiếu lại: Three visitors"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng: Three visitors",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "Three visitors"
+          },
+          {
+            "id": "foundation-application-mixed-basics-q3",
+            "prompt": "Tour bắt đầu khi nào?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Friday at 8:30 a.m.",
+                "explanationVi": "Dẫn chứng: Friday at 8:30 a.m."
+              },
+              {
+                "id": "b",
+                "text": "Friday at 8:30 p.m.",
+                "explanationVi": "Đối chiếu lại: Friday at 8:30 a.m."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng: Friday at 8:30 a.m.",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "Friday at 8:30 a.m."
+          },
+          {
+            "id": "foundation-application-mixed-basics-q4",
+            "prompt": "Hai vé giá bao nhiêu?",
+            "options": [
+              {
+                "id": "a",
+                "text": "$12",
+                "explanationVi": "Dẫn chứng: A ticket costs $6"
+              },
+              {
+                "id": "b",
+                "text": "$6",
+                "explanationVi": "Đối chiếu lại: A ticket costs $6"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Hai vé: 2 × 6 = 12 đô.",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "A ticket costs $6"
+          },
+          {
+            "id": "foundation-application-mixed-basics-q5",
+            "prompt": "Cần mang gì?",
+            "options": [
+              {
+                "id": "a",
+                "text": "water",
+                "explanationVi": "Dẫn chứng: bring water"
+              },
+              {
+                "id": "b",
+                "text": "a folder",
+                "explanationVi": "Đối chiếu lại: bring water"
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationVi": "Dẫn chứng: bring water",
+            "hintVi": "Xác định loại thông tin được hỏi: người, hành động, thời gian hoặc yêu cầu.",
+            "evidence": "bring water"
+          }
+        ]
+      },
+      {
+        "id": "foundation-application-source-reading",
+        "type": "reference",
+        "title": "Thông báo chuyến đi",
+        "groupId": "foundation-application-reading",
+        "instructionVi": "Đọc câu hỏi rồi nghe/đọc trọn nguồn. Trả lời đủ nhóm trước khi xem lời giải.",
+        "hintVi": "Tìm người, số lượng, thời gian và hành động cần làm."
+      },
+      {
+        "id": "foundation-application-source-dialogue",
+        "type": "reference",
+        "title": "Hội thoại chuẩn bị sự kiện",
+        "groupId": "foundation-application-dialogue",
+        "instructionVi": "Đọc câu hỏi rồi nghe/đọc trọn nguồn. Trả lời đủ nhóm trước khi xem lời giải.",
+        "hintVi": "Tìm người, số lượng, thời gian và hành động cần làm."
+      }
+    ]
+  },
+  {
+    "id": "building-application",
+    "stageId": "building",
+    "title": "Ôn cuối chặng 2",
+    "description": "Vận dụng kiến thức trong tình huống mới; có giải thích khi hoàn tất từng nhóm.",
+    "order": 7,
+    "isStageReview": true,
+    "objective": "Kết nối kiến thức của chặng qua nghe và đọc.",
+    "lessonIds": [],
+    "review": [
+      {
+        "id": "building-application-review-reading",
+        "type": "reference",
+        "title": "Hoàn thành đoạn trong ngữ cảnh",
+        "groupId": "building-application-p6",
+        "instructionVi": "Làm trọn nhóm câu hỏi. Xem giải thích sau khi trả lời đủ nhóm.",
+        "hintVi": "Xác định thông tin được hỏi rồi tìm bằng chứng trong nguồn."
+      },
+      {
+        "id": "building-application-review-dialogue",
+        "type": "reference",
+        "title": "Nghe hội thoại",
+        "groupId": "building-application-dialogue",
+        "instructionVi": "Làm trọn nhóm câu hỏi. Xem giải thích sau khi trả lời đủ nhóm.",
+        "hintVi": "Xác định thông tin được hỏi rồi tìm bằng chứng trong nguồn."
+      },
+      {
+        "id": "building-application-review-talk",
+        "type": "reference",
+        "title": "Nghe thông báo",
+        "groupId": "building-application-talk",
+        "instructionVi": "Làm trọn nhóm câu hỏi. Xem giải thích sau khi trả lời đủ nhóm.",
+        "hintVi": "Xác định thông tin được hỏi rồi tìm bằng chứng trong nguồn."
+      },
+      {
+        "id": "building-application-review-multi",
+        "type": "reference",
+        "title": "Đối chiếu tài liệu",
+        "groupId": "building-application-multi",
+        "instructionVi": "Làm trọn nhóm câu hỏi. Xem giải thích sau khi trả lời đủ nhóm.",
+        "hintVi": "Xác định thông tin được hỏi rồi tìm bằng chứng trong nguồn."
+      }
+    ]
+  }
+]

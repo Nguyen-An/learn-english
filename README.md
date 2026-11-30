@@ -288,3 +288,20 @@ python3 scripts/generate-toeic-audio.py
 Công cụ này cần mạng và thư viện Python, ghi MP3 24 kHz mono cùng checksum và kịch bản tương ứng. App và CI chỉ đọc asset tĩnh, không cần Python hoặc kết nối dịch vụ giọng nói. Chỉ tái tạo clip đổi kịch bản/giọng/tốc độ. Sau khi đổi audio phải commit cả file và metadata; không coi checksum là thay thế việc nghe kiểm tra phát âm.
 
 Validator chặn thiếu asset, audio không khớp kịch bản hoặc checksum, thứ tự lựa chọn nghe sai, dẫn chứng không có trong nguồn, ID trùng, liên kết hỏng và manifest cũ. Tests kiểm tra trạng thái xuất bản, nguyên nhóm, chống trùng họ, diagnostic, timer, lỗi media và luồng màn hình. `npm run build` bao gồm toàn bộ các kiểm tra này.
+
+## TOEIC: hai chặng học có hướng dẫn
+
+Hiện mở **Nền tảng → 350** và **350 → 500**: 14 cụm, mỗi cụm 3 bài nhỏ, tổng **42 bài**, kèm 14 bài ôn cụm và 2 bài ôn cuối chặng. Các chặng từ 500 trở lên tạm khóa trong điều hướng, bộ tải nội dung, đường dẫn trực tiếp và bộ chọn đề. Đây là trạng thái sản phẩm, không phải cơ chế bảo mật tài liệu tĩnh.
+
+Mỗi bài có 5 bước: Chuẩn bị → Hiểu nhanh → Thử có hướng dẫn → Tự luyện → Xem lại. Từ/cụm từ được chọn riêng theo ngữ cảnh; mục đã giới thiệu được ghi rõ và thu gọn. Bài có 2 câu hướng dẫn và 5–8 câu tự luyện. Phần chuẩn bị/hướng dẫn có thể bỏ qua; chỉ tính hoàn tất sau khi trả lời và kiểm tra đủ phần tự luyện, không bắt buộc đạt tỷ lệ đúng. Tiến độ và câu trả lời giữ trong bộ nhớ tab, mất khi tải lại trang.
+
+Bài ôn dùng tình huống khác với bài học trong cùng cụm. Bài nghe/đọc giữ nguyên nhóm; giải thích và transcript chỉ mở sau khi trả lời đủ nhóm. Có 15 audio hỏi–đáp ngắn mới dành cho bài nền tảng, ngoài các hội thoại và bài nói đã có. Hình Part 1 là hình minh họa, không phải ảnh đề thi. Luyện ngẫu nhiên theo Part/kỹ năng nằm ở mục “Luyện thêm”; bài có hướng dẫn dùng bộ câu đã biên tập cố định và đảo vị trí đáp án văn bản, không đảo lựa chọn được đọc trong audio.
+
+Nguồn biên tập chính:
+
+- `content/toeic/source/guided-course.json`: lý thuyết, từ vựng, bài tập theo mục tiêu, nguồn tham chiếu và bài ôn.
+- `content/toeic/source/guided-listening.json`: 15 câu hỏi–đáp cùng thứ tự lựa chọn, transcript và lời giải.
+- `npm run toeic:generate`: tạo lại bài JSON, chỉ mục và danh sách audio. Khi đổi lời thoại, chạy công cụ tạo audio trước khi kiểm tra/build.
+- `npm run toeic:check`: kiểm tra schema, số câu, tham chiếu từ vựng, ngữ cảnh không lặp giữa học/ôn, nội dung sinh đồng bộ nguồn và các file audio.
+
+Thêm nội dung vào chặng khóa không tự mở chặng đó. Chỉ đổi `availability` trong `content/toeic/stages.json` sau khi biên tập và kiểm tra nội dung tương ứng. Các mốc điểm là mục tiêu học tập nội bộ, không phải dự đoán điểm thi hay phân loại đã hiệu chuẩn.

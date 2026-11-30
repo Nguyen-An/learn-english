@@ -1,0 +1,320 @@
+{
+  "id": "word-families--word-position",
+  "unitId": "word-families",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Nhận diện vị trí từ loại",
+  "objective": "Nhận diện vị trí từ loại",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "adjective-position",
+    "manner-adverbs",
+    "verb-patterns-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "reservation",
+      "meaningVi": "đặt chỗ",
+      "example": "Please confirm your reservation.",
+      "kind": "review",
+      "sourceIds": [
+        "word-families--word-position-task-1"
+      ],
+      "introducedIn": "people-actions--pronouns-ownership"
+    },
+    {
+      "term": "reliable",
+      "meaningVi": "đáng tin cậy",
+      "example": "We offer reliable service.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-position-task-2"
+      ]
+    },
+    {
+      "term": "assistant",
+      "meaningVi": "trợ lý",
+      "example": "The assistant replied quickly.",
+      "kind": "review",
+      "sourceIds": [
+        "word-families--word-position-task-3"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "shipment",
+      "meaningVi": "lô hàng",
+      "example": "The shipment will arrive tomorrow.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-position-task-4"
+      ]
+    },
+    {
+      "term": "solution",
+      "meaningVi": "giải pháp",
+      "example": "This is an effective solution.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-position-task-5"
+      ]
+    },
+    {
+      "term": "instructions",
+      "meaningVi": "hướng dẫn",
+      "example": "Please read the instructions carefully.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-position-task-6"
+      ]
+    },
+    {
+      "term": "application",
+      "meaningVi": "đơn đăng ký",
+      "example": "We received your application.",
+      "kind": "core",
+      "sourceIds": [
+        "word-families--word-position-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "a + noun / adjective + noun / verb + adverb",
+  "examples": [
+    {
+      "text": "We appreciate your assistance.",
+      "translationVi": "Chúng tôi trân trọng sự giúp đỡ của bạn.",
+      "noteVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+    },
+    {
+      "text": "The staff responded politely.",
+      "translationVi": "Nhân viên phản hồi lịch sự.",
+      "noteVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+    }
+  ],
+  "guided": [
+    {
+      "id": "word-families--word-position-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Please confirm your _____.",
+      "translationVi": "Your cần danh từ reservation.",
+      "solution": "Please confirm your reservation.",
+      "contextFamilyId": "word-families--word-position-context-1",
+      "questions": [
+        {
+          "id": "word-families--word-position-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reservation",
+              "explanationVi": "Your cần danh từ reservation."
+            },
+            {
+              "id": "b",
+              "text": "reserve",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Your cần danh từ reservation.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "Please confirm your _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-position-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We offer _____ service.",
+      "translationVi": "Trước service cần tính từ reliable.",
+      "solution": "We offer reliable service.",
+      "contextFamilyId": "word-families--word-position-context-2",
+      "questions": [
+        {
+          "id": "word-families--word-position-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reliable",
+              "explanationVi": "Trước service cần tính từ reliable."
+            },
+            {
+              "id": "b",
+              "text": "reliably",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Trước service cần tính từ reliable.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "We offer _____ service."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "word-families--word-position-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "The assistant replied _____.",
+      "translationVi": "Quickly bổ nghĩa replied.",
+      "solution": "The assistant replied quickly.",
+      "contextFamilyId": "word-families--word-position-context-3",
+      "questions": [
+        {
+          "id": "word-families--word-position-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "quickly",
+              "explanationVi": "Quickly bổ nghĩa replied."
+            },
+            {
+              "id": "b",
+              "text": "quick",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Quickly bổ nghĩa replied.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "The assistant replied _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-position-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The _____ will arrive tomorrow.",
+      "translationVi": "The cần danh từ shipment.",
+      "solution": "The shipment will arrive tomorrow.",
+      "contextFamilyId": "word-families--word-position-context-4",
+      "questions": [
+        {
+          "id": "word-families--word-position-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "shipment",
+              "explanationVi": "The cần danh từ shipment."
+            },
+            {
+              "id": "b",
+              "text": "ship",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "The cần danh từ shipment.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "The _____ will arrive tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-position-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "This is an _____ solution.",
+      "translationVi": "Trước solution cần tính từ effective.",
+      "solution": "This is an effective solution.",
+      "contextFamilyId": "word-families--word-position-context-5",
+      "questions": [
+        {
+          "id": "word-families--word-position-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "effective",
+              "explanationVi": "Trước solution cần tính từ effective."
+            },
+            {
+              "id": "b",
+              "text": "effectively",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Trước solution cần tính từ effective.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "This is an _____ solution."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-position-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Please read the instructions _____.",
+      "translationVi": "Carefully mô tả cách đọc.",
+      "solution": "Please read the instructions carefully.",
+      "contextFamilyId": "word-families--word-position-context-6",
+      "questions": [
+        {
+          "id": "word-families--word-position-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "carefully",
+              "explanationVi": "Carefully mô tả cách đọc."
+            },
+            {
+              "id": "b",
+              "text": "careful",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Carefully mô tả cách đọc.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "Please read the instructions _____."
+        }
+      ]
+    },
+    {
+      "id": "word-families--word-position-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "We received your _____.",
+      "translationVi": "Your cần danh từ application.",
+      "solution": "We received your application.",
+      "contextFamilyId": "word-families--word-position-context-7",
+      "questions": [
+        {
+          "id": "word-families--word-position-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "application",
+              "explanationVi": "Your cần danh từ application."
+            },
+            {
+              "id": "b",
+              "text": "apply",
+              "explanationVi": "Lựa chọn này không phù hợp. Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Your cần danh từ application.",
+          "hintVi": "Sau mạo từ thường cần danh từ; trước danh từ có thể là tính từ; trạng từ bổ nghĩa động từ.",
+          "evidence": "We received your _____."
+        }
+      ]
+    }
+  ]
+}

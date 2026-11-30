@@ -1,0 +1,319 @@
+{
+  "id": "travel-stays--bookings",
+  "unitId": "travel-stays",
+  "stageId": "building",
+  "version": 1,
+  "order": 1,
+  "title": "Đọc xác nhận đặt phòng và vé",
+  "objective": "Đọc xác nhận đặt phòng và vé",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "comparatives",
+    "permission-requests",
+    "prepositions-review"
+  ],
+  "vocabulary": [
+    {
+      "term": "Check-in",
+      "meaningVi": "nhận phòng",
+      "example": "Check-in: July 6. Check-out: July 8. Ngày đến: July 6",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-1"
+      ]
+    },
+    {
+      "term": "guests",
+      "meaningVi": "khách",
+      "example": "Reservation for two guests. Số khách: 2",
+      "kind": "review",
+      "sourceIds": [
+        "travel-stays--bookings-task-2"
+      ],
+      "introducedIn": "workday-routines--actions-now"
+    },
+    {
+      "term": "departure",
+      "meaningVi": "khởi hành",
+      "example": "Train departure: 8:20. Arrival: 10:15. Giờ đi: 8:20",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-3"
+      ]
+    },
+    {
+      "term": "Booking code",
+      "meaningVi": "mã đặt chỗ",
+      "example": "Booking code: HT45. Mã đặt chỗ: HT45",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-4"
+      ]
+    },
+    {
+      "term": "twin",
+      "meaningVi": "hai giường đơn",
+      "example": "Room type: twin. Loại phòng: hai giường đơn",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-5"
+      ]
+    },
+    {
+      "term": "seat",
+      "meaningVi": "chỗ ngồi",
+      "example": "Your seat is 12A. Chỗ ngồi: 12A",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-6"
+      ]
+    },
+    {
+      "term": "ID",
+      "meaningVi": "giấy tờ tùy thân",
+      "example": "The hotel requires ID at check-in. Cần mang giấy tờ tùy thân",
+      "kind": "core",
+      "sourceIds": [
+        "travel-stays--bookings-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "check-in / check-out / confirmation",
+  "examples": [
+    {
+      "text": "Your check-in date is November 10.",
+      "translationVi": "Ngày nhận phòng là 10 tháng 11.",
+      "noteVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+    },
+    {
+      "text": "The train arrives at platform 6.",
+      "translationVi": "Tàu đến sân ga số 6.",
+      "noteVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+    }
+  ],
+  "guided": [
+    {
+      "id": "travel-stays--bookings-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Check-in: July 6. Check-out: July 8. Ngày đến: _____",
+      "translationVi": "Check-in là ngày nhận phòng.",
+      "solution": "Check-in: July 6. Check-out: July 8. Ngày đến: July 6",
+      "contextFamilyId": "travel-stays--bookings-context-1",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q1",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "July 6",
+              "explanationVi": "Check-in là ngày nhận phòng."
+            },
+            {
+              "id": "b",
+              "text": "July 8",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Check-in là ngày nhận phòng.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Check-in: July 6. Check-out: July 8. Ngày đến: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--bookings-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Reservation for two guests. Số khách: _____",
+      "translationVi": "Two guests là hai khách.",
+      "solution": "Reservation for two guests. Số khách: 2",
+      "contextFamilyId": "travel-stays--bookings-context-2",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q2",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "2",
+              "explanationVi": "Two guests là hai khách."
+            },
+            {
+              "id": "b",
+              "text": "1",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Two guests là hai khách.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Reservation for two guests. Số khách: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "travel-stays--bookings-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Train departure: 8:20. Arrival: 10:15. Giờ đi: _____",
+      "translationVi": "Departure là khởi hành.",
+      "solution": "Train departure: 8:20. Arrival: 10:15. Giờ đi: 8:20",
+      "contextFamilyId": "travel-stays--bookings-context-3",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q3",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "8:20",
+              "explanationVi": "Departure là khởi hành."
+            },
+            {
+              "id": "b",
+              "text": "10:15",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Departure là khởi hành.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Train departure: 8:20. Arrival: 10:15. Giờ đi: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--bookings-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Booking code: HT45. Mã đặt chỗ: _____",
+      "translationVi": "Booking code là mã xác nhận.",
+      "solution": "Booking code: HT45. Mã đặt chỗ: HT45",
+      "contextFamilyId": "travel-stays--bookings-context-4",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q4",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "HT45",
+              "explanationVi": "Booking code là mã xác nhận."
+            },
+            {
+              "id": "b",
+              "text": "Room 45",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Booking code là mã xác nhận.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Booking code: HT45. Mã đặt chỗ: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--bookings-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Room type: twin. Loại phòng: _____",
+      "translationVi": "Twin thường là hai giường đơn.",
+      "solution": "Room type: twin. Loại phòng: hai giường đơn",
+      "contextFamilyId": "travel-stays--bookings-context-5",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q5",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hai giường đơn",
+              "explanationVi": "Twin thường là hai giường đơn."
+            },
+            {
+              "id": "b",
+              "text": "một giường đôi",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Twin thường là hai giường đơn.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Room type: twin. Loại phòng: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--bookings-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Your seat is 12A. Chỗ ngồi: _____",
+      "translationVi": "Seat chỉ chỗ ngồi, không phải cửa lên máy bay.",
+      "solution": "Your seat is 12A. Chỗ ngồi: 12A",
+      "contextFamilyId": "travel-stays--bookings-context-6",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q6",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12A",
+              "explanationVi": "Seat chỉ chỗ ngồi, không phải cửa lên máy bay."
+            },
+            {
+              "id": "b",
+              "text": "Gate 12",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Seat chỉ chỗ ngồi, không phải cửa lên máy bay.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "Your seat is 12A. Chỗ ngồi: _____"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays--bookings-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The hotel requires ID at check-in. Cần mang _____",
+      "translationVi": "ID là giấy tờ nhận dạng.",
+      "solution": "The hotel requires ID at check-in. Cần mang giấy tờ tùy thân",
+      "contextFamilyId": "travel-stays--bookings-context-7",
+      "questions": [
+        {
+          "id": "travel-stays--bookings-q7",
+          "prompt": "Chọn thông tin đặt chỗ.",
+          "options": [
+            {
+              "id": "a",
+              "text": "giấy tờ tùy thân",
+              "explanationVi": "ID là giấy tờ nhận dạng."
+            },
+            {
+              "id": "b",
+              "text": "hóa đơn ăn",
+              "explanationVi": "Lựa chọn này không phù hợp. Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "ID là giấy tờ nhận dạng.",
+          "hintVi": "Tách ngày đến, ngày đi, số khách và mã đặt chỗ; không nhầm với ngày gửi thư.",
+          "evidence": "The hotel requires ID at check-in. Cần mang _____"
+        }
+      ]
+    }
+  ]
+}

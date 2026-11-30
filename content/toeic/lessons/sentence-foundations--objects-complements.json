@@ -1,0 +1,309 @@
+{
+  "id": "sentence-foundations--objects-complements",
+  "unitId": "sentence-foundations",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Phân biệt tân ngữ và phần mô tả",
+  "objective": "Phân biệt tân ngữ và phần mô tả",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "word-order",
+    "present-be",
+    "subject-object-pronouns"
+  ],
+  "vocabulary": [
+    {
+      "term": "assistant",
+      "meaningVi": "trợ lý",
+      "example": "The assistant opens the door. Phần nhận hành động là the door",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-1"
+      ]
+    },
+    {
+      "term": "door",
+      "meaningVi": "cửa",
+      "example": "The assistant opens the door. Phần nhận hành động là the door",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-1"
+      ]
+    },
+    {
+      "term": "report",
+      "meaningVi": "báo cáo",
+      "example": "We prepare a report. Phần nhận hành động là a report",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-3"
+      ]
+    },
+    {
+      "term": "package",
+      "meaningVi": "kiện hàng",
+      "example": "The package is heavy. Phần mô tả kiện hàng là heavy",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-4"
+      ]
+    },
+    {
+      "term": "tickets",
+      "meaningVi": "vé",
+      "example": "The tickets are ready. Phần mô tả vé là ready",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-6"
+      ]
+    },
+    {
+      "term": "equipment",
+      "meaningVi": "thiết bị",
+      "example": "They inspect the equipment. Phần nhận hành động là the equipment",
+      "kind": "core",
+      "sourceIds": [
+        "sentence-foundations--objects-complements-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "S + V + O / S + be + tính từ",
+  "examples": [
+    {
+      "text": "She carries a suitcase.",
+      "translationVi": "Cô ấy mang một va li.",
+      "noteVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+    },
+    {
+      "text": "The suitcase is light.",
+      "translationVi": "Va li nhẹ.",
+      "noteVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+    }
+  ],
+  "guided": [
+    {
+      "id": "sentence-foundations--objects-complements-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "The assistant opens the door. Phần nhận hành động là _____",
+      "translationVi": "Cánh cửa được mở.",
+      "solution": "The assistant opens the door. Phần nhận hành động là the door",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-1",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q1",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the door",
+              "explanationVi": "Cánh cửa được mở."
+            },
+            {
+              "id": "b",
+              "text": "The assistant",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cánh cửa được mở.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "The assistant opens the door. Phần nhận hành động là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--objects-complements-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The room is clean. Phần mô tả căn phòng là _____",
+      "translationVi": "Clean mô tả căn phòng sau is.",
+      "solution": "The room is clean. Phần mô tả căn phòng là clean",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-2",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q2",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "clean",
+              "explanationVi": "Clean mô tả căn phòng sau is."
+            },
+            {
+              "id": "b",
+              "text": "room",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Clean mô tả căn phòng sau is.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "The room is clean. Phần mô tả căn phòng là _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "sentence-foundations--objects-complements-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "We prepare a report. Phần nhận hành động là _____",
+      "translationVi": "Chúng tôi chuẩn bị báo cáo.",
+      "solution": "We prepare a report. Phần nhận hành động là a report",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-3",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q3",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "a report",
+              "explanationVi": "Chúng tôi chuẩn bị báo cáo."
+            },
+            {
+              "id": "b",
+              "text": "We",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Chúng tôi chuẩn bị báo cáo.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "We prepare a report. Phần nhận hành động là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--objects-complements-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The package is heavy. Phần mô tả kiện hàng là _____",
+      "translationVi": "Heavy nghĩa là nặng.",
+      "solution": "The package is heavy. Phần mô tả kiện hàng là heavy",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-4",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q4",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "heavy",
+              "explanationVi": "Heavy nghĩa là nặng."
+            },
+            {
+              "id": "b",
+              "text": "package",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Heavy nghĩa là nặng.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "The package is heavy. Phần mô tả kiện hàng là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--objects-complements-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "She answers the phone. Phần nhận hành động là _____",
+      "translationVi": "Cô ấy trả lời điện thoại.",
+      "solution": "She answers the phone. Phần nhận hành động là the phone",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-5",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q5",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the phone",
+              "explanationVi": "Cô ấy trả lời điện thoại."
+            },
+            {
+              "id": "b",
+              "text": "She",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Cô ấy trả lời điện thoại.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "She answers the phone. Phần nhận hành động là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--objects-complements-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "The tickets are ready. Phần mô tả vé là _____",
+      "translationVi": "Ready nghĩa là sẵn sàng.",
+      "solution": "The tickets are ready. Phần mô tả vé là ready",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-6",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q6",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ready",
+              "explanationVi": "Ready nghĩa là sẵn sàng."
+            },
+            {
+              "id": "b",
+              "text": "tickets",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Ready nghĩa là sẵn sàng.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "The tickets are ready. Phần mô tả vé là _____"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations--objects-complements-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "They inspect the equipment. Phần nhận hành động là _____",
+      "translationVi": "Họ kiểm tra thiết bị.",
+      "solution": "They inspect the equipment. Phần nhận hành động là the equipment",
+      "contextFamilyId": "sentence-foundations--objects-complements-context-7",
+      "questions": [
+        {
+          "id": "sentence-foundations--objects-complements-q7",
+          "prompt": "Chọn phần được hỏi trong câu.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the equipment",
+              "explanationVi": "Họ kiểm tra thiết bị."
+            },
+            {
+              "id": "b",
+              "text": "They",
+              "explanationVi": "Lựa chọn này không phù hợp. Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Họ kiểm tra thiết bị.",
+          "hintVi": "Tân ngữ nhận hành động; sau be thường là phần mô tả chủ ngữ.",
+          "evidence": "They inspect the equipment. Phần nhận hành động là _____"
+        }
+      ]
+    }
+  ]
+}

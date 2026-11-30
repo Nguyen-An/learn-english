@@ -1,0 +1,219 @@
+{
+  "id": "office-meetings--purpose-next",
+  "unitId": "office-meetings",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Tìm mục đích và việc tiếp theo",
+  "objective": "Tìm mục đích và việc tiếp theo",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "must-have-to",
+    "there-is-are",
+    "to-infinitive"
+  ],
+  "vocabulary": [
+    {
+      "term": "agenda",
+      "meaningVi": "chương trình họp",
+      "example": "Please review the agenda and send comments. Việc tiếp theo: gửi góp ý",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "office-meetings--requests"
+    },
+    {
+      "term": "confirm",
+      "meaningVi": "xác nhận",
+      "example": "I am calling to confirm our meeting. Mục đích: xác nhận cuộc họp",
+      "kind": "review",
+      "sourceIds": [
+        "example-4"
+      ],
+      "introducedIn": "word-families--word-families"
+    },
+    {
+      "term": "approval",
+      "meaningVi": "phê duyệt",
+      "example": "The report is attached for your approval. Người nhận cần phê duyệt báo cáo",
+      "kind": "review",
+      "sourceIds": [
+        "example-5"
+      ],
+      "introducedIn": "word-families--word-families"
+    },
+    {
+      "term": "volunteers",
+      "meaningVi": "tình nguyện viên",
+      "example": "We need volunteers for the event. Email HR to join. Cần gửi email HR",
+      "kind": "core",
+      "sourceIds": [
+        "example-6"
+      ]
+    },
+    {
+      "term": "badge",
+      "meaningVi": "thẻ",
+      "example": "Please collect your badge before training. Việc đầu tiên: nhận thẻ",
+      "kind": "review",
+      "sourceIds": [
+        "example-7"
+      ],
+      "introducedIn": "people-actions--pronouns-ownership"
+    },
+    {
+      "term": "policy",
+      "meaningVi": "chính sách",
+      "example": "This memo explains the new leave policy. Mục đích: giải thích chính sách nghỉ",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "projector",
+      "meaningVi": "máy chiếu",
+      "example": "The projector is broken. Contact IT for help. Liên hệ IT",
+      "kind": "review",
+      "sourceIds": [
+        "example-9"
+      ],
+      "introducedIn": "office-meetings--requests"
+    }
+  ],
+  "explanation": [
+    "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "Why? → purpose / What next? → action",
+  "examples": [
+    {
+      "text": "I am writing to request a new monitor.",
+      "translationVi": "Tôi viết để yêu cầu màn hình mới.",
+      "noteVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    },
+    {
+      "text": "Please reply with your preferred date.",
+      "translationVi": "Hãy trả lời ngày bạn muốn.",
+      "noteVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    },
+    {
+      "text": "Please review the agenda and send comments. Việc tiếp theo: gửi góp ý",
+      "translationVi": "Send comments là yêu cầu tiếp theo.",
+      "noteVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    },
+    {
+      "text": "I am calling to confirm our meeting. Mục đích: xác nhận cuộc họp",
+      "translationVi": "To confirm nêu mục đích.",
+      "noteVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    },
+    {
+      "text": "The report is attached for your approval. Người nhận cần phê duyệt báo cáo",
+      "translationVi": "phê duyệt",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "We need volunteers for the event. Email HR to join. Cần gửi email HR",
+      "translationVi": "tình nguyện viên",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Please collect your badge before training. Việc đầu tiên: nhận thẻ",
+      "translationVi": "thẻ",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "This memo explains the new leave policy. Mục đích: giải thích chính sách nghỉ",
+      "translationVi": "chính sách",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The projector is broken. Contact IT for help. Liên hệ IT",
+      "translationVi": "máy chiếu",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "office-meetings--purpose-next-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Please review the agenda and send comments. Việc tiếp theo: _____",
+      "translationVi": "Send comments là yêu cầu tiếp theo.",
+      "solution": "Please review the agenda and send comments. Việc tiếp theo: gửi góp ý",
+      "contextFamilyId": "office-meetings--purpose-next-context-1",
+      "questions": [
+        {
+          "id": "office-meetings--purpose-next-q1",
+          "prompt": "Chọn mục đích hoặc hành động được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gửi góp ý",
+              "explanationVi": "Send comments là yêu cầu tiếp theo."
+            },
+            {
+              "id": "b",
+              "text": "mua vé",
+              "explanationVi": "Lựa chọn này không phù hợp. Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Send comments là yêu cầu tiếp theo.",
+          "hintVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì.",
+          "evidence": "Please review the agenda and send comments. Việc tiếp theo: _____"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings--purpose-next-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "I am calling to confirm our meeting. Mục đích: _____",
+      "translationVi": "To confirm nêu mục đích.",
+      "solution": "I am calling to confirm our meeting. Mục đích: xác nhận cuộc họp",
+      "contextFamilyId": "office-meetings--purpose-next-context-2",
+      "questions": [
+        {
+          "id": "office-meetings--purpose-next-q2",
+          "prompt": "Chọn mục đích hoặc hành động được hỏi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "xác nhận cuộc họp",
+              "explanationVi": "To confirm nêu mục đích."
+            },
+            {
+              "id": "b",
+              "text": "đổi giá hàng",
+              "explanationVi": "Lựa chọn này không phù hợp. Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "To confirm nêu mục đích.",
+          "hintVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì.",
+          "evidence": "I am calling to confirm our meeting. Mục đích: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "office-meetings--purpose-next-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "office-meetings-dialogue",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    },
+    {
+      "id": "office-meetings--purpose-next-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "office-meetings-reading",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Mục đích trả lời vì sao có thông điệp; việc tiếp theo trả lời người nhận cần làm gì."
+    }
+  ]
+}

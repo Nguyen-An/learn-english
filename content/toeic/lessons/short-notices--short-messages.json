@@ -1,0 +1,322 @@
+{
+  "id": "short-notices--short-messages",
+  "unitId": "short-notices",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 2,
+  "title": "Hiểu tin nhắn công việc",
+  "objective": "Hiểu tin nhắn công việc",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "imperatives-lets",
+    "some-any",
+    "much-many"
+  ],
+  "vocabulary": [
+    {
+      "term": "supplier",
+      "meaningVi": "nhà cung cấp",
+      "example": "Hi Tom, please call the supplier today. Việc cần làm: Gọi nhà cung cấp",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--short-messages-task-1"
+      ]
+    },
+    {
+      "term": "keys",
+      "meaningVi": "chìa khóa",
+      "example": "Please leave the keys at reception. Để chìa khóa ở lễ tân",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--short-messages-task-2"
+      ]
+    },
+    {
+      "term": "badge",
+      "meaningVi": "thẻ nhân viên",
+      "example": "Bring your badge to training tomorrow. Mang thẻ nhân viên",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--short-messages-task-3"
+      ],
+      "introducedIn": "people-actions--pronouns-ownership"
+    },
+    {
+      "term": "report",
+      "meaningVi": "báo cáo",
+      "example": "The manager needs the report by noon. Hạn gửi: trưa nay",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--short-messages-task-4"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "printer",
+      "meaningVi": "máy in",
+      "example": "Can you check the printer before lunch? Kiểm tra máy in",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--short-messages-task-5"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "email",
+      "meaningVi": "thư điện tử",
+      "example": "Please reply to my email this afternoon. Trả lời bằng email",
+      "kind": "review",
+      "sourceIds": [
+        "short-notices--short-messages-task-6"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "accounting",
+      "meaningVi": "kế toán",
+      "example": "Send the receipt to accounting. Gửi cho kế toán",
+      "kind": "core",
+      "sourceIds": [
+        "short-notices--short-messages-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "request → action → time",
+  "examples": [
+    {
+      "text": "Please send the map before the visit.",
+      "translationVi": "Hãy gửi bản đồ trước chuyến thăm.",
+      "noteVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+    },
+    {
+      "text": "Leave the documents with security.",
+      "translationVi": "Để tài liệu với bảo vệ.",
+      "noteVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+    }
+  ],
+  "guided": [
+    {
+      "id": "short-notices--short-messages-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Hi Tom, please call the supplier today. Việc cần làm: _____",
+      "translationVi": "Call là gọi điện.",
+      "solution": "Hi Tom, please call the supplier today. Việc cần làm: Gọi nhà cung cấp",
+      "contextFamilyId": "short-notices--short-messages-context-1",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q1",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gọi nhà cung cấp",
+              "explanationVi": "Call là gọi điện."
+            },
+            {
+              "id": "b",
+              "text": "Đặt phòng",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Call là gọi điện.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Hi Tom, please call the supplier today. Việc cần làm: _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--short-messages-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Please leave the keys at reception. Để chìa khóa ở _____",
+      "translationVi": "At reception là tại quầy lễ tân.",
+      "solution": "Please leave the keys at reception. Để chìa khóa ở lễ tân",
+      "contextFamilyId": "short-notices--short-messages-context-2",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q2",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lễ tân",
+              "explanationVi": "At reception là tại quầy lễ tân."
+            },
+            {
+              "id": "b",
+              "text": "bãi xe",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "At reception là tại quầy lễ tân.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Please leave the keys at reception. Để chìa khóa ở _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "short-notices--short-messages-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "Bring your badge to training tomorrow. Mang _____",
+      "translationVi": "Badge là thẻ nhân viên.",
+      "solution": "Bring your badge to training tomorrow. Mang thẻ nhân viên",
+      "contextFamilyId": "short-notices--short-messages-context-3",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q3",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "thẻ nhân viên",
+              "explanationVi": "Badge là thẻ nhân viên."
+            },
+            {
+              "id": "b",
+              "text": "hóa đơn",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Badge là thẻ nhân viên.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Bring your badge to training tomorrow. Mang _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--short-messages-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "The manager needs the report by noon. Hạn gửi: _____",
+      "translationVi": "By noon là chậm nhất giữa trưa.",
+      "solution": "The manager needs the report by noon. Hạn gửi: trưa nay",
+      "contextFamilyId": "short-notices--short-messages-context-4",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q4",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trưa nay",
+              "explanationVi": "By noon là chậm nhất giữa trưa."
+            },
+            {
+              "id": "b",
+              "text": "tối mai",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "By noon là chậm nhất giữa trưa.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "The manager needs the report by noon. Hạn gửi: _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--short-messages-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "Can you check the printer before lunch? Kiểm tra _____",
+      "translationVi": "Printer là máy in.",
+      "solution": "Can you check the printer before lunch? Kiểm tra máy in",
+      "contextFamilyId": "short-notices--short-messages-context-5",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q5",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "máy in",
+              "explanationVi": "Printer là máy in."
+            },
+            {
+              "id": "b",
+              "text": "cửa sổ",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Printer là máy in.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Can you check the printer before lunch? Kiểm tra _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--short-messages-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "Please reply to my email this afternoon. Trả lời bằng _____",
+      "translationVi": "Reply to my email là trả lời thư.",
+      "solution": "Please reply to my email this afternoon. Trả lời bằng email",
+      "contextFamilyId": "short-notices--short-messages-context-6",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q6",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "email",
+              "explanationVi": "Reply to my email là trả lời thư."
+            },
+            {
+              "id": "b",
+              "text": "gọi taxi",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Reply to my email là trả lời thư.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Please reply to my email this afternoon. Trả lời bằng _____"
+        }
+      ]
+    },
+    {
+      "id": "short-notices--short-messages-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "Send the receipt to accounting. Gửi cho _____",
+      "translationVi": "Accounting là bộ phận kế toán.",
+      "solution": "Send the receipt to accounting. Gửi cho kế toán",
+      "contextFamilyId": "short-notices--short-messages-context-7",
+      "questions": [
+        {
+          "id": "short-notices--short-messages-q7",
+          "prompt": "Đọc tin nhắn rồi trả lời.",
+          "options": [
+            {
+              "id": "a",
+              "text": "kế toán",
+              "explanationVi": "Accounting là bộ phận kế toán."
+            },
+            {
+              "id": "b",
+              "text": "bảo vệ",
+              "explanationVi": "Lựa chọn này không phù hợp. Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Accounting là bộ phận kế toán.",
+          "hintVi": "Tìm người gửi, yêu cầu và thời điểm; ưu tiên điều người nhận cần làm.",
+          "evidence": "Send the receipt to accounting. Gửi cho _____"
+        }
+      ]
+    }
+  ]
+}

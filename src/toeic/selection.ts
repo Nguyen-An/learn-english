@@ -1,8 +1,9 @@
+import {canAccessStage} from './access';
 import {shuffle} from '../learning';
 import type {GroupSummary,ToeicGroup,Skill} from './schema';
 export type ToeicFilter={stageId?:string;unitId?:string;part?:number;skill?:Skill;role?:'lesson'|'checkpoint'|'all'};
 export const toeicHistory=new Map<string,number>();
-export function filterGroups(groups:GroupSummary[],filter:ToeicFilter){return groups.filter(g=>g.status==='ready'&&(!filter.stageId||g.stageId===filter.stageId)&&(!filter.unitId||g.unitId===filter.unitId)&&(!filter.part||g.part===filter.part)&&(!filter.skill||g.skills.includes(filter.skill))&&(!filter.role||filter.role==='all'||g.role===filter.role));}
+export function filterGroups(groups:GroupSummary[],filter:ToeicFilter){return groups.filter(g=>g.status==='ready'&&canAccessStage(g.stageId)&&(!filter.stageId||g.stageId===filter.stageId)&&(!filter.unitId||g.unitId===filter.unitId)&&(!filter.part||g.part===filter.part)&&(!filter.skill||g.skills.includes(filter.skill))&&(!filter.role||filter.role==='all'||g.role===filter.role));}
 export function selectGroups(groups:GroupSummary[],budget:number,filter:ToeicFilter={},history=toeicHistory){
  if(!Number.isInteger(budget)||budget<1)throw new Error('Invalid TOEIC question budget');
  const keys=(g:GroupSummary)=>[g.contextFamilyId,...(g.patternFamilies??[])];
@@ -20,8 +21,8 @@ export function selectGroups(groups:GroupSummary[],budget:number,filter:ToeicFil
 }
 export function diagnosticGroups(groups:GroupSummary[],stageIds:string[]){
  const selected:GroupSummary[]=[];const seen=new Set<string>();
- for(const id of stageIds){
-  const pool=shuffle(groups.filter(g=>g.stageId===id&&g.status==='ready'&&g.role==='checkpoint')).sort((a,b)=>(toeicHistory.get(a.contextFamilyId)??0)-(toeicHistory.get(b.contextFamilyId)??0));
+ for(const id of stageIds.filter(canAccessStage)){
+  const pool=shuffle(groups.filter(g=>g.stageId===id&&g.status==='ready'&&canAccessStage(g.stageId)&&g.role==='checkpoint')).sort((a,b)=>(toeicHistory.get(a.contextFamilyId)??0)-(toeicHistory.get(b.contextFamilyId)??0));
   for(const listening of [true,false]){const next=pool.find(g=>(g.part<=4)===listening&&!seen.has(g.contextFamilyId));if(next){selected.push(next);seen.add(next.contextFamilyId);toeicHistory.set(next.contextFamilyId,(toeicHistory.get(next.contextFamilyId)??0)+1);}}
  }
  return selected;
@@ -39,7 +40,8 @@ export function summarizeToeic(result:ToeicResult){
 }
 export function stageSuggestion(result:ToeicResult,stageIds:string[]){
  if(!result.diagnostic)return null;
- const rows=summarizeToeic(result).rows;
- for(const id of stageIds){const entries=rows.filter(r=>r.group.stageId===id);if(entries.filter(r=>r.answer&&r.group.part<=4).length<3||entries.filter(r=>r.answer&&r.group.part>=5).length<3)return null;const listening=entries.filter(r=>r.group.part<=4),reading=entries.filter(r=>r.group.part>=5);if([listening,reading].some(a=>a.filter(r=>r.correct).length/a.length<.7))return id;}
+ const rows=summarizeToeic(result).rows.filter(r=>canAccessStage(r.group.stageId));
+ stageIds=stageIds.filter(canAccessStage);
+ for(const id of stageIds.filter(canAccessStage)){const entries=rows.filter(r=>r.group.stageId===id);if(entries.filter(r=>r.answer&&r.group.part<=4).length<3||entries.filter(r=>r.answer&&r.group.part>=5).length<3)return null;const listening=entries.filter(r=>r.group.part<=4),reading=entries.filter(r=>r.group.part>=5);if([listening,reading].some(a=>a.filter(r=>r.correct).length/a.length<.7))return id;}
  return stageIds.at(-1)??null;
 }

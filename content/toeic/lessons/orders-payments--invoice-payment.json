@@ -1,0 +1,217 @@
+{
+  "id": "orders-payments--invoice-payment",
+  "unitId": "orders-payments",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Đọc hóa đơn và yêu cầu thanh toán",
+  "objective": "Đọc hóa đơn và yêu cầu thanh toán",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "countable-nouns",
+    "much-many",
+    "passive-present"
+  ],
+  "vocabulary": [
+    {
+      "term": "Invoice",
+      "meaningVi": "hóa đơn",
+      "example": "Invoice date: May 2. Due date: May 16. Hạn trả: May 16",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "short-responses--yes-no"
+    },
+    {
+      "term": "Balance due",
+      "meaningVi": "số tiền còn phải trả",
+      "example": "Total: $80. Paid: $30. Balance due: $50",
+      "kind": "core",
+      "sourceIds": [
+        "example-4"
+      ]
+    },
+    {
+      "term": "bank transfer",
+      "meaningVi": "chuyển khoản",
+      "example": "Please pay by bank transfer. Cách trả: chuyển khoản",
+      "kind": "core",
+      "sourceIds": [
+        "example-5"
+      ]
+    },
+    {
+      "term": "Payment",
+      "meaningVi": "thanh toán",
+      "example": "Payment received. No balance remains. Còn nợ: $0",
+      "kind": "review",
+      "sourceIds": [
+        "example-6"
+      ],
+      "introducedIn": "linking-texts--paragraph-links"
+    },
+    {
+      "term": "invoice number",
+      "meaningVi": "mã hóa đơn",
+      "example": "Quote invoice number INV8 when paying. Cần ghi INV8",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "overdue",
+      "meaningVi": "quá hạn",
+      "example": "Your payment is overdue. Cần thanh toán khoản đã quá hạn",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "receipt",
+      "meaningVi": "biên lai",
+      "example": "A receipt will be emailed after payment. Nhận gì? biên lai qua email",
+      "kind": "review",
+      "sourceIds": [
+        "example-9"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    }
+  ],
+  "explanation": [
+    "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "invoice date / due date / balance due",
+  "examples": [
+    {
+      "text": "The invoice is due within ten days.",
+      "translationVi": "Hóa đơn đến hạn trong vòng mười ngày.",
+      "noteVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    },
+    {
+      "text": "Your balance is $40 after the deposit.",
+      "translationVi": "Sau đặt cọc còn phải trả 40 đô.",
+      "noteVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    },
+    {
+      "text": "Invoice date: May 2. Due date: May 16. Hạn trả: May 16",
+      "translationVi": "Due date là hạn thanh toán.",
+      "noteVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    },
+    {
+      "text": "Total: $80. Paid: $30. Balance due: $50",
+      "translationVi": "Còn 50 sau khi đã trả 30.",
+      "noteVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    },
+    {
+      "text": "Please pay by bank transfer. Cách trả: chuyển khoản",
+      "translationVi": "chuyển khoản",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Payment received. No balance remains. Còn nợ: $0",
+      "translationVi": "thanh toán",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Quote invoice number INV8 when paying. Cần ghi INV8",
+      "translationVi": "mã hóa đơn",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Your payment is overdue. Cần thanh toán khoản đã quá hạn",
+      "translationVi": "quá hạn",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "A receipt will be emailed after payment. Nhận gì? biên lai qua email",
+      "translationVi": "biên lai",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "orders-payments--invoice-payment-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Invoice date: May 2. Due date: May 16. Hạn trả: _____",
+      "translationVi": "Due date là hạn thanh toán.",
+      "solution": "Invoice date: May 2. Due date: May 16. Hạn trả: May 16",
+      "contextFamilyId": "orders-payments--invoice-payment-context-1",
+      "questions": [
+        {
+          "id": "orders-payments--invoice-payment-q1",
+          "prompt": "Chọn thông tin thanh toán.",
+          "options": [
+            {
+              "id": "a",
+              "text": "May 16",
+              "explanationVi": "Due date là hạn thanh toán."
+            },
+            {
+              "id": "b",
+              "text": "May 2",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Due date là hạn thanh toán.",
+          "hintVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả.",
+          "evidence": "Invoice date: May 2. Due date: May 16. Hạn trả: _____"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments--invoice-payment-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Total: $80. Paid: $30. Balance due: _____",
+      "translationVi": "Còn 50 sau khi đã trả 30.",
+      "solution": "Total: $80. Paid: $30. Balance due: $50",
+      "contextFamilyId": "orders-payments--invoice-payment-context-2",
+      "questions": [
+        {
+          "id": "orders-payments--invoice-payment-q2",
+          "prompt": "Chọn thông tin thanh toán.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$50",
+              "explanationVi": "Còn 50 sau khi đã trả 30."
+            },
+            {
+              "id": "b",
+              "text": "$80",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Còn 50 sau khi đã trả 30.",
+          "hintVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả.",
+          "evidence": "Total: $80. Paid: $30. Balance due: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "orders-payments--invoice-payment-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "orders-payments-reading",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    },
+    {
+      "id": "orders-payments--invoice-payment-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "orders-payments-dialogue",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Phân biệt ngày phát hành và hạn trả; paid chỉ đã thanh toán, balance due là còn phải trả."
+    }
+  ]
+}

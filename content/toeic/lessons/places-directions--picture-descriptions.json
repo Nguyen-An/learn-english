@@ -1,0 +1,240 @@
+{
+  "id": "places-directions--picture-descriptions",
+  "unitId": "places-directions",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 3,
+  "title": "Mô tả hành động và đồ vật",
+  "objective": "Mô tả hành động và đồ vật",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "place-prepositions",
+    "position-prepositions",
+    "movement-prepositions"
+  ],
+  "vocabulary": [
+    {
+      "term": "box",
+      "meaningVi": "hộp",
+      "example": "A man is carrying a box. Hành động là carrying",
+      "kind": "review",
+      "sourceIds": [
+        "example-3"
+      ],
+      "introducedIn": "places-directions--relative-position"
+    },
+    {
+      "term": "chairs",
+      "meaningVi": "ghế",
+      "example": "Two chairs are beside a table. Vị trí: beside a table",
+      "kind": "review",
+      "sourceIds": [
+        "example-4"
+      ],
+      "introducedIn": "people-actions--plural-nouns"
+    },
+    {
+      "term": "desk",
+      "meaningVi": "bàn làm việc",
+      "example": "A woman is sitting at a desk. Tư thế: sitting",
+      "kind": "core",
+      "sourceIds": [
+        "example-5"
+      ]
+    },
+    {
+      "term": "trolley",
+      "meaningVi": "xe đẩy",
+      "example": "Bags are on the trolley. Vật trên xe đẩy: bags",
+      "kind": "core",
+      "sourceIds": [
+        "example-6"
+      ]
+    },
+    {
+      "term": "tool",
+      "meaningVi": "dụng cụ",
+      "example": "A worker is holding a tool. Hành động: holding",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "bicycle",
+      "meaningVi": "xe đạp",
+      "example": "A bicycle is against the wall. Vật được tả: bicycle",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "counter",
+      "meaningVi": "quầy",
+      "example": "The counter is empty. Quầy đang không có đồ/người",
+      "kind": "core",
+      "sourceIds": [
+        "example-9"
+      ]
+    }
+  ],
+  "explanation": [
+    "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "A person is… / Objects are…",
+  "examples": [
+    {
+      "text": "A woman is pushing a trolley.",
+      "translationVi": "Một phụ nữ đang đẩy xe.",
+      "noteVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "text": "Several cups are on the shelf.",
+      "translationVi": "Vài chiếc cốc trên giá.",
+      "noteVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "text": "A man is carrying a box. Hành động là carrying",
+      "translationVi": "Carrying là mang; box là vật.",
+      "noteVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "text": "Two chairs are beside a table. Vị trí: beside a table",
+      "translationVi": "Beside nghĩa là bên cạnh bàn.",
+      "noteVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "text": "A woman is sitting at a desk. Tư thế: sitting",
+      "translationVi": "bàn làm việc",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Bags are on the trolley. Vật trên xe đẩy: bags",
+      "translationVi": "xe đẩy",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "A worker is holding a tool. Hành động: holding",
+      "translationVi": "dụng cụ",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "A bicycle is against the wall. Vật được tả: bicycle",
+      "translationVi": "xe đạp",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The counter is empty. Quầy đang không có đồ/người",
+      "translationVi": "quầy",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "places-directions--picture-descriptions-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "A man is carrying a box. Hành động là _____",
+      "translationVi": "Carrying là mang; box là vật.",
+      "solution": "A man is carrying a box. Hành động là carrying",
+      "contextFamilyId": "places-directions--picture-descriptions-context-1",
+      "questions": [
+        {
+          "id": "places-directions--picture-descriptions-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "carrying",
+              "explanationVi": "Carrying là mang; box là vật."
+            },
+            {
+              "id": "b",
+              "text": "box",
+              "explanationVi": "Lựa chọn này không phù hợp. Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Carrying là mang; box là vật.",
+          "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích.",
+          "evidence": "A man is carrying a box. Hành động là _____"
+        }
+      ]
+    },
+    {
+      "id": "places-directions--picture-descriptions-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "Two chairs are beside a table. Vị trí: _____",
+      "translationVi": "Beside nghĩa là bên cạnh bàn.",
+      "solution": "Two chairs are beside a table. Vị trí: beside a table",
+      "contextFamilyId": "places-directions--picture-descriptions-context-2",
+      "questions": [
+        {
+          "id": "places-directions--picture-descriptions-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "beside a table",
+              "explanationVi": "Beside nghĩa là bên cạnh bàn."
+            },
+            {
+              "id": "b",
+              "text": "under a table",
+              "explanationVi": "Lựa chọn này không phù hợp. Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Beside nghĩa là bên cạnh bàn.",
+          "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích.",
+          "evidence": "Two chairs are beside a table. Vị trí: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "places-directions--picture-descriptions-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "people-actions-picture",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "id": "places-directions--picture-descriptions-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "delivery-support-picture",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "id": "places-directions--picture-descriptions-source-2",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "office-meetings-picture",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "id": "places-directions--picture-descriptions-source-3",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "travel-stays-picture",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    },
+    {
+      "id": "places-directions--picture-descriptions-source-4",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "places-directions-picture",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Chỉ mô tả điều thấy trong hình; không suy đoán nghề nghiệp hay mục đích."
+    }
+  ]
+}

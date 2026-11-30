@@ -1,0 +1,217 @@
+{
+  "id": "delivery-support--returns-support",
+  "unitId": "delivery-support",
+  "stageId": "building",
+  "version": 1,
+  "order": 3,
+  "title": "Hiểu đổi trả và yêu cầu hỗ trợ",
+  "objective": "Hiểu đổi trả và yêu cầu hỗ trợ",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "past-simple",
+    "should-advice",
+    "passive-past"
+  ],
+  "vocabulary": [
+    {
+      "term": "refund",
+      "meaningVi": "hoàn tiền",
+      "example": "Return the item within 14 days for a refund. Hạn: 14 days",
+      "kind": "core",
+      "sourceIds": [
+        "example-3"
+      ]
+    },
+    {
+      "term": "replacement",
+      "meaningVi": "hàng thay thế",
+      "example": "We will send a replacement tomorrow. Giải pháp: gửi hàng thay thế",
+      "kind": "core",
+      "sourceIds": [
+        "example-4"
+      ]
+    },
+    {
+      "term": "receipt",
+      "meaningVi": "biên lai",
+      "example": "Keep the receipt to request a refund. Cần giữ biên lai",
+      "kind": "review",
+      "sourceIds": [
+        "example-5"
+      ],
+      "introducedIn": "sentence-foundations--sentence-order"
+    },
+    {
+      "term": "support",
+      "meaningVi": "hỗ trợ",
+      "example": "Contact support before returning the parcel. Bước đầu: liên hệ hỗ trợ",
+      "kind": "review",
+      "sourceIds": [
+        "example-6"
+      ],
+      "introducedIn": "short-responses--what-how"
+    },
+    {
+      "term": "warranty",
+      "meaningVi": "bảo hành",
+      "example": "The warranty covers manufacturing defects. Bảo hành cho lỗi sản xuất",
+      "kind": "core",
+      "sourceIds": [
+        "example-7"
+      ]
+    },
+    {
+      "term": "prepaid label",
+      "meaningVi": "nhãn vận chuyển trả trước",
+      "example": "A prepaid label is attached. Dùng để gửi trả hàng đã trả phí",
+      "kind": "core",
+      "sourceIds": [
+        "example-8"
+      ]
+    },
+    {
+      "term": "business days",
+      "meaningVi": "ngày làm việc",
+      "example": "Your refund takes five business days. Chờ 5 ngày làm việc",
+      "kind": "review",
+      "sourceIds": [
+        "example-9"
+      ],
+      "introducedIn": "delivery-support--delivery-time"
+    }
+  ],
+  "explanation": [
+    "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "condition → request → return/refund",
+  "examples": [
+    {
+      "text": "We can replace the faulty part.",
+      "translationVi": "Chúng tôi có thể thay bộ phận lỗi.",
+      "noteVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    },
+    {
+      "text": "Use the return label to send the item back.",
+      "translationVi": "Dùng nhãn trả hàng để gửi sản phẩm lại.",
+      "noteVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    },
+    {
+      "text": "Return the item within 14 days for a refund. Hạn: 14 days",
+      "translationVi": "Within 14 days nêu hạn trả.",
+      "noteVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    },
+    {
+      "text": "We will send a replacement tomorrow. Giải pháp: gửi hàng thay thế",
+      "translationVi": "Replacement là sản phẩm thay thế.",
+      "noteVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    },
+    {
+      "text": "Keep the receipt to request a refund. Cần giữ biên lai",
+      "translationVi": "biên lai",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Contact support before returning the parcel. Bước đầu: liên hệ hỗ trợ",
+      "translationVi": "hỗ trợ",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "The warranty covers manufacturing defects. Bảo hành cho lỗi sản xuất",
+      "translationVi": "bảo hành",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "A prepaid label is attached. Dùng để gửi trả hàng đã trả phí",
+      "translationVi": "nhãn vận chuyển trả trước",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    },
+    {
+      "text": "Your refund takes five business days. Chờ 5 ngày làm việc",
+      "translationVi": "ngày làm việc",
+      "noteVi": "Ngữ cảnh chuẩn bị cho phần luyện tập."
+    }
+  ],
+  "guided": [
+    {
+      "id": "delivery-support--returns-support-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Return the item within 14 days for a refund. Hạn: _____",
+      "translationVi": "Within 14 days nêu hạn trả.",
+      "solution": "Return the item within 14 days for a refund. Hạn: 14 days",
+      "contextFamilyId": "delivery-support--returns-support-context-1",
+      "questions": [
+        {
+          "id": "delivery-support--returns-support-q1",
+          "prompt": "Chọn điều kiện hoặc bước xử lý.",
+          "options": [
+            {
+              "id": "a",
+              "text": "14 days",
+              "explanationVi": "Within 14 days nêu hạn trả."
+            },
+            {
+              "id": "b",
+              "text": "30 days",
+              "explanationVi": "Lựa chọn này không phù hợp. Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Within 14 days nêu hạn trả.",
+          "hintVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước.",
+          "evidence": "Return the item within 14 days for a refund. Hạn: _____"
+        }
+      ]
+    },
+    {
+      "id": "delivery-support--returns-support-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "We will send a replacement tomorrow. Giải pháp: _____",
+      "translationVi": "Replacement là sản phẩm thay thế.",
+      "solution": "We will send a replacement tomorrow. Giải pháp: gửi hàng thay thế",
+      "contextFamilyId": "delivery-support--returns-support-context-2",
+      "questions": [
+        {
+          "id": "delivery-support--returns-support-q2",
+          "prompt": "Chọn điều kiện hoặc bước xử lý.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gửi hàng thay thế",
+              "explanationVi": "Replacement là sản phẩm thay thế."
+            },
+            {
+              "id": "b",
+              "text": "hoàn tiền ngay",
+              "explanationVi": "Lựa chọn này không phù hợp. Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Replacement là sản phẩm thay thế.",
+          "hintVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước.",
+          "evidence": "We will send a replacement tomorrow. Giải pháp: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "delivery-support--returns-support-source-0",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "delivery-support-reading",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    },
+    {
+      "id": "delivery-support--returns-support-source-1",
+      "type": "reference",
+      "title": "Nghe/đọc trong ngữ cảnh",
+      "groupId": "delivery-support-dialogue",
+      "instructionVi": "Đọc câu hỏi, nghe hoặc đọc nguồn rồi trả lời đủ nhóm câu hỏi.",
+      "hintVi": "Refund là hoàn tiền; replacement là hàng thay thế. Đọc điều kiện và bước cần làm trước."
+    }
+  ]
+}

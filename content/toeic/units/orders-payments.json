@@ -4,12 +4,11 @@
     "stageId": "building",
     "status": "ready",
     "title": "Mua hàng và thanh toán",
-    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: mua hàng và thanh toán.",
-    "order": 11,
+    "description": "Học từng bước qua ba bài nhỏ và một lượt ôn.",
+    "order": 4,
     "objectives": [
-      "Vận dụng nghe và đọc theo chủ đề: Mua hàng và thanh toán.",
-      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
-      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+      "Mua hàng và thanh toán",
+      "Tự luyện rồi xem lại lời giải và bằng chứng."
     ],
     "grammarLessonIds": [
       "countable-nouns",
@@ -18,104 +17,104 @@
     ],
     "vocabulary": [
       {
-        "term": "quotation",
-        "meaningVi": "báo giá",
-        "example": "The quotation is valid for thirty days."
+        "term": "folders",
+        "meaningVi": "bìa hồ sơ",
+        "example": "Three folders cost $4 each. Total: $12"
       },
       {
-        "term": "invoice",
-        "meaningVi": "hóa đơn yêu cầu thanh toán",
-        "example": "Please check the invoice before paying."
+        "term": "paper",
+        "meaningVi": "giấy",
+        "example": "We need two boxes of paper. Mặt hàng: paper"
       },
       {
-        "term": "dispatch",
-        "meaningVi": "gửi hàng đi",
-        "example": "We will dispatch the order tomorrow."
+        "term": "express delivery",
+        "meaningVi": "giao nhanh",
+        "example": "The customer requested express delivery. Yêu cầu: giao nhanh"
       },
       {
-        "term": "quantity",
-        "meaningVi": "số lượng",
-        "example": "The quantity on the invoice is incorrect."
+        "term": "desks",
+        "meaningVi": "bàn",
+        "example": "Order 12 desks, not 20. Số lượng: 12"
       },
       {
-        "term": "amendment",
-        "meaningVi": "sửa đổi, phần điều chỉnh",
-        "example": "The amendment changes the delivery method."
+        "term": "out of stock",
+        "meaningVi": "hết hàng",
+        "example": "The red chair is out of stock. Tình trạng: hết hàng"
       },
       {
-        "term": "refund",
-        "meaningVi": "khoản hoàn tiền",
-        "example": "The customer requested a refund."
+        "term": "medium",
+        "meaningVi": "cỡ vừa",
+        "example": "Please replace the small size with medium. Cỡ mới: medium"
       },
       {
-        "term": "deposit",
-        "meaningVi": "tiền đặt cọc",
-        "example": "A deposit is required to reserve the room."
+        "term": "purchase order",
+        "meaningVi": "đơn mua hàng",
+        "example": "Our purchase order number is PO31. Mã: PO31"
       },
       {
-        "term": "outstanding",
-        "meaningVi": "chưa thanh toán",
-        "example": "The outstanding balance is due on Monday."
+        "term": "mugs",
+        "meaningVi": "cốc",
+        "example": "Four mugs cost $5 each. Total: $20"
       },
       {
-        "term": "reimbursement",
-        "meaningVi": "hoàn trả chi phí",
-        "example": "Submit your receipts for reimbursement."
+        "term": "pens",
+        "meaningVi": "bút",
+        "example": "Ten pens cost $2 each. Total: $20"
       },
       {
-        "term": "discrepancy",
-        "meaningVi": "sự sai lệch",
-        "example": "There is a discrepancy between the two totals."
+        "term": "shipping",
+        "meaningVi": "phí vận chuyển",
+        "example": "Two chairs cost $40 each; shipping is $10. Total: $90"
       },
       {
-        "term": "quality",
-        "meaningVi": "chất lượng",
-        "example": "I want to check the quality of the fabric."
+        "term": "discount",
+        "meaningVi": "giảm giá",
+        "example": "The bill is $100 with a $10 discount. Pay: $90"
       },
       {
-        "term": "brand",
-        "meaningVi": "thương hiệu",
-        "example": "I want to choose a familiar brand."
+        "term": "bottles",
+        "meaningVi": "chai",
+        "example": "A pack has 6 bottles. Two packs contain 12 bottles"
       },
       {
-        "term": "label",
-        "meaningVi": "nhãn",
-        "example": "I want to read the care label."
+        "term": "tax",
+        "meaningVi": "thuế",
+        "example": "The item is $25, including tax. Pay: $25"
       },
       {
-        "term": "fitting room",
-        "meaningVi": "phòng thử đồ",
-        "example": "I want to ask where the fitting room is."
+        "term": "Invoice",
+        "meaningVi": "hóa đơn",
+        "example": "Invoice date: May 2. Due date: May 16. Hạn trả: May 16"
       },
       {
-        "term": "tight",
-        "meaningVi": "chật",
-        "example": "I want to avoid shoes that feel tight."
+        "term": "Balance due",
+        "meaningVi": "số tiền còn phải trả",
+        "example": "Total: $80. Paid: $30. Balance due: $50"
       },
       {
-        "term": "loose",
-        "meaningVi": "rộng",
-        "example": "I want to choose a loose shirt."
+        "term": "bank transfer",
+        "meaningVi": "chuyển khoản",
+        "example": "Please pay by bank transfer. Cách trả: chuyển khoản"
       },
       {
-        "term": "faulty",
-        "meaningVi": "bị lỗi",
-        "example": "I want to return a faulty charger."
+        "term": "Payment",
+        "meaningVi": "thanh toán",
+        "example": "Payment received. No balance remains. Còn nợ: $0"
       },
       {
-        "term": "exchange",
-        "meaningVi": "đổi hàng",
-        "example": "I want to exchange a shirt for a larger size."
+        "term": "invoice number",
+        "meaningVi": "mã hóa đơn",
+        "example": "Quote invoice number INV8 when paying. Cần ghi INV8"
       },
       {
-        "term": "warranty",
-        "meaningVi": "bảo hành",
-        "example": "I want to check the manufacturer's warranty before buying."
+        "term": "overdue",
+        "meaningVi": "quá hạn",
+        "example": "Your payment is overdue. Cần thanh toán khoản đã quá hạn"
       },
       {
-        "term": "in stock",
-        "meaningVi": "còn hàng",
-        "example": "I want to ask whether the shoes are in stock."
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "A receipt will be emailed after payment. Nhận gì? biên lai qua email"
       }
     ],
     "strategies": [

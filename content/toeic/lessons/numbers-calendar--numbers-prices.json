@@ -1,0 +1,321 @@
+{
+  "id": "numbers-calendar--numbers-prices",
+  "unitId": "numbers-calendar",
+  "stageId": "foundation",
+  "version": 1,
+  "order": 1,
+  "title": "Đọc số lượng và giá",
+  "objective": "Đọc số lượng và giá",
+  "minutes": 10,
+  "grammarLessonIds": [
+    "time-prepositions",
+    "how-much-many",
+    "demonstratives"
+  ],
+  "vocabulary": [
+    {
+      "term": "notebooks",
+      "meaningVi": "sổ tay",
+      "example": "Two notebooks cost $3 each. Total: $6",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-1"
+      ]
+    },
+    {
+      "term": "printer",
+      "meaningVi": "máy in",
+      "example": "The printer costs $80; delivery is free. Total: $80",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-2"
+      ],
+      "introducedIn": "sentence-foundations--subject-verb"
+    },
+    {
+      "term": "delivery",
+      "meaningVi": "giao hàng",
+      "example": "The printer costs $80; delivery is free. Total: $80",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-2"
+      ],
+      "introducedIn": "workday-routines--be-or-verb"
+    },
+    {
+      "term": "badges",
+      "meaningVi": "thẻ",
+      "example": "We ordered fifteen badges. Quantity: 15",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-3"
+      ]
+    },
+    {
+      "term": "tickets",
+      "meaningVi": "vé",
+      "example": "Three tickets cost $10 each. Total: $30",
+      "kind": "review",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-4"
+      ],
+      "introducedIn": "sentence-foundations--objects-complements"
+    },
+    {
+      "term": "fee",
+      "meaningVi": "phí",
+      "example": "The fee is twenty dollars. Amount: $20",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-5"
+      ]
+    },
+    {
+      "term": "bill",
+      "meaningVi": "hóa đơn",
+      "example": "The bill is $45 including tax. Pay: $45",
+      "kind": "core",
+      "sourceIds": [
+        "numbers-calendar--numbers-prices-task-7"
+      ]
+    }
+  ],
+  "explanation": [
+    "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+    "Đọc ngữ cảnh trước, tìm dấu hiệu liên quan rồi kiểm tra nghĩa của cả câu."
+  ],
+  "pattern": "quantity × unit price = total",
+  "examples": [
+    {
+      "text": "Five stamps cost $2 each: $10 in total.",
+      "translationVi": "Năm tem, mỗi tem 2 đô: tổng 10 đô.",
+      "noteVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+    },
+    {
+      "text": "The service fee is thirteen dollars: $13.",
+      "translationVi": "Phí dịch vụ là 13 đô.",
+      "noteVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+    }
+  ],
+  "guided": [
+    {
+      "id": "numbers-calendar--numbers-prices-task-1",
+      "type": "authored",
+      "title": "Tình huống 1",
+      "source": "Two notebooks cost $3 each. Total: _____",
+      "translationVi": "Hai quyển, mỗi quyển 3 đô nên tổng là 6 đô.",
+      "solution": "Two notebooks cost $3 each. Total: $6",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-1",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q1",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$6",
+              "explanationVi": "Hai quyển, mỗi quyển 3 đô nên tổng là 6 đô."
+            },
+            {
+              "id": "b",
+              "text": "$3",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Hai quyển, mỗi quyển 3 đô nên tổng là 6 đô.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "Two notebooks cost $3 each. Total: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--numbers-prices-task-2",
+      "type": "authored",
+      "title": "Tình huống 2",
+      "source": "The printer costs $80; delivery is free. Total: _____",
+      "translationVi": "Không có phí giao nên trả 80 đô.",
+      "solution": "The printer costs $80; delivery is free. Total: $80",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-2",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q2",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$80",
+              "explanationVi": "Không có phí giao nên trả 80 đô."
+            },
+            {
+              "id": "b",
+              "text": "$8",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Không có phí giao nên trả 80 đô.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "The printer costs $80; delivery is free. Total: _____"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "numbers-calendar--numbers-prices-task-3",
+      "type": "authored",
+      "title": "Tình huống 3",
+      "source": "We ordered fifteen badges. Quantity: _____",
+      "translationVi": "Fifteen là 15, không phải fifty.",
+      "solution": "We ordered fifteen badges. Quantity: 15",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-3",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q3",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "15",
+              "explanationVi": "Fifteen là 15, không phải fifty."
+            },
+            {
+              "id": "b",
+              "text": "50",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Fifteen là 15, không phải fifty.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "We ordered fifteen badges. Quantity: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--numbers-prices-task-4",
+      "type": "authored",
+      "title": "Tình huống 4",
+      "source": "Three tickets cost $10 each. Total: _____",
+      "translationVi": "Ba vé giá 10 đô mỗi vé: 30 đô.",
+      "solution": "Three tickets cost $10 each. Total: $30",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-4",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q4",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$30",
+              "explanationVi": "Ba vé giá 10 đô mỗi vé: 30 đô."
+            },
+            {
+              "id": "b",
+              "text": "$10",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Ba vé giá 10 đô mỗi vé: 30 đô.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "Three tickets cost $10 each. Total: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--numbers-prices-task-5",
+      "type": "authored",
+      "title": "Tình huống 5",
+      "source": "The fee is twenty dollars. Amount: _____",
+      "translationVi": "Twenty là 20.",
+      "solution": "The fee is twenty dollars. Amount: $20",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-5",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q5",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$20",
+              "explanationVi": "Twenty là 20."
+            },
+            {
+              "id": "b",
+              "text": "$12",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Twenty là 20.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "The fee is twenty dollars. Amount: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--numbers-prices-task-6",
+      "type": "authored",
+      "title": "Tình huống 6",
+      "source": "A box contains twelve folders. Quantity: _____",
+      "translationVi": "Twelve là 12.",
+      "solution": "A box contains twelve folders. Quantity: 12",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-6",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q6",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "12",
+              "explanationVi": "Twelve là 12."
+            },
+            {
+              "id": "b",
+              "text": "20",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Twelve là 12.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "A box contains twelve folders. Quantity: _____"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar--numbers-prices-task-7",
+      "type": "authored",
+      "title": "Tình huống 7",
+      "source": "The bill is $45 including tax. Pay: _____",
+      "translationVi": "Tổng đã gồm thuế là 45 đô.",
+      "solution": "The bill is $45 including tax. Pay: $45",
+      "contextFamilyId": "numbers-calendar--numbers-prices-context-7",
+      "questions": [
+        {
+          "id": "numbers-calendar--numbers-prices-q7",
+          "prompt": "Chọn cách hoàn thành phù hợp.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$45",
+              "explanationVi": "Tổng đã gồm thuế là 45 đô."
+            },
+            {
+              "id": "b",
+              "text": "$54",
+              "explanationVi": "Lựa chọn này không phù hợp. Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanationVi": "Tổng đã gồm thuế là 45 đô.",
+          "hintVi": "Phân biệt số lượng vật, đơn giá và tổng tiền. Dùng thông tin ghi rõ trong nguồn.",
+          "evidence": "The bill is $45 including tax. Pay: _____"
+        }
+      ]
+    }
+  ]
+}
