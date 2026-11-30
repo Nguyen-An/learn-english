@@ -1,0 +1,57 @@
+{
+  "id": "relative-joining",
+  "topicId": "relative-clauses",
+  "title": "Nối hai câu bằng mệnh đề quan hệ",
+  "englishTitle": "Joining sentences",
+  "description": "Bỏ thành phần lặp và nối thông tin vào đúng danh từ.",
+  "level": "B1",
+  "order": 3,
+  "objectives": [
+    "Bỏ thành phần lặp và nối thông tin vào đúng danh từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "relative-joining-r1",
+      "title": "Thay chủ ngữ lặp",
+      "explanationVi": "Thay he/she/it/they của câu bổ nghĩa bằng who/which/that phù hợp.",
+      "pattern": "I know a nurse. She works here. → a nurse who works here",
+      "examples": [
+        {
+          "text": "I met a nurse who works here.",
+          "translation": "Tôi gặp y tá làm ở đây."
+        },
+        {
+          "text": "She bought a coat which keeps her warm.",
+          "translation": "Cô ấy mua áo giữ ấm."
+        }
+      ],
+      "pitfalls": [
+        "Không giữ cả who và she cho cùng một chủ ngữ."
+      ]
+    },
+    {
+      "id": "relative-joining-r2",
+      "title": "Gắn vào danh từ được mô tả",
+      "explanationVi": "Mệnh đề quan hệ đặt sau danh từ cần bổ nghĩa; động từ theo danh từ đó.",
+      "pattern": "the girl who sings ...",
+      "examples": [
+        {
+          "text": "The girl who sings in the choir is my sister.",
+          "translation": "Cô gái hát trong hợp xướng là chị tôi."
+        },
+        {
+          "text": "The buses which go to the airport stop here.",
+          "translation": "Xe đi sân bay dừng đây."
+        }
+      ],
+      "pitfalls": [
+        "Không tách phần bổ nghĩa khỏi danh từ nếu sẽ làm sai ý."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "relative-that"
+  ]
+}

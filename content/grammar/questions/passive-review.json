@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "passive-review-r1-q1-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-71d3548e840b7b22",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “was”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The museum _____ opened in 2005.",
+    "options": [
+      {
+        "id": "passive-review-r1-q1-o0",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q1-o1",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q1-o2",
+        "text": "does"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q1-o0",
+    "completedSentence": "The museum was opened in 2005."
+  },
+  {
+    "id": "passive-review-r1-q1-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-71d3548e840b7b22",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “was”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bảo tàng được mở năm 2005.",
+    "options": [
+      {
+        "id": "passive-review-r1-q1-s0",
+        "text": "The museum was opened in 2005."
+      },
+      {
+        "id": "passive-review-r1-q1-s1",
+        "text": "The museum were opened in 2005."
+      },
+      {
+        "id": "passive-review-r1-q1-s2",
+        "text": "The museum does opened in 2005."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q1-s0",
+    "completedSentence": "The museum was opened in 2005."
+  },
+  {
+    "id": "passive-review-r1-q1-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-71d3548e840b7b22",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “was”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bảo tàng được mở năm 2005.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q1-t0",
+        "text": "The museum"
+      },
+      {
+        "id": "passive-review-r1-q1-t1",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q1-t2",
+        "text": "opened in 2005"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q1-t0",
+        "passive-review-r1-q1-t1",
+        "passive-review-r1-q1-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q1-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-71d3548e840b7b22",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “was”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The museum were opened in 2005.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q1-before",
+        "text": "The museum "
+      },
+      {
+        "id": "passive-review-r1-q1-error",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q1-after",
+        "text": " opened in 2005."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q1-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q1-o0",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q1-o1",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q1-o2",
+        "text": "does"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q1-o0",
+    "completedSentence": "The museum was opened in 2005."
+  },
+  {
+    "id": "passive-review-r1-q2-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-314edf28b0c7f483",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “are”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "These vegetables _____ grown locally every year.",
+    "options": [
+      {
+        "id": "passive-review-r1-q2-o0",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q2-o1",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q2-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q2-o0",
+    "completedSentence": "These vegetables are grown locally every year."
+  },
+  {
+    "id": "passive-review-r1-q2-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-314edf28b0c7f483",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “are”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Những rau này được trồng địa phương mỗi năm.",
+    "options": [
+      {
+        "id": "passive-review-r1-q2-s0",
+        "text": "These vegetables are grown locally every year."
+      },
+      {
+        "id": "passive-review-r1-q2-s1",
+        "text": "These vegetables is grown locally every year."
+      },
+      {
+        "id": "passive-review-r1-q2-s2",
+        "text": "These vegetables am grown locally every year."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q2-s0",
+    "completedSentence": "These vegetables are grown locally every year."
+  },
+  {
+    "id": "passive-review-r1-q2-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-314edf28b0c7f483",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “are”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Những rau này được trồng địa phương mỗi năm.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q2-t0",
+        "text": "These vegetables"
+      },
+      {
+        "id": "passive-review-r1-q2-t1",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q2-t2",
+        "text": "grown locally every year"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q2-t0",
+        "passive-review-r1-q2-t1",
+        "passive-review-r1-q2-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q2-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-314edf28b0c7f483",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “are”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: These vegetables is grown locally every year.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q2-before",
+        "text": "These vegetables "
+      },
+      {
+        "id": "passive-review-r1-q2-error",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q2-after",
+        "text": " grown locally every year."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q2-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q2-o0",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q2-o1",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q2-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q2-o0",
+    "completedSentence": "These vegetables are grown locally every year."
+  },
+  {
+    "id": "passive-review-r1-q3-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-a431bfe3a0dbb83b",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The machines _____ repaired last week.",
+    "options": [
+      {
+        "id": "passive-review-r1-q3-o0",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q3-o1",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q3-o2",
+        "text": "did"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q3-o0",
+    "completedSentence": "The machines were repaired last week."
+  },
+  {
+    "id": "passive-review-r1-q3-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-a431bfe3a0dbb83b",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Máy được sửa tuần trước.",
+    "options": [
+      {
+        "id": "passive-review-r1-q3-s0",
+        "text": "The machines were repaired last week."
+      },
+      {
+        "id": "passive-review-r1-q3-s1",
+        "text": "The machines was repaired last week."
+      },
+      {
+        "id": "passive-review-r1-q3-s2",
+        "text": "The machines did repaired last week."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q3-s0",
+    "completedSentence": "The machines were repaired last week."
+  },
+  {
+    "id": "passive-review-r1-q3-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-a431bfe3a0dbb83b",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Máy được sửa tuần trước.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q3-t0",
+        "text": "The machines"
+      },
+      {
+        "id": "passive-review-r1-q3-t1",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q3-t2",
+        "text": "repaired last week"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q3-t0",
+        "passive-review-r1-q3-t1",
+        "passive-review-r1-q3-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q3-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-a431bfe3a0dbb83b",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The machines was repaired last week.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q3-before",
+        "text": "The machines "
+      },
+      {
+        "id": "passive-review-r1-q3-error",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q3-after",
+        "text": " repaired last week."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q3-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q3-o0",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q3-o1",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q3-o2",
+        "text": "did"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q3-o0",
+    "completedSentence": "The machines were repaired last week."
+  },
+  {
+    "id": "passive-review-r1-q4-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-0710254bc0c50f12",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The office _____ locked every evening.",
+    "options": [
+      {
+        "id": "passive-review-r1-q4-o0",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q4-o1",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q4-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q4-o0",
+    "completedSentence": "The office is locked every evening."
+  },
+  {
+    "id": "passive-review-r1-q4-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-0710254bc0c50f12",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Văn phòng được khóa mỗi tối.",
+    "options": [
+      {
+        "id": "passive-review-r1-q4-s0",
+        "text": "The office is locked every evening."
+      },
+      {
+        "id": "passive-review-r1-q4-s1",
+        "text": "The office are locked every evening."
+      },
+      {
+        "id": "passive-review-r1-q4-s2",
+        "text": "The office am locked every evening."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q4-s0",
+    "completedSentence": "The office is locked every evening."
+  },
+  {
+    "id": "passive-review-r1-q4-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-0710254bc0c50f12",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Văn phòng được khóa mỗi tối.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q4-t0",
+        "text": "The office"
+      },
+      {
+        "id": "passive-review-r1-q4-t1",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q4-t2",
+        "text": "locked every evening"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q4-t0",
+        "passive-review-r1-q4-t1",
+        "passive-review-r1-q4-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q4-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-0710254bc0c50f12",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The office are locked every evening.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q4-before",
+        "text": "The office "
+      },
+      {
+        "id": "passive-review-r1-q4-error",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q4-after",
+        "text": " locked every evening."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q4-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q4-o0",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q4-o1",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q4-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q4-o0",
+    "completedSentence": "The office is locked every evening."
+  },
+  {
+    "id": "passive-review-r1-q5-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-25fc641bc77979d3",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “printed”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The invitations were _____ yesterday.",
+    "options": [
+      {
+        "id": "passive-review-r1-q5-o0",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r1-q5-o1",
+        "text": "print"
+      },
+      {
+        "id": "passive-review-r1-q5-o2",
+        "text": "printing"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q5-o0",
+    "completedSentence": "The invitations were printed yesterday."
+  },
+  {
+    "id": "passive-review-r1-q5-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-25fc641bc77979d3",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “printed”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Thiệp mời được in hôm qua.",
+    "options": [
+      {
+        "id": "passive-review-r1-q5-s0",
+        "text": "The invitations were printed yesterday."
+      },
+      {
+        "id": "passive-review-r1-q5-s1",
+        "text": "The invitations were print yesterday."
+      },
+      {
+        "id": "passive-review-r1-q5-s2",
+        "text": "The invitations were printing yesterday."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q5-s0",
+    "completedSentence": "The invitations were printed yesterday."
+  },
+  {
+    "id": "passive-review-r1-q5-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-25fc641bc77979d3",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “printed”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Thiệp mời được in hôm qua.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q5-t0",
+        "text": "The invitations were"
+      },
+      {
+        "id": "passive-review-r1-q5-t1",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r1-q5-t2",
+        "text": "yesterday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q5-t0",
+        "passive-review-r1-q5-t1",
+        "passive-review-r1-q5-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q5-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-25fc641bc77979d3",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “printed”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The invitations were print yesterday.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q5-before",
+        "text": "The invitations were "
+      },
+      {
+        "id": "passive-review-r1-q5-error",
+        "text": "print"
+      },
+      {
+        "id": "passive-review-r1-q5-after",
+        "text": " yesterday."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q5-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q5-o0",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r1-q5-o1",
+        "text": "print"
+      },
+      {
+        "id": "passive-review-r1-q5-o2",
+        "text": "printing"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q5-o0",
+    "completedSentence": "The invitations were printed yesterday."
+  },
+  {
+    "id": "passive-review-r1-q6-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-835e234a3177594e",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “made”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "This cheese is _____ from milk.",
+    "options": [
+      {
+        "id": "passive-review-r1-q6-o0",
+        "text": "made"
+      },
+      {
+        "id": "passive-review-r1-q6-o1",
+        "text": "make"
+      },
+      {
+        "id": "passive-review-r1-q6-o2",
+        "text": "making"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q6-o0",
+    "completedSentence": "This cheese is made from milk."
+  },
+  {
+    "id": "passive-review-r1-q6-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-835e234a3177594e",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “made”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Phô mai này làm từ sữa.",
+    "options": [
+      {
+        "id": "passive-review-r1-q6-s0",
+        "text": "This cheese is made from milk."
+      },
+      {
+        "id": "passive-review-r1-q6-s1",
+        "text": "This cheese is make from milk."
+      },
+      {
+        "id": "passive-review-r1-q6-s2",
+        "text": "This cheese is making from milk."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q6-s0",
+    "completedSentence": "This cheese is made from milk."
+  },
+  {
+    "id": "passive-review-r1-q6-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-835e234a3177594e",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “made”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Phô mai này làm từ sữa.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q6-t0",
+        "text": "This cheese is"
+      },
+      {
+        "id": "passive-review-r1-q6-t1",
+        "text": "made"
+      },
+      {
+        "id": "passive-review-r1-q6-t2",
+        "text": "from milk"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q6-t0",
+        "passive-review-r1-q6-t1",
+        "passive-review-r1-q6-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q6-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-835e234a3177594e",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “made”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: This cheese is make from milk.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q6-before",
+        "text": "This cheese is "
+      },
+      {
+        "id": "passive-review-r1-q6-error",
+        "text": "make"
+      },
+      {
+        "id": "passive-review-r1-q6-after",
+        "text": " from milk."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q6-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q6-o0",
+        "text": "made"
+      },
+      {
+        "id": "passive-review-r1-q6-o1",
+        "text": "make"
+      },
+      {
+        "id": "passive-review-r1-q6-o2",
+        "text": "making"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q6-o0",
+    "completedSentence": "This cheese is made from milk."
+  },
+  {
+    "id": "passive-review-r1-q7-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-4096b0ef8e1b7650",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The bags _____ loaded onto the plane yesterday.",
+    "options": [
+      {
+        "id": "passive-review-r1-q7-o0",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q7-o1",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q7-o2",
+        "text": "did"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q7-o0",
+    "completedSentence": "The bags were loaded onto the plane yesterday."
+  },
+  {
+    "id": "passive-review-r1-q7-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-4096b0ef8e1b7650",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Túi được đưa lên máy bay hôm qua.",
+    "options": [
+      {
+        "id": "passive-review-r1-q7-s0",
+        "text": "The bags were loaded onto the plane yesterday."
+      },
+      {
+        "id": "passive-review-r1-q7-s1",
+        "text": "The bags was loaded onto the plane yesterday."
+      },
+      {
+        "id": "passive-review-r1-q7-s2",
+        "text": "The bags did loaded onto the plane yesterday."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q7-s0",
+    "completedSentence": "The bags were loaded onto the plane yesterday."
+  },
+  {
+    "id": "passive-review-r1-q7-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-4096b0ef8e1b7650",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Túi được đưa lên máy bay hôm qua.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q7-t0",
+        "text": "The bags"
+      },
+      {
+        "id": "passive-review-r1-q7-t1",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q7-t2",
+        "text": "loaded onto the plane yesterday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q7-t0",
+        "passive-review-r1-q7-t1",
+        "passive-review-r1-q7-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q7-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-4096b0ef8e1b7650",
+    "difficulty": 1,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “were”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The bags was loaded onto the plane yesterday.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q7-before",
+        "text": "The bags "
+      },
+      {
+        "id": "passive-review-r1-q7-error",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q7-after",
+        "text": " loaded onto the plane yesterday."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q7-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q7-o0",
+        "text": "were"
+      },
+      {
+        "id": "passive-review-r1-q7-o1",
+        "text": "was"
+      },
+      {
+        "id": "passive-review-r1-q7-o2",
+        "text": "did"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q7-o0",
+    "completedSentence": "The bags were loaded onto the plane yesterday."
+  },
+  {
+    "id": "passive-review-r1-q8-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-2ca462a9d2e39988",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "This software _____ updated every month.",
+    "options": [
+      {
+        "id": "passive-review-r1-q8-o0",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q8-o1",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q8-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q8-o0",
+    "completedSentence": "This software is updated every month."
+  },
+  {
+    "id": "passive-review-r1-q8-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-2ca462a9d2e39988",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Phần mềm được cập nhật mỗi tháng.",
+    "options": [
+      {
+        "id": "passive-review-r1-q8-s0",
+        "text": "This software is updated every month."
+      },
+      {
+        "id": "passive-review-r1-q8-s1",
+        "text": "This software are updated every month."
+      },
+      {
+        "id": "passive-review-r1-q8-s2",
+        "text": "This software am updated every month."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q8-s0",
+    "completedSentence": "This software is updated every month."
+  },
+  {
+    "id": "passive-review-r1-q8-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-2ca462a9d2e39988",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Phần mềm được cập nhật mỗi tháng.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q8-t0",
+        "text": "This software"
+      },
+      {
+        "id": "passive-review-r1-q8-t1",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q8-t2",
+        "text": "updated every month"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q8-t0",
+        "passive-review-r1-q8-t1",
+        "passive-review-r1-q8-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q8-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-2ca462a9d2e39988",
+    "difficulty": 2,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “is”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: This software are updated every month.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q8-before",
+        "text": "This software "
+      },
+      {
+        "id": "passive-review-r1-q8-error",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q8-after",
+        "text": " updated every month."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q8-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q8-o0",
+        "text": "is"
+      },
+      {
+        "id": "passive-review-r1-q8-o1",
+        "text": "are"
+      },
+      {
+        "id": "passive-review-r1-q8-o2",
+        "text": "am"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q8-o0",
+    "completedSentence": "This software is updated every month."
+  },
+  {
+    "id": "passive-review-r1-q9-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-782282a27366a6a0",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “eaten”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "multiple-choice",
+    "prompt": "The cake was _____ very quickly.",
+    "options": [
+      {
+        "id": "passive-review-r1-q9-o0",
+        "text": "eaten"
+      },
+      {
+        "id": "passive-review-r1-q9-o1",
+        "text": "ate"
+      },
+      {
+        "id": "passive-review-r1-q9-o2",
+        "text": "eat"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q9-o0",
+    "completedSentence": "The cake was eaten very quickly."
+  },
+  {
+    "id": "passive-review-r1-q9-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-782282a27366a6a0",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “eaten”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bánh được ăn rất nhanh.",
+    "options": [
+      {
+        "id": "passive-review-r1-q9-s0",
+        "text": "The cake was eaten very quickly."
+      },
+      {
+        "id": "passive-review-r1-q9-s1",
+        "text": "The cake was ate very quickly."
+      },
+      {
+        "id": "passive-review-r1-q9-s2",
+        "text": "The cake was eat very quickly."
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q9-s0",
+    "completedSentence": "The cake was eaten very quickly."
+  },
+  {
+    "id": "passive-review-r1-q9-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-782282a27366a6a0",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “eaten”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bánh được ăn rất nhanh.",
+    "tokens": [
+      {
+        "id": "passive-review-r1-q9-t0",
+        "text": "The cake was"
+      },
+      {
+        "id": "passive-review-r1-q9-t1",
+        "text": "eaten"
+      },
+      {
+        "id": "passive-review-r1-q9-t2",
+        "text": "very quickly"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r1-q9-t0",
+        "passive-review-r1-q9-t1",
+        "passive-review-r1-q9-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r1-q9-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r1",
+    "ruleId": "passive-review-r1",
+    "variantGroupId": "context-782282a27366a6a0",
+    "difficulty": 3,
+    "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3. Trong câu này dùng “eaten”. Cần kiểm tra cả thời gian và số ít/số nhiều.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The cake was ate very quickly.",
+    "segments": [
+      {
+        "id": "passive-review-r1-q9-before",
+        "text": "The cake was "
+      },
+      {
+        "id": "passive-review-r1-q9-error",
+        "text": "ate"
+      },
+      {
+        "id": "passive-review-r1-q9-after",
+        "text": " very quickly."
+      }
+    ],
+    "errorSegmentId": "passive-review-r1-q9-error",
+    "options": [
+      {
+        "id": "passive-review-r1-q9-o0",
+        "text": "eaten"
+      },
+      {
+        "id": "passive-review-r1-q9-o1",
+        "text": "ate"
+      },
+      {
+        "id": "passive-review-r1-q9-o2",
+        "text": "eat"
+      }
+    ],
+    "correctOptionId": "passive-review-r1-q9-o0",
+    "completedSentence": "The cake was eaten very quickly."
+  },
+  {
+    "id": "passive-review-r2-q1-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-83b0ca241812b0e6",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “built”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The workers _____ this bridge last year.",
+    "options": [
+      {
+        "id": "passive-review-r2-q1-o0",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q1-o1",
+        "text": "were built"
+      },
+      {
+        "id": "passive-review-r2-q1-o2",
+        "text": "was built"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q1-o0",
+    "completedSentence": "The workers built this bridge last year."
+  },
+  {
+    "id": "passive-review-r2-q1-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-83b0ca241812b0e6",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “built”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Công nhân xây cầu năm ngoái.",
+    "options": [
+      {
+        "id": "passive-review-r2-q1-s0",
+        "text": "The workers built this bridge last year."
+      },
+      {
+        "id": "passive-review-r2-q1-s1",
+        "text": "The workers were built this bridge last year."
+      },
+      {
+        "id": "passive-review-r2-q1-s2",
+        "text": "The workers was built this bridge last year."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q1-s0",
+    "completedSentence": "The workers built this bridge last year."
+  },
+  {
+    "id": "passive-review-r2-q1-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-83b0ca241812b0e6",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “built”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Công nhân xây cầu năm ngoái.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q1-t0",
+        "text": "The workers"
+      },
+      {
+        "id": "passive-review-r2-q1-t1",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q1-t2",
+        "text": "this bridge last year"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q1-t0",
+        "passive-review-r2-q1-t1",
+        "passive-review-r2-q1-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q1-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-83b0ca241812b0e6",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “built”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The workers were built this bridge last year.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q1-before",
+        "text": "The workers "
+      },
+      {
+        "id": "passive-review-r2-q1-error",
+        "text": "were built"
+      },
+      {
+        "id": "passive-review-r2-q1-after",
+        "text": " this bridge last year."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q1-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q1-o0",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q1-o1",
+        "text": "were built"
+      },
+      {
+        "id": "passive-review-r2-q1-o2",
+        "text": "was built"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q1-o0",
+    "completedSentence": "The workers built this bridge last year."
+  },
+  {
+    "id": "passive-review-r2-q2-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-814099ec24aee661",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “was built”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "This bridge _____ last year.",
+    "options": [
+      {
+        "id": "passive-review-r2-q2-o0",
+        "text": "was built"
+      },
+      {
+        "id": "passive-review-r2-q2-o1",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q2-o2",
+        "text": "build"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q2-o0",
+    "completedSentence": "This bridge was built last year."
+  },
+  {
+    "id": "passive-review-r2-q2-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-814099ec24aee661",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “was built”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cầu này được xây năm ngoái.",
+    "options": [
+      {
+        "id": "passive-review-r2-q2-s0",
+        "text": "This bridge was built last year."
+      },
+      {
+        "id": "passive-review-r2-q2-s1",
+        "text": "This bridge built last year."
+      },
+      {
+        "id": "passive-review-r2-q2-s2",
+        "text": "This bridge build last year."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q2-s0",
+    "completedSentence": "This bridge was built last year."
+  },
+  {
+    "id": "passive-review-r2-q2-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-814099ec24aee661",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “was built”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cầu này được xây năm ngoái.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q2-t0",
+        "text": "This bridge"
+      },
+      {
+        "id": "passive-review-r2-q2-t1",
+        "text": "was built"
+      },
+      {
+        "id": "passive-review-r2-q2-t2",
+        "text": "last year"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q2-t0",
+        "passive-review-r2-q2-t1",
+        "passive-review-r2-q2-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q2-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-814099ec24aee661",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “was built”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: This bridge built last year.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q2-before",
+        "text": "This bridge "
+      },
+      {
+        "id": "passive-review-r2-q2-error",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q2-after",
+        "text": " last year."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q2-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q2-o0",
+        "text": "was built"
+      },
+      {
+        "id": "passive-review-r2-q2-o1",
+        "text": "built"
+      },
+      {
+        "id": "passive-review-r2-q2-o2",
+        "text": "build"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q2-o0",
+    "completedSentence": "This bridge was built last year."
+  },
+  {
+    "id": "passive-review-r2-q3-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-a084e1c8f08d0f5b",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The keys were _____ under the sofa.",
+    "options": [
+      {
+        "id": "passive-review-r2-q3-o0",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q3-o1",
+        "text": "find"
+      },
+      {
+        "id": "passive-review-r2-q3-o2",
+        "text": "finding"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q3-o0",
+    "completedSentence": "The keys were found under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q3-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-a084e1c8f08d0f5b",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chìa khóa được tìm thấy dưới ghế.",
+    "options": [
+      {
+        "id": "passive-review-r2-q3-s0",
+        "text": "The keys were found under the sofa."
+      },
+      {
+        "id": "passive-review-r2-q3-s1",
+        "text": "The keys were find under the sofa."
+      },
+      {
+        "id": "passive-review-r2-q3-s2",
+        "text": "The keys were finding under the sofa."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q3-s0",
+    "completedSentence": "The keys were found under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q3-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-a084e1c8f08d0f5b",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Chìa khóa được tìm thấy dưới ghế.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q3-t0",
+        "text": "The keys were"
+      },
+      {
+        "id": "passive-review-r2-q3-t1",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q3-t2",
+        "text": "under the sofa"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q3-t0",
+        "passive-review-r2-q3-t1",
+        "passive-review-r2-q3-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q3-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-a084e1c8f08d0f5b",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The keys were find under the sofa.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q3-before",
+        "text": "The keys were "
+      },
+      {
+        "id": "passive-review-r2-q3-error",
+        "text": "find"
+      },
+      {
+        "id": "passive-review-r2-q3-after",
+        "text": " under the sofa."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q3-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q3-o0",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q3-o1",
+        "text": "find"
+      },
+      {
+        "id": "passive-review-r2-q3-o2",
+        "text": "finding"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q3-o0",
+    "completedSentence": "The keys were found under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q4-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-90b64f47c153cecb",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "My friend _____ the keys under the sofa.",
+    "options": [
+      {
+        "id": "passive-review-r2-q4-o0",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q4-o1",
+        "text": "was found"
+      },
+      {
+        "id": "passive-review-r2-q4-o2",
+        "text": "were found"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q4-o0",
+    "completedSentence": "My friend found the keys under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q4-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-90b64f47c153cecb",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn tôi tìm thấy chìa khóa dưới ghế.",
+    "options": [
+      {
+        "id": "passive-review-r2-q4-s0",
+        "text": "My friend found the keys under the sofa."
+      },
+      {
+        "id": "passive-review-r2-q4-s1",
+        "text": "My friend was found the keys under the sofa."
+      },
+      {
+        "id": "passive-review-r2-q4-s2",
+        "text": "My friend were found the keys under the sofa."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q4-s0",
+    "completedSentence": "My friend found the keys under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q4-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-90b64f47c153cecb",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn tôi tìm thấy chìa khóa dưới ghế.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q4-t0",
+        "text": "My friend"
+      },
+      {
+        "id": "passive-review-r2-q4-t1",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q4-t2",
+        "text": "the keys under the sofa"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q4-t0",
+        "passive-review-r2-q4-t1",
+        "passive-review-r2-q4-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q4-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-90b64f47c153cecb",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “found”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: My friend was found the keys under the sofa.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q4-before",
+        "text": "My friend "
+      },
+      {
+        "id": "passive-review-r2-q4-error",
+        "text": "was found"
+      },
+      {
+        "id": "passive-review-r2-q4-after",
+        "text": " the keys under the sofa."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q4-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q4-o0",
+        "text": "found"
+      },
+      {
+        "id": "passive-review-r2-q4-o1",
+        "text": "was found"
+      },
+      {
+        "id": "passive-review-r2-q4-o2",
+        "text": "were found"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q4-o0",
+    "completedSentence": "My friend found the keys under the sofa."
+  },
+  {
+    "id": "passive-review-r2-q5-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-366ac1055510000a",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The report was written _____ the manager.",
+    "options": [
+      {
+        "id": "passive-review-r2-q5-o0",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q5-o1",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q5-o2",
+        "text": "at"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q5-o0",
+    "completedSentence": "The report was written by the manager."
+  },
+  {
+    "id": "passive-review-r2-q5-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-366ac1055510000a",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Báo cáo được quản lý viết.",
+    "options": [
+      {
+        "id": "passive-review-r2-q5-s0",
+        "text": "The report was written by the manager."
+      },
+      {
+        "id": "passive-review-r2-q5-s1",
+        "text": "The report was written from the manager."
+      },
+      {
+        "id": "passive-review-r2-q5-s2",
+        "text": "The report was written at the manager."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q5-s0",
+    "completedSentence": "The report was written by the manager."
+  },
+  {
+    "id": "passive-review-r2-q5-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-366ac1055510000a",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Báo cáo được quản lý viết.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q5-t0",
+        "text": "The report was written"
+      },
+      {
+        "id": "passive-review-r2-q5-t1",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q5-t2",
+        "text": "the manager"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q5-t0",
+        "passive-review-r2-q5-t1",
+        "passive-review-r2-q5-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q5-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-366ac1055510000a",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The report was written from the manager.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q5-before",
+        "text": "The report was written "
+      },
+      {
+        "id": "passive-review-r2-q5-error",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q5-after",
+        "text": " the manager."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q5-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q5-o0",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q5-o1",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q5-o2",
+        "text": "at"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q5-o0",
+    "completedSentence": "The report was written by the manager."
+  },
+  {
+    "id": "passive-review-r2-q6-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-e99548eb7cef16f4",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “are washed”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The clothes _____ every Saturday.",
+    "options": [
+      {
+        "id": "passive-review-r2-q6-o0",
+        "text": "are washed"
+      },
+      {
+        "id": "passive-review-r2-q6-o1",
+        "text": "washes"
+      },
+      {
+        "id": "passive-review-r2-q6-o2",
+        "text": "wash"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q6-o0",
+    "completedSentence": "The clothes are washed every Saturday."
+  },
+  {
+    "id": "passive-review-r2-q6-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-e99548eb7cef16f4",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “are washed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Quần áo được giặt mỗi thứ Bảy.",
+    "options": [
+      {
+        "id": "passive-review-r2-q6-s0",
+        "text": "The clothes are washed every Saturday."
+      },
+      {
+        "id": "passive-review-r2-q6-s1",
+        "text": "The clothes washes every Saturday."
+      },
+      {
+        "id": "passive-review-r2-q6-s2",
+        "text": "The clothes wash every Saturday."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q6-s0",
+    "completedSentence": "The clothes are washed every Saturday."
+  },
+  {
+    "id": "passive-review-r2-q6-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-e99548eb7cef16f4",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “are washed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Quần áo được giặt mỗi thứ Bảy.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q6-t0",
+        "text": "The clothes"
+      },
+      {
+        "id": "passive-review-r2-q6-t1",
+        "text": "are washed"
+      },
+      {
+        "id": "passive-review-r2-q6-t2",
+        "text": "every Saturday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q6-t0",
+        "passive-review-r2-q6-t1",
+        "passive-review-r2-q6-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q6-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-e99548eb7cef16f4",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “are washed”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The clothes washes every Saturday.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q6-before",
+        "text": "The clothes "
+      },
+      {
+        "id": "passive-review-r2-q6-error",
+        "text": "washes"
+      },
+      {
+        "id": "passive-review-r2-q6-after",
+        "text": " every Saturday."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q6-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q6-o0",
+        "text": "are washed"
+      },
+      {
+        "id": "passive-review-r2-q6-o1",
+        "text": "washes"
+      },
+      {
+        "id": "passive-review-r2-q6-o2",
+        "text": "wash"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q6-o0",
+    "completedSentence": "The clothes are washed every Saturday."
+  },
+  {
+    "id": "passive-review-r2-q7-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-6c4ddbe507d87466",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “printed”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The secretary _____ the forms yesterday.",
+    "options": [
+      {
+        "id": "passive-review-r2-q7-o0",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q7-o1",
+        "text": "was printed"
+      },
+      {
+        "id": "passive-review-r2-q7-o2",
+        "text": "were printed"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q7-o0",
+    "completedSentence": "The secretary printed the forms yesterday."
+  },
+  {
+    "id": "passive-review-r2-q7-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-6c4ddbe507d87466",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “printed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Thư ký in mẫu hôm qua.",
+    "options": [
+      {
+        "id": "passive-review-r2-q7-s0",
+        "text": "The secretary printed the forms yesterday."
+      },
+      {
+        "id": "passive-review-r2-q7-s1",
+        "text": "The secretary was printed the forms yesterday."
+      },
+      {
+        "id": "passive-review-r2-q7-s2",
+        "text": "The secretary were printed the forms yesterday."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q7-s0",
+    "completedSentence": "The secretary printed the forms yesterday."
+  },
+  {
+    "id": "passive-review-r2-q7-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-6c4ddbe507d87466",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “printed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Thư ký in mẫu hôm qua.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q7-t0",
+        "text": "The secretary"
+      },
+      {
+        "id": "passive-review-r2-q7-t1",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q7-t2",
+        "text": "the forms yesterday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q7-t0",
+        "passive-review-r2-q7-t1",
+        "passive-review-r2-q7-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q7-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-6c4ddbe507d87466",
+    "difficulty": 1,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “printed”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The secretary was printed the forms yesterday.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q7-before",
+        "text": "The secretary "
+      },
+      {
+        "id": "passive-review-r2-q7-error",
+        "text": "was printed"
+      },
+      {
+        "id": "passive-review-r2-q7-after",
+        "text": " the forms yesterday."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q7-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q7-o0",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q7-o1",
+        "text": "was printed"
+      },
+      {
+        "id": "passive-review-r2-q7-o2",
+        "text": "were printed"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q7-o0",
+    "completedSentence": "The secretary printed the forms yesterday."
+  },
+  {
+    "id": "passive-review-r2-q8-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-671ed035ab459ff0",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “were printed”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The forms _____ yesterday.",
+    "options": [
+      {
+        "id": "passive-review-r2-q8-o0",
+        "text": "were printed"
+      },
+      {
+        "id": "passive-review-r2-q8-o1",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q8-o2",
+        "text": "prints"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q8-o0",
+    "completedSentence": "The forms were printed yesterday."
+  },
+  {
+    "id": "passive-review-r2-q8-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-671ed035ab459ff0",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “were printed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Mẫu được in hôm qua.",
+    "options": [
+      {
+        "id": "passive-review-r2-q8-s0",
+        "text": "The forms were printed yesterday."
+      },
+      {
+        "id": "passive-review-r2-q8-s1",
+        "text": "The forms printed yesterday."
+      },
+      {
+        "id": "passive-review-r2-q8-s2",
+        "text": "The forms prints yesterday."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q8-s0",
+    "completedSentence": "The forms were printed yesterday."
+  },
+  {
+    "id": "passive-review-r2-q8-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-671ed035ab459ff0",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “were printed”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Mẫu được in hôm qua.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q8-t0",
+        "text": "The forms"
+      },
+      {
+        "id": "passive-review-r2-q8-t1",
+        "text": "were printed"
+      },
+      {
+        "id": "passive-review-r2-q8-t2",
+        "text": "yesterday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q8-t0",
+        "passive-review-r2-q8-t1",
+        "passive-review-r2-q8-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q8-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-671ed035ab459ff0",
+    "difficulty": 2,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “were printed”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The forms printed yesterday.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q8-before",
+        "text": "The forms "
+      },
+      {
+        "id": "passive-review-r2-q8-error",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q8-after",
+        "text": " yesterday."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q8-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q8-o0",
+        "text": "were printed"
+      },
+      {
+        "id": "passive-review-r2-q8-o1",
+        "text": "printed"
+      },
+      {
+        "id": "passive-review-r2-q8-o2",
+        "text": "prints"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q8-o0",
+    "completedSentence": "The forms were printed yesterday."
+  },
+  {
+    "id": "passive-review-r2-q9-mc",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-139f03c2cf6af036",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "multiple-choice",
+    "prompt": "The windows were cleaned _____ a professional.",
+    "options": [
+      {
+        "id": "passive-review-r2-q9-o0",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q9-o1",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q9-o2",
+        "text": "at"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q9-o0",
+    "completedSentence": "The windows were cleaned by a professional."
+  },
+  {
+    "id": "passive-review-r2-q9-choice",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-139f03c2cf6af036",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cửa sổ được chuyên gia lau.",
+    "options": [
+      {
+        "id": "passive-review-r2-q9-s0",
+        "text": "The windows were cleaned by a professional."
+      },
+      {
+        "id": "passive-review-r2-q9-s1",
+        "text": "The windows were cleaned from a professional."
+      },
+      {
+        "id": "passive-review-r2-q9-s2",
+        "text": "The windows were cleaned at a professional."
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q9-s0",
+    "completedSentence": "The windows were cleaned by a professional."
+  },
+  {
+    "id": "passive-review-r2-q9-order",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-139f03c2cf6af036",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cửa sổ được chuyên gia lau.",
+    "tokens": [
+      {
+        "id": "passive-review-r2-q9-t0",
+        "text": "The windows were cleaned"
+      },
+      {
+        "id": "passive-review-r2-q9-t1",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q9-t2",
+        "text": "a professional"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "passive-review-r2-q9-t0",
+        "passive-review-r2-q9-t1",
+        "passive-review-r2-q9-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "passive-review-r2-q9-error",
+    "lessonId": "passive-review",
+    "skillId": "passive-review-r2",
+    "ruleId": "passive-review-r2",
+    "variantGroupId": "context-139f03c2cf6af036",
+    "difficulty": 3,
+    "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ. Trong câu này dùng “by”. Động từ bị động cần đủ be và V3.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The windows were cleaned from a professional.",
+    "segments": [
+      {
+        "id": "passive-review-r2-q9-before",
+        "text": "The windows were cleaned "
+      },
+      {
+        "id": "passive-review-r2-q9-error",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q9-after",
+        "text": " a professional."
+      }
+    ],
+    "errorSegmentId": "passive-review-r2-q9-error",
+    "options": [
+      {
+        "id": "passive-review-r2-q9-o0",
+        "text": "by"
+      },
+      {
+        "id": "passive-review-r2-q9-o1",
+        "text": "from"
+      },
+      {
+        "id": "passive-review-r2-q9-o2",
+        "text": "at"
+      }
+    ],
+    "correctOptionId": "passive-review-r2-q9-o0",
+    "completedSentence": "The windows were cleaned by a professional."
+  }
+]

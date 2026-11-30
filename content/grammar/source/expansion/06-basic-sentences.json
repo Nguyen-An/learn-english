@@ -1,0 +1,276 @@
+{
+  "topic": {
+    "id": "basic-sentences",
+    "title": "Cấu trúc câu cơ bản",
+    "description": "Trật tự từ, sự tồn tại, sở hữu và lời đề nghị.",
+    "stage": "foundation",
+    "order": 6,
+    "color": "sage"
+  },
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "word-order",
+      "title": "Trật tự từ trong câu",
+      "englishTitle": "Basic word order",
+      "description": "Đặt chủ ngữ, động từ, tân ngữ và bổ ngữ đúng vị trí.",
+      "rules": [
+        {
+          "title": "Chủ ngữ – động từ – tân ngữ",
+          "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+          "pattern": "S + V + O",
+          "pitfall": "Không dùng trật tự câu hỏi trong câu khẳng định.",
+          "items": [
+            "[She reads] the newspaper every morning.|Cô ấy đọc báo mỗi sáng.|Reads she|She read",
+            "[They play] football after school.|Họ chơi bóng sau giờ học.|Play they|They plays",
+            "[He drinks] tea at breakfast.|Anh ấy uống trà lúc ăn sáng.|Drinks he|He drink",
+            "[We watch] films on Fridays.|Chúng tôi xem phim vào thứ Sáu.|Watch we|We watches",
+            "[I study] English at home.|Tôi học tiếng Anh ở nhà.|Study I|I studies",
+            "[My mother cooks] dinner at six.|Mẹ tôi nấu bữa tối lúc sáu giờ.|Cooks my mother|My mother cook",
+            "[He teaches] history at this school.|Anh ấy dạy sử ở trường này.|Teaches he|He teach",
+            "[We need] more information.|Chúng tôi cần thêm thông tin.|Need we|We needs"
+          ]
+        },
+        {
+          "title": "Be và bổ ngữ",
+          "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+          "pattern": "S + be + adjective; adjective + noun",
+          "pitfall": "Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+          "items": [
+            "She is [happy].|Cô ấy vui.|happily|happiness",
+            "He bought a [red car].|Anh ấy mua xe đỏ.|car red|redly car",
+            "They live in a [small house].|Họ sống trong nhà nhỏ.|house small|smallly house",
+            "The soup is [hot].|Súp nóng.|hotly|heat",
+            "We need a [quiet room].|Chúng tôi cần phòng yên tĩnh.|room quiet|quietly room",
+            "The children are [tired].|Bọn trẻ mệt.|tiredly|tire",
+            "They bought a [large tent].|Họ mua lều lớn.|tent large|largely tent",
+            "The weather is [pleasant].|Thời tiết dễ chịu.|pleasantly|pleasure",
+            "She has a [friendly dog].|Cô ấy có chó thân thiện.|dog friendly|friendliness dog",
+            "The floor is [wet].|Sàn ướt.|wetly|wetness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-is-are",
+      "title": "There is và there are",
+      "englishTitle": "Existence",
+      "description": "Nói có gì ở đâu, đặt câu hỏi và phủ định.",
+      "rules": [
+        {
+          "title": "Số ít và số nhiều",
+          "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều.",
+          "pattern": "There is a ...; There are two ...",
+          "pitfall": "Trong bài cơ bản dùng there are với danh từ số nhiều.",
+          "items": [
+            "There [is] a café near the station.|Có quán cà phê gần ga.|are|am",
+            "There [are] two windows in this room.|Có hai cửa sổ trong phòng.|is|am",
+            "There [is] some milk in the fridge.|Có ít sữa trong tủ lạnh.|are|am",
+            "There [are] three messages for you.|Có ba tin nhắn cho bạn.|is|am",
+            "There [is] a problem with the printer.|Có vấn đề với máy in.|are|am",
+            "There [are] several parks nearby.|Có vài công viên gần đây.|is|am",
+            "There [is] a letter for you.|Có thư cho bạn.|are|am",
+            "There [are] twelve months in a year.|Có mười hai tháng trong năm.|is|am"
+          ]
+        },
+        {
+          "title": "Câu hỏi và phủ định",
+          "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định.",
+          "pattern": "Is there ...? There isn’t ...",
+          "pitfall": "There không phải chủ ngữ chỉ người như he/she.",
+          "items": [
+            "[Is] there a bank on this street?|Có ngân hàng trên phố này không?|Are|Am",
+            "[Are] there any towels in the bathroom?|Có khăn nào trong phòng tắm không?|Is|Am",
+            "There [isn't] any coffee left.|Không còn cà phê.|aren't|don't",
+            "There [aren't] any chairs outside.|Không có ghế bên ngoài.|isn't|doesn't",
+            "[Is] there enough time?|Có đủ thời gian không?|Are|Am",
+            "[Are] there many guests tonight?|Tối nay có nhiều khách không?|Is|Am",
+            "[Is] there a lift in this building?|Tòa này có thang máy không?|Are|Am",
+            "There [isn't] any soap in the bathroom.|Không có xà phòng trong phòng tắm.|aren't|don't",
+            "[Are] there any mushrooms in the soup?|Trong súp có nấm không?|Is|Am",
+            "There [aren't] any buses after midnight.|Không có xe buýt sau nửa đêm.|isn't|doesn't"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Is there a pharmacy nearby?\nB: ...",
+          "answer": "Yes, there is one next to the bank.",
+          "distractors": [
+            "Yes, there are one next to the bank.",
+            "Yes, there do one next to the bank."
+          ],
+          "explanation": "Câu hỏi Is there được trả lời bằng there is với một địa điểm."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "There are some shops nearby.",
+          "target": "Are there / any shops / nearby",
+          "translation": "Có cửa hàng nào gần đây không?",
+          "prompt": "Đổi thành câu hỏi trung lập.",
+          "explanation": "Đảo are lên đầu; some chuyển thành any trong câu hỏi trung lập.",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "have-has",
+      "title": "Have và has",
+      "englishTitle": "Possession with have",
+      "description": "Nói về sở hữu và dùng do/does khi hỏi hoặc phủ định.",
+      "rules": [
+        {
+          "title": "Khẳng định",
+          "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn.",
+          "pattern": "She has; they have",
+          "pitfall": "Không thêm s vào have để tạo haves.",
+          "items": [
+            "My sister [has] a bicycle.|Chị tôi có xe đạp.|have|haves",
+            "We [have] a small garden.|Chúng tôi có vườn nhỏ.|has|having",
+            "The hotel [has] a swimming pool.|Khách sạn có hồ bơi.|have|haves",
+            "I [have] two brothers.|Tôi có hai anh em trai.|has|having",
+            "They [have] a meeting today.|Họ có cuộc họp hôm nay.|has|having",
+            "He [has] a headache.|Anh ấy đau đầu.|have|haves",
+            "The library [has] free internet.|Thư viện có mạng miễn phí.|have|haves",
+            "You [have] a beautiful voice.|Bạn có giọng đẹp.|has|having",
+            "Our cat [has] green eyes.|Mèo chúng tôi có mắt xanh.|have|haves"
+          ]
+        },
+        {
+          "title": "Hỏi và phủ định với do/does",
+          "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have.",
+          "pattern": "Does she have ...?",
+          "pitfall": "Không dùng does she has trong mẫu này.",
+          "items": [
+            "Does your flat [have] a balcony?|Căn hộ bạn có ban công không?|has|having",
+            "She doesn't [have] a passport.|Cô ấy không có hộ chiếu.|has|having",
+            "Do they [have] any children?|Họ có con không?|has|having",
+            "We don't [have] enough chairs.|Chúng tôi không có đủ ghế.|has|having",
+            "Does he [have] your number?|Anh ấy có số của bạn không?|has|having",
+            "I don't [have] a car.|Tôi không có xe hơi.|has|having",
+            "Does the school [have] a playground?|Trường có sân chơi không?|has|having",
+            "He doesn't [have] any cash.|Anh ấy không có tiền mặt.|has|having",
+            "Do we [have] enough fuel?|Chúng ta có đủ nhiên liệu không?|has|having"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "present-simple-verbs"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Does this hotel have a lift?\nB: ...",
+          "answer": "Yes, it does.",
+          "distractors": [
+            "Yes, it has does.",
+            "Yes, it do."
+          ],
+          "explanation": "Câu hỏi dùng does nên trả lời ngắn dùng does."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "She has a car.",
+          "target": "She / does not have / a car",
+          "translation": "Cô ấy không có xe hơi.",
+          "prompt": "Đổi thành câu phủ định dùng does not.",
+          "explanation": "Sau does not dùng nguyên mẫu have.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "imperatives-lets",
+      "title": "Mệnh lệnh và let’s",
+      "englishTitle": "Instructions and suggestions",
+      "description": "Đưa chỉ dẫn, yêu cầu lịch sự và gợi ý cùng làm.",
+      "rules": [
+        {
+          "title": "Mệnh lệnh",
+          "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động.",
+          "pattern": "Open ...; Don’t open ...",
+          "pitfall": "Không thêm to hoặc s vào động từ mệnh lệnh.",
+          "items": [
+            "Please [open] the window.|Hãy mở cửa sổ.|opens|to open",
+            "[Turn] left at the lights.|Rẽ trái ở đèn giao thông.|Turns|To turn",
+            "Don't [touch] the wire.|Đừng chạm dây điện.|touches|to touch",
+            "Please [wait] here.|Hãy đợi ở đây.|waits|to wait",
+            "Don't [forget] your keys.|Đừng quên chìa khóa.|forgets|to forget",
+            "[Keep] the door closed.|Hãy giữ cửa đóng.|Keeps|To keep",
+            "[Read] the instructions carefully.|Hãy đọc kỹ chỉ dẫn.|Reads|To read",
+            "Don't [lean] out of the window.|Đừng nghiêng ra ngoài cửa sổ.|leans|to lean",
+            "Please [sign] at the bottom.|Hãy ký cuối trang.|signs|to sign",
+            "[Follow] the signs to the exit.|Hãy theo biển ra lối thoát.|Follows|To follow"
+          ]
+        },
+        {
+          "title": "Đề nghị với let’s",
+          "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm.",
+          "pattern": "Let’s go; let’s not wait",
+          "pitfall": "Let’s là let us; không dùng lets trong câu đề nghị.",
+          "items": [
+            "Let's [take] a break.|Chúng ta nghỉ chút nhé.|takes|to take",
+            "Let's not [argue] about it.|Chúng ta đừng tranh cãi chuyện đó.|argues|to argue",
+            "Let's [meet] at the entrance.|Chúng ta gặp ở lối vào nhé.|meets|to meet",
+            "Let's [try] the new café.|Chúng ta thử quán mới nhé.|tries|to try",
+            "Let's not [waste] water.|Chúng ta đừng lãng phí nước.|wastes|to waste",
+            "Let's [walk] home.|Chúng ta đi bộ về nhé.|walks|to walk",
+            "Let's [share] a taxi.|Chúng ta đi chung taxi nhé.|shares|to share",
+            "Let's not [make] a mess.|Chúng ta đừng bày bừa.|makes|to make"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-sentences-review",
+      "title": "Tổng hợp cấu trúc câu",
+      "englishTitle": "Everyday sentence patterns",
+      "description": "Kết hợp mô tả, sự tồn tại, sở hữu và chỉ dẫn.",
+      "rules": [
+        {
+          "title": "Mô tả và sự tồn tại",
+          "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu.",
+          "pattern": "There is ...; she has ...",
+          "pitfall": "Chọn động từ theo danh từ đi sau there hoặc chủ ngữ của have.",
+          "items": [
+            "There [are] four cups on the shelf.|Có bốn cốc trên giá.|is|am",
+            "The apartment [has] two bedrooms.|Căn hộ có hai phòng ngủ.|have|haves",
+            "There [is] a spider on the wall.|Có nhện trên tường.|are|am",
+            "Our neighbours [have] a dog.|Hàng xóm chúng tôi có chó.|has|haves",
+            "There [is] some juice in the jug.|Có ít nước ép trong bình.|are|am",
+            "Does the room [have] a desk?|Phòng có bàn không?|has|having",
+            "The cottage [has] a fireplace.|Nhà nhỏ có lò sưởi.|have|haves",
+            "There [are] many books on that shelf.|Có nhiều sách trên giá kia.|is|am",
+            "She is [kind].|Cô ấy tốt bụng.|kindly person is|kindness",
+            "Does your bag [have] wheels?|Túi bạn có bánh xe không?|has|having"
+          ]
+        },
+        {
+          "title": "Chỉ dẫn và đề nghị",
+          "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này.",
+          "pattern": "Please sit; let’s sit",
+          "pitfall": "Không thêm s dù đang nói với một người.",
+          "items": [
+            "Please [sit] down.|Mời ngồi.|sits|to sit",
+            "Let's [order] lunch.|Chúng ta gọi bữa trưa nhé.|orders|to order",
+            "Don't [run] near the pool.|Đừng chạy gần hồ bơi.|runs|to run",
+            "Let's not [drive] in the storm.|Chúng ta đừng lái xe trong bão.|drives|to drive",
+            "[Write] your name here.|Hãy viết tên ở đây.|Writes|To write",
+            "Please [bring] your notebook.|Hãy mang vở.|brings|to bring",
+            "Let's [catch] the early train.|Chúng ta bắt tàu sớm nhé.|catches|to catch",
+            "Don't [leave] the tap running.|Đừng để vòi chảy.|leaves|to leave"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "word-order",
+        "there-is-are",
+        "have-has",
+        "imperatives-lets"
+      ]
+    }
+  ]
+}

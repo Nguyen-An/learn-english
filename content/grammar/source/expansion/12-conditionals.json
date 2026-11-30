@@ -1,0 +1,286 @@
+{
+  "topic": {
+    "id": "conditionals",
+    "title": "Câu điều kiện",
+    "description": "Sự thật, khả năng tương lai và điều kiện với unless.",
+    "stage": "extension",
+    "order": 12,
+    "color": "sage"
+  },
+  "level": "A2",
+  "lessons": [
+    {
+      "id": "zero-conditional",
+      "title": "Điều kiện loại 0",
+      "englishTitle": "Zero conditional",
+      "description": "Nói sự thật và kết quả thường xuyên xảy ra.",
+      "rules": [
+        {
+          "title": "If + hiện tại, hiện tại",
+          "explanation": "Điều kiện loại 0 thường diễn tả sự thật hoặc quy luật; hai mệnh đề dùng hiện tại đơn.",
+          "pattern": "If + present simple, present simple",
+          "pitfall": "Đọc ý nghĩa quy luật, không chỉ tìm từ if.",
+          "items": [
+            "If you heat ice, it [melts].|Nếu làm nóng đá, nó tan.|melt|melting",
+            "If plants don't get water, they [die].|Nếu cây không có nước, cây chết.|dies|dying",
+            "If water [reaches] 100°C at standard pressure, it boils.|Nước đạt 100 độ ở áp suất tiêu chuẩn thì sôi.|reach|reaching",
+            "If you mix red and white, you [get] pink.|Nếu trộn đỏ và trắng, bạn được hồng.|gets|getting",
+            "If a dog is frightened, it sometimes [barks].|Nếu chó sợ, nó đôi khi sủa.|bark|barking",
+            "If you press this switch, the light [comes] on.|Bấm công tắc này thì đèn sáng.|come|coming",
+            "If you freeze water, it [becomes] ice.|Nếu làm đông nước, nó thành đá.|become|becoming",
+            "If you drop a stone, it [falls].|Nếu thả hòn đá, nó rơi.|fall|falling",
+            "If the temperature [drops] below freezing, puddles can freeze.|Nhiệt độ xuống dưới điểm đóng băng, vũng nước có thể đông.|drop|dropping"
+          ]
+        },
+        {
+          "title": "Thói quen và phủ định",
+          "explanation": "Loại 0 cũng diễn tả phản ứng/thói quen; chia do/does theo chủ ngữ.",
+          "pattern": "If I’m tired, I go to bed early.",
+          "pitfall": "Không dùng doesn’t + động từ có s.",
+          "items": [
+            "If I feel ill, I [stay] at home.|Nếu thấy ốm, tôi ở nhà.|stays|staying",
+            "If she [doesn't sleep] well, she feels tired.|Nếu ngủ không ngon, cô ấy mệt.|doesn't sleeps|don't sleep",
+            "If the shop is closed, we [go] elsewhere.|Nếu cửa hàng đóng, chúng tôi đi nơi khác.|goes|going",
+            "If he [misses] breakfast, he gets hungry early.|Nếu bỏ bữa sáng, anh ấy đói sớm.|miss|missing",
+            "If we [don't understand], we ask questions.|Nếu không hiểu, chúng tôi hỏi.|doesn't understand|don't understands",
+            "If it rains, the ground [gets] wet.|Nếu mưa, mặt đất ướt.|get|getting",
+            "If he feels lonely, he [calls] a friend.|Nếu cô đơn, anh ấy gọi bạn.|call|calling",
+            "If we [don't have] time, we order food.|Nếu không có thời gian, chúng tôi gọi đồ ăn.|doesn't have|don't has",
+            "If she hears this song, she always [smiles].|Nghe bài này cô ấy luôn cười.|smile|smiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-conditional",
+      "title": "Điều kiện loại 1",
+      "englishTitle": "First conditional",
+      "description": "Nói điều kiện có thể xảy ra trong tương lai.",
+      "rules": [
+        {
+          "title": "If + hiện tại, will + V",
+          "explanation": "Mệnh đề if dùng hiện tại đơn; kết quả tương lai thường dùng will + nguyên mẫu.",
+          "pattern": "If it rains, I’ll stay home.",
+          "pitfall": "Không dùng will trong mệnh đề if chỉ điều kiện cơ bản này.",
+          "items": [
+            "If it [rains] tomorrow, we'll stay inside.|Nếu mai mưa, chúng tôi ở trong.|will rain|rain",
+            "If you study, you will [improve].|Nếu học, bạn sẽ tiến bộ.|improves|improved",
+            "If she [calls], I'll tell her.|Nếu cô ấy gọi, tôi sẽ kể.|will call|call",
+            "We will leave if the weather [improves].|Chúng tôi sẽ đi nếu thời tiết tốt lên.|will improve|improve",
+            "If they arrive early, we will [have] lunch together.|Nếu họ đến sớm, chúng tôi sẽ ăn trưa cùng.|has|had",
+            "If he [doesn't hurry], he'll miss the bus.|Nếu không vội, anh ấy sẽ lỡ xe.|won't hurry|don't hurry",
+            "If the weather [is] fine on Saturday, we'll go hiking.|Nếu thứ Bảy trời đẹp, chúng tôi sẽ đi bộ đường dài.|will be|are",
+            "If he calls, I will [tell] him the news.|Nếu anh ấy gọi, tôi sẽ báo tin.|tells|told",
+            "If you [miss] the last bus, you'll need a taxi.|Nếu lỡ xe cuối, bạn sẽ cần taxi.|will miss|misses"
+          ]
+        },
+        {
+          "title": "Phủ định và đổi thứ tự",
+          "explanation": "Có thể đưa mệnh đề kết quả lên đầu; will not/won’t phủ định kết quả.",
+          "pattern": "I won’t go if it rains.",
+          "pitfall": "Đổi thứ tự không thay đổi thì của mệnh đề if.",
+          "items": [
+            "I won't go if I [feel] ill tomorrow.|Tôi sẽ không đi nếu mai thấy ốm.|will feel|feels",
+            "If you don't leave now, you [will be] late.|Nếu không đi ngay, bạn sẽ muộn.|will are|will is",
+            "She'll help if she [has] time later.|Cô ấy sẽ giúp nếu lát nữa có thời gian.|will have|have",
+            "If we don't book, we [won't get] seats.|Nếu không đặt, chúng ta sẽ không có chỗ.|won't gets|won't got",
+            "I'll send the details if you [give] me your email.|Tôi sẽ gửi chi tiết nếu bạn cho email.|will give|gives",
+            "If the train is cancelled, we will [take] a bus.|Nếu tàu hủy, chúng tôi sẽ đi xe buýt.|takes|took",
+            "We won't start if she [isn't] here.|Chúng tôi sẽ không bắt đầu nếu cô ấy chưa ở đây.|won't be|aren't",
+            "If they don't confirm, I [will cancel] the booking.|Nếu họ không xác nhận, tôi sẽ hủy đặt chỗ.|will cancels|will cancelled",
+            "I'll bring a map if we [go] tomorrow.|Tôi sẽ mang bản đồ nếu mai chúng ta đi.|will go|goes"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "zero-conditional",
+        "will-going-to"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: What will you do if it rains tomorrow?\nB: ...",
+          "answer": "If it rains, I’ll stay home.",
+          "distractors": [
+            "If it will rain, I’ll stay home.",
+            "If it rain, I’ll stay home."
+          ],
+          "explanation": "Điều kiện tương lai dùng hiện tại đơn trong mệnh đề if."
+        },
+        {
+          "type": "pair-match",
+          "pairs": [
+            [
+              "If you water this dry plant,",
+              "it will have the water it needs."
+            ],
+            [
+              "If the weather is good tomorrow,",
+              "we will have our picnic in the park."
+            ],
+            [
+              "If I lose my bank card,",
+              "I will call the bank to block it."
+            ],
+            [
+              "If she passes her driving test,",
+              "she will be allowed to drive alone."
+            ]
+          ],
+          "prompt": "Ghép điều kiện và kết quả theo đúng tình huống.",
+          "explanation": "Mệnh đề if dùng hiện tại đơn; kết quả dùng will + nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "conditional-contrast",
+      "title": "Phân biệt điều kiện loại 0 và 1",
+      "englishTitle": "General truths and future possibilities",
+      "description": "Đọc ngữ cảnh để phân biệt quy luật và một tình huống sắp tới.",
+      "rules": [
+        {
+          "title": "Quy luật và thói quen",
+          "explanation": "Khi mô tả điều thường xuyên hoặc luôn đúng, dùng hiện tại đơn ở kết quả.",
+          "pattern": "If ... present, ... present",
+          "pitfall": "Từ tomorrow thường định hướng một sự kiện tương lai cụ thể.",
+          "items": [
+            "As a rule, if I eat late, I [sleep] badly.|Thông thường ăn muộn thì tôi ngủ kém.|sleeps|sleeping",
+            "In general, if metal gets hot, it [expands].|Nói chung kim loại nóng thì nở.|expand|expanding",
+            "Whenever she feels stressed, she [takes] a walk.|Mỗi khi căng thẳng, cô ấy đi bộ.|take|taking",
+            "As a habit, if we finish early, we [walk] home.|Theo thói quen, xong sớm thì chúng tôi đi bộ về.|walks|walking",
+            "If this machine overheats, it always [stops].|Máy quá nóng thì luôn dừng.|stop|stopping",
+            "If he eats nuts, he usually [feels] ill.|Anh ấy ăn hạt thì thường khó chịu.|feel|feeling",
+            "As a rule, if I drink coffee late, I [stay] awake.|Thông thường uống cà phê muộn thì tôi tỉnh.|stays|staying",
+            "Whenever she [cooks], she listens to music.|Mỗi khi nấu, cô ấy nghe nhạc.|cook|cooking",
+            "If batteries run out, the remote usually [stops] working.|Hết pin thì điều khiển thường dừng.|stop|stopping"
+          ]
+        },
+        {
+          "title": "Tương lai cụ thể",
+          "explanation": "Dùng hiện tại đơn trong if và will + nguyên mẫu cho kết quả tương lai trong mẫu này.",
+          "pattern": "If ... present, ... will + V",
+          "pitfall": "Không dùng will sau if để đánh dấu tương lai ở đây.",
+          "items": [
+            "If she [finishes] early tomorrow, she'll join us.|Nếu mai xong sớm, cô ấy sẽ tham gia.|will finish|finish",
+            "If the parcel [arrives] today, I'll call you.|Nếu bưu kiện đến hôm nay, tôi sẽ gọi.|will arrive|arrive",
+            "If we leave now, we will [catch] the next train.|Nếu đi ngay, chúng ta sẽ kịp tàu tới.|catches|caught",
+            "He'll drive tomorrow if the car [starts].|Mai anh ấy sẽ lái nếu xe nổ máy.|will start|start",
+            "If you come tonight, I will [cook] dinner.|Nếu tối nay bạn đến, tôi sẽ nấu ăn.|cooks|cooked",
+            "If they [accept] our offer, we'll move next month.|Nếu họ nhận đề nghị, chúng tôi sẽ chuyển tháng sau.|will accept|accepts",
+            "If the shop [has] your size tomorrow, I'll buy it.|Nếu mai cửa hàng có cỡ bạn, tôi sẽ mua.|will have|have",
+            "If you finish this evening, we will [celebrate].|Nếu tối nay bạn xong, chúng ta sẽ ăn mừng.|celebrates|celebrated",
+            "If I [see] her tomorrow, I'll ask.|Nếu mai tôi gặp cô ấy, tôi sẽ hỏi.|will see|sees"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "first-conditional"
+      ]
+    },
+    {
+      "id": "unless",
+      "title": "Điều kiện với unless",
+      "englishTitle": "Unless",
+      "description": "Dùng unless với nghĩa if ... not trong ngữ cảnh phù hợp.",
+      "rules": [
+        {
+          "title": "Unless nghĩa là nếu không",
+          "explanation": "Unless thường tương đương if ... not. Dùng hiện tại đơn sau unless khi nói điều kiện tương lai.",
+          "pattern": "Unless you hurry, you’ll be late.",
+          "pitfall": "Không tự thêm phủ định sau unless nếu sẽ làm đổi nghĩa dự định.",
+          "items": [
+            "Unless you [hurry], you'll miss the flight.|Nếu bạn không vội, bạn sẽ lỡ chuyến bay.|will hurry|hurries",
+            "We won't go out unless the rain [stops].|Chúng tôi không ra ngoài trừ khi mưa tạnh.|will stop|stop",
+            "Unless she [calls], I won't know the result.|Nếu cô ấy không gọi, tôi sẽ không biết kết quả.|will call|call",
+            "He won't pass unless he [studies].|Anh ấy không đỗ nếu không học.|will study|study",
+            "Unless they [agree], we can't continue.|Nếu họ không đồng ý, chúng tôi không thể tiếp tục.|will agree|agrees",
+            "I'll walk unless the bus [comes] soon.|Tôi sẽ đi bộ trừ khi xe buýt sớm đến.|will come|come",
+            "The picnic won't happen unless the weather [improves].|Buổi dã ngoại sẽ không diễn ra trừ khi trời tốt lên.|will improve|improve",
+            "Unless you [save] the file, your changes may be lost.|Nếu không lưu, thay đổi có thể mất.|will save|saves",
+            "We won't leave unless the driver [arrives].|Chúng tôi sẽ không đi nếu tài xế chưa đến.|will arrive|arrive"
+          ]
+        },
+        {
+          "title": "Đổi if not sang unless",
+          "explanation": "Đổi if ... not thành unless bằng cách bỏ phủ định tương ứng.",
+          "pattern": "if you don’t pay → unless you pay",
+          "pitfall": "Giữ nguyên ý nghĩa của cả câu khi đổi.",
+          "items": [
+            "If you don't book = unless you [book].|Nếu bạn không đặt chỗ = trừ khi bạn đặt.|don't book|won't book",
+            "If she doesn't help = unless she [helps].|Nếu cô ấy không giúp = trừ khi cô ấy giúp.|doesn't help|will help",
+            "If it doesn't rain = unless it [rains].|Nếu trời không mưa = trừ khi trời mưa.|doesn't rain|will rain",
+            "If we don't leave = unless we [leave].|Nếu chúng ta không đi = trừ khi chúng ta đi.|don't leave|will leave",
+            "If he doesn't reply = unless he [replies].|Nếu anh ấy không trả lời = trừ khi anh ấy trả lời.|doesn't reply|will reply",
+            "If they don't call = unless they [call].|Nếu họ không gọi = trừ khi họ gọi.|don't call|will call",
+            "If you don't listen = unless you [listen].|Nếu bạn không nghe = trừ khi bạn nghe.|don't listen|won't listen",
+            "If she doesn't come = unless she [comes].|Nếu cô ấy không đến = trừ khi cô ấy đến.|doesn't come|will come",
+            "If we don't agree = unless we [agree].|Nếu chúng ta không đồng ý = trừ khi chúng ta đồng ý.|don't agree|will agree"
+          ]
+        }
+      ],
+      "level": "B1",
+      "prerequisites": [
+        "first-conditional"
+      ],
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "If you do not wear a coat, you will feel cold.",
+          "target": "Unless you wear a coat, / you will / feel cold",
+          "translation": "Nếu không mặc áo khoác, bạn sẽ lạnh.",
+          "prompt": "Viết lại bắt đầu bằng Unless, giữ nguyên nghĩa.",
+          "explanation": "Unless thay if ... not; không giữ do not sau unless.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "conditionals-review",
+      "title": "Tổng hợp câu điều kiện",
+      "englishTitle": "Conditions in context",
+      "description": "Chọn cấu trúc theo nghĩa và chuyển đổi unless.",
+      "rules": [
+        {
+          "title": "Thì trong mệnh đề điều kiện",
+          "explanation": "If/unless trong điều kiện tương lai cơ bản dùng hiện tại đơn; kết quả có thể dùng will.",
+          "pattern": "If she comes, we’ll start.",
+          "pitfall": "Chia ngôi thứ ba số ít khi cần.",
+          "items": [
+            "If he [arrives] before six, we'll eat together.|Nếu anh ấy đến trước sáu giờ, chúng tôi sẽ ăn cùng.|will arrive|arrive",
+            "Unless the shop [opens] soon, we'll leave.|Nếu cửa hàng không sớm mở, chúng tôi sẽ đi.|will open|open",
+            "If you heat butter, it [melts].|Nếu làm nóng bơ, nó tan.|melt|melting",
+            "If they call tonight, I will [answer].|Nếu tối nay họ gọi, tôi sẽ nghe.|answers|answered",
+            "If she [doesn't practise], she won't improve.|Nếu không luyện, cô ấy sẽ không tiến bộ.|doesn't practises|don't practise",
+            "Unless we [act] now, it will be too late.|Nếu không hành động ngay, sẽ quá muộn.|will act|acts",
+            "If the wind [stops] tomorrow, we'll sail.|Nếu mai gió dừng, chúng tôi sẽ đi thuyền.|will stop|stop",
+            "If people don't eat, they [get] hungry.|Nếu người ta không ăn, họ đói.|gets|getting",
+            "Unless he [phones], we won't know when to leave.|Nếu anh ấy không gọi, chúng tôi không biết lúc nào đi.|will phone|phone"
+          ]
+        },
+        {
+          "title": "Kiểm tra ý nghĩa",
+          "explanation": "Unless tương đương if not trong các trường hợp này; modal dùng nguyên mẫu.",
+          "pattern": "unless you try = if you don’t try",
+          "pitfall": "Không tạo phủ định kép làm ngược điều kiện.",
+          "items": [
+            "You won't know unless you [ask].|Bạn sẽ không biết nếu không hỏi.|don't ask|won't ask",
+            "If it snows tomorrow, we will [stay] home.|Nếu mai tuyết rơi, chúng tôi sẽ ở nhà.|stays|stayed",
+            "If I forget lunch, I usually [buy] a sandwich.|Nếu quên bữa trưa, tôi thường mua bánh kẹp.|buys|buying",
+            "We can't start unless everyone [is] ready.|Chúng ta không thể bắt đầu nếu mọi người chưa sẵn sàng.|are|will be",
+            "If you don't pay = unless you [pay].|Nếu bạn không trả = trừ khi bạn trả.|don't pay|won't pay",
+            "She'll succeed if she [keeps] trying.|Cô ấy sẽ thành công nếu tiếp tục cố.|will keep|keep",
+            "If you need help tonight, I will [come].|Nếu tối nay bạn cần giúp, tôi sẽ đến.|comes|came",
+            "If I feel cold, I usually [wear] a jumper.|Nếu lạnh, tôi thường mặc áo len.|wears|wearing",
+            "She won't get in unless she [has] a ticket.|Cô ấy không vào được nếu không có vé.|will have|have"
+          ]
+        }
+      ],
+      "level": "B1",
+      "prerequisites": [
+        "conditional-contrast",
+        "unless"
+      ]
+    }
+  ]
+}

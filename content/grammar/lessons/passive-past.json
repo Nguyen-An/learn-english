@@ -1,0 +1,58 @@
+{
+  "id": "passive-past",
+  "topicId": "passive",
+  "title": "Bị động quá khứ đơn",
+  "englishTitle": "Past simple passive",
+  "description": "Dùng was/were + V3 để kể sự việc đã xảy ra.",
+  "level": "B1",
+  "order": 1,
+  "objectives": [
+    "Dùng was/were + V3 để kể sự việc đã xảy ra.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "passive-past-r1",
+      "title": "Was và were",
+      "explanationVi": "Bị động quá khứ đơn dùng was/were + V3; chọn be theo chủ ngữ.",
+      "pattern": "The house was built.",
+      "examples": [
+        {
+          "text": "The house was built in 1990.",
+          "translation": "Nhà được xây năm 1990."
+        },
+        {
+          "text": "The letters were delivered yesterday.",
+          "translation": "Thư được giao hôm qua."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng did + V3 làm câu bị động khẳng định."
+      ]
+    },
+    {
+      "id": "passive-past-r2",
+      "title": "V3 và phủ định",
+      "explanationVi": "V3 giữ nguyên dù thay đổi thì; phủ định thêm not sau was/were.",
+      "pattern": "wasn’t repaired; were taken",
+      "examples": [
+        {
+          "text": "The photos were taken last summer.",
+          "translation": "Ảnh được chụp mùa hè trước."
+        },
+        {
+          "text": "The meal was prepared by my father.",
+          "translation": "Bữa ăn được bố tôi chuẩn bị."
+        }
+      ],
+      "pitfalls": [
+        "Phân biệt took là V2 với taken là V3."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "passive-present",
+    "past-simple"
+  ]
+}

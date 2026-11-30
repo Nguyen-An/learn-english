@@ -1,0 +1,57 @@
+{
+  "id": "passive-review",
+  "topicId": "passive",
+  "title": "Tổng hợp câu bị động",
+  "englishTitle": "Passive in context",
+  "description": "Chọn thì, be và V3 theo vai trò của chủ ngữ.",
+  "level": "B1",
+  "order": 3,
+  "objectives": [
+    "Chọn thì, be và V3 theo vai trò của chủ ngữ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "passive-review-r1",
+      "title": "Thời gian và số lượng",
+      "explanationVi": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3.",
+      "pattern": "is sold; were sold",
+      "examples": [
+        {
+          "text": "The museum was opened in 2005.",
+          "translation": "Bảo tàng được mở năm 2005."
+        },
+        {
+          "text": "These vegetables are grown locally every year.",
+          "translation": "Những rau này được trồng địa phương mỗi năm."
+        }
+      ],
+      "pitfalls": [
+        "Cần kiểm tra cả thời gian và số ít/số nhiều."
+      ]
+    },
+    {
+      "id": "passive-review-r2",
+      "title": "Vai trò chủ ngữ",
+      "explanationVi": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ.",
+      "pattern": "They built it; it was built",
+      "examples": [
+        {
+          "text": "The workers built this bridge last year.",
+          "translation": "Công nhân xây cầu năm ngoái."
+        },
+        {
+          "text": "This bridge was built last year.",
+          "translation": "Cầu này được xây năm ngoái."
+        }
+      ],
+      "pitfalls": [
+        "Động từ bị động cần đủ be và V3."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "active-passive"
+  ]
+}

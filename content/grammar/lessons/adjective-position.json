@@ -1,0 +1,55 @@
+{
+  "id": "adjective-position",
+  "topicId": "adjectives-adverbs",
+  "title": "Vị trí tính từ",
+  "englishTitle": "Adjective position",
+  "description": "Dùng tính từ trước danh từ và sau động từ nối.",
+  "level": "A2",
+  "order": 0,
+  "objectives": [
+    "Dùng tính từ trước danh từ và sau động từ nối.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "adjective-position-r1",
+      "title": "Trước danh từ",
+      "explanationVi": "Tính từ bổ nghĩa cho danh từ thường đứng trước danh từ và không thêm s theo số nhiều.",
+      "pattern": "a quiet street; quiet streets",
+      "examples": [
+        {
+          "text": "We stayed in a comfortable hotel.",
+          "translation": "Chúng tôi ở khách sạn thoải mái."
+        },
+        {
+          "text": "She wore black shoes.",
+          "translation": "Cô ấy đi giày đen."
+        }
+      ],
+      "pitfalls": [
+        "Không viết streets quiet trong cụm cơ bản này."
+      ]
+    },
+    {
+      "id": "adjective-position-r2",
+      "title": "Sau động từ nối",
+      "explanationVi": "Sau be, seem, look và feel khi miêu tả trạng thái dùng tính từ trong các câu này.",
+      "pattern": "look tired; feel cold",
+      "examples": [
+        {
+          "text": "You look tired.",
+          "translation": "Bạn trông mệt."
+        },
+        {
+          "text": "The soup smells delicious.",
+          "translation": "Súp có mùi ngon."
+        }
+      ],
+      "pitfalls": [
+        "Look có nghĩa nhìn vào thứ gì có thể đi với trạng từ, khác nghĩa trông có vẻ."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

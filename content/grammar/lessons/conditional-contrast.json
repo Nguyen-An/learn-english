@@ -1,0 +1,57 @@
+{
+  "id": "conditional-contrast",
+  "topicId": "conditionals",
+  "title": "Phân biệt điều kiện loại 0 và 1",
+  "englishTitle": "General truths and future possibilities",
+  "description": "Đọc ngữ cảnh để phân biệt quy luật và một tình huống sắp tới.",
+  "level": "A2",
+  "order": 2,
+  "objectives": [
+    "Đọc ngữ cảnh để phân biệt quy luật và một tình huống sắp tới.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "conditional-contrast-r1",
+      "title": "Quy luật và thói quen",
+      "explanationVi": "Khi mô tả điều thường xuyên hoặc luôn đúng, dùng hiện tại đơn ở kết quả.",
+      "pattern": "If ... present, ... present",
+      "examples": [
+        {
+          "text": "As a rule, if I eat late, I sleep badly.",
+          "translation": "Thông thường ăn muộn thì tôi ngủ kém."
+        },
+        {
+          "text": "In general, if metal gets hot, it expands.",
+          "translation": "Nói chung kim loại nóng thì nở."
+        }
+      ],
+      "pitfalls": [
+        "Từ tomorrow thường định hướng một sự kiện tương lai cụ thể."
+      ]
+    },
+    {
+      "id": "conditional-contrast-r2",
+      "title": "Tương lai cụ thể",
+      "explanationVi": "Dùng hiện tại đơn trong if và will + nguyên mẫu cho kết quả tương lai trong mẫu này.",
+      "pattern": "If ... present, ... will + V",
+      "examples": [
+        {
+          "text": "If she finishes early tomorrow, she'll join us.",
+          "translation": "Nếu mai xong sớm, cô ấy sẽ tham gia."
+        },
+        {
+          "text": "If the parcel arrives today, I'll call you.",
+          "translation": "Nếu bưu kiện đến hôm nay, tôi sẽ gọi."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng will sau if để đánh dấu tương lai ở đây."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "first-conditional"
+  ]
+}

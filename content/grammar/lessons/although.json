@@ -1,0 +1,55 @@
+{
+  "id": "although",
+  "topicId": "conjunctions",
+  "title": "Although và sự tương phản",
+  "englishTitle": "Concession",
+  "description": "Diễn đạt mặc dù và tránh lặp liên từ.",
+  "level": "A2",
+  "order": 2,
+  "objectives": [
+    "Diễn đạt mặc dù và tránh lặp liên từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "although-r1",
+      "title": "Although + mệnh đề",
+      "explanationVi": "Although giới thiệu một sự thật tương phản với mệnh đề chính.",
+      "pattern": "Although + S + V, S + V",
+      "examples": [
+        {
+          "text": "Although it was cold, we ate outside.",
+          "translation": "Mặc dù lạnh, chúng tôi ăn bên ngoài."
+        },
+        {
+          "text": "Although she was nervous, she spoke clearly.",
+          "translation": "Mặc dù lo, cô ấy nói rõ."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm but ngay trước mệnh đề chính khi đã dùng although."
+      ]
+    },
+    {
+      "id": "although-r2",
+      "title": "Đủ chủ ngữ và động từ",
+      "explanationVi": "Sau although dùng mệnh đề đầy đủ trong các cấu trúc cơ bản của bài.",
+      "pattern": "although it was raining",
+      "examples": [
+        {
+          "text": "We went out although it was raining.",
+          "translation": "Chúng tôi ra ngoài dù trời mưa."
+        },
+        {
+          "text": "She smiled although she was upset.",
+          "translation": "Cô ấy cười dù buồn."
+        }
+      ],
+      "pitfalls": [
+        "Despite + danh từ là cấu trúc khác; không dùng despite it was."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

@@ -1,0 +1,284 @@
+{
+  "topic": {
+    "id": "relative-clauses",
+    "title": "Mệnh đề quan hệ",
+    "description": "Dùng who, which, that để xác định người và vật.",
+    "stage": "extension",
+    "order": 14,
+    "color": "peach"
+  },
+  "level": "B1",
+  "lessons": [
+    {
+      "id": "relative-who",
+      "title": "Who: bổ nghĩa cho người",
+      "englishTitle": "Relative clauses with who",
+      "description": "Nối thông tin về người bằng who.",
+      "rules": [
+        {
+          "title": "Who làm chủ ngữ",
+          "explanation": "Who thay cho người làm chủ ngữ trong mệnh đề quan hệ; không lặp he/she/they.",
+          "pattern": "the person who lives here",
+          "pitfall": "Who và that đều có thể đúng trong mệnh đề xác định; không đặt hai đáp án đó cạnh nhau.",
+          "items": [
+            "The woman [who] lives next door is a nurse.|Người phụ nữ sống cạnh nhà là y tá.|which|where",
+            "I know a man [who] repairs bicycles.|Tôi biết người sửa xe đạp.|which|where",
+            "The students [who] study here are friendly.|Học sinh học ở đây thân thiện.|which|where",
+            "She is the teacher [who] helped me.|Cô ấy là giáo viên đã giúp tôi.|which|where",
+            "The boy [who] won the race is my cousin.|Cậu bé thắng cuộc đua là em họ tôi.|which|where",
+            "People [who] exercise often feel healthier.|Người tập thường thấy khỏe hơn.|which|where",
+            "The nurse [who] looked after me was patient.|Y tá chăm tôi kiên nhẫn.|which|where",
+            "The person [who] sits here is absent.|Người ngồi đây vắng.|which|where",
+            "The swimmers [who] entered the race trained hard.|Người vào cuộc đua bơi đã tập chăm.|which|where"
+          ]
+        },
+        {
+          "title": "Động từ theo danh từ được bổ nghĩa",
+          "explanation": "Động từ sau who làm chủ ngữ chia theo người hoặc nhóm người trước đó.",
+          "pattern": "a person who works; people who work",
+          "pitfall": "Không thêm một chủ ngữ he/she sau who trong cấu trúc này.",
+          "items": [
+            "The woman who [works] here is kind.|Người phụ nữ làm ở đây tốt bụng.|work|she works",
+            "The people who [live] upstairs are quiet.|Những người sống tầng trên yên tĩnh.|lives|they live",
+            "I need someone who [speaks] French.|Tôi cần người nói tiếng Pháp.|speak|he speaks",
+            "The children who [play] here are neighbours.|Trẻ chơi ở đây là hàng xóm.|plays|they play",
+            "She knows a doctor who [treats] children.|Cô ấy biết bác sĩ chữa cho trẻ.|treat|he treats",
+            "The volunteers who [help] us are students.|Tình nguyện viên giúp chúng tôi là sinh viên.|helps|they help",
+            "The man who [owns] the café is friendly.|Người sở hữu quán thân thiện.|own|he owns",
+            "The teachers who [teach] maths meet today.|Giáo viên dạy toán họp hôm nay.|teaches|they teach",
+            "We need a guide who [knows] the area.|Chúng tôi cần người hướng dẫn biết vùng này.|know|he knows"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Which person is your uncle?\nB: ...",
+          "answer": "The man who is wearing a green hat.",
+          "distractors": [
+            "The man which is wearing a green hat.",
+            "The man who he is wearing a green hat."
+          ],
+          "explanation": "Who chỉ người và đã làm chủ ngữ nên không thêm he."
+        }
+      ]
+    },
+    {
+      "id": "relative-which",
+      "title": "Which: bổ nghĩa cho vật",
+      "englishTitle": "Relative clauses with which",
+      "description": "Nối thông tin xác định về đồ vật hoặc sự vật.",
+      "rules": [
+        {
+          "title": "Which chỉ vật",
+          "explanation": "Which có thể làm chủ ngữ thay cho vật trong mệnh đề quan hệ.",
+          "pattern": "the machine which makes coffee",
+          "pitfall": "That cũng đúng trong nhiều mệnh đề xác định; bài không đặt hai lựa chọn cùng đúng.",
+          "items": [
+            "The machine [which] makes coffee is broken.|Máy pha cà phê bị hỏng.|who|where",
+            "I bought a lamp [which] uses little energy.|Tôi mua đèn dùng ít điện.|who|where",
+            "The bus [which] stops here goes downtown.|Xe buýt dừng đây đi vào trung tâm.|who|where",
+            "The book [which] explains this rule is useful.|Sách giải thích quy tắc này hữu ích.|who|where",
+            "The phone [which] rang is mine.|Điện thoại vừa reo của tôi.|who|where",
+            "The road [which] leads to the beach is closed.|Đường dẫn ra biển bị đóng.|who|where",
+            "The lift [which] serves this floor is broken.|Thang máy phục vụ tầng này hỏng.|who|where",
+            "The film [which] starts at eight is a comedy.|Phim bắt đầu lúc tám là hài.|who|where",
+            "The river [which] flows through the town is polluted.|Sông chảy qua thị trấn bị ô nhiễm.|who|where"
+          ]
+        },
+        {
+          "title": "Không lặp chủ ngữ",
+          "explanation": "Which đã làm chủ ngữ nên không thêm it/they ngay sau; động từ chia theo danh từ.",
+          "pattern": "a tool which helps; tools which help",
+          "pitfall": "Không viết the machine which it makes coffee.",
+          "items": [
+            "The camera which [takes] these photos is old.|Máy chụp ảnh này đã cũ.|take|it takes",
+            "The trains which [stop] here are local trains.|Tàu dừng đây là tàu địa phương.|stops|they stop",
+            "I need a bag which [holds] my laptop.|Tôi cần túi đựng được máy tính.|hold|it holds",
+            "The shoes which [fit] me are expensive.|Giày vừa tôi thì đắt.|fits|they fit",
+            "The key which [opens] this door is missing.|Chìa mở cửa này bị mất.|open|it opens",
+            "The apps which [work] offline are useful.|Ứng dụng chạy ngoại tuyến hữu ích.|works|they work",
+            "The chair which [stands] by the window is antique.|Ghế cạnh cửa sổ là đồ cổ.|stand|it stands",
+            "The lights which [hang] outside are solar-powered.|Đèn treo bên ngoài chạy năng lượng mặt trời.|hangs|they hang",
+            "The bag which [contains] the passports is red.|Túi đựng hộ chiếu màu đỏ.|contain|it contains"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "relative-who"
+      ]
+    },
+    {
+      "id": "relative-that",
+      "title": "That trong mệnh đề xác định",
+      "englishTitle": "Defining clauses with that",
+      "description": "Dùng that cho người/vật và nhận biết giới hạn của bài.",
+      "rules": [
+        {
+          "title": "That thay cho người hoặc vật",
+          "explanation": "Trong mệnh đề quan hệ xác định không có dấu phẩy, that có thể chỉ người hoặc vật.",
+          "pattern": "the person that ...; the book that ...",
+          "pitfall": "Bài này không mở rộng that sang mệnh đề không xác định có dấu phẩy.",
+          "items": [
+            "The person [that] called is waiting.|Người vừa gọi đang đợi.|which|where",
+            "The bicycle [that] has a basket is mine.|Xe đạp có giỏ là của tôi.|who|where",
+            "The car [that] is parked outside is new.|Xe đỗ bên ngoài còn mới.|who|where",
+            "The student [that] answered first was correct.|Học sinh trả lời đầu tiên đã đúng.|which|where",
+            "The shop [that] sells bread opens early.|Cửa hàng bán bánh mì mở sớm.|who|where",
+            "The friend [that] lent me money is kind.|Người bạn cho tôi mượn tiền tốt bụng.|which|where",
+            "The woman [that] runs this shop is my aunt.|Người điều hành cửa hàng là dì tôi.|which|where",
+            "The book [that] fell off the shelf is damaged.|Sách rơi khỏi giá bị hỏng.|who|where",
+            "The man [that] drives the bus lives nearby.|Người lái xe buýt sống gần.|which|where"
+          ]
+        },
+        {
+          "title": "Danh từ và động từ",
+          "explanation": "That làm chủ ngữ thay cho danh từ; không lặp chủ ngữ và chia động từ phù hợp.",
+          "pattern": "the bus that arrives; buses that arrive",
+          "pitfall": "Không bỏ that khi nó đang làm chủ ngữ của mệnh đề.",
+          "items": [
+            "The dog that [barks] at night belongs to him.|Chó sủa ban đêm thuộc về anh ấy.|bark|it barks",
+            "The houses that [face] the sea cost more.|Nhà hướng biển đắt hơn.|faces|they face",
+            "The actor that [plays] the doctor is famous.|Diễn viên đóng bác sĩ nổi tiếng.|play|he plays",
+            "The trees that [grow] here need little water.|Cây mọc đây cần ít nước.|grows|they grow",
+            "The device that [controls] the lights is small.|Thiết bị điều khiển đèn nhỏ.|control|it controls",
+            "The people that [work] here speak English.|Người làm ở đây nói tiếng Anh.|works|they work",
+            "The plant that [grows] by the door needs water.|Cây mọc cạnh cửa cần nước.|grow|it grows",
+            "The nurses that [work] nights sleep during the day.|Y tá làm đêm ngủ ban ngày.|works|they work",
+            "The key that [fits] this lock is silver.|Chìa vừa ổ này bằng bạc.|fit|it fits"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "relative-which"
+      ]
+    },
+    {
+      "id": "relative-joining",
+      "title": "Nối hai câu bằng mệnh đề quan hệ",
+      "englishTitle": "Joining sentences",
+      "description": "Bỏ thành phần lặp và nối thông tin vào đúng danh từ.",
+      "rules": [
+        {
+          "title": "Thay chủ ngữ lặp",
+          "explanation": "Thay he/she/it/they của câu bổ nghĩa bằng who/which/that phù hợp.",
+          "pattern": "I know a nurse. She works here. → a nurse who works here",
+          "pitfall": "Không giữ cả who và she cho cùng một chủ ngữ.",
+          "items": [
+            "I met a nurse [who works here].|Tôi gặp y tá làm ở đây.|who she works here|which works here",
+            "She bought a coat [which keeps her warm].|Cô ấy mua áo giữ ấm.|which it keeps her warm|who keeps her warm",
+            "We know neighbours [who have a dog].|Chúng tôi biết hàng xóm có chó.|who they have a dog|which have a dog",
+            "He found a key [which opens the gate].|Anh ấy tìm chìa mở cổng.|which it opens the gate|who opens the gate",
+            "I saw a boy [who was crying].|Tôi thấy cậu bé đang khóc.|who he was crying|which was crying",
+            "They need a tool [which cuts metal].|Họ cần dụng cụ cắt kim loại.|which it cuts metal|who cuts metal",
+            "I bought a watch [which shows two time zones].|Tôi mua đồng hồ hiển thị hai múi giờ.|which it shows two time zones|who shows two time zones",
+            "She met a writer [who lives in London].|Cô ấy gặp nhà văn sống ở Luân Đôn.|who he lives in London|which lives in London",
+            "We saw a bird [which had a red tail].|Chúng tôi thấy chim có đuôi đỏ.|which it had a red tail|who had a red tail"
+          ]
+        },
+        {
+          "title": "Gắn vào danh từ được mô tả",
+          "explanation": "Mệnh đề quan hệ đặt sau danh từ cần bổ nghĩa; động từ theo danh từ đó.",
+          "pattern": "the girl who sings ...",
+          "pitfall": "Không tách phần bổ nghĩa khỏi danh từ nếu sẽ làm sai ý.",
+          "items": [
+            "The girl who [sings] in the choir is my sister.|Cô gái hát trong hợp xướng là chị tôi.|sing|she sings",
+            "The buses which [go] to the airport stop here.|Xe đi sân bay dừng đây.|goes|they go",
+            "The artist who [painted] this picture lives nearby.|Họa sĩ vẽ tranh này sống gần đây.|he painted|painting",
+            "The clock which [hangs] above the door is slow.|Đồng hồ treo trên cửa chạy chậm.|hang|it hangs",
+            "The children who [won] the prize are excited.|Những đứa trẻ thắng giải hào hứng.|they won|winning",
+            "The path which [leads] uphill is narrow.|Lối dẫn lên đồi hẹp.|lead|it leads",
+            "The actor who [won] the award thanked his family.|Diễn viên thắng giải cảm ơn gia đình.|he won|winning",
+            "The trains which [serve] this town run hourly.|Tàu phục vụ thị trấn chạy mỗi giờ.|serves|they serve",
+            "The nurse who [helped] us works at night.|Y tá giúp chúng tôi làm ca đêm.|she helped|helping"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "relative-that"
+      ],
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "I know a woman. She teaches maths.",
+          "target": "I know a woman / who / teaches maths",
+          "translation": "Tôi biết người phụ nữ dạy toán.",
+          "prompt": "Nối hai câu dùng who, không lặp she.",
+          "explanation": "Who thay chủ ngữ she của câu thứ hai.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "relative-review",
+      "title": "Tổng hợp mệnh đề quan hệ",
+      "englishTitle": "Relative clauses in context",
+      "description": "Chọn đại từ, động từ và cách nối không lặp chủ ngữ.",
+      "rules": [
+        {
+          "title": "Người hay vật?",
+          "explanation": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định.",
+          "pattern": "a driver who ...; a train which ...",
+          "pitfall": "Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+          "items": [
+            "The driver [who] took us home was friendly.|Tài xế đưa chúng tôi về thân thiện.|which|where",
+            "The train [which] leaves at six is direct.|Tàu rời lúc sáu giờ đi thẳng.|who|where",
+            "The chef [who] cooked dinner thanked us.|Đầu bếp nấu bữa tối cảm ơn chúng tôi.|which|where",
+            "The museum [which] opens on Sundays is free.|Bảo tàng mở Chủ nhật miễn phí.|who|where",
+            "The guest [who] arrived first brought flowers.|Khách đến đầu mang hoa.|which|where",
+            "The bridge [which] crosses the river is old.|Cầu bắc qua sông đã cũ.|who|where",
+            "The pilot [who] landed the plane was calm.|Phi công hạ cánh máy bay bình tĩnh.|which|where",
+            "The phone [which] has the cracked screen is mine.|Điện thoại có màn hình nứt là của tôi.|who|where",
+            "The musician [who] played the violin was excellent.|Nhạc công chơi vĩ cầm rất giỏi.|which|where"
+          ]
+        },
+        {
+          "title": "Một chủ ngữ cho mệnh đề",
+          "explanation": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ.",
+          "pattern": "the person who knows ...",
+          "pitfall": "Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+          "items": [
+            "The man who [knows] the answer is here.|Người biết câu trả lời ở đây.|know|he knows",
+            "The flowers which [grow] by the gate are yellow.|Hoa mọc cạnh cổng màu vàng.|grows|they grow",
+            "The student that [won] the scholarship is happy.|Học sinh được học bổng rất vui.|she won|winning",
+            "The shops which [sell] fruit open early.|Cửa hàng bán trái cây mở sớm.|sells|they sell",
+            "The guide who [showed] us around was helpful.|Hướng dẫn viên đưa chúng tôi đi xem rất hữu ích.|he showed|showing",
+            "The machine that [makes] ice is noisy.|Máy làm đá ồn.|make|it makes",
+            "The computers that [need] repairs are in that room.|Máy tính cần sửa ở phòng kia.|needs|they need",
+            "The woman who [speaks] at the meeting is our director.|Người phụ nữ phát biểu ở họp là giám đốc.|speak|she speaks",
+            "The shoes which [cost] the most are handmade.|Giày đắt nhất làm thủ công.|costs|they cost"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "relative-joining"
+      ],
+      "extras": [
+        {
+          "type": "pair-match",
+          "pairs": [
+            [
+              "A dentist is a person",
+              "who looks after your teeth."
+            ],
+            [
+              "A thermometer is a tool",
+              "which measures temperature."
+            ],
+            [
+              "A translator is a person",
+              "who changes text into another language."
+            ],
+            [
+              "A helmet is something",
+              "which protects your head."
+            ]
+          ],
+          "prompt": "Ghép định nghĩa dùng mệnh đề quan hệ.",
+          "explanation": "Who chỉ người; which chỉ vật; nội dung định nghĩa giúp chọn vế phù hợp."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "prohibition-no-obligation",
+  "topicId": "modals",
+  "title": "Mustn’t hay don’t have to?",
+  "englishTitle": "Prohibition and no obligation",
+  "description": "Phân biệt bị cấm và không bắt buộc.",
+  "level": "A2",
+  "order": 4,
+  "objectives": [
+    "Phân biệt bị cấm và không bắt buộc.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "prohibition-no-obligation-r1",
+      "title": "Bị cấm",
+      "explanationVi": "Mustn’t nghĩa là không được phép làm; không đồng nghĩa với không cần làm.",
+      "pattern": "mustn’t + V",
+      "examples": [
+        {
+          "text": "You mustn't smoke here; smoking is prohibited.",
+          "translation": "Bạn không được hút ở đây; có quy định cấm."
+        },
+        {
+          "text": "Visitors mustn't touch the paintings; it is forbidden.",
+          "translation": "Khách không được chạm tranh; việc đó bị cấm."
+        }
+      ],
+      "pitfalls": [
+        "Nếu có quy định cấm, chọn mustn’t thay vì don’t have to."
+      ]
+    },
+    {
+      "id": "prohibition-no-obligation-r2",
+      "title": "Không bắt buộc",
+      "explanationVi": "Don’t/doesn’t have to nghĩa là không cần, vẫn có thể làm nếu muốn.",
+      "pattern": "don’t have to + V",
+      "examples": [
+        {
+          "text": "You don't have to pay; the museum is free.",
+          "translation": "Bạn không cần trả tiền; bảo tàng miễn phí."
+        },
+        {
+          "text": "She doesn't have to work tomorrow; it is her day off.",
+          "translation": "Mai cô ấy không cần làm; đó là ngày nghỉ."
+        }
+      ],
+      "pitfalls": [
+        "Không bắt buộc không có nghĩa là bị cấm."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

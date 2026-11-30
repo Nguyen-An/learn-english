@@ -1,0 +1,57 @@
+{
+  "id": "some-any",
+  "topicId": "determiners-quantity",
+  "title": "Some và any",
+  "englishTitle": "Some and any",
+  "description": "Chọn some/any trong khẳng định, phủ định, câu hỏi và lời mời.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Chọn some/any trong khẳng định, phủ định, câu hỏi và lời mời.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "some-any-r1",
+      "title": "Khẳng định và phủ định",
+      "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định.",
+      "pattern": "some apples; not any milk",
+      "examples": [
+        {
+          "text": "We have some bread for breakfast.",
+          "translation": "Chúng tôi có ít bánh mì ăn sáng."
+        },
+        {
+          "text": "There isn't any milk left.",
+          "translation": "Không còn chút sữa nào."
+        }
+      ],
+      "pitfalls": [
+        "Sau some/any có thể là danh từ số nhiều hoặc không đếm được."
+      ]
+    },
+    {
+      "id": "some-any-r2",
+      "title": "Câu hỏi, lời mời và đề nghị",
+      "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng.",
+      "pattern": "Do you have any ...? Would you like some ...?",
+      "examples": [
+        {
+          "text": "Do you have any questions at all?",
+          "translation": "Bạn có bất kỳ câu hỏi nào không?"
+        },
+        {
+          "text": "Would you like some tea?",
+          "translation": "Bạn uống chút trà nhé?"
+        }
+      ],
+      "pitfalls": [
+        "Some không bị cấm trong mọi câu hỏi."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "countable-nouns"
+  ]
+}

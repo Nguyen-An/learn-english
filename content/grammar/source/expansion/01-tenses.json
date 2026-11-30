@@ -1,0 +1,302 @@
+{
+  "topic": {
+    "id": "tenses",
+    "title": "Các thì cơ bản",
+    "description": "Thói quen, hiện tại, quá khứ, tương lai và trải nghiệm.",
+    "stage": "communication",
+    "order": 1,
+    "color": "blue"
+  },
+  "level": "A2",
+  "lessons": [
+    {
+      "id": "going-to",
+      "title": "Tương lai với going to",
+      "englishTitle": "Future plans and evidence",
+      "description": "Nói về dự định và dự đoán dựa trên dấu hiệu.",
+      "rules": [
+        {
+          "title": "Dự định đã có",
+          "explanation": "Be going to + nguyên mẫu diễn tả dự định; chia be theo chủ ngữ.",
+          "pattern": "S + am/is/are going to + V",
+          "pitfall": "Không bỏ be trước going to.",
+          "items": [
+            "I [am] going to learn to drive.|Tôi dự định học lái xe.|is|are",
+            "She [is] going to visit her aunt.|Cô ấy dự định thăm cô.|am|are",
+            "We [are] going to move house.|Chúng tôi dự định chuyển nhà.|is|am",
+            "They are going to [book] a hotel.|Họ dự định đặt khách sạn.|booking|booked",
+            "He isn't going to [sell] his bike.|Anh ấy không định bán xe đạp.|sells|selling",
+            "Are you going to [join] the class?|Bạn định tham gia lớp à?|joins|joined",
+            "He [is] going to learn the guitar.|Anh ấy dự định học guitar.|are|am",
+            "We are going to [plant] vegetables.|Chúng tôi định trồng rau.|planted|planting",
+            "They [are] going to paint the bedroom.|Họ định sơn phòng ngủ.|is|am"
+          ]
+        },
+        {
+          "title": "Dấu hiệu đang thấy",
+          "explanation": "Going to có thể dự đoán điều sắp xảy ra dựa vào dấu hiệu hiện tại.",
+          "pattern": "Look! It’s going to rain.",
+          "pitfall": "Will cũng có thể dùng dự đoán; bài tập không đặt hai phương án đều hợp lý.",
+          "items": [
+            "Look at those clouds! It [is] going to rain.|Nhìn mây kìa! Trời sắp mưa.|am|are",
+            "The glass is falling. It is going to [break].|Cốc đang rơi. Nó sắp vỡ.|broke|breaking",
+            "Watch out! You [are] going to fall.|Cẩn thận! Bạn sắp ngã.|is|am",
+            "The score is 5–0. Our team is going to [win].|Tỉ số 5–0. Đội ta sắp thắng.|won|winning",
+            "The baby is yawning. She [is] going to sleep.|Em bé đang ngáp. Bé sắp ngủ.|am|are",
+            "The battery is at one percent. My phone is going to [die].|Pin còn một phần trăm. Điện thoại sắp hết pin.|dies|dying",
+            "That shelf is shaking. It is going to [fall].|Giá rung. Nó sắp đổ.|fell|falling",
+            "The sky is clear. It [is] going to be a sunny day.|Trời quang. Sắp là ngày nắng.|are|am",
+            "She looks sick. She is going to [faint].|Cô ấy trông ốm. Cô ấy sắp ngất.|fainted|fainting"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "present-be"
+      ],
+      "order": 5,
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "She plans to study abroad.",
+          "target": "She / is going to study / abroad",
+          "translation": "Cô ấy dự định học ở nước ngoài.",
+          "prompt": "Viết lại dự định bằng going to.",
+          "explanation": "She dùng is; sau going to dùng study.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "will-going-to",
+      "title": "Will và going to",
+      "englishTitle": "Future decisions",
+      "description": "Dùng will cho quyết định tức thời, lời hứa và phân biệt dự định.",
+      "rules": [
+        {
+          "title": "Will + nguyên mẫu",
+          "explanation": "Will không đổi theo ngôi; dùng trong lời hứa, đề nghị giúp và quyết định lúc nói.",
+          "pattern": "I’ll help; I won’t forget",
+          "pitfall": "Không dùng will to hoặc wills.",
+          "items": [
+            "I'll [carry] that bag for you.|Tôi sẽ mang túi giúp bạn.|carrying|to carry",
+            "I promise I won't [tell] anyone.|Tôi hứa sẽ không kể ai.|told|to tell",
+            "The phone is ringing. I'll [answer] it.|Điện thoại reo. Tôi sẽ nghe.|answering|to answer",
+            "I'll [have] the soup, please.|Cho tôi súp nhé.|having|to have",
+            "She will [call] you tomorrow.|Cô ấy sẽ gọi bạn ngày mai.|calls|to call",
+            "Will you [help] me?|Bạn sẽ giúp tôi chứ?|helps|to help",
+            "I'm cold. I think I'll [close] the window.|Tôi lạnh. Tôi nghĩ tôi sẽ đóng cửa sổ.|closing|to close",
+            "I promise I will [return] it tomorrow.|Tôi hứa mai trả.|returning|to return",
+            "We'll [help] you move the table.|Chúng tôi sẽ giúp chuyển bàn.|helping|to help"
+          ]
+        },
+        {
+          "title": "Cấu trúc dự định",
+          "explanation": "Going to cần be; will đi thẳng với nguyên mẫu. Hai cách có thể cùng hợp lý tùy ngữ cảnh.",
+          "pattern": "am going to study; will study",
+          "pitfall": "Không biến sự khác nhau về ý định thành quy tắc cấm tuyệt đối.",
+          "items": [
+            "We [are] going to visit the museum; we bought tickets yesterday.|Chúng tôi định thăm bảo tàng; đã mua vé hôm qua.|is|am",
+            "He [is] going to start a course next week.|Anh ấy định bắt đầu khóa học tuần tới.|are|am",
+            "I [am] going to cook tonight.|Tối nay tôi định nấu ăn.|is|are",
+            "They will [arrive] soon.|Họ sẽ sớm đến.|arriving|to arrive",
+            "We won't [need] a taxi.|Chúng tôi sẽ không cần taxi.|needed|to need",
+            "She isn't going to [attend] the meeting.|Cô ấy không định dự cuộc họp.|attends|to attend",
+            "She [is] going to run a marathon next month.|Cô ấy định chạy marathon tháng sau.|are|am",
+            "We aren't going to [buy] a new television.|Chúng tôi không định mua ti vi mới.|buys|buying",
+            "Are they going to [stay] overnight?|Họ định ở qua đêm không?|stays|staying"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "going-to"
+      ],
+      "order": 6,
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: The doorbell is ringing!\nB: ...",
+          "answer": "I’ll get it.",
+          "distractors": [
+            "I will to get it.",
+            "I will getting it."
+          ],
+          "explanation": "Quyết định ngay lúc nói có thể dùng will + nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "past-continuous",
+      "title": "Quá khứ tiếp diễn và quá khứ đơn",
+      "englishTitle": "Past actions in progress",
+      "description": "Phân biệt hành động đang diễn ra và sự kiện xen vào.",
+      "rules": [
+        {
+          "title": "Was/were + V-ing",
+          "explanation": "Dùng quá khứ tiếp diễn để nói hành động đang diễn ra ở một thời điểm quá khứ.",
+          "pattern": "S + was/were + V-ing",
+          "pitfall": "Không dùng was với chủ ngữ they.",
+          "items": [
+            "At eight last night, I [was] studying.|Tám giờ tối qua tôi đang học.|were|am",
+            "They [were] waiting at six yesterday.|Sáu giờ hôm qua họ đang đợi.|was|are",
+            "She was [cooking] when I arrived.|Cô ấy đang nấu khi tôi đến.|cook|cooked",
+            "We were [walking] home at midnight.|Chúng tôi đang đi bộ về lúc nửa đêm.|walk|walked",
+            "He [wasn't] sleeping at ten; he was reading.|Lúc mười giờ anh ấy không ngủ, đang đọc.|weren't|doesn't",
+            "[Were] you working at nine last night?|Chín giờ tối qua bạn đang làm à?|Was|Did",
+            "At five yesterday, she [was] cycling home.|Năm giờ hôm qua cô ấy đang đạp xe về.|were|is",
+            "We [were] studying at seven last night.|Bảy giờ tối qua chúng tôi đang học.|was|are",
+            "Was he [listening] when you spoke?|Anh ấy đang nghe khi bạn nói không?|listen|listened"
+          ]
+        },
+        {
+          "title": "Hành động xen vào",
+          "explanation": "Hành động đang diễn ra dùng quá khứ tiếp diễn; sự kiện hoàn thành xen vào thường dùng quá khứ đơn.",
+          "pattern": "was walking when it started raining",
+          "pitfall": "Không bắt buộc when luôn đi cùng quá khứ đơn; cần xem nghĩa.",
+          "items": [
+            "I was reading when the phone [rang].|Tôi đang đọc thì điện thoại reo.|ring|rings",
+            "While she [was driving], she saw an accident.|Khi đang lái xe cô ấy thấy tai nạn.|drives|drive",
+            "They were playing when it [started] to rain.|Họ đang chơi thì trời bắt đầu mưa.|start|starts",
+            "He [dropped] the plate while he was washing up.|Anh ấy đánh rơi đĩa khi đang rửa bát.|drop|drops",
+            "We were having dinner when she [knocked].|Chúng tôi đang ăn thì cô ấy gõ cửa.|knock|knocks",
+            "While I [was shopping], I met an old friend.|Khi đang mua sắm tôi gặp bạn cũ.|shop|shops",
+            "While we were walking, we [found] a wallet.|Khi đang đi bộ, chúng tôi thấy ví.|find|finds",
+            "I was taking a shower when the doorbell [rang].|Tôi đang tắm thì chuông cửa reo.|ring|rings",
+            "She [was sleeping] when the storm began.|Cô ấy đang ngủ khi bão bắt đầu.|sleeps|sleep"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "past-simple",
+        "present-continuous"
+      ],
+      "order": 7,
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "They were watching TV at nine.",
+          "target": "Were / they / watching TV at nine",
+          "translation": "Lúc chín giờ họ đang xem truyền hình à?",
+          "prompt": "Đổi thành câu hỏi Yes/No.",
+          "explanation": "Đảo were trước they, giữ V-ing.",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect",
+      "title": "Hiện tại hoàn thành cơ bản",
+      "englishTitle": "Present perfect",
+      "description": "Nói trải nghiệm và kết quả có liên quan hiện tại.",
+      "rules": [
+        {
+          "title": "Have/has + quá khứ phân từ",
+          "explanation": "Have/has + V3 tạo hiện tại hoàn thành; chọn trợ động từ theo chủ ngữ.",
+          "pattern": "She has finished; we have eaten",
+          "pitfall": "Không dùng nguyên mẫu hoặc V2 khi V3 khác dạng.",
+          "items": [
+            "She [has] finished her homework.|Cô ấy đã làm xong bài.|have|is",
+            "We [have] visited that museum.|Chúng tôi đã thăm bảo tàng đó.|has|are",
+            "He has [eaten] lunch.|Anh ấy đã ăn trưa.|ate|eat",
+            "They have [seen] this film.|Họ đã xem phim này.|saw|see",
+            "I have [written] three emails.|Tôi đã viết ba email.|wrote|write",
+            "The train [has] just arrived.|Tàu vừa đến.|have|is",
+            "She has [broken] her glasses.|Cô ấy làm vỡ kính.|broke|break",
+            "I [have] just sent the invoice.|Tôi vừa gửi hóa đơn.|has|am",
+            "He has [taken] the wrong bus.|Anh ấy đi nhầm xe buýt.|took|take"
+          ]
+        },
+        {
+          "title": "Ever, never, yet và since/for",
+          "explanation": "Ever hỏi trải nghiệm; never phủ định trải nghiệm; yet thường ở cuối câu hỏi/phủ định. Since chỉ mốc, for chỉ khoảng.",
+          "pattern": "Have you ever ...? for two years",
+          "pitfall": "Không dùng have never not để phủ định kép.",
+          "items": [
+            "Have you ever [been] to London?|Bạn từng đến Luân Đôn chưa?|went|go",
+            "She hasn't finished [yet].|Cô ấy vẫn chưa xong.|already never|since",
+            "I have lived here [for] five years.|Tôi sống ở đây được năm năm.|since|at",
+            "He has worked here [since] 2020.|Anh ấy làm ở đây từ năm 2020.|for|during",
+            "We have never [flown] before.|Chúng tôi chưa từng đi máy bay.|flew|fly",
+            "Have they [arrived] yet?|Họ đến chưa?|arrive|arriving",
+            "We have waited [for] twenty minutes.|Chúng tôi đợi hai mươi phút rồi.|since|at",
+            "They have been friends [since] childhood.|Họ là bạn từ thời thơ ấu.|for|during",
+            "Have you ever [driven] a van?|Bạn từng lái xe tải nhỏ chưa?|drove|drive"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "past-simple"
+      ],
+      "order": 8,
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Have you ever visited Singapore?\nB: ...",
+          "answer": "Yes, I have.",
+          "distractors": [
+            "Yes, I did have went.",
+            "Yes, I has."
+          ],
+          "explanation": "Câu hỏi hiện tại hoàn thành được trả lời ngắn bằng have/has."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "She has finished the project.",
+          "target": "She / has not finished / the project",
+          "translation": "Cô ấy chưa hoàn thành dự án.",
+          "prompt": "Đổi thành câu phủ định dùng has not.",
+          "explanation": "Thêm not sau has và giữ V3 finished.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "perfect-past-contrast",
+      "title": "Hiện tại hoàn thành hay quá khứ đơn?",
+      "englishTitle": "Present perfect or past simple",
+      "description": "Phân biệt trải nghiệm và sự kiện có thời điểm đã kết thúc.",
+      "rules": [
+        {
+          "title": "Thời điểm quá khứ đã kết thúc",
+          "explanation": "Dùng quá khứ đơn với yesterday, last year và thời điểm đã kết thúc rõ ràng.",
+          "pattern": "I went there last year.",
+          "pitfall": "Không dùng hiện tại hoàn thành với yesterday trong các câu này.",
+          "items": [
+            "I [visited] Rome last year.|Tôi thăm Rome năm ngoái.|have visited|has visited",
+            "She [lost] her keys yesterday.|Cô ấy mất chìa khóa hôm qua.|has lost|have lost",
+            "We [met] in 2019.|Chúng tôi gặp năm 2019.|have met|has met",
+            "He [called] me an hour ago.|Anh ấy gọi tôi một giờ trước.|has called|have called",
+            "They [moved] house last month.|Họ chuyển nhà tháng trước.|have moved|has moved",
+            "I [finished] the report at six yesterday.|Tôi xong báo cáo lúc sáu giờ hôm qua.|have finished|has finished",
+            "She [graduated] in 2015.|Cô ấy tốt nghiệp năm 2015.|has graduated|have graduated",
+            "We [had] dinner at seven last night.|Chúng tôi ăn tối lúc bảy giờ tối qua.|have had|has had",
+            "He [flew] to Paris two days ago.|Anh ấy bay Paris hai ngày trước.|has flown|have flown"
+          ]
+        },
+        {
+          "title": "Trải nghiệm đến hiện tại",
+          "explanation": "Dùng hiện tại hoàn thành cho trải nghiệm đến nay hoặc trạng thái kéo dài đến hiện tại.",
+          "pattern": "Have you ever ...? I have lived ...",
+          "pitfall": "Không chọn thì chỉ dựa một từ; đọc thời gian và trạng thái còn tiếp diễn.",
+          "items": [
+            "Have you ever [tried] sushi?|Bạn đã từng thử sushi chưa?|try|trying",
+            "She has never [ridden] a horse.|Cô ấy chưa từng cưỡi ngựa.|rode|ride",
+            "I [have lived] here since 2018 and still live here.|Tôi sống ở đây từ 2018 đến nay.|lived|has lived",
+            "He [has worked] here for ten years and still works here.|Anh ấy làm ở đây mười năm và vẫn đang làm.|worked|have worked",
+            "We have [known] each other since school.|Chúng tôi biết nhau từ thời đi học.|knew|know",
+            "They have never [seen] snow.|Họ chưa từng thấy tuyết.|saw|see",
+            "Have you ever [lost] your passport?|Bạn từng mất hộ chiếu chưa?|lose|losing",
+            "I have never [swum] in a lake.|Tôi chưa từng bơi hồ.|swam|swim",
+            "She [has owned] this shop since 2010 and still runs it.|Cô ấy sở hữu cửa hàng từ 2010 và vẫn điều hành.|owned|have owned"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "present-perfect",
+        "past-simple"
+      ],
+      "order": 9
+    }
+  ]
+}

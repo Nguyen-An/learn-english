@@ -1,0 +1,60 @@
+{
+  "id": "questions-review",
+  "topicId": "questions",
+  "title": "Tổng hợp câu hỏi",
+  "englishTitle": "Questions in conversation",
+  "description": "Chọn cấu trúc và từ hỏi dựa vào câu trả lời.",
+  "level": "A1",
+  "order": 4,
+  "objectives": [
+    "Chọn cấu trúc và từ hỏi dựa vào câu trả lời.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "questions-review-r1",
+      "title": "Thông tin cần hỏi",
+      "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời.",
+      "pattern": "Where? → a place",
+      "examples": [
+        {
+          "text": "Where did you leave the umbrella? In the taxi.",
+          "translation": "Bạn để ô ở đâu? Trong taxi."
+        },
+        {
+          "text": "Why is the road closed? Because of flooding.",
+          "translation": "Vì sao đường đóng? Vì ngập."
+        }
+      ],
+      "pitfalls": [
+        "Không chỉ nhìn thì của động từ để chọn từ hỏi."
+      ]
+    },
+    {
+      "id": "questions-review-r2",
+      "title": "Trợ động từ và lượng",
+      "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được.",
+      "pattern": "Did + S + V? How many + plural noun?",
+      "examples": [
+        {
+          "text": "Did you see the message?",
+          "translation": "Bạn thấy tin nhắn chưa?"
+        },
+        {
+          "text": "Does your brother play the piano?",
+          "translation": "Anh bạn chơi piano không?"
+        }
+      ],
+      "pitfalls": [
+        "Động từ sau did không dùng quá khứ lần nữa."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "yes-no-questions",
+    "wh-questions",
+    "how-much-many",
+    "choice-questions"
+  ]
+}

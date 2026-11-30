@@ -1,0 +1,55 @@
+{
+  "id": "wh-questions",
+  "topicId": "questions",
+  "title": "Câu hỏi với từ hỏi",
+  "englishTitle": "Wh-questions",
+  "description": "Chọn từ hỏi theo thông tin cần biết.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Chọn từ hỏi theo thông tin cần biết.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "wh-questions-r1",
+      "title": "Người, nơi và thời gian",
+      "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian.",
+      "pattern": "Who ...? Where ...? When ...?",
+      "examples": [
+        {
+          "text": "Where do you live? In Hanoi.",
+          "translation": "Bạn sống ở đâu? Ở Hà Nội."
+        },
+        {
+          "text": "Who is your teacher? Ms Lan.",
+          "translation": "Ai là giáo viên của bạn? Cô Lan."
+        }
+      ],
+      "pitfalls": [
+        "Xem câu trả lời để xác định loại thông tin."
+      ]
+    },
+    {
+      "id": "wh-questions-r2",
+      "title": "Lý do, vật và cách thức",
+      "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng.",
+      "pattern": "Why ...? What ...? How ...?",
+      "examples": [
+        {
+          "text": "Why are you late? Because the bus broke down.",
+          "translation": "Vì sao bạn muộn? Vì xe buýt hỏng."
+        },
+        {
+          "text": "What are you cooking? Soup.",
+          "translation": "Bạn nấu gì? Súp."
+        }
+      ],
+      "pitfalls": [
+        "Why thường được trả lời bằng because."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

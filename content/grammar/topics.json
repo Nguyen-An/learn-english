@@ -1,5 +1,122 @@
 [
- {"id":"prepositions","title":"Giới từ","description":"Thời gian, nơi chốn, vị trí và chuyển động.","color":"sage","order":0},
- {"id":"tenses","title":"Các thì cơ bản","description":"Nói về thói quen, việc đang xảy ra và quá khứ.","color":"blue","order":1},
- {"id":"comparisons","title":"So sánh","description":"Diễn đạt hơn, nhất, bằng và các dạng bất quy tắc.","color":"peach","order":2}
+  {
+    "id": "prepositions",
+    "title": "Giới từ",
+    "description": "Thời gian, nơi chốn, vị trí và chuyển động.",
+    "color": "sage",
+    "order": 0,
+    "stage": "foundation"
+  },
+  {
+    "id": "tenses",
+    "title": "Các thì cơ bản",
+    "description": "Thói quen, hiện tại, quá khứ, tương lai và trải nghiệm.",
+    "color": "blue",
+    "order": 1,
+    "stage": "communication"
+  },
+  {
+    "id": "comparisons",
+    "title": "So sánh",
+    "description": "Diễn đạt hơn, nhất, bằng và các dạng bất quy tắc.",
+    "color": "peach",
+    "order": 2,
+    "stage": "foundation"
+  },
+  {
+    "id": "nouns-articles",
+    "title": "Danh từ và mạo từ",
+    "description": "Số lượng, danh từ đếm được và cách dùng a/an/the.",
+    "stage": "foundation",
+    "order": 3,
+    "color": "sage"
+  },
+  {
+    "id": "pronouns-ownership",
+    "title": "Đại từ và sở hữu",
+    "description": "Chủ ngữ, tân ngữ và cách diễn đạt quyền sở hữu.",
+    "stage": "foundation",
+    "order": 4,
+    "color": "blue"
+  },
+  {
+    "id": "determiners-quantity",
+    "title": "Từ chỉ định và số lượng",
+    "description": "Chỉ vật ở gần/xa và diễn đạt lượng phù hợp.",
+    "stage": "foundation",
+    "order": 5,
+    "color": "peach"
+  },
+  {
+    "id": "basic-sentences",
+    "title": "Cấu trúc câu cơ bản",
+    "description": "Trật tự từ, sự tồn tại, sở hữu và lời đề nghị.",
+    "stage": "foundation",
+    "order": 6,
+    "color": "sage"
+  },
+  {
+    "id": "questions",
+    "title": "Câu hỏi",
+    "description": "Hỏi thông tin, số lượng và lựa chọn trong giao tiếp.",
+    "stage": "foundation",
+    "order": 7,
+    "color": "blue"
+  },
+  {
+    "id": "modals",
+    "title": "Động từ khuyết thiếu",
+    "description": "Khả năng, lời khuyên, nghĩa vụ và yêu cầu lịch sự.",
+    "stage": "communication",
+    "order": 8,
+    "color": "peach"
+  },
+  {
+    "id": "adjectives-adverbs",
+    "title": "Tính từ và trạng từ",
+    "description": "Miêu tả tính chất, cách thức, tần suất và mức độ.",
+    "stage": "communication",
+    "order": 9,
+    "color": "sage"
+  },
+  {
+    "id": "conjunctions",
+    "title": "Liên từ và nối câu",
+    "description": "Nối ý, nêu lý do, kết quả và quan hệ thời gian.",
+    "stage": "communication",
+    "order": 10,
+    "color": "blue"
+  },
+  {
+    "id": "verb-patterns",
+    "title": "Dạng động từ",
+    "description": "To V, V-ing và nguyên mẫu trong những mẫu thông dụng.",
+    "stage": "communication",
+    "order": 11,
+    "color": "peach"
+  },
+  {
+    "id": "conditionals",
+    "title": "Câu điều kiện",
+    "description": "Sự thật, khả năng tương lai và điều kiện với unless.",
+    "stage": "extension",
+    "order": 12,
+    "color": "sage"
+  },
+  {
+    "id": "passive",
+    "title": "Câu bị động",
+    "description": "Diễn đạt hành động khi đối tượng nhận hành động là trọng tâm.",
+    "stage": "extension",
+    "order": 13,
+    "color": "blue"
+  },
+  {
+    "id": "relative-clauses",
+    "title": "Mệnh đề quan hệ",
+    "description": "Dùng who, which, that để xác định người và vật.",
+    "stage": "extension",
+    "order": 14,
+    "color": "peach"
+  }
 ]

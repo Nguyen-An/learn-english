@@ -1,0 +1,2234 @@
+[
+  {
+    "id": "questions-review-r1-q1-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-03c60a504f274df3",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ did you leave the umbrella? In the taxi.",
+    "options": [
+      {
+        "id": "questions-review-r1-q1-o0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q1-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q1-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q1-o0",
+    "completedSentence": "Where did you leave the umbrella? In the taxi."
+  },
+  {
+    "id": "questions-review-r1-q1-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-03c60a504f274df3",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn để ô ở đâu? Trong taxi.",
+    "options": [
+      {
+        "id": "questions-review-r1-q1-s0",
+        "text": "Where did you leave the umbrella? In the taxi."
+      },
+      {
+        "id": "questions-review-r1-q1-s1",
+        "text": "Who did you leave the umbrella? In the taxi."
+      },
+      {
+        "id": "questions-review-r1-q1-s2",
+        "text": "When did you leave the umbrella? In the taxi."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q1-s0",
+    "completedSentence": "Where did you leave the umbrella? In the taxi."
+  },
+  {
+    "id": "questions-review-r1-q1-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-03c60a504f274df3",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn để ô ở đâu? Trong taxi.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q1-t0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q1-t1",
+        "text": "did you leave the umbrella? In the taxi"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q1-t0",
+        "questions-review-r1-q1-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q1-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-03c60a504f274df3",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who did you leave the umbrella? In the taxi.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q1-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q1-after",
+        "text": " did you leave the umbrella? In the taxi."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q1-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q1-o0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q1-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q1-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q1-o0",
+    "completedSentence": "Where did you leave the umbrella? In the taxi."
+  },
+  {
+    "id": "questions-review-r1-q2-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-f6516164f0a561bb",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Why”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ is the road closed? Because of flooding.",
+    "options": [
+      {
+        "id": "questions-review-r1-q2-o0",
+        "text": "Why"
+      },
+      {
+        "id": "questions-review-r1-q2-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q2-o2",
+        "text": "Where"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q2-o0",
+    "completedSentence": "Why is the road closed? Because of flooding."
+  },
+  {
+    "id": "questions-review-r1-q2-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-f6516164f0a561bb",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Why”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Vì sao đường đóng? Vì ngập.",
+    "options": [
+      {
+        "id": "questions-review-r1-q2-s0",
+        "text": "Why is the road closed? Because of flooding."
+      },
+      {
+        "id": "questions-review-r1-q2-s1",
+        "text": "Who is the road closed? Because of flooding."
+      },
+      {
+        "id": "questions-review-r1-q2-s2",
+        "text": "Where is the road closed? Because of flooding."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q2-s0",
+    "completedSentence": "Why is the road closed? Because of flooding."
+  },
+  {
+    "id": "questions-review-r1-q2-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-f6516164f0a561bb",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Why”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Vì sao đường đóng? Vì ngập.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q2-t0",
+        "text": "Why"
+      },
+      {
+        "id": "questions-review-r1-q2-t1",
+        "text": "is the road closed? Because of flooding"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q2-t0",
+        "questions-review-r1-q2-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q2-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-f6516164f0a561bb",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Why”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who is the road closed? Because of flooding.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q2-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q2-after",
+        "text": " is the road closed? Because of flooding."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q2-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q2-o0",
+        "text": "Why"
+      },
+      {
+        "id": "questions-review-r1-q2-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q2-o2",
+        "text": "Where"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q2-o0",
+    "completedSentence": "Why is the road closed? Because of flooding."
+  },
+  {
+    "id": "questions-review-r1-q3-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-5d83de46bd317d1c",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ is at the door? The delivery driver.",
+    "options": [
+      {
+        "id": "questions-review-r1-q3-o0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q3-o1",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q3-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q3-o0",
+    "completedSentence": "Who is at the door? The delivery driver."
+  },
+  {
+    "id": "questions-review-r1-q3-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-5d83de46bd317d1c",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Ai ở cửa? Người giao hàng.",
+    "options": [
+      {
+        "id": "questions-review-r1-q3-s0",
+        "text": "Who is at the door? The delivery driver."
+      },
+      {
+        "id": "questions-review-r1-q3-s1",
+        "text": "Where is at the door? The delivery driver."
+      },
+      {
+        "id": "questions-review-r1-q3-s2",
+        "text": "When is at the door? The delivery driver."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q3-s0",
+    "completedSentence": "Who is at the door? The delivery driver."
+  },
+  {
+    "id": "questions-review-r1-q3-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-5d83de46bd317d1c",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Ai ở cửa? Người giao hàng.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q3-t0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q3-t1",
+        "text": "is at the door? The delivery driver"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q3-t0",
+        "questions-review-r1-q3-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q3-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-5d83de46bd317d1c",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Where is at the door? The delivery driver.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q3-error",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q3-after",
+        "text": " is at the door? The delivery driver."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q3-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q3-o0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q3-o1",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q3-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q3-o0",
+    "completedSentence": "Who is at the door? The delivery driver."
+  },
+  {
+    "id": "questions-review-r1-q4-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-a0dca05e9ffd4448",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “How”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ did you travel? By ferry.",
+    "options": [
+      {
+        "id": "questions-review-r1-q4-o0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r1-q4-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q4-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q4-o0",
+    "completedSentence": "How did you travel? By ferry."
+  },
+  {
+    "id": "questions-review-r1-q4-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-a0dca05e9ffd4448",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “How”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn đi bằng gì? Phà.",
+    "options": [
+      {
+        "id": "questions-review-r1-q4-s0",
+        "text": "How did you travel? By ferry."
+      },
+      {
+        "id": "questions-review-r1-q4-s1",
+        "text": "Who did you travel? By ferry."
+      },
+      {
+        "id": "questions-review-r1-q4-s2",
+        "text": "When did you travel? By ferry."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q4-s0",
+    "completedSentence": "How did you travel? By ferry."
+  },
+  {
+    "id": "questions-review-r1-q4-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-a0dca05e9ffd4448",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “How”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn đi bằng gì? Phà.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q4-t0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r1-q4-t1",
+        "text": "did you travel? By ferry"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q4-t0",
+        "questions-review-r1-q4-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q4-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-a0dca05e9ffd4448",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “How”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who did you travel? By ferry.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q4-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q4-after",
+        "text": " did you travel? By ferry."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q4-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q4-o0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r1-q4-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q4-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q4-o0",
+    "completedSentence": "How did you travel? By ferry."
+  },
+  {
+    "id": "questions-review-r1-q5-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-ede0183157c1eb3f",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “When”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ is the appointment? Next Monday.",
+    "options": [
+      {
+        "id": "questions-review-r1-q5-o0",
+        "text": "When"
+      },
+      {
+        "id": "questions-review-r1-q5-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q5-o2",
+        "text": "Where"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q5-o0",
+    "completedSentence": "When is the appointment? Next Monday."
+  },
+  {
+    "id": "questions-review-r1-q5-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-ede0183157c1eb3f",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “When”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cuộc hẹn khi nào? Thứ Hai tới.",
+    "options": [
+      {
+        "id": "questions-review-r1-q5-s0",
+        "text": "When is the appointment? Next Monday."
+      },
+      {
+        "id": "questions-review-r1-q5-s1",
+        "text": "Who is the appointment? Next Monday."
+      },
+      {
+        "id": "questions-review-r1-q5-s2",
+        "text": "Where is the appointment? Next Monday."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q5-s0",
+    "completedSentence": "When is the appointment? Next Monday."
+  },
+  {
+    "id": "questions-review-r1-q5-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-ede0183157c1eb3f",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “When”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cuộc hẹn khi nào? Thứ Hai tới.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q5-t0",
+        "text": "When"
+      },
+      {
+        "id": "questions-review-r1-q5-t1",
+        "text": "is the appointment? Next Monday"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q5-t0",
+        "questions-review-r1-q5-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q5-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-ede0183157c1eb3f",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “When”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who is the appointment? Next Monday.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q5-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q5-after",
+        "text": " is the appointment? Next Monday."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q5-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q5-o0",
+        "text": "When"
+      },
+      {
+        "id": "questions-review-r1-q5-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q5-o2",
+        "text": "Where"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q5-o0",
+    "completedSentence": "When is the appointment? Next Monday."
+  },
+  {
+    "id": "questions-review-r1-q6-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-96e4831900fcf06f",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “What”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ did you order? A salad.",
+    "options": [
+      {
+        "id": "questions-review-r1-q6-o0",
+        "text": "What"
+      },
+      {
+        "id": "questions-review-r1-q6-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q6-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q6-o0",
+    "completedSentence": "What did you order? A salad."
+  },
+  {
+    "id": "questions-review-r1-q6-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-96e4831900fcf06f",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “What”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn gọi món gì? Sa lát.",
+    "options": [
+      {
+        "id": "questions-review-r1-q6-s0",
+        "text": "What did you order? A salad."
+      },
+      {
+        "id": "questions-review-r1-q6-s1",
+        "text": "Who did you order? A salad."
+      },
+      {
+        "id": "questions-review-r1-q6-s2",
+        "text": "When did you order? A salad."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q6-s0",
+    "completedSentence": "What did you order? A salad."
+  },
+  {
+    "id": "questions-review-r1-q6-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-96e4831900fcf06f",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “What”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn gọi món gì? Sa lát.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q6-t0",
+        "text": "What"
+      },
+      {
+        "id": "questions-review-r1-q6-t1",
+        "text": "did you order? A salad"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q6-t0",
+        "questions-review-r1-q6-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q6-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-96e4831900fcf06f",
+    "difficulty": 3,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “What”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who did you order? A salad.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q6-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q6-after",
+        "text": " did you order? A salad."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q6-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q6-o0",
+        "text": "What"
+      },
+      {
+        "id": "questions-review-r1-q6-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q6-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q6-o0",
+    "completedSentence": "What did you order? A salad."
+  },
+  {
+    "id": "questions-review-r1-q7-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2aa4c5c28f3ce8dc",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ sent the flowers? My parents.",
+    "options": [
+      {
+        "id": "questions-review-r1-q7-o0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q7-o1",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q7-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q7-o0",
+    "completedSentence": "Who sent the flowers? My parents."
+  },
+  {
+    "id": "questions-review-r1-q7-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2aa4c5c28f3ce8dc",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Ai gửi hoa? Bố mẹ tôi.",
+    "options": [
+      {
+        "id": "questions-review-r1-q7-s0",
+        "text": "Who sent the flowers? My parents."
+      },
+      {
+        "id": "questions-review-r1-q7-s1",
+        "text": "Where sent the flowers? My parents."
+      },
+      {
+        "id": "questions-review-r1-q7-s2",
+        "text": "When sent the flowers? My parents."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q7-s0",
+    "completedSentence": "Who sent the flowers? My parents."
+  },
+  {
+    "id": "questions-review-r1-q7-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2aa4c5c28f3ce8dc",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Ai gửi hoa? Bố mẹ tôi.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q7-t0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q7-t1",
+        "text": "sent the flowers? My parents"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q7-t0",
+        "questions-review-r1-q7-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q7-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2aa4c5c28f3ce8dc",
+    "difficulty": 1,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Who”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Where sent the flowers? My parents.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q7-error",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q7-after",
+        "text": " sent the flowers? My parents."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q7-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q7-o0",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q7-o1",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q7-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q7-o0",
+    "completedSentence": "Who sent the flowers? My parents."
+  },
+  {
+    "id": "questions-review-r1-q8-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2a8e1d02cb72f77a",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "multiple-choice",
+    "prompt": "_____ can I park? Behind the building.",
+    "options": [
+      {
+        "id": "questions-review-r1-q8-o0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q8-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q8-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q8-o0",
+    "completedSentence": "Where can I park? Behind the building."
+  },
+  {
+    "id": "questions-review-r1-q8-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2a8e1d02cb72f77a",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi đỗ ở đâu? Sau tòa nhà.",
+    "options": [
+      {
+        "id": "questions-review-r1-q8-s0",
+        "text": "Where can I park? Behind the building."
+      },
+      {
+        "id": "questions-review-r1-q8-s1",
+        "text": "Who can I park? Behind the building."
+      },
+      {
+        "id": "questions-review-r1-q8-s2",
+        "text": "When can I park? Behind the building."
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q8-s0",
+    "completedSentence": "Where can I park? Behind the building."
+  },
+  {
+    "id": "questions-review-r1-q8-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2a8e1d02cb72f77a",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Tôi đỗ ở đâu? Sau tòa nhà.",
+    "tokens": [
+      {
+        "id": "questions-review-r1-q8-t0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q8-t1",
+        "text": "can I park? Behind the building"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r1-q8-t0",
+        "questions-review-r1-q8-t1"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "questions-review-r1-q8-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r1",
+    "ruleId": "questions-review-r1",
+    "variantGroupId": "context-2a8e1d02cb72f77a",
+    "difficulty": 2,
+    "explanationVi": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Trong câu này dùng “Where”. Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Who can I park? Behind the building.",
+    "segments": [
+      {
+        "id": "questions-review-r1-q8-error",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q8-after",
+        "text": " can I park? Behind the building."
+      }
+    ],
+    "errorSegmentId": "questions-review-r1-q8-error",
+    "options": [
+      {
+        "id": "questions-review-r1-q8-o0",
+        "text": "Where"
+      },
+      {
+        "id": "questions-review-r1-q8-o1",
+        "text": "Who"
+      },
+      {
+        "id": "questions-review-r1-q8-o2",
+        "text": "When"
+      }
+    ],
+    "correctOptionId": "questions-review-r1-q8-o0",
+    "completedSentence": "Where can I park? Behind the building."
+  },
+  {
+    "id": "questions-review-r2-q1-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-813888d96f282c0b",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “see”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "Did you _____ the message?",
+    "options": [
+      {
+        "id": "questions-review-r2-q1-o0",
+        "text": "see"
+      },
+      {
+        "id": "questions-review-r2-q1-o1",
+        "text": "saw"
+      },
+      {
+        "id": "questions-review-r2-q1-o2",
+        "text": "seen"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q1-o0",
+    "completedSentence": "Did you see the message?"
+  },
+  {
+    "id": "questions-review-r2-q1-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-813888d96f282c0b",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “see”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn thấy tin nhắn chưa?",
+    "options": [
+      {
+        "id": "questions-review-r2-q1-s0",
+        "text": "Did you see the message?"
+      },
+      {
+        "id": "questions-review-r2-q1-s1",
+        "text": "Did you saw the message?"
+      },
+      {
+        "id": "questions-review-r2-q1-s2",
+        "text": "Did you seen the message?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q1-s0",
+    "completedSentence": "Did you see the message?"
+  },
+  {
+    "id": "questions-review-r2-q1-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-813888d96f282c0b",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “see”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn thấy tin nhắn chưa?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q1-t0",
+        "text": "Did you"
+      },
+      {
+        "id": "questions-review-r2-q1-t1",
+        "text": "see"
+      },
+      {
+        "id": "questions-review-r2-q1-t2",
+        "text": "the message"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q1-t0",
+        "questions-review-r2-q1-t1",
+        "questions-review-r2-q1-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q1-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-813888d96f282c0b",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “see”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Did you saw the message?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q1-before",
+        "text": "Did you "
+      },
+      {
+        "id": "questions-review-r2-q1-error",
+        "text": "saw"
+      },
+      {
+        "id": "questions-review-r2-q1-after",
+        "text": " the message?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q1-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q1-o0",
+        "text": "see"
+      },
+      {
+        "id": "questions-review-r2-q1-o1",
+        "text": "saw"
+      },
+      {
+        "id": "questions-review-r2-q1-o2",
+        "text": "seen"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q1-o0",
+    "completedSentence": "Did you see the message?"
+  },
+  {
+    "id": "questions-review-r2-q2-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-6f791114b12fd192",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "_____ your brother play the piano?",
+    "options": [
+      {
+        "id": "questions-review-r2-q2-o0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q2-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q2-o2",
+        "text": "Is"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q2-o0",
+    "completedSentence": "Does your brother play the piano?"
+  },
+  {
+    "id": "questions-review-r2-q2-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-6f791114b12fd192",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Anh bạn chơi piano không?",
+    "options": [
+      {
+        "id": "questions-review-r2-q2-s0",
+        "text": "Does your brother play the piano?"
+      },
+      {
+        "id": "questions-review-r2-q2-s1",
+        "text": "Do your brother play the piano?"
+      },
+      {
+        "id": "questions-review-r2-q2-s2",
+        "text": "Is your brother play the piano?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q2-s0",
+    "completedSentence": "Does your brother play the piano?"
+  },
+  {
+    "id": "questions-review-r2-q2-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-6f791114b12fd192",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Anh bạn chơi piano không?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q2-t0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q2-t1",
+        "text": "your brother play the piano"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q2-t0",
+        "questions-review-r2-q2-t1"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q2-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-6f791114b12fd192",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Do your brother play the piano?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q2-error",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q2-after",
+        "text": " your brother play the piano?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q2-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q2-o0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q2-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q2-o2",
+        "text": "Is"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q2-o0",
+    "completedSentence": "Does your brother play the piano?"
+  },
+  {
+    "id": "questions-review-r2-q3-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1e5123792dbda6af",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "How _____ guests are coming?",
+    "options": [
+      {
+        "id": "questions-review-r2-q3-o0",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q3-o1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q3-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q3-o0",
+    "completedSentence": "How many guests are coming?"
+  },
+  {
+    "id": "questions-review-r2-q3-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1e5123792dbda6af",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Có bao nhiêu khách sẽ đến?",
+    "options": [
+      {
+        "id": "questions-review-r2-q3-s0",
+        "text": "How many guests are coming?"
+      },
+      {
+        "id": "questions-review-r2-q3-s1",
+        "text": "How much guests are coming?"
+      },
+      {
+        "id": "questions-review-r2-q3-s2",
+        "text": "How old guests are coming?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q3-s0",
+    "completedSentence": "How many guests are coming?"
+  },
+  {
+    "id": "questions-review-r2-q3-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1e5123792dbda6af",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Có bao nhiêu khách sẽ đến?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q3-t0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r2-q3-t1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q3-t2",
+        "text": "guests are coming"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q3-t0",
+        "questions-review-r2-q3-t1",
+        "questions-review-r2-q3-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q3-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1e5123792dbda6af",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: How much guests are coming?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q3-before",
+        "text": "How "
+      },
+      {
+        "id": "questions-review-r2-q3-error",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q3-after",
+        "text": " guests are coming?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q3-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q3-o0",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q3-o1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q3-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q3-o0",
+    "completedSentence": "How many guests are coming?"
+  },
+  {
+    "id": "questions-review-r2-q4-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-762db52edbb8818d",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "How _____ luggage do you have?",
+    "options": [
+      {
+        "id": "questions-review-r2-q4-o0",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q4-o1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q4-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q4-o0",
+    "completedSentence": "How much luggage do you have?"
+  },
+  {
+    "id": "questions-review-r2-q4-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-762db52edbb8818d",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn có bao nhiêu hành lý?",
+    "options": [
+      {
+        "id": "questions-review-r2-q4-s0",
+        "text": "How much luggage do you have?"
+      },
+      {
+        "id": "questions-review-r2-q4-s1",
+        "text": "How many luggage do you have?"
+      },
+      {
+        "id": "questions-review-r2-q4-s2",
+        "text": "How old luggage do you have?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q4-s0",
+    "completedSentence": "How much luggage do you have?"
+  },
+  {
+    "id": "questions-review-r2-q4-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-762db52edbb8818d",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bạn có bao nhiêu hành lý?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q4-t0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r2-q4-t1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q4-t2",
+        "text": "luggage do you have"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q4-t0",
+        "questions-review-r2-q4-t1",
+        "questions-review-r2-q4-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q4-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-762db52edbb8818d",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: How many luggage do you have?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q4-before",
+        "text": "How "
+      },
+      {
+        "id": "questions-review-r2-q4-error",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q4-after",
+        "text": " luggage do you have?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q4-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q4-o0",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q4-o1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q4-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q4-o0",
+    "completedSentence": "How much luggage do you have?"
+  },
+  {
+    "id": "questions-review-r2-q5-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1ab108f2ded2d8e7",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Are”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "_____ the shops closed today?",
+    "options": [
+      {
+        "id": "questions-review-r2-q5-o0",
+        "text": "Are"
+      },
+      {
+        "id": "questions-review-r2-q5-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q5-o2",
+        "text": "Does"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q5-o0",
+    "completedSentence": "Are the shops closed today?"
+  },
+  {
+    "id": "questions-review-r2-q5-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1ab108f2ded2d8e7",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Are”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hôm nay cửa hàng đóng cửa à?",
+    "options": [
+      {
+        "id": "questions-review-r2-q5-s0",
+        "text": "Are the shops closed today?"
+      },
+      {
+        "id": "questions-review-r2-q5-s1",
+        "text": "Do the shops closed today?"
+      },
+      {
+        "id": "questions-review-r2-q5-s2",
+        "text": "Does the shops closed today?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q5-s0",
+    "completedSentence": "Are the shops closed today?"
+  },
+  {
+    "id": "questions-review-r2-q5-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1ab108f2ded2d8e7",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Are”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hôm nay cửa hàng đóng cửa à?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q5-t0",
+        "text": "Are"
+      },
+      {
+        "id": "questions-review-r2-q5-t1",
+        "text": "the shops closed today"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q5-t0",
+        "questions-review-r2-q5-t1"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q5-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-1ab108f2ded2d8e7",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Are”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Do the shops closed today?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q5-error",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q5-after",
+        "text": " the shops closed today?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q5-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q5-o0",
+        "text": "Are"
+      },
+      {
+        "id": "questions-review-r2-q5-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q5-o2",
+        "text": "Does"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q5-o0",
+    "completedSentence": "Are the shops closed today?"
+  },
+  {
+    "id": "questions-review-r2-q6-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-3cfaee04031868f1",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Were”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "_____ you at the concert last night?",
+    "options": [
+      {
+        "id": "questions-review-r2-q6-o0",
+        "text": "Were"
+      },
+      {
+        "id": "questions-review-r2-q6-o1",
+        "text": "Did"
+      },
+      {
+        "id": "questions-review-r2-q6-o2",
+        "text": "Was"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q6-o0",
+    "completedSentence": "Were you at the concert last night?"
+  },
+  {
+    "id": "questions-review-r2-q6-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-3cfaee04031868f1",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Were”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tối qua bạn ở buổi hòa nhạc à?",
+    "options": [
+      {
+        "id": "questions-review-r2-q6-s0",
+        "text": "Were you at the concert last night?"
+      },
+      {
+        "id": "questions-review-r2-q6-s1",
+        "text": "Did you at the concert last night?"
+      },
+      {
+        "id": "questions-review-r2-q6-s2",
+        "text": "Was you at the concert last night?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q6-s0",
+    "completedSentence": "Were you at the concert last night?"
+  },
+  {
+    "id": "questions-review-r2-q6-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-3cfaee04031868f1",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Were”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Tối qua bạn ở buổi hòa nhạc à?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q6-t0",
+        "text": "Were"
+      },
+      {
+        "id": "questions-review-r2-q6-t1",
+        "text": "you at the concert last night"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q6-t0",
+        "questions-review-r2-q6-t1"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q6-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-3cfaee04031868f1",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Were”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Did you at the concert last night?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q6-error",
+        "text": "Did"
+      },
+      {
+        "id": "questions-review-r2-q6-after",
+        "text": " you at the concert last night?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q6-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q6-o0",
+        "text": "Were"
+      },
+      {
+        "id": "questions-review-r2-q6-o1",
+        "text": "Did"
+      },
+      {
+        "id": "questions-review-r2-q6-o2",
+        "text": "Was"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q6-o0",
+    "completedSentence": "Were you at the concert last night?"
+  },
+  {
+    "id": "questions-review-r2-q7-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-a3381897759ea434",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "How _____ coffee is left?",
+    "options": [
+      {
+        "id": "questions-review-r2-q7-o0",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q7-o1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q7-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q7-o0",
+    "completedSentence": "How much coffee is left?"
+  },
+  {
+    "id": "questions-review-r2-q7-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-a3381897759ea434",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Còn bao nhiêu cà phê?",
+    "options": [
+      {
+        "id": "questions-review-r2-q7-s0",
+        "text": "How much coffee is left?"
+      },
+      {
+        "id": "questions-review-r2-q7-s1",
+        "text": "How many coffee is left?"
+      },
+      {
+        "id": "questions-review-r2-q7-s2",
+        "text": "How old coffee is left?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q7-s0",
+    "completedSentence": "How much coffee is left?"
+  },
+  {
+    "id": "questions-review-r2-q7-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-a3381897759ea434",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Còn bao nhiêu cà phê?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q7-t0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r2-q7-t1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q7-t2",
+        "text": "coffee is left"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q7-t0",
+        "questions-review-r2-q7-t1",
+        "questions-review-r2-q7-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q7-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-a3381897759ea434",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “much”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: How many coffee is left?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q7-before",
+        "text": "How "
+      },
+      {
+        "id": "questions-review-r2-q7-error",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q7-after",
+        "text": " coffee is left?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q7-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q7-o0",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q7-o1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q7-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q7-o0",
+    "completedSentence": "How much coffee is left?"
+  },
+  {
+    "id": "questions-review-r2-q8-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-8a73cdc617d2dfb4",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “bring”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "Did she _____ the documents?",
+    "options": [
+      {
+        "id": "questions-review-r2-q8-o0",
+        "text": "bring"
+      },
+      {
+        "id": "questions-review-r2-q8-o1",
+        "text": "brought"
+      },
+      {
+        "id": "questions-review-r2-q8-o2",
+        "text": "brings"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q8-o0",
+    "completedSentence": "Did she bring the documents?"
+  },
+  {
+    "id": "questions-review-r2-q8-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-8a73cdc617d2dfb4",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “bring”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy mang tài liệu chưa?",
+    "options": [
+      {
+        "id": "questions-review-r2-q8-s0",
+        "text": "Did she bring the documents?"
+      },
+      {
+        "id": "questions-review-r2-q8-s1",
+        "text": "Did she brought the documents?"
+      },
+      {
+        "id": "questions-review-r2-q8-s2",
+        "text": "Did she brings the documents?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q8-s0",
+    "completedSentence": "Did she bring the documents?"
+  },
+  {
+    "id": "questions-review-r2-q8-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-8a73cdc617d2dfb4",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “bring”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cô ấy mang tài liệu chưa?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q8-t0",
+        "text": "Did she"
+      },
+      {
+        "id": "questions-review-r2-q8-t1",
+        "text": "bring"
+      },
+      {
+        "id": "questions-review-r2-q8-t2",
+        "text": "the documents"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q8-t0",
+        "questions-review-r2-q8-t1",
+        "questions-review-r2-q8-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q8-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-8a73cdc617d2dfb4",
+    "difficulty": 2,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “bring”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Did she brought the documents?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q8-before",
+        "text": "Did she "
+      },
+      {
+        "id": "questions-review-r2-q8-error",
+        "text": "brought"
+      },
+      {
+        "id": "questions-review-r2-q8-after",
+        "text": " the documents?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q8-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q8-o0",
+        "text": "bring"
+      },
+      {
+        "id": "questions-review-r2-q8-o1",
+        "text": "brought"
+      },
+      {
+        "id": "questions-review-r2-q8-o2",
+        "text": "brings"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q8-o0",
+    "completedSentence": "Did she bring the documents?"
+  },
+  {
+    "id": "questions-review-r2-q9-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-de2e0599a5a3b435",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "_____ he know the answer?",
+    "options": [
+      {
+        "id": "questions-review-r2-q9-o0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q9-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q9-o2",
+        "text": "Is"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q9-o0",
+    "completedSentence": "Does he know the answer?"
+  },
+  {
+    "id": "questions-review-r2-q9-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-de2e0599a5a3b435",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Anh ấy biết câu trả lời không?",
+    "options": [
+      {
+        "id": "questions-review-r2-q9-s0",
+        "text": "Does he know the answer?"
+      },
+      {
+        "id": "questions-review-r2-q9-s1",
+        "text": "Do he know the answer?"
+      },
+      {
+        "id": "questions-review-r2-q9-s2",
+        "text": "Is he know the answer?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q9-s0",
+    "completedSentence": "Does he know the answer?"
+  },
+  {
+    "id": "questions-review-r2-q9-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-de2e0599a5a3b435",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Anh ấy biết câu trả lời không?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q9-t0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q9-t1",
+        "text": "he know the answer"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q9-t0",
+        "questions-review-r2-q9-t1"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q9-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-de2e0599a5a3b435",
+    "difficulty": 3,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “Does”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: Do he know the answer?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q9-error",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q9-after",
+        "text": " he know the answer?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q9-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q9-o0",
+        "text": "Does"
+      },
+      {
+        "id": "questions-review-r2-q9-o1",
+        "text": "Do"
+      },
+      {
+        "id": "questions-review-r2-q9-o2",
+        "text": "Is"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q9-o0",
+    "completedSentence": "Does he know the answer?"
+  },
+  {
+    "id": "questions-review-r2-q10-mc",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-daab9f5f9d572381",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "multiple-choice",
+    "prompt": "How _____ emails arrived today?",
+    "options": [
+      {
+        "id": "questions-review-r2-q10-o0",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q10-o1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q10-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q10-o0",
+    "completedSentence": "How many emails arrived today?"
+  },
+  {
+    "id": "questions-review-r2-q10-choice",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-daab9f5f9d572381",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hôm nay có bao nhiêu email đến?",
+    "options": [
+      {
+        "id": "questions-review-r2-q10-s0",
+        "text": "How many emails arrived today?"
+      },
+      {
+        "id": "questions-review-r2-q10-s1",
+        "text": "How much emails arrived today?"
+      },
+      {
+        "id": "questions-review-r2-q10-s2",
+        "text": "How old emails arrived today?"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q10-s0",
+    "completedSentence": "How many emails arrived today?"
+  },
+  {
+    "id": "questions-review-r2-q10-order",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-daab9f5f9d572381",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hôm nay có bao nhiêu email đến?",
+    "tokens": [
+      {
+        "id": "questions-review-r2-q10-t0",
+        "text": "How"
+      },
+      {
+        "id": "questions-review-r2-q10-t1",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q10-t2",
+        "text": "emails arrived today"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "questions-review-r2-q10-t0",
+        "questions-review-r2-q10-t1",
+        "questions-review-r2-q10-t2"
+      ]
+    ],
+    "punctuation": "?"
+  },
+  {
+    "id": "questions-review-r2-q10-error",
+    "lessonId": "questions-review",
+    "skillId": "questions-review-r2",
+    "ruleId": "questions-review-r2",
+    "variantGroupId": "context-daab9f5f9d572381",
+    "difficulty": 1,
+    "explanationVi": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Trong câu này dùng “many”. Động từ sau did không dùng quá khứ lần nữa.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: How much emails arrived today?",
+    "segments": [
+      {
+        "id": "questions-review-r2-q10-before",
+        "text": "How "
+      },
+      {
+        "id": "questions-review-r2-q10-error",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q10-after",
+        "text": " emails arrived today?"
+      }
+    ],
+    "errorSegmentId": "questions-review-r2-q10-error",
+    "options": [
+      {
+        "id": "questions-review-r2-q10-o0",
+        "text": "many"
+      },
+      {
+        "id": "questions-review-r2-q10-o1",
+        "text": "much"
+      },
+      {
+        "id": "questions-review-r2-q10-o2",
+        "text": "old"
+      }
+    ],
+    "correctOptionId": "questions-review-r2-q10-o0",
+    "completedSentence": "How many emails arrived today?"
+  }
+]

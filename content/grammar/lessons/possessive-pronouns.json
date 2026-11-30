@@ -1,0 +1,57 @@
+{
+  "id": "possessive-pronouns",
+  "topicId": "pronouns-ownership",
+  "title": "Đại từ sở hữu",
+  "englishTitle": "Possessive pronouns",
+  "description": "Dùng mine/yours/hers/ours/theirs thay cho cụm danh từ.",
+  "level": "A1",
+  "order": 2,
+  "objectives": [
+    "Dùng mine/yours/hers/ours/theirs thay cho cụm danh từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "possessive-pronouns-r1",
+      "title": "Thay cho cụm danh từ",
+      "explanationVi": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau.",
+      "pattern": "my book → mine",
+      "examples": [
+        {
+          "text": "This pen belongs to me. It is mine.",
+          "translation": "Bút này thuộc về tôi. Nó là của tôi."
+        },
+        {
+          "text": "That seat belongs to you. It is yours.",
+          "translation": "Chỗ đó thuộc về bạn. Nó là của bạn."
+        }
+      ],
+      "pitfalls": [
+        "His có thể là tính từ hoặc đại từ sở hữu."
+      ]
+    },
+    {
+      "id": "possessive-pronouns-r2",
+      "title": "So sánh và xác định chủ sở hữu",
+      "explanationVi": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết.",
+      "pattern": "a friend of mine",
+      "examples": [
+        {
+          "text": "Your room is larger than mine.",
+          "translation": "Phòng bạn lớn hơn phòng tôi."
+        },
+        {
+          "text": "This is your cup; that one is hers.",
+          "translation": "Đây là cốc của bạn; chiếc kia của cô ấy."
+        }
+      ],
+      "pitfalls": [
+        "Không viết mine bag hoặc her khi muốn đứng độc lập thay her bag."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "possessive-adjectives"
+  ]
+}

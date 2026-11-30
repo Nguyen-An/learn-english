@@ -1,0 +1,58 @@
+{
+  "id": "past-continuous",
+  "topicId": "tenses",
+  "title": "Quá khứ tiếp diễn và quá khứ đơn",
+  "englishTitle": "Past actions in progress",
+  "description": "Phân biệt hành động đang diễn ra và sự kiện xen vào.",
+  "level": "A2",
+  "order": 7,
+  "objectives": [
+    "Phân biệt hành động đang diễn ra và sự kiện xen vào.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "past-continuous-r1",
+      "title": "Was/were + V-ing",
+      "explanationVi": "Dùng quá khứ tiếp diễn để nói hành động đang diễn ra ở một thời điểm quá khứ.",
+      "pattern": "S + was/were + V-ing",
+      "examples": [
+        {
+          "text": "At eight last night, I was studying.",
+          "translation": "Tám giờ tối qua tôi đang học."
+        },
+        {
+          "text": "They were waiting at six yesterday.",
+          "translation": "Sáu giờ hôm qua họ đang đợi."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng was với chủ ngữ they."
+      ]
+    },
+    {
+      "id": "past-continuous-r2",
+      "title": "Hành động xen vào",
+      "explanationVi": "Hành động đang diễn ra dùng quá khứ tiếp diễn; sự kiện hoàn thành xen vào thường dùng quá khứ đơn.",
+      "pattern": "was walking when it started raining",
+      "examples": [
+        {
+          "text": "I was reading when the phone rang.",
+          "translation": "Tôi đang đọc thì điện thoại reo."
+        },
+        {
+          "text": "While she was driving, she saw an accident.",
+          "translation": "Khi đang lái xe cô ấy thấy tai nạn."
+        }
+      ],
+      "pitfalls": [
+        "Không bắt buộc when luôn đi cùng quá khứ đơn; cần xem nghĩa."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "past-simple",
+    "present-continuous"
+  ]
+}

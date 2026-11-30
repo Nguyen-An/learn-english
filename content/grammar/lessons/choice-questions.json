@@ -1,0 +1,55 @@
+{
+  "id": "choice-questions",
+  "topicId": "questions",
+  "title": "Câu hỏi lựa chọn",
+  "englishTitle": "Alternative questions",
+  "description": "Đưa hai lựa chọn và trả lời đúng thông tin được hỏi.",
+  "level": "A1",
+  "order": 3,
+  "objectives": [
+    "Đưa hai lựa chọn và trả lời đúng thông tin được hỏi.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "choice-questions-r1",
+      "title": "Nối hai lựa chọn",
+      "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi.",
+      "pattern": "tea or coffee?",
+      "examples": [
+        {
+          "text": "Would you like tea or coffee?",
+          "translation": "Bạn muốn trà hay cà phê?"
+        },
+        {
+          "text": "Is your bag black or blue?",
+          "translation": "Túi bạn đen hay xanh?"
+        }
+      ],
+      "pitfalls": [
+        "And nối hai thứ; or yêu cầu chọn giữa các phương án."
+      ]
+    },
+    {
+      "id": "choice-questions-r2",
+      "title": "Chọn trợ động từ phù hợp",
+      "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường.",
+      "pattern": "Is it ... or ...? Do you ... or ...?",
+      "examples": [
+        {
+          "text": "Is the room large or small?",
+          "translation": "Phòng lớn hay nhỏ?"
+        },
+        {
+          "text": "Do you prefer summer or winter?",
+          "translation": "Bạn thích mùa hè hay đông?"
+        }
+      ],
+      "pitfalls": [
+        "Không dùng do/does trước tính từ khi cần be."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

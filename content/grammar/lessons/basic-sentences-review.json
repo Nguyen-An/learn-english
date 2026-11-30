@@ -1,0 +1,60 @@
+{
+  "id": "basic-sentences-review",
+  "topicId": "basic-sentences",
+  "title": "Tổng hợp cấu trúc câu",
+  "englishTitle": "Everyday sentence patterns",
+  "description": "Kết hợp mô tả, sự tồn tại, sở hữu và chỉ dẫn.",
+  "level": "A1",
+  "order": 4,
+  "objectives": [
+    "Kết hợp mô tả, sự tồn tại, sở hữu và chỉ dẫn.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "basic-sentences-review-r1",
+      "title": "Mô tả và sự tồn tại",
+      "explanationVi": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu.",
+      "pattern": "There is ...; she has ...",
+      "examples": [
+        {
+          "text": "There are four cups on the shelf.",
+          "translation": "Có bốn cốc trên giá."
+        },
+        {
+          "text": "The apartment has two bedrooms.",
+          "translation": "Căn hộ có hai phòng ngủ."
+        }
+      ],
+      "pitfalls": [
+        "Chọn động từ theo danh từ đi sau there hoặc chủ ngữ của have."
+      ]
+    },
+    {
+      "id": "basic-sentences-review-r2",
+      "title": "Chỉ dẫn và đề nghị",
+      "explanationVi": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này.",
+      "pattern": "Please sit; let’s sit",
+      "examples": [
+        {
+          "text": "Please sit down.",
+          "translation": "Mời ngồi."
+        },
+        {
+          "text": "Let's order lunch.",
+          "translation": "Chúng ta gọi bữa trưa nhé."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm s dù đang nói với một người."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "word-order",
+    "there-is-are",
+    "have-has",
+    "imperatives-lets"
+  ]
+}

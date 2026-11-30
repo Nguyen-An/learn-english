@@ -1,0 +1,55 @@
+{
+  "id": "time-conjunctions",
+  "topicId": "conjunctions",
+  "title": "When, before và after",
+  "englishTitle": "Time clauses",
+  "description": "Nối các hành động theo thứ tự và nói về tương lai.",
+  "level": "A2",
+  "order": 3,
+  "objectives": [
+    "Nối các hành động theo thứ tự và nói về tương lai.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "time-conjunctions-r1",
+      "title": "Thứ tự sự kiện",
+      "explanationVi": "Before chỉ trước khi; after chỉ sau khi; when chỉ khi một sự việc xảy ra.",
+      "pattern": "before/after/when + S + V",
+      "examples": [
+        {
+          "text": "Wash your hands before you eat; do not start eating first.",
+          "translation": "Rửa tay trước khi ăn, đừng ăn trước."
+        },
+        {
+          "text": "She went to bed after she finished her work, not earlier.",
+          "translation": "Cô ấy đi ngủ sau khi xong việc, không sớm hơn."
+        }
+      ],
+      "pitfalls": [
+        "Đọc ý nghĩa toàn câu; nhiều liên từ có thể đúng nếu không có đủ ngữ cảnh."
+      ]
+    },
+    {
+      "id": "time-conjunctions-r2",
+      "title": "Mệnh đề thời gian tương lai",
+      "explanationVi": "Sau when/before/after trong mệnh đề thời gian nói tương lai dùng hiện tại đơn ở mẫu này.",
+      "pattern": "I’ll call when I arrive.",
+      "examples": [
+        {
+          "text": "I'll call you when I arrive.",
+          "translation": "Tôi sẽ gọi khi đến."
+        },
+        {
+          "text": "We'll eat after she gets home.",
+          "translation": "Chúng tôi sẽ ăn sau khi cô ấy về."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm will vào mệnh đề thời gian này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

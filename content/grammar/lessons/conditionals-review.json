@@ -1,0 +1,58 @@
+{
+  "id": "conditionals-review",
+  "topicId": "conditionals",
+  "title": "Tổng hợp câu điều kiện",
+  "englishTitle": "Conditions in context",
+  "description": "Chọn cấu trúc theo nghĩa và chuyển đổi unless.",
+  "level": "B1",
+  "order": 4,
+  "objectives": [
+    "Chọn cấu trúc theo nghĩa và chuyển đổi unless.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "conditionals-review-r1",
+      "title": "Thì trong mệnh đề điều kiện",
+      "explanationVi": "If/unless trong điều kiện tương lai cơ bản dùng hiện tại đơn; kết quả có thể dùng will.",
+      "pattern": "If she comes, we’ll start.",
+      "examples": [
+        {
+          "text": "If he arrives before six, we'll eat together.",
+          "translation": "Nếu anh ấy đến trước sáu giờ, chúng tôi sẽ ăn cùng."
+        },
+        {
+          "text": "Unless the shop opens soon, we'll leave.",
+          "translation": "Nếu cửa hàng không sớm mở, chúng tôi sẽ đi."
+        }
+      ],
+      "pitfalls": [
+        "Chia ngôi thứ ba số ít khi cần."
+      ]
+    },
+    {
+      "id": "conditionals-review-r2",
+      "title": "Kiểm tra ý nghĩa",
+      "explanationVi": "Unless tương đương if not trong các trường hợp này; modal dùng nguyên mẫu.",
+      "pattern": "unless you try = if you don’t try",
+      "examples": [
+        {
+          "text": "You won't know unless you ask.",
+          "translation": "Bạn sẽ không biết nếu không hỏi."
+        },
+        {
+          "text": "If it snows tomorrow, we will stay home.",
+          "translation": "Nếu mai tuyết rơi, chúng tôi sẽ ở nhà."
+        }
+      ],
+      "pitfalls": [
+        "Không tạo phủ định kép làm ngược điều kiện."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "conditional-contrast",
+    "unless"
+  ]
+}

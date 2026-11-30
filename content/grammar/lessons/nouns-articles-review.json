@@ -1,0 +1,77 @@
+{
+  "id": "nouns-articles-review",
+  "topicId": "nouns-articles",
+  "title": "Tổng hợp danh từ và mạo từ",
+  "englishTitle": "Nouns and articles in context",
+  "description": "Kết hợp số lượng, tính đếm được và thông tin đã biết.",
+  "level": "A1",
+  "order": 4,
+  "objectives": [
+    "Kết hợp số lượng, tính đếm được và thông tin đã biết.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "nouns-articles-review-r1",
+      "title": "Chọn dạng danh từ",
+      "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng.",
+      "pattern": "two buses; some bread",
+      "examples": [
+        {
+          "text": "There are five buses at the station.",
+          "translation": "Có năm xe buýt ở bến."
+        },
+        {
+          "text": "Could you give me some bread?",
+          "translation": "Bạn cho tôi ít bánh mì được không?"
+        }
+      ],
+      "pitfalls": [
+        "Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại."
+      ]
+    },
+    {
+      "id": "nouns-articles-review-r2",
+      "title": "Âm đầu và danh từ",
+      "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ.",
+      "pattern": "a European city; an hour",
+      "examples": [
+        {
+          "text": "It is a European city.",
+          "translation": "Đó là một thành phố châu Âu."
+        },
+        {
+          "text": "She gave an interesting talk.",
+          "translation": "Cô ấy có một bài nói thú vị."
+        }
+      ],
+      "pitfalls": [
+        "Chữ u hoặc e không tự động yêu cầu an."
+      ]
+    },
+    {
+      "id": "nouns-articles-review-r3",
+      "title": "Thông tin trong ngữ cảnh",
+      "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an.",
+      "pattern": "a bag → the bag; ∅ advice",
+      "examples": [
+        {
+          "text": "I saw a dog. The dog followed me.",
+          "translation": "Tôi thấy một con chó. Con chó ấy đi theo tôi."
+        },
+        {
+          "text": "Advice can be helpful.",
+          "translation": "Lời khuyên có thể hữu ích."
+        }
+      ],
+      "pitfalls": [
+        "Đọc cả câu trước để biết đối tượng có được xác định hay chưa."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "noun-plurals",
+    "articles-the-zero"
+  ]
+}

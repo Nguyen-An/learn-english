@@ -1,0 +1,57 @@
+{
+  "id": "have-has",
+  "topicId": "basic-sentences",
+  "title": "Have và has",
+  "englishTitle": "Possession with have",
+  "description": "Nói về sở hữu và dùng do/does khi hỏi hoặc phủ định.",
+  "level": "A1",
+  "order": 2,
+  "objectives": [
+    "Nói về sở hữu và dùng do/does khi hỏi hoặc phủ định.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "have-has-r1",
+      "title": "Khẳng định",
+      "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn.",
+      "pattern": "She has; they have",
+      "examples": [
+        {
+          "text": "My sister has a bicycle.",
+          "translation": "Chị tôi có xe đạp."
+        },
+        {
+          "text": "We have a small garden.",
+          "translation": "Chúng tôi có vườn nhỏ."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm s vào have để tạo haves."
+      ]
+    },
+    {
+      "id": "have-has-r2",
+      "title": "Hỏi và phủ định với do/does",
+      "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have.",
+      "pattern": "Does she have ...?",
+      "examples": [
+        {
+          "text": "Does your flat have a balcony?",
+          "translation": "Căn hộ bạn có ban công không?"
+        },
+        {
+          "text": "She doesn't have a passport.",
+          "translation": "Cô ấy không có hộ chiếu."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng does she has trong mẫu này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "present-simple-verbs"
+  ]
+}

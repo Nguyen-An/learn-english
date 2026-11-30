@@ -1,0 +1,57 @@
+{
+  "id": "relative-review",
+  "topicId": "relative-clauses",
+  "title": "Tổng hợp mệnh đề quan hệ",
+  "englishTitle": "Relative clauses in context",
+  "description": "Chọn đại từ, động từ và cách nối không lặp chủ ngữ.",
+  "level": "B1",
+  "order": 4,
+  "objectives": [
+    "Chọn đại từ, động từ và cách nối không lặp chủ ngữ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "relative-review-r1",
+      "title": "Người hay vật?",
+      "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định.",
+      "pattern": "a driver who ...; a train which ...",
+      "examples": [
+        {
+          "text": "The driver who took us home was friendly.",
+          "translation": "Tài xế đưa chúng tôi về thân thiện."
+        },
+        {
+          "text": "The train which leaves at six is direct.",
+          "translation": "Tàu rời lúc sáu giờ đi thẳng."
+        }
+      ],
+      "pitfalls": [
+        "Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ."
+      ]
+    },
+    {
+      "id": "relative-review-r2",
+      "title": "Một chủ ngữ cho mệnh đề",
+      "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ.",
+      "pattern": "the person who knows ...",
+      "examples": [
+        {
+          "text": "The man who knows the answer is here.",
+          "translation": "Người biết câu trả lời ở đây."
+        },
+        {
+          "text": "The flowers which grow by the gate are yellow.",
+          "translation": "Hoa mọc cạnh cổng màu vàng."
+        }
+      ],
+      "pitfalls": [
+        "Kiểm tra số ít/số nhiều và thời gian khi chia động từ."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "relative-joining"
+  ]
+}

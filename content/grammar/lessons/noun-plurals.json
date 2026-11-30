@@ -1,0 +1,74 @@
+{
+  "id": "noun-plurals",
+  "topicId": "nouns-articles",
+  "title": "Danh từ số ít và số nhiều",
+  "englishTitle": "Singular and plural nouns",
+  "description": "Nhận biết dạng số nhiều thường gặp và chọn động từ phù hợp.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Nhận biết dạng số nhiều thường gặp và chọn động từ phù hợp.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "noun-plurals-r1",
+      "title": "Số nhiều thường",
+      "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es.",
+      "pattern": "one book → two books",
+      "examples": [
+        {
+          "text": "I bought three books.",
+          "translation": "Tôi mua ba quyển sách."
+        },
+        {
+          "text": "There are two boxes by the door.",
+          "translation": "Có hai chiếc hộp cạnh cửa."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều."
+      ]
+    },
+    {
+      "id": "noun-plurals-r2",
+      "title": "Đổi chính tả và bất quy tắc",
+      "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet.",
+      "pattern": "city → cities; child → children",
+      "examples": [
+        {
+          "text": "The two cities are far apart.",
+          "translation": "Hai thành phố cách xa nhau."
+        },
+        {
+          "text": "The children are playing outside.",
+          "translation": "Bọn trẻ đang chơi bên ngoài."
+        }
+      ],
+      "pitfalls": [
+        "Không viết childs hoặc citys."
+      ]
+    },
+    {
+      "id": "noun-plurals-r3",
+      "title": "Danh từ và động từ",
+      "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này.",
+      "pattern": "one ... is; two ... are",
+      "examples": [
+        {
+          "text": "The windows are open.",
+          "translation": "Những cửa sổ đang mở."
+        },
+        {
+          "text": "This child is six years old.",
+          "translation": "Đứa trẻ này sáu tuổi."
+        }
+      ],
+      "pitfalls": [
+        "News là danh từ không đếm được trong nghĩa tin tức."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

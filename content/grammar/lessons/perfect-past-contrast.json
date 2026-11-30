@@ -1,0 +1,58 @@
+{
+  "id": "perfect-past-contrast",
+  "topicId": "tenses",
+  "title": "Hiện tại hoàn thành hay quá khứ đơn?",
+  "englishTitle": "Present perfect or past simple",
+  "description": "Phân biệt trải nghiệm và sự kiện có thời điểm đã kết thúc.",
+  "level": "A2",
+  "order": 9,
+  "objectives": [
+    "Phân biệt trải nghiệm và sự kiện có thời điểm đã kết thúc.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "perfect-past-contrast-r1",
+      "title": "Thời điểm quá khứ đã kết thúc",
+      "explanationVi": "Dùng quá khứ đơn với yesterday, last year và thời điểm đã kết thúc rõ ràng.",
+      "pattern": "I went there last year.",
+      "examples": [
+        {
+          "text": "I visited Rome last year.",
+          "translation": "Tôi thăm Rome năm ngoái."
+        },
+        {
+          "text": "She lost her keys yesterday.",
+          "translation": "Cô ấy mất chìa khóa hôm qua."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng hiện tại hoàn thành với yesterday trong các câu này."
+      ]
+    },
+    {
+      "id": "perfect-past-contrast-r2",
+      "title": "Trải nghiệm đến hiện tại",
+      "explanationVi": "Dùng hiện tại hoàn thành cho trải nghiệm đến nay hoặc trạng thái kéo dài đến hiện tại.",
+      "pattern": "Have you ever ...? I have lived ...",
+      "examples": [
+        {
+          "text": "Have you ever tried sushi?",
+          "translation": "Bạn đã từng thử sushi chưa?"
+        },
+        {
+          "text": "She has never ridden a horse.",
+          "translation": "Cô ấy chưa từng cưỡi ngựa."
+        }
+      ],
+      "pitfalls": [
+        "Không chọn thì chỉ dựa một từ; đọc thời gian và trạng thái còn tiếp diễn."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "present-perfect",
+    "past-simple"
+  ]
+}

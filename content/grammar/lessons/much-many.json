@@ -1,0 +1,55 @@
+{
+  "id": "much-many",
+  "topicId": "determiners-quantity",
+  "title": "Much, many và a lot of",
+  "englishTitle": "Quantity words",
+  "description": "Chọn từ chỉ lượng theo danh từ đếm được và không đếm được.",
+  "level": "A1",
+  "order": 2,
+  "objectives": [
+    "Chọn từ chỉ lượng theo danh từ đếm được và không đếm được.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "much-many-r1",
+      "title": "Much và many",
+      "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được.",
+      "pattern": "many books; much time",
+      "examples": [
+        {
+          "text": "How many emails did you send?",
+          "translation": "Bạn gửi bao nhiêu email?"
+        },
+        {
+          "text": "How much money do we need?",
+          "translation": "Chúng ta cần bao nhiêu tiền?"
+        }
+      ],
+      "pitfalls": [
+        "Không dùng many money hoặc much people."
+      ]
+    },
+    {
+      "id": "much-many-r2",
+      "title": "A lot of và lots of",
+      "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được.",
+      "pattern": "a lot of people; lots of water",
+      "examples": [
+        {
+          "text": "She has a lot of friends.",
+          "translation": "Cô ấy có nhiều bạn."
+        },
+        {
+          "text": "We drank lots of water.",
+          "translation": "Chúng tôi uống nhiều nước."
+        }
+      ],
+      "pitfalls": [
+        "Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

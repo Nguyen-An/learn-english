@@ -1,0 +1,58 @@
+{
+  "id": "pronouns-review",
+  "topicId": "pronouns-ownership",
+  "title": "Tổng hợp đại từ và sở hữu",
+  "englishTitle": "Pronouns in context",
+  "description": "Chọn đại từ theo vai trò và người sở hữu.",
+  "level": "A1",
+  "order": 4,
+  "objectives": [
+    "Chọn đại từ theo vai trò và người sở hữu.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "pronouns-review-r1",
+      "title": "Ai làm gì cho ai?",
+      "explanationVi": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ.",
+      "pattern": "They called us.",
+      "examples": [
+        {
+          "text": "We visited our grandparents.",
+          "translation": "Chúng tôi thăm ông bà."
+        },
+        {
+          "text": "Please listen to him.",
+          "translation": "Hãy nghe anh ấy."
+        }
+      ],
+      "pitfalls": [
+        "Đừng chọn đại từ chỉ dựa vào người được nói đến; cần xem vị trí."
+      ]
+    },
+    {
+      "id": "pronouns-review-r2",
+      "title": "Có hay không có danh từ?",
+      "explanationVi": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs.",
+      "pattern": "their desk; the desk is theirs",
+      "examples": [
+        {
+          "text": "We have finished our project.",
+          "translation": "Chúng tôi đã xong dự án của mình."
+        },
+        {
+          "text": "This laptop belongs to me. It is mine.",
+          "translation": "Máy tính này là của tôi."
+        }
+      ],
+      "pitfalls": [
+        "Đại từ sở hữu không có dấu nháy."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "possessive-pronouns",
+    "possessive-s"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "active-passive",
+  "topicId": "passive",
+  "title": "Chủ động hay bị động?",
+  "englishTitle": "Active or passive",
+  "description": "Xác định chủ ngữ thực hiện hay nhận hành động.",
+  "level": "B1",
+  "order": 2,
+  "objectives": [
+    "Xác định chủ ngữ thực hiện hay nhận hành động.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "active-passive-r1",
+      "title": "Ai làm hành động?",
+      "explanationVi": "Chủ động khi chủ ngữ làm hành động; bị động khi chủ ngữ nhận hành động.",
+      "pattern": "A chef cooks; food is cooked",
+      "examples": [
+        {
+          "text": "The chef prepares lunch every day.",
+          "translation": "Đầu bếp chuẩn bị bữa trưa mỗi ngày."
+        },
+        {
+          "text": "Lunch is prepared by the chef every day.",
+          "translation": "Bữa trưa được đầu bếp chuẩn bị mỗi ngày."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm be trước động từ thường chỉ vì câu có danh từ là đồ vật."
+      ]
+    },
+    {
+      "id": "active-passive-r2",
+      "title": "Tác nhân với by",
+      "explanationVi": "By giới thiệu người thực hiện trong câu bị động khi cần nêu. Không bắt buộc nêu tác nhân.",
+      "pattern": "was painted by an artist",
+      "examples": [
+        {
+          "text": "The portrait was painted by a local artist.",
+          "translation": "Chân dung được họa sĩ địa phương vẽ."
+        },
+        {
+          "text": "The song was performed by a choir.",
+          "translation": "Bài hát được dàn hợp xướng trình diễn."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng by thay cho mọi giới từ chỉ phương tiện; bài này chỉ tác nhân."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "passive-past"
+  ]
+}

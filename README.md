@@ -125,46 +125,59 @@ Khi dùng quy trình generate, biên tập các trường này tại `content/so
 
 ## Ngữ pháp và luyện tổng hợp
 
-Đợt nội dung đầu tiên gồm **3 nhóm, 15 bài, 600 câu hỏi**: 450 câu chọn đáp án và 150 câu chạm để xếp câu. Mỗi bài có mục tiêu, quy tắc ngắn, công thức, ví dụ song ngữ và lỗi dễ nhầm. Các nhóm là giới từ, thì cơ bản và so sánh. Nhãn A1/A2 và độ khó là định hướng biên soạn, không phải chứng nhận trình độ.
+Hiện có **15 nhóm, 77 bài và 5.112 bài tập**, gồm 15 bài ban đầu và 62 bài mở rộng. Các nhóm mới: danh từ/mạo từ, đại từ/sở hữu, từ chỉ định/số lượng, cấu trúc câu, câu hỏi, modal verbs, tính từ/trạng từ, liên từ, dạng động từ, điều kiện, bị động và mệnh đề quan hệ. Nhóm thì có thêm going to, will, quá khứ tiếp diễn, hiện tại hoàn thành và bài phân biệt.
 
-- `/grammar`: nhóm kiến thức và tìm bài bằng tiếng Việt hoặc tiếng Anh, hỗ trợ tìm không dấu.
+Nội dung được tổ chức theo Nền tảng, Giao tiếp, Mở rộng, có bộ lọc A1/A2/B1 và tìm kiếm không dấu. Trình độ là định hướng biên soạn, không phải chứng nhận CEFR. Bài có liên kết kiến thức nên biết trước nhưng không khóa người học. Có 27 bộ luyện tổng hợp, gồm theo nhóm và theo tình huống như gia đình, mua sắm, kể chuyện, quy định và kế hoạch cuối tuần.
+
+- `/grammar`: nhóm kiến thức, bộ lọc và tìm bài.
 - `/grammar/topics/:topicId`: danh sách bài và luyện cả nhóm.
-- `/grammar/lessons/:lessonId`: phần Hiểu nhanh.
-- `/grammar/lessons/:lessonId/practice`: chọn 5/10/20 câu và chọn dạng luyện.
-- `/grammar/topics/:topicId/practice`: tạo đề cân bằng giữa các bài.
-- `/practice`: bộ luyện có chủ đích hoặc chọn một kiến thức cụ thể.
+- `/grammar/lessons/:lessonId`: mục tiêu, quy tắc, ví dụ song ngữ và lỗi thường gặp.
+- `/grammar/lessons/:lessonId/practice`: luyện một bài.
+- `/grammar/topics/:topicId/practice`: luyện kết hợp các bài trong nhóm.
+- `/practice`: chọn bộ luyện tổng hợp hoặc một bài cụ thể.
 
-Giữ nguyên toàn bộ đường dẫn từ vựng và ghép cặp trước đây. Không cần backend. Nội dung lý thuyết và ngân hàng câu hỏi được chia file, tải khi mở bài/nhóm. Lịch sử chọn câu và kết quả chỉ ở trong bộ nhớ tab.
+Giữ nguyên các đường dẫn từ vựng và ghép từ/nghĩa. Không cần backend. Màn hình ngữ pháp và JSON từng bài được tải khi cần; không đưa toàn bộ ngân hàng vào bundle ban đầu. Kết quả và lịch sử chọn câu chỉ nằm trong bộ nhớ tab, mất khi tải lại trang.
 
-### Hai dạng luyện
+### Bảy dạng luyện tập
 
-**Chọn đáp án:** chạm để chọn, có thể đổi trước khi bấm Kiểm tra. Sau khi chấm, lựa chọn được khóa và hiện câu đầy đủ, giải thích, quy tắc liên quan.
+| Mã | Thao tác |
+| --- | --- |
+| `multiple-choice` | Chọn đáp án cho một chỗ trống. |
+| `sentence-order` | Chạm các cụm để xếp câu; có bỏ mảnh, hoàn tác, xóa hết. |
+| `sentence-choice` | Chọn câu đúng để diễn đạt một ý tiếng Việt. |
+| `dialogue` | Đọc hội thoại và chọn lời đáp phù hợp. |
+| `error-correction` | Chọn phần sai rồi chọn cách sửa; phải đúng cả hai bước. |
+| `pair-match` | Chạm vế trái rồi vế phải để ghép; có thể đổi hoặc xóa cặp. |
+| `sentence-transform` | Đọc câu nguồn và yêu cầu, xếp các cụm thành câu mới. |
 
-**Xếp câu:** chạm mảnh để thêm vào câu, chạm mảnh đã xếp để bỏ, có Hoàn tác và Xóa hết. Không bắt buộc kéo thả. Dấu kết câu được cung cấp riêng. Mỗi mảnh có ID riêng để xử lý những từ lặp lại; bộ chấm so sánh nội dung câu sau khi bảo đảm các mảnh hợp lệ, nên hai mảnh có cùng chữ có thể đổi vị trí mà không bị tính sai. Các thứ tự câu thay thế phải được khai báo rõ. Không có mô hình AI đoán đúng/sai.
+Không bắt buộc kéo thả, gõ bàn phím hoặc hover. Người học được đổi đáp án trước khi Kiểm tra; sau đó câu được khóa và hiện đáp án, giải thích, quy tắc. Kết quả gom lỗi theo điểm kiến thức, cho xem lại và luyện lại trong phiên. Ghép cặp hiện toàn bộ đáp án đúng sau khi chấm; không có AI tự đoán các cách diễn đạt khác.
 
-Đề kết hợp ưu tiên khoảng 70% chọn đáp án và 30% xếp câu, điều chỉnh theo ngân hàng thực tế. Tránh lấy nhiều câu cùng `variantGroupId`; ưu tiên câu chưa chọn trong tab và phân bổ theo bài/điểm kiến thức. Kết quả tổng hợp lỗi theo quy tắc. Luyện lại ưu tiên câu khác cùng điểm kiến thức; nếu không có câu thay thế, câu lặp được ghi chú.
+Có lựa chọn 5/10/15/20 câu khi ngân hàng đủ ngữ cảnh, đồng thời hiện lựa chọn tối đa thực tế nếu ít hơn 20. Lượt mặc định 10 câu. Chỉ những dạng có nội dung trong phạm vi đã chọn mới xuất hiện.
 
-### Nội dung và biên soạn
+**Số bài tập khác với số ngữ cảnh độc lập.** Mỗi bài mới có khoảng 72–75 bài tập, từ 18 ngữ cảnh trở lên; một ngữ cảnh có thể được luyện bằng điền từ, chọn câu, xếp câu và sửa lỗi. Chúng dùng cùng `variantGroupId`, không xuất hiện chung trong một đề. Không coi 4 dạng của cùng câu là 4 ngữ cảnh mới. Các bài cũ vẫn có 40 câu/bài. Dạng hội thoại, ghép vế và biến đổi câu được thêm có chọn lọc ở các bài phù hợp, không có ở mọi bài.
+
+Bộ chọn đề phân bổ theo bài, điểm kiến thức, dạng bài và độ khó; ưu tiên câu/ngữ cảnh chưa chọn trong tab. Đề kết hợp giữ khoảng 30% bài xếp/biến đổi câu khi đủ dữ liệu. Luyện lại ưu tiên ngữ cảnh khác thuộc điểm kiến thức làm sai; nếu không còn ngữ cảnh mới thì đánh dấu lặp. Không bảo đảm tránh lặp giữa những lần đóng/mở website.
+
+### Nguồn biên soạn và tạo JSON
 
 ```text
 content/grammar/
   topics.json
   manifest.json
-  lessons/*.json          Lý thuyết có cấu trúc; không chứa HTML tùy ý
-  questions/*.json        Ngân hàng từng bài
-  practice-sets.json      Các bộ tổng hợp được chọn có chủ đích
-  source/questions.txt    Nguồn gọn cho câu hỏi
-scripts/generate-grammar.mjs  Nguồn lý thuyết và bộ chuyển sang JSON
-src/grammar/              Schema, tải nội dung và các trang
-src/practice/             Tạo đề, chấm đáp án, giao diện hai dạng bài
+  lessons/*.json
+  questions/*.json
+  practice-sets.json
+  source/questions.txt          Nguồn câu hỏi 15 bài ban đầu
+  source/expansion/*.json       Nguồn lý thuyết và câu hỏi 62 bài mới
+  source/practice-sets.json     Bộ luyện theo tình huống
+scripts/generate-grammar.mjs    Entry point tạo toàn bộ nội dung
+scripts/grammar-expansion.mjs   Chuyển nguồn mở rộng sang các dạng bài
+scripts/validate-grammar.mjs    Kiểm tra JSON, manifest và bộ luyện
+src/grammar/                   Schema, loader và màn hình
+src/practice/                  Chọn đề, chấm bài và bảy dạng giao diện
 ```
 
-Mỗi câu có ID, `lessonId`, `skillId`, `ruleId`, `variantGroupId`, `difficulty` và `explanationVi`. Trong phiên bản hiện tại, mỗi quy tắc là một điểm kiến thức; `skillId` trùng `ruleId`.
-
-- `multiple-choice`: `prompt` có một `_____`, `options` có ID riêng, `correctOptionId`, `completedSentence`.
-- `sentence-order`: `tokens`, `acceptedOrders` là các hoán vị đầy đủ của ID mảnh, `translationVi` và `punctuation`.
-
-Những câu có ngữ cảnh/cấu trúc gần như nhau nên dùng chung `variantGroupId` để không nằm cùng đề. Kiểm tra lựa chọn không có hai đáp án cùng hợp lệ. Ví dụ so sánh nhất phải làm rõ phạm vi; bài giới từ phải có đủ ngữ cảnh cho vị trí/chuyển động. Không chỉ thay tên nhân vật để tăng số lượng.
+**Generate ghi đè JSON xuất bản.** Sửa nguồn tương ứng trước rồi chạy:
 
 ```sh
 npm run grammar:generate
@@ -172,25 +185,24 @@ npm run grammar:check
 npm run build
 ```
 
-**Generate ghi đè các file lý thuyết, câu hỏi, manifest và bộ tổng hợp của ngữ pháp.** Nếu chỉnh JSON trực tiếp, không chạy generate trước khi đưa thay đổi về nguồn. Giữ ID ổn định khi chỉ sửa cách diễn đạt.
-
-Nguồn câu chọn đáp án có định dạng:
+Nguồn mở rộng có `topic`, `level`, `lessons`. Mỗi bài có ID, tiêu đề, mô tả, quy tắc, tùy chọn `prerequisites`, `notes`, `extras`. Mỗi quy tắc có giải thích, công thức, lỗi thường gặp và `items`. Ví dụ một dòng item:
 
 ```text
-#lesson-id
-Câu có _____|đáp án|nhiễu thứ nhất/nhiễu thứ hai|mã quy tắc ngắn|giải thích tiếng Việt
+She enjoys [reading] novels.|Cô ấy thích đọc tiểu thuyết.|to read|reads
 ```
 
-Nguồn xếp câu bắt đầu bằng `>`:
+Dấu ngoặc vuông đánh dấu đáp án; hai trường cuối là đáp án nhiễu. Generator tạo bốn dạng cùng ngữ cảnh: điền từ, chọn câu đúng, xếp cụm và tìm/sửa lỗi. Hai item đầu của quy tắc làm ví dụ song ngữ. Chỉ sử dụng dấu ngoặc vuông cho đúng một đáp án; dấu `|` là phân cách, không dùng trong nội dung câu. Câu tiếng Anh kết thúc bằng `.`, `?` hoặc `!`.
 
-```text
->I / am / a student|Tôi là học sinh.|forms|I dùng am.|
-```
+`extras` được viết riêng cho hội thoại, ghép vế và biến đổi câu. Biến đổi dùng `target` với các cụm ngăn bởi ` / `; có câu nguồn, bản dịch, yêu cầu và giải thích. Khi có nhiều cách xếp hợp lệ, khai báo đầy đủ `acceptedOrders` hoặc giữ các thành phần dễ di chuyển trong cùng một cụm. ID mảnh riêng biệt bảo đảm xử lý được từ lặp; bộ chấm chấp nhận việc đổi chỗ hai mảnh có nội dung giống nhau.
 
-Các cột cuối có thể dùng `front` để cho phép đưa cụm thời gian cuối lên đầu (generator nhận diện giới từ riêng), hoặc `alt=1,0,2,3` để khai báo một thứ tự thay thế theo chỉ số mảnh. Cần rà soát thứ tự thay thế có thực sự đúng; validator chỉ kiểm tra tính đầy đủ của hoán vị.
+Mỗi bài tập xuất bản có `id`, `lessonId`, `skillId`, `ruleId`, `variantGroupId`, `difficulty`, `explanationVi`. `skillId` hiện trùng `ruleId`. Trong manifest, `choiceCount` bao gồm các dạng chọn đáp án và sửa lỗi; `orderCount` bao gồm xếp và biến đổi; `questionCount` còn bao gồm ghép cặp.
 
-### Kiểm tra trước deploy
+Nguồn 15 bài cũ vẫn ở `source/questions.txt`: dòng `#lesson-id` mở một bài; câu điền dùng `prompt|đáp án|nhiễu/nhiễu|rule|giải thích`; dòng xếp câu bắt đầu `>` và có dạng `>I / am / a student|Tôi là học sinh.|forms|I dùng am.|`. Cột cuối có thể là `front` hoặc `alt=1,0,2,3` để khai báo thứ tự thay thế.
 
-`npm run build` hiện chạy kiểm tra nội dung, **toàn bộ kiểm thử**, TypeScript và Vite. Vì vậy cấu hình Cloudflare đang dùng `npm run build` sẽ tự chặn deploy nếu các kiểm thử thất bại, không cần đổi dashboard.
+### Chất lượng và kiểm tra trước deploy
 
-Có workflow `.github/workflows/ci.yml` kiểm tra push vào main và pull request bằng Node.js 24. Workflow không có quyền ghi nội dung repository. Mã nguồn local chỉ xuất hiện trên website sau khi được push vào nhánh production và Cloudflare deploy thành công.
+Validator kiểm tra schema, ID, tham chiếu quy tắc, kiến thức tiên quyết và chu trình, đáp án, phần sai cần sửa, cặp ghép, hoán vị mảnh, số câu trong manifest và bộ luyện. Tests chấm tất cả đáp án chuẩn, từ chối đáp án sai, kiểm tra chọn đề và thao tác từng dạng bài.
+
+Khi biên tập phải kiểm tra câu tự nhiên, bản dịch, quy tắc, đáp án nhiễu và khả năng có nhiều đáp án hợp lệ. Không đưa hai đáp án đều đúng cạnh nhau, như `who/that` trong nhiều mệnh đề xác định hoặc `to V/V-ing` sau like. Các kiểm tra tự động không thay thế thẩm định của giáo viên; bộ nội dung này chưa được giáo viên độc lập thẩm định.
+
+`npm run build` chạy kiểm tra nội dung, toàn bộ tests, TypeScript và Vite. Cloudflare dùng lệnh này sẽ chặn build lỗi. Workflow `.github/workflows/ci.yml` kiểm tra push vào main và pull request bằng Node.js 24. Thay đổi local chỉ lên website sau khi push vào nhánh production và Cloudflare deploy thành công.

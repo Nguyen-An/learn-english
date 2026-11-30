@@ -1,0 +1,76 @@
+{
+  "id": "articles-the-zero",
+  "topicId": "nouns-articles",
+  "title": "The hay không dùng mạo từ?",
+  "englishTitle": "Definite and zero articles",
+  "description": "Phân biệt đối tượng đã xác định và danh từ mang nghĩa chung.",
+  "level": "A1",
+  "order": 3,
+  "objectives": [
+    "Phân biệt đối tượng đã xác định và danh từ mang nghĩa chung.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "articles-the-zero-r1",
+      "title": "Đã biết hoặc đã nhắc",
+      "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+      "pattern": "a ... → the ...",
+      "examples": [
+        {
+          "text": "I bought a lamp. The lamp is blue.",
+          "translation": "Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh."
+        },
+        {
+          "text": "Please close the door behind you.",
+          "translation": "Hãy đóng cánh cửa phía sau bạn."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng a để chỉ lại chính vật vừa được giới thiệu."
+      ]
+    },
+    {
+      "id": "articles-the-zero-r2",
+      "title": "Danh từ mang nghĩa chung",
+      "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+      "pattern": "Dogs are ...; Water is ...",
+      "examples": [
+        {
+          "text": "Water is essential for life.",
+          "translation": "Nước cần thiết cho sự sống."
+        },
+        {
+          "text": "Cats are popular pets.",
+          "translation": "Mèo là vật nuôi phổ biến."
+        }
+      ],
+      "pitfalls": [
+        "Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ."
+      ]
+    },
+    {
+      "id": "articles-the-zero-r3",
+      "title": "Tên riêng và vật duy nhất",
+      "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+      "pattern": "the sun; Vietnam",
+      "examples": [
+        {
+          "text": "The sun rises in the east.",
+          "translation": "Mặt trời mọc ở phía đông."
+        },
+        {
+          "text": "We can see the moon tonight.",
+          "translation": "Tối nay chúng ta có thể thấy mặt trăng."
+        }
+      ],
+      "pitfalls": [
+        "Có ngoại lệ về tên quốc gia, như the United States."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "articles-a-an"
+  ]
+}

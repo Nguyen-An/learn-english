@@ -1,0 +1,57 @@
+{
+  "id": "relative-which",
+  "topicId": "relative-clauses",
+  "title": "Which: bổ nghĩa cho vật",
+  "englishTitle": "Relative clauses with which",
+  "description": "Nối thông tin xác định về đồ vật hoặc sự vật.",
+  "level": "B1",
+  "order": 1,
+  "objectives": [
+    "Nối thông tin xác định về đồ vật hoặc sự vật.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "relative-which-r1",
+      "title": "Which chỉ vật",
+      "explanationVi": "Which có thể làm chủ ngữ thay cho vật trong mệnh đề quan hệ.",
+      "pattern": "the machine which makes coffee",
+      "examples": [
+        {
+          "text": "The machine which makes coffee is broken.",
+          "translation": "Máy pha cà phê bị hỏng."
+        },
+        {
+          "text": "I bought a lamp which uses little energy.",
+          "translation": "Tôi mua đèn dùng ít điện."
+        }
+      ],
+      "pitfalls": [
+        "That cũng đúng trong nhiều mệnh đề xác định; bài không đặt hai lựa chọn cùng đúng."
+      ]
+    },
+    {
+      "id": "relative-which-r2",
+      "title": "Không lặp chủ ngữ",
+      "explanationVi": "Which đã làm chủ ngữ nên không thêm it/they ngay sau; động từ chia theo danh từ.",
+      "pattern": "a tool which helps; tools which help",
+      "examples": [
+        {
+          "text": "The camera which takes these photos is old.",
+          "translation": "Máy chụp ảnh này đã cũ."
+        },
+        {
+          "text": "The trains which stop here are local trains.",
+          "translation": "Tàu dừng đây là tàu địa phương."
+        }
+      ],
+      "pitfalls": [
+        "Không viết the machine which it makes coffee."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "relative-who"
+  ]
+}

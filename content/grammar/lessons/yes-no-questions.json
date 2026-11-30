@@ -1,0 +1,59 @@
+{
+  "id": "yes-no-questions",
+  "topicId": "questions",
+  "title": "Câu hỏi Yes/No và trả lời ngắn",
+  "englishTitle": "Yes/no questions",
+  "description": "Chọn trợ động từ và trả lời nhất quán với câu hỏi.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Chọn trợ động từ và trả lời nhất quán với câu hỏi.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "yes-no-questions-r1",
+      "title": "Chọn trợ động từ",
+      "explanationVi": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ.",
+      "pattern": "Is she ...? Does she work ...?",
+      "examples": [
+        {
+          "text": "Are you ready?",
+          "translation": "Bạn sẵn sàng chưa?"
+        },
+        {
+          "text": "Does she work on Saturdays?",
+          "translation": "Cô ấy làm thứ Bảy không?"
+        }
+      ],
+      "pitfalls": [
+        "Sau does/did, động từ chính về nguyên mẫu."
+      ]
+    },
+    {
+      "id": "yes-no-questions-r2",
+      "title": "Trả lời ngắn",
+      "explanationVi": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp.",
+      "pattern": "Yes, she does; No, they aren’t",
+      "examples": [
+        {
+          "text": "Does she drive? Yes, she does.",
+          "translation": "Cô ấy lái xe không? Có."
+        },
+        {
+          "text": "Are they busy? No, they aren't.",
+          "translation": "Họ bận không? Không."
+        }
+      ],
+      "pitfalls": [
+        "Không trả lời bằng is cho câu hỏi bắt đầu Does."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "present-be",
+    "present-simple-verbs",
+    "past-simple"
+  ]
+}

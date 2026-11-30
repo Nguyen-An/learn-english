@@ -1,0 +1,59 @@
+{
+  "id": "quantity-review",
+  "topicId": "determiners-quantity",
+  "title": "Tổng hợp chỉ định và số lượng",
+  "englishTitle": "Determiners in context",
+  "description": "Kết hợp khoảng cách, số lượng và loại danh từ.",
+  "level": "A1",
+  "order": 4,
+  "objectives": [
+    "Kết hợp khoảng cách, số lượng và loại danh từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "quantity-review-r1",
+      "title": "Chỉ vật cụ thể",
+      "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách.",
+      "pattern": "this is; these are",
+      "examples": [
+        {
+          "text": "These documents here need signing.",
+          "translation": "Những tài liệu này cần ký."
+        },
+        {
+          "text": "That island in the distance is uninhabited.",
+          "translation": "Hòn đảo xa kia không có người ở."
+        }
+      ],
+      "pitfalls": [
+        "Hãy đọc dấu hiệu gần/xa trong ngữ cảnh."
+      ]
+    },
+    {
+      "id": "quantity-review-r2",
+      "title": "Lượng trong ngữ cảnh",
+      "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu.",
+      "pattern": "many apples; a little juice",
+      "examples": [
+        {
+          "text": "How many bottles are in the fridge?",
+          "translation": "Có bao nhiêu chai trong tủ lạnh?"
+        },
+        {
+          "text": "We don't have much flour.",
+          "translation": "Chúng tôi không có nhiều bột."
+        }
+      ],
+      "pitfalls": [
+        "Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "some-any",
+    "much-many",
+    "few-little"
+  ]
+}

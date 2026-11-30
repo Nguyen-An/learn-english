@@ -1,0 +1,55 @@
+{
+  "id": "word-order",
+  "topicId": "basic-sentences",
+  "title": "Trật tự từ trong câu",
+  "englishTitle": "Basic word order",
+  "description": "Đặt chủ ngữ, động từ, tân ngữ và bổ ngữ đúng vị trí.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Đặt chủ ngữ, động từ, tân ngữ và bổ ngữ đúng vị trí.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "word-order-r1",
+      "title": "Chủ ngữ – động từ – tân ngữ",
+      "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+      "pattern": "S + V + O",
+      "examples": [
+        {
+          "text": "She reads the newspaper every morning.",
+          "translation": "Cô ấy đọc báo mỗi sáng."
+        },
+        {
+          "text": "They play football after school.",
+          "translation": "Họ chơi bóng sau giờ học."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng trật tự câu hỏi trong câu khẳng định."
+      ]
+    },
+    {
+      "id": "word-order-r2",
+      "title": "Be và bổ ngữ",
+      "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+      "pattern": "S + be + adjective; adjective + noun",
+      "examples": [
+        {
+          "text": "She is happy.",
+          "translation": "Cô ấy vui."
+        },
+        {
+          "text": "He bought a red car.",
+          "translation": "Anh ấy mua xe đỏ."
+        }
+      ],
+      "pitfalls": [
+        "Không đặt tính từ sau danh từ trong các cụm cơ bản này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

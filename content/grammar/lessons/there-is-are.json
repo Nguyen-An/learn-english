@@ -1,0 +1,55 @@
+{
+  "id": "there-is-are",
+  "topicId": "basic-sentences",
+  "title": "There is và there are",
+  "englishTitle": "Existence",
+  "description": "Nói có gì ở đâu, đặt câu hỏi và phủ định.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Nói có gì ở đâu, đặt câu hỏi và phủ định.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "there-is-are-r1",
+      "title": "Số ít và số nhiều",
+      "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều.",
+      "pattern": "There is a ...; There are two ...",
+      "examples": [
+        {
+          "text": "There is a café near the station.",
+          "translation": "Có quán cà phê gần ga."
+        },
+        {
+          "text": "There are two windows in this room.",
+          "translation": "Có hai cửa sổ trong phòng."
+        }
+      ],
+      "pitfalls": [
+        "Trong bài cơ bản dùng there are với danh từ số nhiều."
+      ]
+    },
+    {
+      "id": "there-is-are-r2",
+      "title": "Câu hỏi và phủ định",
+      "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định.",
+      "pattern": "Is there ...? There isn’t ...",
+      "examples": [
+        {
+          "text": "Is there a bank on this street?",
+          "translation": "Có ngân hàng trên phố này không?"
+        },
+        {
+          "text": "Are there any towels in the bathroom?",
+          "translation": "Có khăn nào trong phòng tắm không?"
+        }
+      ],
+      "pitfalls": [
+        "There không phải chủ ngữ chỉ người như he/she."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

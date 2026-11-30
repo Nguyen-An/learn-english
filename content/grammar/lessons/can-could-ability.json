@@ -1,0 +1,55 @@
+{
+  "id": "can-could-ability",
+  "topicId": "modals",
+  "title": "Can và could: khả năng",
+  "englishTitle": "Ability",
+  "description": "Nói về khả năng hiện tại và khả năng chung trong quá khứ.",
+  "level": "A2",
+  "order": 0,
+  "objectives": [
+    "Nói về khả năng hiện tại và khả năng chung trong quá khứ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "can-could-ability-r1",
+      "title": "Can ở hiện tại",
+      "explanationVi": "Can + nguyên mẫu diễn tả khả năng; can’t phủ định. Không thêm s theo ngôi.",
+      "pattern": "S + can/can’t + V",
+      "examples": [
+        {
+          "text": "She can swim very well.",
+          "translation": "Cô ấy bơi rất giỏi."
+        },
+        {
+          "text": "He can speak three languages.",
+          "translation": "Anh ấy nói được ba ngôn ngữ."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng can to hoặc cans."
+      ]
+    },
+    {
+      "id": "can-could-ability-r2",
+      "title": "Could ở quá khứ",
+      "explanationVi": "Could diễn tả khả năng chung trong quá khứ; couldn’t diễn tả không có khả năng.",
+      "pattern": "When I was young, I could ...",
+      "examples": [
+        {
+          "text": "When I was five, I could read simple books.",
+          "translation": "Lúc năm tuổi tôi đã biết đọc sách đơn giản."
+        },
+        {
+          "text": "My grandfather could run fast when he was young.",
+          "translation": "Ông tôi chạy nhanh khi còn trẻ."
+        }
+      ],
+      "pitfalls": [
+        "Bài này không dùng could để khẳng định một thành công cụ thể đã hoàn thành."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

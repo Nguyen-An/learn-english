@@ -1,0 +1,74 @@
+{
+  "id": "countable-nouns",
+  "topicId": "nouns-articles",
+  "title": "Đếm được hay không đếm được?",
+  "englishTitle": "Countable and uncountable nouns",
+  "description": "Phân biệt danh từ đếm được, chất liệu và đơn vị đo.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Phân biệt danh từ đếm được, chất liệu và đơn vị đo.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "countable-nouns-r1",
+      "title": "Danh từ đếm được",
+      "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm.",
+      "pattern": "a cup; two cups",
+      "examples": [
+        {
+          "text": "There are three eggs in the bowl.",
+          "translation": "Có ba quả trứng trong bát."
+        },
+        {
+          "text": "I need a spoon.",
+          "translation": "Tôi cần một chiếc thìa."
+        }
+      ],
+      "pitfalls": [
+        "Không bỏ danh từ về số ít sau số lớn hơn một."
+      ]
+    },
+    {
+      "id": "countable-nouns-r2",
+      "title": "Danh từ không đếm được",
+      "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này.",
+      "pattern": "some water; some advice",
+      "examples": [
+        {
+          "text": "Could I have some water?",
+          "translation": "Cho tôi xin ít nước được không?"
+        },
+        {
+          "text": "This information is useful.",
+          "translation": "Thông tin này hữu ích."
+        }
+      ],
+      "pitfalls": [
+        "Không nói an advice hoặc informations."
+      ]
+    },
+    {
+      "id": "countable-nouns-r3",
+      "title": "Đơn vị đo",
+      "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng.",
+      "pattern": "a bottle of water",
+      "examples": [
+        {
+          "text": "I bought two bottles of milk.",
+          "translation": "Tôi mua hai chai sữa."
+        },
+        {
+          "text": "Please bring a piece of paper.",
+          "translation": "Hãy mang một tờ giấy."
+        }
+      ],
+      "pitfalls": [
+        "Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

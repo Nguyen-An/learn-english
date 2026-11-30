@@ -1,0 +1,76 @@
+{
+  "id": "articles-a-an",
+  "topicId": "nouns-articles",
+  "title": "Chọn a hay an?",
+  "englishTitle": "Indefinite articles",
+  "description": "Chọn mạo từ theo âm đầu của danh từ hoặc cụm tính từ.",
+  "level": "A1",
+  "order": 2,
+  "objectives": [
+    "Chọn mạo từ theo âm đầu của danh từ hoặc cụm tính từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "articles-a-an-r1",
+      "title": "Âm phụ âm",
+      "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/.",
+      "pattern": "a + âm phụ âm",
+      "examples": [
+        {
+          "text": "He is a teacher.",
+          "translation": "Anh ấy là giáo viên."
+        },
+        {
+          "text": "She studies at a university.",
+          "translation": "Cô ấy học ở một trường đại học."
+        }
+      ],
+      "pitfalls": [
+        "Chọn theo âm, không chỉ theo chữ cái."
+      ]
+    },
+    {
+      "id": "articles-a-an-r2",
+      "title": "Âm nguyên âm",
+      "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm.",
+      "pattern": "an + âm nguyên âm",
+      "examples": [
+        {
+          "text": "Wait for an hour.",
+          "translation": "Hãy đợi một giờ."
+        },
+        {
+          "text": "She ate an orange.",
+          "translation": "Cô ấy ăn một quả cam."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng a trước hour trong cách phát âm thông thường."
+      ]
+    },
+    {
+      "id": "articles-a-an-r3",
+      "title": "Một đối tượng chưa xác định",
+      "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định.",
+      "pattern": "a/an + adjective + singular noun",
+      "examples": [
+        {
+          "text": "I bought a red umbrella.",
+          "translation": "Tôi mua một chiếc ô đỏ."
+        },
+        {
+          "text": "She has an old bicycle.",
+          "translation": "Cô ấy có một chiếc xe đạp cũ."
+        }
+      ],
+      "pitfalls": [
+        "Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "countable-nouns"
+  ]
+}

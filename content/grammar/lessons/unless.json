@@ -1,0 +1,57 @@
+{
+  "id": "unless",
+  "topicId": "conditionals",
+  "title": "Điều kiện với unless",
+  "englishTitle": "Unless",
+  "description": "Dùng unless với nghĩa if ... not trong ngữ cảnh phù hợp.",
+  "level": "B1",
+  "order": 3,
+  "objectives": [
+    "Dùng unless với nghĩa if ... not trong ngữ cảnh phù hợp.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "unless-r1",
+      "title": "Unless nghĩa là nếu không",
+      "explanationVi": "Unless thường tương đương if ... not. Dùng hiện tại đơn sau unless khi nói điều kiện tương lai.",
+      "pattern": "Unless you hurry, you’ll be late.",
+      "examples": [
+        {
+          "text": "Unless you hurry, you'll miss the flight.",
+          "translation": "Nếu bạn không vội, bạn sẽ lỡ chuyến bay."
+        },
+        {
+          "text": "We won't go out unless the rain stops.",
+          "translation": "Chúng tôi không ra ngoài trừ khi mưa tạnh."
+        }
+      ],
+      "pitfalls": [
+        "Không tự thêm phủ định sau unless nếu sẽ làm đổi nghĩa dự định."
+      ]
+    },
+    {
+      "id": "unless-r2",
+      "title": "Đổi if not sang unless",
+      "explanationVi": "Đổi if ... not thành unless bằng cách bỏ phủ định tương ứng.",
+      "pattern": "if you don’t pay → unless you pay",
+      "examples": [
+        {
+          "text": "If you don't book = unless you book.",
+          "translation": "Nếu bạn không đặt chỗ = trừ khi bạn đặt."
+        },
+        {
+          "text": "If she doesn't help = unless she helps.",
+          "translation": "Nếu cô ấy không giúp = trừ khi cô ấy giúp."
+        }
+      ],
+      "pitfalls": [
+        "Giữ nguyên ý nghĩa của cả câu khi đổi."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "first-conditional"
+  ]
+}

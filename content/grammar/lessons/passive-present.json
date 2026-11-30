@@ -1,0 +1,58 @@
+{
+  "id": "passive-present",
+  "topicId": "passive",
+  "title": "Bị động hiện tại đơn",
+  "englishTitle": "Present simple passive",
+  "description": "Dùng am/is/are + V3 để mô tả quy trình và hoạt động.",
+  "level": "B1",
+  "order": 0,
+  "objectives": [
+    "Dùng am/is/are + V3 để mô tả quy trình và hoạt động.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "passive-present-r1",
+      "title": "Be theo chủ ngữ",
+      "explanationVi": "Hiện tại đơn bị động dùng am/is/are + quá khứ phân từ.",
+      "pattern": "The room is cleaned.",
+      "examples": [
+        {
+          "text": "English is spoken in many countries.",
+          "translation": "Tiếng Anh được nói ở nhiều quốc gia."
+        },
+        {
+          "text": "The rooms are cleaned every day.",
+          "translation": "Phòng được dọn mỗi ngày."
+        }
+      ],
+      "pitfalls": [
+        "Động từ be chia theo đối tượng nhận hành động."
+      ]
+    },
+    {
+      "id": "passive-present-r2",
+      "title": "Quá khứ phân từ",
+      "explanationVi": "Sau be bị động dùng V3: make → made, write → written, grow → grown.",
+      "pattern": "is made; are written",
+      "examples": [
+        {
+          "text": "The letters are written in English.",
+          "translation": "Thư được viết bằng tiếng Anh."
+        },
+        {
+          "text": "Rice is grown in this region.",
+          "translation": "Lúa được trồng ở vùng này."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng nguyên mẫu hoặc V-ing cho dạng bị động đơn này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "present-be",
+    "present-perfect"
+  ]
+}

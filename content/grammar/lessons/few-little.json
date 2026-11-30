@@ -1,0 +1,55 @@
+{
+  "id": "few-little",
+  "topicId": "determiners-quantity",
+  "title": "A few, a little, few, little",
+  "englishTitle": "Small quantities",
+  "description": "Phân biệt một ít đủ dùng và rất ít gần như không có.",
+  "level": "A1",
+  "order": 3,
+  "objectives": [
+    "Phân biệt một ít đủ dùng và rất ít gần như không có.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "few-little-r1",
+      "title": "A few và a little",
+      "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được.",
+      "pattern": "a few eggs; a little milk",
+      "examples": [
+        {
+          "text": "We have a few eggs left.",
+          "translation": "Chúng tôi còn vài quả trứng."
+        },
+        {
+          "text": "Add a little salt.",
+          "translation": "Thêm một ít muối."
+        }
+      ],
+      "pitfalls": [
+        "A few không đi với danh từ chỉ chất như milk."
+      ]
+    },
+    {
+      "id": "few-little-r2",
+      "title": "Few và little nhấn mạnh sự thiếu",
+      "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc.",
+      "pattern": "few opportunities; little hope",
+      "examples": [
+        {
+          "text": "There are few jobs here, so finding work is hard.",
+          "translation": "Ở đây ít việc nên tìm việc rất khó."
+        },
+        {
+          "text": "We have little time, so hurry.",
+          "translation": "Chúng ta có ít thời gian nên hãy nhanh lên."
+        }
+      ],
+      "pitfalls": [
+        "Few dùng với số nhiều; little dùng với không đếm được."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

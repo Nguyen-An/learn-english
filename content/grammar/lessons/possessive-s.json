@@ -1,0 +1,55 @@
+{
+  "id": "possessive-s",
+  "topicId": "pronouns-ownership",
+  "title": "Sở hữu cách với dấu nháy",
+  "englishTitle": "Possessive apostrophes",
+  "description": "Phân biệt sở hữu số ít, số nhiều và of.",
+  "level": "A1",
+  "order": 3,
+  "objectives": [
+    "Phân biệt sở hữu số ít, số nhiều và of.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "possessive-s-r1",
+      "title": "Một người sở hữu",
+      "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s.",
+      "pattern": "the girl’s hat; children’s books",
+      "examples": [
+        {
+          "text": "This is my sister's room.",
+          "translation": "Đây là phòng của chị tôi."
+        },
+        {
+          "text": "The child's toy is broken.",
+          "translation": "Đồ chơi của đứa trẻ bị hỏng."
+        }
+      ],
+      "pitfalls": [
+        "Không nhầm sở hữu với danh từ số nhiều."
+      ]
+    },
+    {
+      "id": "possessive-s-r2",
+      "title": "Nhiều người sở hữu",
+      "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật.",
+      "pattern": "the teachers’ room; the roof of the house",
+      "examples": [
+        {
+          "text": "Both teachers share the teachers' room.",
+          "translation": "Hai giáo viên dùng chung phòng giáo viên."
+        },
+        {
+          "text": "The two boys left their bags in the boys' bedroom.",
+          "translation": "Hai cậu bé để túi trong phòng của họ."
+        }
+      ],
+      "pitfalls": [
+        "The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

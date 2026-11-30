@@ -1,0 +1,55 @@
+{
+  "id": "frequency-adverbs",
+  "topicId": "adjectives-adverbs",
+  "title": "Trạng từ tần suất",
+  "englishTitle": "Frequency adverbs",
+  "description": "Đặt always/usually/often/never đúng vị trí.",
+  "level": "A2",
+  "order": 2,
+  "objectives": [
+    "Đặt always/usually/often/never đúng vị trí.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "frequency-adverbs-r1",
+      "title": "Trước động từ thường",
+      "explanationVi": "Trạng từ tần suất thường đứng trước động từ thường.",
+      "pattern": "S + often + V",
+      "examples": [
+        {
+          "text": "She often reads before bed.",
+          "translation": "Cô ấy thường đọc trước khi ngủ."
+        },
+        {
+          "text": "He usually walks to work.",
+          "translation": "Anh ấy thường đi bộ đi làm."
+        }
+      ],
+      "pitfalls": [
+        "Không đặt trạng từ giữa động từ và tân ngữ trong các câu này."
+      ]
+    },
+    {
+      "id": "frequency-adverbs-r2",
+      "title": "Sau be và nghĩa tần suất",
+      "explanationVi": "Trạng từ tần suất thường đứng sau be. Never đã mang nghĩa phủ định.",
+      "pattern": "S + be + always + ...",
+      "examples": [
+        {
+          "text": "She is always on time.",
+          "translation": "Cô ấy luôn đúng giờ."
+        },
+        {
+          "text": "They are usually busy on Mondays.",
+          "translation": "Họ thường bận thứ Hai."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng don’t never để diễn đạt không bao giờ trong tiếng Anh chuẩn của bài."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

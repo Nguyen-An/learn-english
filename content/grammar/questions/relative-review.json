@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "relative-review-r1-q1-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-d88291b1e7a4e286",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The driver _____ took us home was friendly.",
+    "options": [
+      {
+        "id": "relative-review-r1-q1-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q1-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q1-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q1-o0",
+    "completedSentence": "The driver who took us home was friendly."
+  },
+  {
+    "id": "relative-review-r1-q1-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-d88291b1e7a4e286",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tài xế đưa chúng tôi về thân thiện.",
+    "options": [
+      {
+        "id": "relative-review-r1-q1-s0",
+        "text": "The driver who took us home was friendly."
+      },
+      {
+        "id": "relative-review-r1-q1-s1",
+        "text": "The driver which took us home was friendly."
+      },
+      {
+        "id": "relative-review-r1-q1-s2",
+        "text": "The driver where took us home was friendly."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q1-s0",
+    "completedSentence": "The driver who took us home was friendly."
+  },
+  {
+    "id": "relative-review-r1-q1-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-d88291b1e7a4e286",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Tài xế đưa chúng tôi về thân thiện.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q1-t0",
+        "text": "The driver"
+      },
+      {
+        "id": "relative-review-r1-q1-t1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q1-t2",
+        "text": "took us home was friendly"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q1-t0",
+        "relative-review-r1-q1-t1",
+        "relative-review-r1-q1-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q1-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-d88291b1e7a4e286",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The driver which took us home was friendly.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q1-before",
+        "text": "The driver "
+      },
+      {
+        "id": "relative-review-r1-q1-error",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q1-after",
+        "text": " took us home was friendly."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q1-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q1-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q1-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q1-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q1-o0",
+    "completedSentence": "The driver who took us home was friendly."
+  },
+  {
+    "id": "relative-review-r1-q2-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-f6dbf2ab8fbb22c3",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The train _____ leaves at six is direct.",
+    "options": [
+      {
+        "id": "relative-review-r1-q2-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q2-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q2-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q2-o0",
+    "completedSentence": "The train which leaves at six is direct."
+  },
+  {
+    "id": "relative-review-r1-q2-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-f6dbf2ab8fbb22c3",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tàu rời lúc sáu giờ đi thẳng.",
+    "options": [
+      {
+        "id": "relative-review-r1-q2-s0",
+        "text": "The train which leaves at six is direct."
+      },
+      {
+        "id": "relative-review-r1-q2-s1",
+        "text": "The train who leaves at six is direct."
+      },
+      {
+        "id": "relative-review-r1-q2-s2",
+        "text": "The train where leaves at six is direct."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q2-s0",
+    "completedSentence": "The train which leaves at six is direct."
+  },
+  {
+    "id": "relative-review-r1-q2-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-f6dbf2ab8fbb22c3",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Tàu rời lúc sáu giờ đi thẳng.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q2-t0",
+        "text": "The train"
+      },
+      {
+        "id": "relative-review-r1-q2-t1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q2-t2",
+        "text": "leaves at six is direct"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q2-t0",
+        "relative-review-r1-q2-t1",
+        "relative-review-r1-q2-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q2-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-f6dbf2ab8fbb22c3",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The train who leaves at six is direct.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q2-before",
+        "text": "The train "
+      },
+      {
+        "id": "relative-review-r1-q2-error",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q2-after",
+        "text": " leaves at six is direct."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q2-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q2-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q2-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q2-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q2-o0",
+    "completedSentence": "The train which leaves at six is direct."
+  },
+  {
+    "id": "relative-review-r1-q3-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-48dcdfba5912d8c1",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The chef _____ cooked dinner thanked us.",
+    "options": [
+      {
+        "id": "relative-review-r1-q3-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q3-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q3-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q3-o0",
+    "completedSentence": "The chef who cooked dinner thanked us."
+  },
+  {
+    "id": "relative-review-r1-q3-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-48dcdfba5912d8c1",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Đầu bếp nấu bữa tối cảm ơn chúng tôi.",
+    "options": [
+      {
+        "id": "relative-review-r1-q3-s0",
+        "text": "The chef who cooked dinner thanked us."
+      },
+      {
+        "id": "relative-review-r1-q3-s1",
+        "text": "The chef which cooked dinner thanked us."
+      },
+      {
+        "id": "relative-review-r1-q3-s2",
+        "text": "The chef where cooked dinner thanked us."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q3-s0",
+    "completedSentence": "The chef who cooked dinner thanked us."
+  },
+  {
+    "id": "relative-review-r1-q3-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-48dcdfba5912d8c1",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Đầu bếp nấu bữa tối cảm ơn chúng tôi.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q3-t0",
+        "text": "The chef"
+      },
+      {
+        "id": "relative-review-r1-q3-t1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q3-t2",
+        "text": "cooked dinner thanked us"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q3-t0",
+        "relative-review-r1-q3-t1",
+        "relative-review-r1-q3-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q3-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-48dcdfba5912d8c1",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The chef which cooked dinner thanked us.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q3-before",
+        "text": "The chef "
+      },
+      {
+        "id": "relative-review-r1-q3-error",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q3-after",
+        "text": " cooked dinner thanked us."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q3-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q3-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q3-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q3-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q3-o0",
+    "completedSentence": "The chef who cooked dinner thanked us."
+  },
+  {
+    "id": "relative-review-r1-q4-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-54dfd3c67a0e8d96",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The museum _____ opens on Sundays is free.",
+    "options": [
+      {
+        "id": "relative-review-r1-q4-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q4-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q4-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q4-o0",
+    "completedSentence": "The museum which opens on Sundays is free."
+  },
+  {
+    "id": "relative-review-r1-q4-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-54dfd3c67a0e8d96",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bảo tàng mở Chủ nhật miễn phí.",
+    "options": [
+      {
+        "id": "relative-review-r1-q4-s0",
+        "text": "The museum which opens on Sundays is free."
+      },
+      {
+        "id": "relative-review-r1-q4-s1",
+        "text": "The museum who opens on Sundays is free."
+      },
+      {
+        "id": "relative-review-r1-q4-s2",
+        "text": "The museum where opens on Sundays is free."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q4-s0",
+    "completedSentence": "The museum which opens on Sundays is free."
+  },
+  {
+    "id": "relative-review-r1-q4-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-54dfd3c67a0e8d96",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Bảo tàng mở Chủ nhật miễn phí.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q4-t0",
+        "text": "The museum"
+      },
+      {
+        "id": "relative-review-r1-q4-t1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q4-t2",
+        "text": "opens on Sundays is free"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q4-t0",
+        "relative-review-r1-q4-t1",
+        "relative-review-r1-q4-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q4-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-54dfd3c67a0e8d96",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The museum who opens on Sundays is free.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q4-before",
+        "text": "The museum "
+      },
+      {
+        "id": "relative-review-r1-q4-error",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q4-after",
+        "text": " opens on Sundays is free."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q4-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q4-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q4-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q4-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q4-o0",
+    "completedSentence": "The museum which opens on Sundays is free."
+  },
+  {
+    "id": "relative-review-r1-q5-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-6f1e78204712b71a",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The guest _____ arrived first brought flowers.",
+    "options": [
+      {
+        "id": "relative-review-r1-q5-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q5-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q5-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q5-o0",
+    "completedSentence": "The guest who arrived first brought flowers."
+  },
+  {
+    "id": "relative-review-r1-q5-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-6f1e78204712b71a",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Khách đến đầu mang hoa.",
+    "options": [
+      {
+        "id": "relative-review-r1-q5-s0",
+        "text": "The guest who arrived first brought flowers."
+      },
+      {
+        "id": "relative-review-r1-q5-s1",
+        "text": "The guest which arrived first brought flowers."
+      },
+      {
+        "id": "relative-review-r1-q5-s2",
+        "text": "The guest where arrived first brought flowers."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q5-s0",
+    "completedSentence": "The guest who arrived first brought flowers."
+  },
+  {
+    "id": "relative-review-r1-q5-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-6f1e78204712b71a",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Khách đến đầu mang hoa.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q5-t0",
+        "text": "The guest"
+      },
+      {
+        "id": "relative-review-r1-q5-t1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q5-t2",
+        "text": "arrived first brought flowers"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q5-t0",
+        "relative-review-r1-q5-t1",
+        "relative-review-r1-q5-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q5-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-6f1e78204712b71a",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The guest which arrived first brought flowers.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q5-before",
+        "text": "The guest "
+      },
+      {
+        "id": "relative-review-r1-q5-error",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q5-after",
+        "text": " arrived first brought flowers."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q5-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q5-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q5-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q5-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q5-o0",
+    "completedSentence": "The guest who arrived first brought flowers."
+  },
+  {
+    "id": "relative-review-r1-q6-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-8a3647b99070dfd3",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The bridge _____ crosses the river is old.",
+    "options": [
+      {
+        "id": "relative-review-r1-q6-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q6-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q6-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q6-o0",
+    "completedSentence": "The bridge which crosses the river is old."
+  },
+  {
+    "id": "relative-review-r1-q6-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-8a3647b99070dfd3",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cầu bắc qua sông đã cũ.",
+    "options": [
+      {
+        "id": "relative-review-r1-q6-s0",
+        "text": "The bridge which crosses the river is old."
+      },
+      {
+        "id": "relative-review-r1-q6-s1",
+        "text": "The bridge who crosses the river is old."
+      },
+      {
+        "id": "relative-review-r1-q6-s2",
+        "text": "The bridge where crosses the river is old."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q6-s0",
+    "completedSentence": "The bridge which crosses the river is old."
+  },
+  {
+    "id": "relative-review-r1-q6-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-8a3647b99070dfd3",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cầu bắc qua sông đã cũ.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q6-t0",
+        "text": "The bridge"
+      },
+      {
+        "id": "relative-review-r1-q6-t1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q6-t2",
+        "text": "crosses the river is old"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q6-t0",
+        "relative-review-r1-q6-t1",
+        "relative-review-r1-q6-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q6-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-8a3647b99070dfd3",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The bridge who crosses the river is old.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q6-before",
+        "text": "The bridge "
+      },
+      {
+        "id": "relative-review-r1-q6-error",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q6-after",
+        "text": " crosses the river is old."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q6-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q6-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q6-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q6-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q6-o0",
+    "completedSentence": "The bridge which crosses the river is old."
+  },
+  {
+    "id": "relative-review-r1-q7-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-3daf24cc90003dc2",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The pilot _____ landed the plane was calm.",
+    "options": [
+      {
+        "id": "relative-review-r1-q7-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q7-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q7-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q7-o0",
+    "completedSentence": "The pilot who landed the plane was calm."
+  },
+  {
+    "id": "relative-review-r1-q7-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-3daf24cc90003dc2",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Phi công hạ cánh máy bay bình tĩnh.",
+    "options": [
+      {
+        "id": "relative-review-r1-q7-s0",
+        "text": "The pilot who landed the plane was calm."
+      },
+      {
+        "id": "relative-review-r1-q7-s1",
+        "text": "The pilot which landed the plane was calm."
+      },
+      {
+        "id": "relative-review-r1-q7-s2",
+        "text": "The pilot where landed the plane was calm."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q7-s0",
+    "completedSentence": "The pilot who landed the plane was calm."
+  },
+  {
+    "id": "relative-review-r1-q7-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-3daf24cc90003dc2",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Phi công hạ cánh máy bay bình tĩnh.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q7-t0",
+        "text": "The pilot"
+      },
+      {
+        "id": "relative-review-r1-q7-t1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q7-t2",
+        "text": "landed the plane was calm"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q7-t0",
+        "relative-review-r1-q7-t1",
+        "relative-review-r1-q7-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q7-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-3daf24cc90003dc2",
+    "difficulty": 1,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The pilot which landed the plane was calm.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q7-before",
+        "text": "The pilot "
+      },
+      {
+        "id": "relative-review-r1-q7-error",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q7-after",
+        "text": " landed the plane was calm."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q7-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q7-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q7-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q7-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q7-o0",
+    "completedSentence": "The pilot who landed the plane was calm."
+  },
+  {
+    "id": "relative-review-r1-q8-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-e77a92f1885479de",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The phone _____ has the cracked screen is mine.",
+    "options": [
+      {
+        "id": "relative-review-r1-q8-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q8-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q8-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q8-o0",
+    "completedSentence": "The phone which has the cracked screen is mine."
+  },
+  {
+    "id": "relative-review-r1-q8-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-e77a92f1885479de",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Điện thoại có màn hình nứt là của tôi.",
+    "options": [
+      {
+        "id": "relative-review-r1-q8-s0",
+        "text": "The phone which has the cracked screen is mine."
+      },
+      {
+        "id": "relative-review-r1-q8-s1",
+        "text": "The phone who has the cracked screen is mine."
+      },
+      {
+        "id": "relative-review-r1-q8-s2",
+        "text": "The phone where has the cracked screen is mine."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q8-s0",
+    "completedSentence": "The phone which has the cracked screen is mine."
+  },
+  {
+    "id": "relative-review-r1-q8-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-e77a92f1885479de",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Điện thoại có màn hình nứt là của tôi.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q8-t0",
+        "text": "The phone"
+      },
+      {
+        "id": "relative-review-r1-q8-t1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q8-t2",
+        "text": "has the cracked screen is mine"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q8-t0",
+        "relative-review-r1-q8-t1",
+        "relative-review-r1-q8-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q8-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-e77a92f1885479de",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “which”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The phone who has the cracked screen is mine.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q8-before",
+        "text": "The phone "
+      },
+      {
+        "id": "relative-review-r1-q8-error",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q8-after",
+        "text": " has the cracked screen is mine."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q8-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q8-o0",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q8-o1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q8-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q8-o0",
+    "completedSentence": "The phone which has the cracked screen is mine."
+  },
+  {
+    "id": "relative-review-r1-q9-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-436cd20e96d46406",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "multiple-choice",
+    "prompt": "The musician _____ played the violin was excellent.",
+    "options": [
+      {
+        "id": "relative-review-r1-q9-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q9-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q9-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q9-o0",
+    "completedSentence": "The musician who played the violin was excellent."
+  },
+  {
+    "id": "relative-review-r1-q9-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-436cd20e96d46406",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Nhạc công chơi vĩ cầm rất giỏi.",
+    "options": [
+      {
+        "id": "relative-review-r1-q9-s0",
+        "text": "The musician who played the violin was excellent."
+      },
+      {
+        "id": "relative-review-r1-q9-s1",
+        "text": "The musician which played the violin was excellent."
+      },
+      {
+        "id": "relative-review-r1-q9-s2",
+        "text": "The musician where played the violin was excellent."
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q9-s0",
+    "completedSentence": "The musician who played the violin was excellent."
+  },
+  {
+    "id": "relative-review-r1-q9-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-436cd20e96d46406",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Nhạc công chơi vĩ cầm rất giỏi.",
+    "tokens": [
+      {
+        "id": "relative-review-r1-q9-t0",
+        "text": "The musician"
+      },
+      {
+        "id": "relative-review-r1-q9-t1",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q9-t2",
+        "text": "played the violin was excellent"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r1-q9-t0",
+        "relative-review-r1-q9-t1",
+        "relative-review-r1-q9-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r1-q9-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "context-436cd20e96d46406",
+    "difficulty": 3,
+    "explanationVi": "Who chỉ người, which chỉ vật; that có thể thay trong mệnh đề xác định. Trong câu này dùng “who”. Các lựa chọn được thiết kế để chỉ có một phương án hợp lệ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The musician which played the violin was excellent.",
+    "segments": [
+      {
+        "id": "relative-review-r1-q9-before",
+        "text": "The musician "
+      },
+      {
+        "id": "relative-review-r1-q9-error",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q9-after",
+        "text": " played the violin was excellent."
+      }
+    ],
+    "errorSegmentId": "relative-review-r1-q9-error",
+    "options": [
+      {
+        "id": "relative-review-r1-q9-o0",
+        "text": "who"
+      },
+      {
+        "id": "relative-review-r1-q9-o1",
+        "text": "which"
+      },
+      {
+        "id": "relative-review-r1-q9-o2",
+        "text": "where"
+      }
+    ],
+    "correctOptionId": "relative-review-r1-q9-o0",
+    "completedSentence": "The musician who played the violin was excellent."
+  },
+  {
+    "id": "relative-review-r2-q1-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-e90647d4510c53cf",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “knows”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The man who _____ the answer is here.",
+    "options": [
+      {
+        "id": "relative-review-r2-q1-o0",
+        "text": "knows"
+      },
+      {
+        "id": "relative-review-r2-q1-o1",
+        "text": "know"
+      },
+      {
+        "id": "relative-review-r2-q1-o2",
+        "text": "he knows"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q1-o0",
+    "completedSentence": "The man who knows the answer is here."
+  },
+  {
+    "id": "relative-review-r2-q1-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-e90647d4510c53cf",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “knows”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Người biết câu trả lời ở đây.",
+    "options": [
+      {
+        "id": "relative-review-r2-q1-s0",
+        "text": "The man who knows the answer is here."
+      },
+      {
+        "id": "relative-review-r2-q1-s1",
+        "text": "The man who know the answer is here."
+      },
+      {
+        "id": "relative-review-r2-q1-s2",
+        "text": "The man who he knows the answer is here."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q1-s0",
+    "completedSentence": "The man who knows the answer is here."
+  },
+  {
+    "id": "relative-review-r2-q1-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-e90647d4510c53cf",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “knows”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Người biết câu trả lời ở đây.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q1-t0",
+        "text": "The man who"
+      },
+      {
+        "id": "relative-review-r2-q1-t1",
+        "text": "knows"
+      },
+      {
+        "id": "relative-review-r2-q1-t2",
+        "text": "the answer is here"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q1-t0",
+        "relative-review-r2-q1-t1",
+        "relative-review-r2-q1-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q1-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-e90647d4510c53cf",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “knows”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The man who know the answer is here.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q1-before",
+        "text": "The man who "
+      },
+      {
+        "id": "relative-review-r2-q1-error",
+        "text": "know"
+      },
+      {
+        "id": "relative-review-r2-q1-after",
+        "text": " the answer is here."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q1-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q1-o0",
+        "text": "knows"
+      },
+      {
+        "id": "relative-review-r2-q1-o1",
+        "text": "know"
+      },
+      {
+        "id": "relative-review-r2-q1-o2",
+        "text": "he knows"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q1-o0",
+    "completedSentence": "The man who knows the answer is here."
+  },
+  {
+    "id": "relative-review-r2-q2-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-292267bc8aa31f51",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “grow”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The flowers which _____ by the gate are yellow.",
+    "options": [
+      {
+        "id": "relative-review-r2-q2-o0",
+        "text": "grow"
+      },
+      {
+        "id": "relative-review-r2-q2-o1",
+        "text": "grows"
+      },
+      {
+        "id": "relative-review-r2-q2-o2",
+        "text": "they grow"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q2-o0",
+    "completedSentence": "The flowers which grow by the gate are yellow."
+  },
+  {
+    "id": "relative-review-r2-q2-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-292267bc8aa31f51",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “grow”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hoa mọc cạnh cổng màu vàng.",
+    "options": [
+      {
+        "id": "relative-review-r2-q2-s0",
+        "text": "The flowers which grow by the gate are yellow."
+      },
+      {
+        "id": "relative-review-r2-q2-s1",
+        "text": "The flowers which grows by the gate are yellow."
+      },
+      {
+        "id": "relative-review-r2-q2-s2",
+        "text": "The flowers which they grow by the gate are yellow."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q2-s0",
+    "completedSentence": "The flowers which grow by the gate are yellow."
+  },
+  {
+    "id": "relative-review-r2-q2-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-292267bc8aa31f51",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “grow”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hoa mọc cạnh cổng màu vàng.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q2-t0",
+        "text": "The flowers which"
+      },
+      {
+        "id": "relative-review-r2-q2-t1",
+        "text": "grow"
+      },
+      {
+        "id": "relative-review-r2-q2-t2",
+        "text": "by the gate are yellow"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q2-t0",
+        "relative-review-r2-q2-t1",
+        "relative-review-r2-q2-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q2-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-292267bc8aa31f51",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “grow”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The flowers which grows by the gate are yellow.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q2-before",
+        "text": "The flowers which "
+      },
+      {
+        "id": "relative-review-r2-q2-error",
+        "text": "grows"
+      },
+      {
+        "id": "relative-review-r2-q2-after",
+        "text": " by the gate are yellow."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q2-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q2-o0",
+        "text": "grow"
+      },
+      {
+        "id": "relative-review-r2-q2-o1",
+        "text": "grows"
+      },
+      {
+        "id": "relative-review-r2-q2-o2",
+        "text": "they grow"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q2-o0",
+    "completedSentence": "The flowers which grow by the gate are yellow."
+  },
+  {
+    "id": "relative-review-r2-q3-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-7da5f8f3155b4957",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “won”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The student that _____ the scholarship is happy.",
+    "options": [
+      {
+        "id": "relative-review-r2-q3-o0",
+        "text": "won"
+      },
+      {
+        "id": "relative-review-r2-q3-o1",
+        "text": "she won"
+      },
+      {
+        "id": "relative-review-r2-q3-o2",
+        "text": "winning"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q3-o0",
+    "completedSentence": "The student that won the scholarship is happy."
+  },
+  {
+    "id": "relative-review-r2-q3-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-7da5f8f3155b4957",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “won”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Học sinh được học bổng rất vui.",
+    "options": [
+      {
+        "id": "relative-review-r2-q3-s0",
+        "text": "The student that won the scholarship is happy."
+      },
+      {
+        "id": "relative-review-r2-q3-s1",
+        "text": "The student that she won the scholarship is happy."
+      },
+      {
+        "id": "relative-review-r2-q3-s2",
+        "text": "The student that winning the scholarship is happy."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q3-s0",
+    "completedSentence": "The student that won the scholarship is happy."
+  },
+  {
+    "id": "relative-review-r2-q3-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-7da5f8f3155b4957",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “won”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Học sinh được học bổng rất vui.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q3-t0",
+        "text": "The student that"
+      },
+      {
+        "id": "relative-review-r2-q3-t1",
+        "text": "won"
+      },
+      {
+        "id": "relative-review-r2-q3-t2",
+        "text": "the scholarship is happy"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q3-t0",
+        "relative-review-r2-q3-t1",
+        "relative-review-r2-q3-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q3-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-7da5f8f3155b4957",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “won”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The student that she won the scholarship is happy.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q3-before",
+        "text": "The student that "
+      },
+      {
+        "id": "relative-review-r2-q3-error",
+        "text": "she won"
+      },
+      {
+        "id": "relative-review-r2-q3-after",
+        "text": " the scholarship is happy."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q3-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q3-o0",
+        "text": "won"
+      },
+      {
+        "id": "relative-review-r2-q3-o1",
+        "text": "she won"
+      },
+      {
+        "id": "relative-review-r2-q3-o2",
+        "text": "winning"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q3-o0",
+    "completedSentence": "The student that won the scholarship is happy."
+  },
+  {
+    "id": "relative-review-r2-q4-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-c8b71f08a1b2291c",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “sell”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The shops which _____ fruit open early.",
+    "options": [
+      {
+        "id": "relative-review-r2-q4-o0",
+        "text": "sell"
+      },
+      {
+        "id": "relative-review-r2-q4-o1",
+        "text": "sells"
+      },
+      {
+        "id": "relative-review-r2-q4-o2",
+        "text": "they sell"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q4-o0",
+    "completedSentence": "The shops which sell fruit open early."
+  },
+  {
+    "id": "relative-review-r2-q4-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-c8b71f08a1b2291c",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “sell”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cửa hàng bán trái cây mở sớm.",
+    "options": [
+      {
+        "id": "relative-review-r2-q4-s0",
+        "text": "The shops which sell fruit open early."
+      },
+      {
+        "id": "relative-review-r2-q4-s1",
+        "text": "The shops which sells fruit open early."
+      },
+      {
+        "id": "relative-review-r2-q4-s2",
+        "text": "The shops which they sell fruit open early."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q4-s0",
+    "completedSentence": "The shops which sell fruit open early."
+  },
+  {
+    "id": "relative-review-r2-q4-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-c8b71f08a1b2291c",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “sell”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cửa hàng bán trái cây mở sớm.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q4-t0",
+        "text": "The shops which"
+      },
+      {
+        "id": "relative-review-r2-q4-t1",
+        "text": "sell"
+      },
+      {
+        "id": "relative-review-r2-q4-t2",
+        "text": "fruit open early"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q4-t0",
+        "relative-review-r2-q4-t1",
+        "relative-review-r2-q4-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q4-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-c8b71f08a1b2291c",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “sell”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The shops which sells fruit open early.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q4-before",
+        "text": "The shops which "
+      },
+      {
+        "id": "relative-review-r2-q4-error",
+        "text": "sells"
+      },
+      {
+        "id": "relative-review-r2-q4-after",
+        "text": " fruit open early."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q4-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q4-o0",
+        "text": "sell"
+      },
+      {
+        "id": "relative-review-r2-q4-o1",
+        "text": "sells"
+      },
+      {
+        "id": "relative-review-r2-q4-o2",
+        "text": "they sell"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q4-o0",
+    "completedSentence": "The shops which sell fruit open early."
+  },
+  {
+    "id": "relative-review-r2-q5-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-036acbfe39231a2b",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “showed”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The guide who _____ us around was helpful.",
+    "options": [
+      {
+        "id": "relative-review-r2-q5-o0",
+        "text": "showed"
+      },
+      {
+        "id": "relative-review-r2-q5-o1",
+        "text": "he showed"
+      },
+      {
+        "id": "relative-review-r2-q5-o2",
+        "text": "showing"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q5-o0",
+    "completedSentence": "The guide who showed us around was helpful."
+  },
+  {
+    "id": "relative-review-r2-q5-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-036acbfe39231a2b",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “showed”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hướng dẫn viên đưa chúng tôi đi xem rất hữu ích.",
+    "options": [
+      {
+        "id": "relative-review-r2-q5-s0",
+        "text": "The guide who showed us around was helpful."
+      },
+      {
+        "id": "relative-review-r2-q5-s1",
+        "text": "The guide who he showed us around was helpful."
+      },
+      {
+        "id": "relative-review-r2-q5-s2",
+        "text": "The guide who showing us around was helpful."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q5-s0",
+    "completedSentence": "The guide who showed us around was helpful."
+  },
+  {
+    "id": "relative-review-r2-q5-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-036acbfe39231a2b",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “showed”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hướng dẫn viên đưa chúng tôi đi xem rất hữu ích.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q5-t0",
+        "text": "The guide who"
+      },
+      {
+        "id": "relative-review-r2-q5-t1",
+        "text": "showed"
+      },
+      {
+        "id": "relative-review-r2-q5-t2",
+        "text": "us around was helpful"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q5-t0",
+        "relative-review-r2-q5-t1",
+        "relative-review-r2-q5-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q5-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-036acbfe39231a2b",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “showed”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The guide who he showed us around was helpful.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q5-before",
+        "text": "The guide who "
+      },
+      {
+        "id": "relative-review-r2-q5-error",
+        "text": "he showed"
+      },
+      {
+        "id": "relative-review-r2-q5-after",
+        "text": " us around was helpful."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q5-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q5-o0",
+        "text": "showed"
+      },
+      {
+        "id": "relative-review-r2-q5-o1",
+        "text": "he showed"
+      },
+      {
+        "id": "relative-review-r2-q5-o2",
+        "text": "showing"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q5-o0",
+    "completedSentence": "The guide who showed us around was helpful."
+  },
+  {
+    "id": "relative-review-r2-q6-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-20dc227416213781",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “makes”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The machine that _____ ice is noisy.",
+    "options": [
+      {
+        "id": "relative-review-r2-q6-o0",
+        "text": "makes"
+      },
+      {
+        "id": "relative-review-r2-q6-o1",
+        "text": "make"
+      },
+      {
+        "id": "relative-review-r2-q6-o2",
+        "text": "it makes"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q6-o0",
+    "completedSentence": "The machine that makes ice is noisy."
+  },
+  {
+    "id": "relative-review-r2-q6-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-20dc227416213781",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “makes”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Máy làm đá ồn.",
+    "options": [
+      {
+        "id": "relative-review-r2-q6-s0",
+        "text": "The machine that makes ice is noisy."
+      },
+      {
+        "id": "relative-review-r2-q6-s1",
+        "text": "The machine that make ice is noisy."
+      },
+      {
+        "id": "relative-review-r2-q6-s2",
+        "text": "The machine that it makes ice is noisy."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q6-s0",
+    "completedSentence": "The machine that makes ice is noisy."
+  },
+  {
+    "id": "relative-review-r2-q6-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-20dc227416213781",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “makes”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Máy làm đá ồn.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q6-t0",
+        "text": "The machine that"
+      },
+      {
+        "id": "relative-review-r2-q6-t1",
+        "text": "makes"
+      },
+      {
+        "id": "relative-review-r2-q6-t2",
+        "text": "ice is noisy"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q6-t0",
+        "relative-review-r2-q6-t1",
+        "relative-review-r2-q6-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q6-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-20dc227416213781",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “makes”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The machine that make ice is noisy.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q6-before",
+        "text": "The machine that "
+      },
+      {
+        "id": "relative-review-r2-q6-error",
+        "text": "make"
+      },
+      {
+        "id": "relative-review-r2-q6-after",
+        "text": " ice is noisy."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q6-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q6-o0",
+        "text": "makes"
+      },
+      {
+        "id": "relative-review-r2-q6-o1",
+        "text": "make"
+      },
+      {
+        "id": "relative-review-r2-q6-o2",
+        "text": "it makes"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q6-o0",
+    "completedSentence": "The machine that makes ice is noisy."
+  },
+  {
+    "id": "relative-review-r2-q7-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-fa1e4ce380898d4a",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “need”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The computers that _____ repairs are in that room.",
+    "options": [
+      {
+        "id": "relative-review-r2-q7-o0",
+        "text": "need"
+      },
+      {
+        "id": "relative-review-r2-q7-o1",
+        "text": "needs"
+      },
+      {
+        "id": "relative-review-r2-q7-o2",
+        "text": "they need"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q7-o0",
+    "completedSentence": "The computers that need repairs are in that room."
+  },
+  {
+    "id": "relative-review-r2-q7-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-fa1e4ce380898d4a",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “need”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Máy tính cần sửa ở phòng kia.",
+    "options": [
+      {
+        "id": "relative-review-r2-q7-s0",
+        "text": "The computers that need repairs are in that room."
+      },
+      {
+        "id": "relative-review-r2-q7-s1",
+        "text": "The computers that needs repairs are in that room."
+      },
+      {
+        "id": "relative-review-r2-q7-s2",
+        "text": "The computers that they need repairs are in that room."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q7-s0",
+    "completedSentence": "The computers that need repairs are in that room."
+  },
+  {
+    "id": "relative-review-r2-q7-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-fa1e4ce380898d4a",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “need”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Máy tính cần sửa ở phòng kia.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q7-t0",
+        "text": "The computers that"
+      },
+      {
+        "id": "relative-review-r2-q7-t1",
+        "text": "need"
+      },
+      {
+        "id": "relative-review-r2-q7-t2",
+        "text": "repairs are in that room"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q7-t0",
+        "relative-review-r2-q7-t1",
+        "relative-review-r2-q7-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q7-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-fa1e4ce380898d4a",
+    "difficulty": 1,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “need”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The computers that needs repairs are in that room.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q7-before",
+        "text": "The computers that "
+      },
+      {
+        "id": "relative-review-r2-q7-error",
+        "text": "needs"
+      },
+      {
+        "id": "relative-review-r2-q7-after",
+        "text": " repairs are in that room."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q7-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q7-o0",
+        "text": "need"
+      },
+      {
+        "id": "relative-review-r2-q7-o1",
+        "text": "needs"
+      },
+      {
+        "id": "relative-review-r2-q7-o2",
+        "text": "they need"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q7-o0",
+    "completedSentence": "The computers that need repairs are in that room."
+  },
+  {
+    "id": "relative-review-r2-q8-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-5c9b5a4b153aec08",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “speaks”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The woman who _____ at the meeting is our director.",
+    "options": [
+      {
+        "id": "relative-review-r2-q8-o0",
+        "text": "speaks"
+      },
+      {
+        "id": "relative-review-r2-q8-o1",
+        "text": "speak"
+      },
+      {
+        "id": "relative-review-r2-q8-o2",
+        "text": "she speaks"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q8-o0",
+    "completedSentence": "The woman who speaks at the meeting is our director."
+  },
+  {
+    "id": "relative-review-r2-q8-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-5c9b5a4b153aec08",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “speaks”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Người phụ nữ phát biểu ở họp là giám đốc.",
+    "options": [
+      {
+        "id": "relative-review-r2-q8-s0",
+        "text": "The woman who speaks at the meeting is our director."
+      },
+      {
+        "id": "relative-review-r2-q8-s1",
+        "text": "The woman who speak at the meeting is our director."
+      },
+      {
+        "id": "relative-review-r2-q8-s2",
+        "text": "The woman who she speaks at the meeting is our director."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q8-s0",
+    "completedSentence": "The woman who speaks at the meeting is our director."
+  },
+  {
+    "id": "relative-review-r2-q8-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-5c9b5a4b153aec08",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “speaks”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Người phụ nữ phát biểu ở họp là giám đốc.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q8-t0",
+        "text": "The woman who"
+      },
+      {
+        "id": "relative-review-r2-q8-t1",
+        "text": "speaks"
+      },
+      {
+        "id": "relative-review-r2-q8-t2",
+        "text": "at the meeting is our director"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q8-t0",
+        "relative-review-r2-q8-t1",
+        "relative-review-r2-q8-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q8-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-5c9b5a4b153aec08",
+    "difficulty": 2,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “speaks”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The woman who speak at the meeting is our director.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q8-before",
+        "text": "The woman who "
+      },
+      {
+        "id": "relative-review-r2-q8-error",
+        "text": "speak"
+      },
+      {
+        "id": "relative-review-r2-q8-after",
+        "text": " at the meeting is our director."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q8-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q8-o0",
+        "text": "speaks"
+      },
+      {
+        "id": "relative-review-r2-q8-o1",
+        "text": "speak"
+      },
+      {
+        "id": "relative-review-r2-q8-o2",
+        "text": "she speaks"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q8-o0",
+    "completedSentence": "The woman who speaks at the meeting is our director."
+  },
+  {
+    "id": "relative-review-r2-q9-mc",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-39d3c67f15bb3791",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “cost”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "multiple-choice",
+    "prompt": "The shoes which _____ the most are handmade.",
+    "options": [
+      {
+        "id": "relative-review-r2-q9-o0",
+        "text": "cost"
+      },
+      {
+        "id": "relative-review-r2-q9-o1",
+        "text": "costs"
+      },
+      {
+        "id": "relative-review-r2-q9-o2",
+        "text": "they cost"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q9-o0",
+    "completedSentence": "The shoes which cost the most are handmade."
+  },
+  {
+    "id": "relative-review-r2-q9-choice",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-39d3c67f15bb3791",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “cost”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Giày đắt nhất làm thủ công.",
+    "options": [
+      {
+        "id": "relative-review-r2-q9-s0",
+        "text": "The shoes which cost the most are handmade."
+      },
+      {
+        "id": "relative-review-r2-q9-s1",
+        "text": "The shoes which costs the most are handmade."
+      },
+      {
+        "id": "relative-review-r2-q9-s2",
+        "text": "The shoes which they cost the most are handmade."
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q9-s0",
+    "completedSentence": "The shoes which cost the most are handmade."
+  },
+  {
+    "id": "relative-review-r2-q9-order",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-39d3c67f15bb3791",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “cost”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Giày đắt nhất làm thủ công.",
+    "tokens": [
+      {
+        "id": "relative-review-r2-q9-t0",
+        "text": "The shoes which"
+      },
+      {
+        "id": "relative-review-r2-q9-t1",
+        "text": "cost"
+      },
+      {
+        "id": "relative-review-r2-q9-t2",
+        "text": "the most are handmade"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "relative-review-r2-q9-t0",
+        "relative-review-r2-q9-t1",
+        "relative-review-r2-q9-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "relative-review-r2-q9-error",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r2",
+    "ruleId": "relative-review-r2",
+    "variantGroupId": "context-39d3c67f15bb3791",
+    "difficulty": 3,
+    "explanationVi": "Không lặp he/she/it/they khi đại từ quan hệ đã làm chủ ngữ. Trong câu này dùng “cost”. Kiểm tra số ít/số nhiều và thời gian khi chia động từ.",
+    "type": "error-correction",
+    "prompt": "Tìm và sửa một phần sai: The shoes which costs the most are handmade.",
+    "segments": [
+      {
+        "id": "relative-review-r2-q9-before",
+        "text": "The shoes which "
+      },
+      {
+        "id": "relative-review-r2-q9-error",
+        "text": "costs"
+      },
+      {
+        "id": "relative-review-r2-q9-after",
+        "text": " the most are handmade."
+      }
+    ],
+    "errorSegmentId": "relative-review-r2-q9-error",
+    "options": [
+      {
+        "id": "relative-review-r2-q9-o0",
+        "text": "cost"
+      },
+      {
+        "id": "relative-review-r2-q9-o1",
+        "text": "costs"
+      },
+      {
+        "id": "relative-review-r2-q9-o2",
+        "text": "they cost"
+      }
+    ],
+    "correctOptionId": "relative-review-r2-q9-o0",
+    "completedSentence": "The shoes which cost the most are handmade."
+  },
+  {
+    "id": "relative-review-extra1",
+    "lessonId": "relative-review",
+    "skillId": "relative-review-r1",
+    "ruleId": "relative-review-r1",
+    "variantGroupId": "relative-review-extra1",
+    "difficulty": 2,
+    "explanationVi": "Who chỉ người; which chỉ vật; nội dung định nghĩa giúp chọn vế phù hợp.",
+    "type": "pair-match",
+    "prompt": "Ghép định nghĩa dùng mệnh đề quan hệ.",
+    "pairs": [
+      {
+        "id": "relative-review-extra1-p0",
+        "left": "A dentist is a person",
+        "right": "who looks after your teeth."
+      },
+      {
+        "id": "relative-review-extra1-p1",
+        "left": "A thermometer is a tool",
+        "right": "which measures temperature."
+      },
+      {
+        "id": "relative-review-extra1-p2",
+        "left": "A translator is a person",
+        "right": "who changes text into another language."
+      },
+      {
+        "id": "relative-review-extra1-p3",
+        "left": "A helmet is something",
+        "right": "which protects your head."
+      }
+    ]
+  }
+]

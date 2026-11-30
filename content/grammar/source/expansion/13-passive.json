@@ -1,0 +1,228 @@
+{
+  "topic": {
+    "id": "passive",
+    "title": "Câu bị động",
+    "description": "Diễn đạt hành động khi đối tượng nhận hành động là trọng tâm.",
+    "stage": "extension",
+    "order": 13,
+    "color": "blue"
+  },
+  "level": "B1",
+  "lessons": [
+    {
+      "id": "passive-present",
+      "title": "Bị động hiện tại đơn",
+      "englishTitle": "Present simple passive",
+      "description": "Dùng am/is/are + V3 để mô tả quy trình và hoạt động.",
+      "rules": [
+        {
+          "title": "Be theo chủ ngữ",
+          "explanation": "Hiện tại đơn bị động dùng am/is/are + quá khứ phân từ.",
+          "pattern": "The room is cleaned.",
+          "pitfall": "Động từ be chia theo đối tượng nhận hành động.",
+          "items": [
+            "English [is] spoken in many countries.|Tiếng Anh được nói ở nhiều quốc gia.|are|am",
+            "The rooms [are] cleaned every day.|Phòng được dọn mỗi ngày.|is|am",
+            "I [am] paid every month.|Tôi được trả lương mỗi tháng.|is|are",
+            "These cars [are] made in Japan.|Những xe này được làm ở Nhật.|is|am",
+            "The door [is] locked at night.|Cửa được khóa ban đêm.|are|am",
+            "Fresh bread [is] sold here.|Bánh mì tươi được bán ở đây.|are|am",
+            "The classroom [is] used every afternoon.|Phòng học được dùng mỗi chiều.|are|am",
+            "Visitors [are] welcomed at reception.|Khách được đón ở quầy.|is|am",
+            "This machine [is] operated by trained staff.|Máy được nhân viên đào tạo vận hành.|are|am"
+          ]
+        },
+        {
+          "title": "Quá khứ phân từ",
+          "explanation": "Sau be bị động dùng V3: make → made, write → written, grow → grown.",
+          "pattern": "is made; are written",
+          "pitfall": "Không dùng nguyên mẫu hoặc V-ing cho dạng bị động đơn này.",
+          "items": [
+            "The letters are [written] in English.|Thư được viết bằng tiếng Anh.|wrote|write",
+            "Rice is [grown] in this region.|Lúa được trồng ở vùng này.|grew|grow",
+            "The bins are [emptied] every morning.|Thùng rác được đổ mỗi sáng.|empty|emptying",
+            "The bridge is [checked] regularly.|Cầu được kiểm tra thường xuyên.|check|checking",
+            "Tickets are [sold] online.|Vé được bán trực tuyến.|sell|selling",
+            "The windows are [washed] on Fridays.|Cửa sổ được rửa vào thứ Sáu.|wash|washing",
+            "The uniforms are [worn] by all staff.|Đồng phục được mọi nhân viên mặc.|wore|wear",
+            "The results are [published] online.|Kết quả được công bố trực tuyến.|publish|publishing",
+            "The fish is [caught] locally.|Cá được bắt tại địa phương.|catch|catching"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "present-be",
+        "present-perfect"
+      ],
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "People grow coffee in Brazil.",
+          "target": "Coffee / is grown / in Brazil",
+          "translation": "Cà phê được trồng ở Brazil.",
+          "prompt": "Đổi sang bị động, bắt đầu bằng Coffee.",
+          "explanation": "Coffee không đếm được dùng is; grow có V3 grown.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "passive-past",
+      "title": "Bị động quá khứ đơn",
+      "englishTitle": "Past simple passive",
+      "description": "Dùng was/were + V3 để kể sự việc đã xảy ra.",
+      "rules": [
+        {
+          "title": "Was và were",
+          "explanation": "Bị động quá khứ đơn dùng was/were + V3; chọn be theo chủ ngữ.",
+          "pattern": "The house was built.",
+          "pitfall": "Không dùng did + V3 làm câu bị động khẳng định.",
+          "items": [
+            "The house [was] built in 1990.|Nhà được xây năm 1990.|were|did",
+            "The letters [were] delivered yesterday.|Thư được giao hôm qua.|was|did",
+            "The window [was] broken last night.|Cửa sổ bị vỡ tối qua.|were|did",
+            "We [were] invited to the wedding.|Chúng tôi được mời dự cưới.|was|did",
+            "The match [was] cancelled because of rain.|Trận đấu bị hủy vì mưa.|were|did",
+            "Two bikes [were] stolen yesterday.|Hai xe đạp bị trộm hôm qua.|was|did",
+            "The museum [was] renovated last year.|Bảo tàng được sửa năm ngoái.|were|did",
+            "The roads [were] closed during the storm.|Đường bị đóng trong bão.|was|did",
+            "I [was] offered a new job yesterday.|Hôm qua tôi được mời công việc mới.|were|did"
+          ]
+        },
+        {
+          "title": "V3 và phủ định",
+          "explanation": "V3 giữ nguyên dù thay đổi thì; phủ định thêm not sau was/were.",
+          "pattern": "wasn’t repaired; were taken",
+          "pitfall": "Phân biệt took là V2 với taken là V3.",
+          "items": [
+            "The photos were [taken] last summer.|Ảnh được chụp mùa hè trước.|took|take",
+            "The meal was [prepared] by my father.|Bữa ăn được bố tôi chuẩn bị.|prepare|preparing",
+            "The car wasn't [repaired] yesterday.|Xe chưa được sửa hôm qua.|repair|repairing",
+            "The documents were [sent] on Monday.|Tài liệu được gửi thứ Hai.|send|sending",
+            "The song was [written] in 1985.|Bài hát được viết năm 1985.|wrote|write",
+            "The bags weren't [checked] at the entrance.|Túi không được kiểm tra ở lối vào.|check|checking",
+            "The money was [returned] to its owner.|Tiền được trả chủ.|return|returning",
+            "The seats were [reserved] in advance.|Chỗ được đặt trước.|reserve|reserving",
+            "The suspect was [seen] near the station.|Nghi phạm được thấy gần ga.|saw|see"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "passive-present",
+        "past-simple"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: When was this bridge built?\nB: ...",
+          "answer": "It was built in 1980.",
+          "distractors": [
+            "It built in 1980.",
+            "It was build in 1980."
+          ],
+          "explanation": "Was built là quá khứ đơn bị động; built là V3 của build."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "They repaired the road last week.",
+          "target": "The road / was repaired / last week",
+          "translation": "Đường được sửa tuần trước.",
+          "prompt": "Đổi sang bị động, bắt đầu bằng The road.",
+          "explanation": "Quá khứ đơn bị động dùng was/were + V3.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "active-passive",
+      "title": "Chủ động hay bị động?",
+      "englishTitle": "Active or passive",
+      "description": "Xác định chủ ngữ thực hiện hay nhận hành động.",
+      "rules": [
+        {
+          "title": "Ai làm hành động?",
+          "explanation": "Chủ động khi chủ ngữ làm hành động; bị động khi chủ ngữ nhận hành động.",
+          "pattern": "A chef cooks; food is cooked",
+          "pitfall": "Không thêm be trước động từ thường chỉ vì câu có danh từ là đồ vật.",
+          "items": [
+            "The chef [prepares] lunch every day.|Đầu bếp chuẩn bị bữa trưa mỗi ngày.|is prepared|are prepared",
+            "Lunch [is prepared] by the chef every day.|Bữa trưa được đầu bếp chuẩn bị mỗi ngày.|prepares|prepare",
+            "My sister [wrote] this story.|Chị tôi viết truyện này.|was written|were written",
+            "This story [was written] by my sister.|Truyện này được chị tôi viết.|wrote|write",
+            "The company [makes] furniture.|Công ty sản xuất nội thất.|is made|are made",
+            "Furniture [is made] in this factory.|Nội thất được làm ở nhà máy này.|makes|make",
+            "The mechanic [checks] the tyres every week.|Thợ kiểm tra lốp mỗi tuần.|is checked|are checked",
+            "The tyres [are checked] every week.|Lốp được kiểm tra mỗi tuần.|check|checks",
+            "A storm [damaged] the fence yesterday.|Bão làm hỏng hàng rào hôm qua.|was damaged|were damaged"
+          ]
+        },
+        {
+          "title": "Tác nhân với by",
+          "explanation": "By giới thiệu người thực hiện trong câu bị động khi cần nêu. Không bắt buộc nêu tác nhân.",
+          "pattern": "was painted by an artist",
+          "pitfall": "Không dùng by thay cho mọi giới từ chỉ phương tiện; bài này chỉ tác nhân.",
+          "items": [
+            "The portrait was painted [by] a local artist.|Chân dung được họa sĩ địa phương vẽ.|from|at",
+            "The song was performed [by] a choir.|Bài hát được dàn hợp xướng trình diễn.|from|at",
+            "The room [is cleaned] every morning.|Phòng được dọn mỗi sáng.|cleans|clean",
+            "They [clean] the room every morning.|Họ dọn phòng mỗi sáng.|are cleaned|is cleaned",
+            "The parcels [were delivered] yesterday.|Bưu kiện được giao hôm qua.|delivered|delivers",
+            "A courier [delivered] the parcels yesterday.|Người giao hàng giao bưu kiện hôm qua.|was delivered|were delivered",
+            "The fence was repaired [by] a carpenter.|Hàng rào được thợ mộc sửa.|from|at",
+            "The invitations [were sent] last Friday.|Thiệp mời được gửi thứ Sáu trước.|sent|sends",
+            "They [sent] the invitations last Friday.|Họ gửi thiệp mời thứ Sáu trước.|were sent|was sent"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "passive-past"
+      ]
+    },
+    {
+      "id": "passive-review",
+      "title": "Tổng hợp câu bị động",
+      "englishTitle": "Passive in context",
+      "description": "Chọn thì, be và V3 theo vai trò của chủ ngữ.",
+      "rules": [
+        {
+          "title": "Thời gian và số lượng",
+          "explanation": "Dùng is/are cho hiện tại, was/were cho quá khứ, rồi thêm V3.",
+          "pattern": "is sold; were sold",
+          "pitfall": "Cần kiểm tra cả thời gian và số ít/số nhiều.",
+          "items": [
+            "The museum [was] opened in 2005.|Bảo tàng được mở năm 2005.|were|does",
+            "These vegetables [are] grown locally every year.|Những rau này được trồng địa phương mỗi năm.|is|am",
+            "The machines [were] repaired last week.|Máy được sửa tuần trước.|was|did",
+            "The office [is] locked every evening.|Văn phòng được khóa mỗi tối.|are|am",
+            "The invitations were [printed] yesterday.|Thiệp mời được in hôm qua.|print|printing",
+            "This cheese is [made] from milk.|Phô mai này làm từ sữa.|make|making",
+            "The bags [were] loaded onto the plane yesterday.|Túi được đưa lên máy bay hôm qua.|was|did",
+            "This software [is] updated every month.|Phần mềm được cập nhật mỗi tháng.|are|am",
+            "The cake was [eaten] very quickly.|Bánh được ăn rất nhanh.|ate|eat"
+          ]
+        },
+        {
+          "title": "Vai trò chủ ngữ",
+          "explanation": "Đọc xem chủ ngữ làm hay nhận hành động, không chọn chỉ vì có mốc quá khứ.",
+          "pattern": "They built it; it was built",
+          "pitfall": "Động từ bị động cần đủ be và V3.",
+          "items": [
+            "The workers [built] this bridge last year.|Công nhân xây cầu năm ngoái.|were built|was built",
+            "This bridge [was built] last year.|Cầu này được xây năm ngoái.|built|build",
+            "The keys were [found] under the sofa.|Chìa khóa được tìm thấy dưới ghế.|find|finding",
+            "My friend [found] the keys under the sofa.|Bạn tôi tìm thấy chìa khóa dưới ghế.|was found|were found",
+            "The report was written [by] the manager.|Báo cáo được quản lý viết.|from|at",
+            "The clothes [are washed] every Saturday.|Quần áo được giặt mỗi thứ Bảy.|washes|wash",
+            "The secretary [printed] the forms yesterday.|Thư ký in mẫu hôm qua.|was printed|were printed",
+            "The forms [were printed] yesterday.|Mẫu được in hôm qua.|printed|prints",
+            "The windows were cleaned [by] a professional.|Cửa sổ được chuyên gia lau.|from|at"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "active-passive"
+      ]
+    }
+  ]
+}

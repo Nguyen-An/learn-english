@@ -1,0 +1,55 @@
+{
+  "id": "should-advice",
+  "topicId": "modals",
+  "title": "Lời khuyên với should",
+  "englishTitle": "Advice",
+  "description": "Đưa lời khuyên và nhận diện cấu trúc should/shouldn’t.",
+  "level": "A2",
+  "order": 2,
+  "objectives": [
+    "Đưa lời khuyên và nhận diện cấu trúc should/shouldn’t.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "should-advice-r1",
+      "title": "Nên làm",
+      "explanationVi": "Should + nguyên mẫu dùng để khuyên hoặc nói điều hợp lý nên làm.",
+      "pattern": "S + should + V",
+      "examples": [
+        {
+          "text": "You should rest if you feel tired.",
+          "translation": "Bạn nên nghỉ nếu mệt."
+        },
+        {
+          "text": "She should see a dentist.",
+          "translation": "Cô ấy nên đi nha sĩ."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng should to hoặc shoulds."
+      ]
+    },
+    {
+      "id": "should-advice-r2",
+      "title": "Không nên và hỏi lời khuyên",
+      "explanationVi": "Shouldn’t + nguyên mẫu khuyên không làm; Should I ...? hỏi lời khuyên.",
+      "pattern": "Should I call? You shouldn’t wait.",
+      "examples": [
+        {
+          "text": "You shouldn't skip breakfast.",
+          "translation": "Bạn không nên bỏ bữa sáng."
+        },
+        {
+          "text": "Should I call a doctor?",
+          "translation": "Tôi nên gọi bác sĩ không?"
+        }
+      ],
+      "pitfalls": [
+        "Should không diễn tả mệnh lệnh bắt buộc như must trong các tình huống này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "subject-object-pronouns",
+  "topicId": "pronouns-ownership",
+  "title": "Đại từ chủ ngữ và tân ngữ",
+  "englishTitle": "Subject and object pronouns",
+  "description": "Chọn I/me, he/him và các đại từ theo vị trí.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Chọn I/me, he/him và các đại từ theo vị trí.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "subject-object-pronouns-r1",
+      "title": "Chủ ngữ",
+      "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ.",
+      "pattern": "She knows him.",
+      "examples": [
+        {
+          "text": "She works at the library.",
+          "translation": "Cô ấy làm việc ở thư viện."
+        },
+        {
+          "text": "They are my neighbours.",
+          "translation": "Họ là hàng xóm của tôi."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng me hoặc him làm chủ ngữ trong câu cơ bản."
+      ]
+    },
+    {
+      "id": "subject-object-pronouns-r2",
+      "title": "Tân ngữ",
+      "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ.",
+      "pattern": "Call me; with them",
+      "examples": [
+        {
+          "text": "Please call me tomorrow.",
+          "translation": "Hãy gọi tôi ngày mai."
+        },
+        {
+          "text": "We invited them to dinner.",
+          "translation": "Chúng tôi mời họ ăn tối."
+        }
+      ],
+      "pitfalls": [
+        "You và it không đổi dạng giữa chủ ngữ và tân ngữ."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

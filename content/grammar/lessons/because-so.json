@@ -1,0 +1,55 @@
+{
+  "id": "because-so",
+  "topicId": "conjunctions",
+  "title": "Because và so",
+  "englishTitle": "Reasons and results",
+  "description": "Phân biệt mệnh đề chỉ nguyên nhân và kết quả.",
+  "level": "A2",
+  "order": 1,
+  "objectives": [
+    "Phân biệt mệnh đề chỉ nguyên nhân và kết quả.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "because-so-r1",
+      "title": "Because nêu lý do",
+      "explanationVi": "Because đứng trước mệnh đề giải thích nguyên nhân.",
+      "pattern": "result + because + reason",
+      "examples": [
+        {
+          "text": "We stayed indoors because it was stormy.",
+          "translation": "Chúng tôi ở trong nhà vì có bão."
+        },
+        {
+          "text": "She took a taxi because she was late.",
+          "translation": "Cô ấy đi taxi vì muộn."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng đồng thời because và so để nối cùng hai mệnh đề trong mẫu này."
+      ]
+    },
+    {
+      "id": "because-so-r2",
+      "title": "So nêu kết quả",
+      "explanationVi": "So đứng trước mệnh đề chỉ kết quả.",
+      "pattern": "reason + so + result",
+      "examples": [
+        {
+          "text": "The bus was late, so I walked.",
+          "translation": "Xe buýt muộn nên tôi đi bộ."
+        },
+        {
+          "text": "It was dark, so we turned on the lights.",
+          "translation": "Trời tối nên chúng tôi bật đèn."
+        }
+      ],
+      "pitfalls": [
+        "Xem thứ tự nguyên nhân và kết quả trước khi chọn."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

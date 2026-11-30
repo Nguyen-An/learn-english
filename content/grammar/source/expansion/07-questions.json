@@ -1,0 +1,285 @@
+{
+  "topic": {
+    "id": "questions",
+    "title": "Câu hỏi",
+    "description": "Hỏi thông tin, số lượng và lựa chọn trong giao tiếp.",
+    "stage": "foundation",
+    "order": 7,
+    "color": "blue"
+  },
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "yes-no-questions",
+      "title": "Câu hỏi Yes/No và trả lời ngắn",
+      "englishTitle": "Yes/no questions",
+      "description": "Chọn trợ động từ và trả lời nhất quán với câu hỏi.",
+      "rules": [
+        {
+          "title": "Chọn trợ động từ",
+          "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ.",
+          "pattern": "Is she ...? Does she work ...?",
+          "pitfall": "Sau does/did, động từ chính về nguyên mẫu.",
+          "items": [
+            "[Are] you ready?|Bạn sẵn sàng chưa?|Do|Does",
+            "[Does] she work on Saturdays?|Cô ấy làm thứ Bảy không?|Is|Do",
+            "[Did] they arrive yesterday?|Hôm qua họ đến không?|Were|Does",
+            "[Is] he at home?|Anh ấy ở nhà không?|Does|Do",
+            "[Do] your parents live nearby?|Bố mẹ bạn sống gần đây không?|Does|Are",
+            "[Was] the train late last night?|Tàu tối qua bị muộn à?|Did|Does",
+            "[Did] he finish the race yesterday?|Hôm qua anh ấy chạy hết cuộc đua không?|Was|Does",
+            "[Is] your sister studying now?|Chị bạn đang học à?|Does|Do",
+            "[Does] this bus stop at the hospital?|Xe này dừng ở bệnh viện không?|Do|Is"
+          ]
+        },
+        {
+          "title": "Trả lời ngắn",
+          "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp.",
+          "pattern": "Yes, she does; No, they aren’t",
+          "pitfall": "Không trả lời bằng is cho câu hỏi bắt đầu Does.",
+          "items": [
+            "Does she drive? Yes, she [does].|Cô ấy lái xe không? Có.|is|do",
+            "Are they busy? No, they [aren't].|Họ bận không? Không.|don't|isn't",
+            "Did you call? Yes, I [did].|Bạn gọi chưa? Rồi.|do|was",
+            "Is he a doctor? No, he [isn't].|Anh ấy là bác sĩ à? Không.|doesn't|aren't",
+            "Do you like tea? Yes, I [do].|Bạn thích trà không? Có.|am|does",
+            "Were they tired? Yes, they [were].|Họ mệt không? Có.|did|was",
+            "Do they work here? No, they [don't].|Họ làm ở đây không? Không.|aren't|doesn't",
+            "Was she there? Yes, she [was].|Cô ấy đã ở đó à? Đúng.|did|were",
+            "Are you hungry? Yes, I [am].|Bạn đói không? Có.|do|is"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "present-be",
+        "present-simple-verbs",
+        "past-simple"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Did you enjoy the concert?\nB: ...",
+          "answer": "Yes, I did.",
+          "distractors": [
+            "Yes, I do.",
+            "Yes, I was."
+          ],
+          "explanation": "Dùng did trong trả lời ngắn cho câu hỏi quá khứ với did."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "They visited the zoo.",
+          "target": "Did / they / visit the zoo",
+          "translation": "Họ đã thăm sở thú à?",
+          "prompt": "Đổi thành câu hỏi Yes/No.",
+          "explanation": "Quá khứ đơn dùng did; visited trở về visit.",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "wh-questions",
+      "title": "Câu hỏi với từ hỏi",
+      "englishTitle": "Wh-questions",
+      "description": "Chọn từ hỏi theo thông tin cần biết.",
+      "rules": [
+        {
+          "title": "Người, nơi và thời gian",
+          "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian.",
+          "pattern": "Who ...? Where ...? When ...?",
+          "pitfall": "Xem câu trả lời để xác định loại thông tin.",
+          "items": [
+            "[Where] do you live? In Hanoi.|Bạn sống ở đâu? Ở Hà Nội.|When|Who",
+            "[Who] is your teacher? Ms Lan.|Ai là giáo viên của bạn? Cô Lan.|Where|When",
+            "[When] does the shop open? At nine.|Cửa hàng mở khi nào? Lúc chín giờ.|Who|Where",
+            "[Where] are my glasses? On the desk.|Kính của tôi ở đâu? Trên bàn.|Who|When",
+            "[Who] called you? My brother.|Ai gọi bạn? Anh tôi.|Where|When",
+            "[When] is your birthday? In June.|Sinh nhật bạn khi nào? Tháng Sáu.|Where|Who",
+            "[Where] did you buy this? At the market.|Bạn mua ở đâu? Ở chợ.|Who|When",
+            "[When] does the film start? At eight.|Phim bắt đầu khi nào? Tám giờ.|Where|Who",
+            "[Who] lives upstairs? My uncle.|Ai sống tầng trên? Chú tôi.|Where|When"
+          ]
+        },
+        {
+          "title": "Lý do, vật và cách thức",
+          "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng.",
+          "pattern": "Why ...? What ...? How ...?",
+          "pitfall": "Why thường được trả lời bằng because.",
+          "items": [
+            "[Why] are you late? Because the bus broke down.|Vì sao bạn muộn? Vì xe buýt hỏng.|Where|Who",
+            "[What] are you cooking? Soup.|Bạn nấu gì? Súp.|When|Who",
+            "[How] do you get to work? By bike.|Bạn đi làm bằng gì? Xe đạp.|Who|When",
+            "[What] is your favourite colour? Blue.|Màu yêu thích của bạn là gì? Xanh.|Who|Where",
+            "[Why] did she leave? Because she was tired.|Vì sao cô ấy đi? Vì cô ấy mệt.|Where|Who",
+            "[How] are you feeling? Much better.|Bạn thấy thế nào? Khá hơn nhiều.|Who|When",
+            "[Why] are you smiling? Because I passed.|Vì sao bạn cười? Vì tôi đỗ.|Who|Where",
+            "[How] do you spell your name? L-I-N-H.|Tên bạn đánh vần thế nào? L-I-N-H.|Who|When",
+            "[What] is in the box? Some old photos.|Trong hộp có gì? Vài ảnh cũ.|Who|When"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Why did you take the bus?\nB: ...",
+          "answer": "Because my bike was broken.",
+          "distractors": [
+            "At seven o’clock.",
+            "At the bus station."
+          ],
+          "explanation": "Why cần lý do; hai câu còn lại trả lời thời gian và nơi chốn."
+        }
+      ]
+    },
+    {
+      "id": "how-much-many",
+      "title": "Hỏi giá và số lượng",
+      "englishTitle": "How much and how many",
+      "description": "Hỏi lượng theo loại danh từ và hỏi giá.",
+      "rules": [
+        {
+          "title": "Số lượng đếm được",
+          "explanation": "How many đi với danh từ đếm được số nhiều.",
+          "pattern": "How many + plural noun ...?",
+          "pitfall": "Không giữ danh từ số ít sau how many trong cấu trúc này.",
+          "items": [
+            "How [many] students are in your class?|Lớp bạn có bao nhiêu học sinh?|much|long",
+            "How many [days] will you stay?|Bạn sẽ ở bao nhiêu ngày?|day|a day",
+            "How [many] tickets do you need?|Bạn cần bao nhiêu vé?|much|old",
+            "How many [people] came to the party?|Có bao nhiêu người đến tiệc?|person|a person",
+            "How [many] languages do you speak?|Bạn nói bao nhiêu ngôn ngữ?|much|far",
+            "How many [bags] are you carrying?|Bạn đang mang bao nhiêu túi?|bag|a bag",
+            "How [many] nights are you staying?|Bạn ở bao nhiêu đêm?|much|old",
+            "How many [children] are in the group?|Nhóm có bao nhiêu trẻ?|child|childs"
+          ]
+        },
+        {
+          "title": "Lượng và giá",
+          "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá.",
+          "pattern": "How much water ...? How much is ...?",
+          "pitfall": "Much không đứng trước danh từ số nhiều đếm được như apples.",
+          "items": [
+            "How [much] water do you drink?|Bạn uống bao nhiêu nước?|many|old",
+            "How much [is] this scarf?|Khăn này giá bao nhiêu?|are|do",
+            "How [much] time do we have?|Chúng ta có bao nhiêu thời gian?|many|old",
+            "How much [are] these shoes?|Đôi giày này giá bao nhiêu?|is|does",
+            "How [much] flour is in the recipe?|Công thức cần bao nhiêu bột?|many|far",
+            "How [much] does delivery cost?|Phí giao hàng bao nhiêu?|many|old",
+            "How [much] cheese should I buy?|Tôi nên mua bao nhiêu phô mai?|many|far",
+            "How much [does] this jacket cost?|Áo này giá bao nhiêu?|do|is",
+            "How [much] homework do you have?|Bạn có bao nhiêu bài tập về nhà?|many|old",
+            "How much [are] the return tickets?|Vé khứ hồi giá bao nhiêu?|is|does"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "much-many"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: How much are these postcards?\nB: ...",
+          "answer": "They are two dollars each.",
+          "distractors": [
+            "There are five postcards.",
+            "They are from Italy."
+          ],
+          "explanation": "How much are ... hỏi giá; câu trả lời cần số tiền."
+        }
+      ]
+    },
+    {
+      "id": "choice-questions",
+      "title": "Câu hỏi lựa chọn",
+      "englishTitle": "Alternative questions",
+      "description": "Đưa hai lựa chọn và trả lời đúng thông tin được hỏi.",
+      "rules": [
+        {
+          "title": "Nối hai lựa chọn",
+          "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi.",
+          "pattern": "tea or coffee?",
+          "pitfall": "And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+          "items": [
+            "Would you like tea [or] coffee?|Bạn muốn trà hay cà phê?|because|so",
+            "Is your bag black [or] blue?|Túi bạn đen hay xanh?|because|so",
+            "Do you walk [or] cycle to school?|Bạn đi bộ hay đạp xe đến trường?|because|so",
+            "Shall we meet today [or] tomorrow?|Chúng ta gặp hôm nay hay mai?|because|so",
+            "Are they arriving by bus [or] by train?|Họ đến bằng xe buýt hay tàu?|because|so",
+            "Did you order rice [or] noodles?|Bạn gọi cơm hay mì?|because|so",
+            "Do you want to stay [or] leave?|Bạn muốn ở hay đi?|because|so",
+            "Are these gloves yours [or] mine?|Găng này của bạn hay tôi?|because|so"
+          ]
+        },
+        {
+          "title": "Chọn trợ động từ phù hợp",
+          "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường.",
+          "pattern": "Is it ... or ...? Do you ... or ...?",
+          "pitfall": "Không dùng do/does trước tính từ khi cần be.",
+          "items": [
+            "[Is] the room large or small?|Phòng lớn hay nhỏ?|Does|Do",
+            "[Do] you prefer summer or winter?|Bạn thích mùa hè hay đông?|Are|Does",
+            "[Does] he study French or Spanish?|Anh ấy học tiếng Pháp hay Tây Ban Nha?|Is|Do",
+            "[Are] the doors open or closed?|Các cửa mở hay đóng?|Do|Does",
+            "[Did] she buy a coat or a jacket yesterday?|Hôm qua cô ấy mua áo khoác dài hay ngắn?|Was|Does",
+            "[Was] the film funny or sad?|Phim đã xem hài hay buồn?|Did|Does",
+            "[Is] your birthday in May or June?|Sinh nhật bạn tháng Năm hay Sáu?|Does|Do",
+            "[Did] they fly or drive last weekend?|Cuối tuần trước họ bay hay lái xe?|Were|Does",
+            "[Does] she prefer cats or dogs?|Cô ấy thích mèo hay chó hơn?|Do|Is",
+            "[Are] you staying here or going home?|Bạn đang ở đây hay về nhà?|Do|Does"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions-review",
+      "title": "Tổng hợp câu hỏi",
+      "englishTitle": "Questions in conversation",
+      "description": "Chọn cấu trúc và từ hỏi dựa vào câu trả lời.",
+      "rules": [
+        {
+          "title": "Thông tin cần hỏi",
+          "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời.",
+          "pattern": "Where? → a place",
+          "pitfall": "Không chỉ nhìn thì của động từ để chọn từ hỏi.",
+          "items": [
+            "[Where] did you leave the umbrella? In the taxi.|Bạn để ô ở đâu? Trong taxi.|Who|When",
+            "[Why] is the road closed? Because of flooding.|Vì sao đường đóng? Vì ngập.|Who|Where",
+            "[Who] is at the door? The delivery driver.|Ai ở cửa? Người giao hàng.|Where|When",
+            "[How] did you travel? By ferry.|Bạn đi bằng gì? Phà.|Who|When",
+            "[When] is the appointment? Next Monday.|Cuộc hẹn khi nào? Thứ Hai tới.|Who|Where",
+            "[What] did you order? A salad.|Bạn gọi món gì? Sa lát.|Who|When",
+            "[Who] sent the flowers? My parents.|Ai gửi hoa? Bố mẹ tôi.|Where|When",
+            "[Where] can I park? Behind the building.|Tôi đỗ ở đâu? Sau tòa nhà.|Who|When"
+          ]
+        },
+        {
+          "title": "Trợ động từ và lượng",
+          "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được.",
+          "pattern": "Did + S + V? How many + plural noun?",
+          "pitfall": "Động từ sau did không dùng quá khứ lần nữa.",
+          "items": [
+            "Did you [see] the message?|Bạn thấy tin nhắn chưa?|saw|seen",
+            "[Does] your brother play the piano?|Anh bạn chơi piano không?|Do|Is",
+            "How [many] guests are coming?|Có bao nhiêu khách sẽ đến?|much|old",
+            "How [much] luggage do you have?|Bạn có bao nhiêu hành lý?|many|old",
+            "[Are] the shops closed today?|Hôm nay cửa hàng đóng cửa à?|Do|Does",
+            "[Were] you at the concert last night?|Tối qua bạn ở buổi hòa nhạc à?|Did|Was",
+            "How [much] coffee is left?|Còn bao nhiêu cà phê?|many|old",
+            "Did she [bring] the documents?|Cô ấy mang tài liệu chưa?|brought|brings",
+            "[Does] he know the answer?|Anh ấy biết câu trả lời không?|Do|Is",
+            "How [many] emails arrived today?|Hôm nay có bao nhiêu email đến?|much|old"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "yes-no-questions",
+        "wh-questions",
+        "how-much-many",
+        "choice-questions"
+      ]
+    }
+  ]
+}

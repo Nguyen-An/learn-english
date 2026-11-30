@@ -1,0 +1,55 @@
+{
+  "id": "demonstratives",
+  "topicId": "determiners-quantity",
+  "title": "This, that, these, those",
+  "englishTitle": "Demonstratives",
+  "description": "Chọn từ chỉ định theo khoảng cách và số lượng.",
+  "level": "A1",
+  "order": 0,
+  "objectives": [
+    "Chọn từ chỉ định theo khoảng cách và số lượng.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "demonstratives-r1",
+      "title": "Một vật",
+      "explanationVi": "This chỉ một vật gần; that chỉ một vật xa.",
+      "pattern": "this book; that house",
+      "examples": [
+        {
+          "text": "This cup here in my hand is hot.",
+          "translation": "Cốc này trong tay tôi đang nóng."
+        },
+        {
+          "text": "That tower over there is very tall.",
+          "translation": "Tòa tháp kia rất cao."
+        }
+      ],
+      "pitfalls": [
+        "This và that đi với danh từ số ít."
+      ]
+    },
+    {
+      "id": "demonstratives-r2",
+      "title": "Nhiều vật",
+      "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa.",
+      "pattern": "these shoes; those trees",
+      "examples": [
+        {
+          "text": "These shoes here are mine.",
+          "translation": "Những đôi giày này ở đây là của tôi."
+        },
+        {
+          "text": "Those mountains in the distance are snowy.",
+          "translation": "Những ngọn núi xa kia có tuyết."
+        }
+      ],
+      "pitfalls": [
+        "These/those thường đi với are thay vì is."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

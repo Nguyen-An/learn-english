@@ -1,0 +1,321 @@
+{
+  "topic": {
+    "id": "nouns-articles",
+    "title": "Danh từ và mạo từ",
+    "description": "Số lượng, danh từ đếm được và cách dùng a/an/the.",
+    "stage": "foundation",
+    "order": 3,
+    "color": "sage"
+  },
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "noun-plurals",
+      "title": "Danh từ số ít và số nhiều",
+      "englishTitle": "Singular and plural nouns",
+      "description": "Nhận biết dạng số nhiều thường gặp và chọn động từ phù hợp.",
+      "rules": [
+        {
+          "title": "Số nhiều thường",
+          "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es.",
+          "pattern": "one book → two books",
+          "pitfall": "Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+          "items": [
+            "I bought three [books].|Tôi mua ba quyển sách.|book|bookes",
+            "There are two [boxes] by the door.|Có hai chiếc hộp cạnh cửa.|box|boxs",
+            "We need four [chairs].|Chúng tôi cần bốn chiếc ghế.|chair|chaires",
+            "She washes the [dishes] after dinner.|Cô ấy rửa bát sau bữa tối.|dish|dishs",
+            "There are six [watches] in the display.|Có sáu đồng hồ trong tủ trưng bày.|watch|watchs"
+          ]
+        },
+        {
+          "title": "Đổi chính tả và bất quy tắc",
+          "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet.",
+          "pattern": "city → cities; child → children",
+          "pitfall": "Không viết childs hoặc citys.",
+          "items": [
+            "The two [cities] are far apart.|Hai thành phố cách xa nhau.|citys|city",
+            "The [children] are playing outside.|Bọn trẻ đang chơi bên ngoài.|childs|child",
+            "My [feet] are cold.|Bàn chân tôi lạnh.|foots|foot",
+            "Several [people] are waiting.|Một vài người đang đợi.|person|peoples",
+            "The farmer keeps ten [sheep].|Nông dân nuôi mười con cừu.|sheeps|a sheep",
+            "Two [men] are fixing the fence.|Hai người đàn ông đang sửa hàng rào.|mans|man",
+            "The [babies] are asleep.|Những em bé đang ngủ.|babys|baby",
+            "Those [teeth] look healthy.|Những chiếc răng ấy trông khỏe.|tooths|tooth"
+          ]
+        },
+        {
+          "title": "Danh từ và động từ",
+          "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này.",
+          "pattern": "one ... is; two ... are",
+          "pitfall": "News là danh từ không đếm được trong nghĩa tin tức.",
+          "items": [
+            "The windows [are] open.|Những cửa sổ đang mở.|is|am",
+            "This child [is] six years old.|Đứa trẻ này sáu tuổi.|are|am",
+            "The buses [are] late today.|Những xe buýt hôm nay bị muộn.|is|am",
+            "The news [is] surprising.|Tin tức thật bất ngờ.|are|am",
+            "The police officers [are] outside.|Những cảnh sát ở bên ngoài.|is|am"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: How many children are coming?\nB: ...",
+          "answer": "Three children are coming.",
+          "distractors": [
+            "Three child is coming.",
+            "Three childs are coming."
+          ],
+          "explanation": "Child có số nhiều bất quy tắc children; chủ ngữ số nhiều dùng are."
+        },
+        {
+          "type": "sentence-transform",
+          "source": "There is one tomato.",
+          "target": "There / are / two tomatoes",
+          "translation": "Có hai quả cà chua.",
+          "prompt": "Đổi thành câu nói về hai quả cà chua.",
+          "explanation": "Tomato thêm es ở số nhiều; dùng there are.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "countable-nouns",
+      "title": "Đếm được hay không đếm được?",
+      "englishTitle": "Countable and uncountable nouns",
+      "description": "Phân biệt danh từ đếm được, chất liệu và đơn vị đo.",
+      "rules": [
+        {
+          "title": "Danh từ đếm được",
+          "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm.",
+          "pattern": "a cup; two cups",
+          "pitfall": "Không bỏ danh từ về số ít sau số lớn hơn một.",
+          "items": [
+            "There are three [eggs] in the bowl.|Có ba quả trứng trong bát.|egg|an egg",
+            "I need [a] spoon.|Tôi cần một chiếc thìa.|some|many",
+            "We have two [tickets].|Chúng tôi có hai vé.|ticket|a ticket",
+            "She packed [an] apple.|Cô ấy gói một quả táo.|a|many",
+            "We bought six [bananas].|Chúng tôi mua sáu quả chuối.|banana|a banana",
+            "There are three [sandwiches] in the bag.|Có ba bánh kẹp trong túi.|sandwich|sandwichs"
+          ]
+        },
+        {
+          "title": "Danh từ không đếm được",
+          "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này.",
+          "pattern": "some water; some advice",
+          "pitfall": "Không nói an advice hoặc informations.",
+          "items": [
+            "Could I have some [water]?|Cho tôi xin ít nước được không?|waters|a water",
+            "This [information] is useful.|Thông tin này hữu ích.|informations|an information",
+            "We need some [rice].|Chúng tôi cần ít gạo.|rices|a rice",
+            "She gave me some [advice].|Cô ấy cho tôi vài lời khuyên.|advices|an advice",
+            "Could you bring some [butter]?|Bạn mang ít bơ được không?|butters|a butter"
+          ]
+        },
+        {
+          "title": "Đơn vị đo",
+          "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng.",
+          "pattern": "a bottle of water",
+          "pitfall": "Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+          "items": [
+            "I bought two [bottles] of milk.|Tôi mua hai chai sữa.|bottle|milks",
+            "Please bring a [piece] of paper.|Hãy mang một tờ giấy.|papers|pieces",
+            "We ordered three cups of [tea].|Chúng tôi gọi ba tách trà.|teas|a tea",
+            "There is a [loaf] of bread on the table.|Có một ổ bánh mì trên bàn.|breads|loaves",
+            "He gave me two pieces of [advice].|Anh ấy cho tôi hai lời khuyên.|advices|an advice",
+            "I need a [sheet] of paper.|Tôi cần một tờ giấy.|papers|sheets",
+            "We bought two [bags] of rice.|Chúng tôi mua hai túi gạo.|bag|rices"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: What would you like to drink?\nB: ...",
+          "answer": "A glass of water, please.",
+          "distractors": [
+            "A glass of waters, please.",
+            "An water, please."
+          ],
+          "explanation": "Water không đếm được trong nghĩa nước uống; dùng a glass of water để chỉ một phần."
+        }
+      ]
+    },
+    {
+      "id": "articles-a-an",
+      "title": "Chọn a hay an?",
+      "englishTitle": "Indefinite articles",
+      "description": "Chọn mạo từ theo âm đầu của danh từ hoặc cụm tính từ.",
+      "rules": [
+        {
+          "title": "Âm phụ âm",
+          "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/.",
+          "pattern": "a + âm phụ âm",
+          "pitfall": "Chọn theo âm, không chỉ theo chữ cái.",
+          "items": [
+            "He is [a] teacher.|Anh ấy là giáo viên.|an|many",
+            "She studies at [a] university.|Cô ấy học ở một trường đại học.|an|some",
+            "We saw [a] one-eyed cat.|Chúng tôi thấy một con mèo chột.|an|many",
+            "I need [a] useful tool.|Tôi cần một dụng cụ hữu ích.|an|many",
+            "She is [a] nurse.|Cô ấy là y tá.|an|many",
+            "I waited for [a] bus.|Tôi đợi một xe buýt.|an|many",
+            "This is [a] historic building.|Đây là một tòa nhà có tính lịch sử.|many|some"
+          ]
+        },
+        {
+          "title": "Âm nguyên âm",
+          "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm.",
+          "pattern": "an + âm nguyên âm",
+          "pitfall": "Không dùng a trước hour trong cách phát âm thông thường.",
+          "items": [
+            "Wait for [an] hour.|Hãy đợi một giờ.|a|many",
+            "She ate [an] orange.|Cô ấy ăn một quả cam.|a|many",
+            "He is [an] honest person.|Anh ấy là người trung thực.|a|many",
+            "It was [an] unusual day.|Đó là một ngày khác thường.|a|many",
+            "He bought [an] electric car.|Anh ấy mua một xe điện.|a|many",
+            "It was [an] exciting journey.|Đó là một hành trình thú vị.|a|many",
+            "He sent [an] email.|Anh ấy gửi một email.|a|many"
+          ]
+        },
+        {
+          "title": "Một đối tượng chưa xác định",
+          "explanation": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định.",
+          "pattern": "a/an + adjective + singular noun",
+          "pitfall": "Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+          "items": [
+            "I bought [a] red umbrella.|Tôi mua một chiếc ô đỏ.|an|many",
+            "She has [an] old bicycle.|Cô ấy có một chiếc xe đạp cũ.|a|many",
+            "We need [a] new idea.|Chúng tôi cần một ý tưởng mới.|an|many",
+            "He found [an] empty seat.|Anh ấy tìm thấy một chỗ trống.|a|many"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "countable-nouns"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: What does your sister do?\nB: ...",
+          "answer": "She is an engineer.",
+          "distractors": [
+            "She is a engineer.",
+            "She is engineer an."
+          ],
+          "explanation": "An đứng trước engineer vì âm đầu là nguyên âm."
+        }
+      ]
+    },
+    {
+      "id": "articles-the-zero",
+      "title": "The hay không dùng mạo từ?",
+      "englishTitle": "Definite and zero articles",
+      "description": "Phân biệt đối tượng đã xác định và danh từ mang nghĩa chung.",
+      "rules": [
+        {
+          "title": "Đã biết hoặc đã nhắc",
+          "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+          "pattern": "a ... → the ...",
+          "pitfall": "Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+          "items": [
+            "I bought a lamp. [The] lamp is blue.|Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh.|A|An",
+            "Please close [the] door behind you.|Hãy đóng cánh cửa phía sau bạn.|an|many",
+            "We stayed at a hotel. [The] hotel had a pool.|Chúng tôi ở một khách sạn. Khách sạn ấy có hồ bơi.|An|Some",
+            "She found a wallet. [The] wallet was empty.|Cô ấy tìm thấy ví. Chiếc ví đó rỗng.|An|Many",
+            "We saw a fox. [The] fox ran away.|Chúng tôi thấy cáo. Con cáo ấy chạy đi.|An|Many",
+            "She bought a necklace. [The] necklace was silver.|Cô ấy mua dây chuyền. Dây ấy bằng bạc.|An|Many"
+          ]
+        },
+        {
+          "title": "Danh từ mang nghĩa chung",
+          "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+          "pattern": "Dogs are ...; Water is ...",
+          "pitfall": "Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+          "items": [
+            "[Water] is essential for life.|Nước cần thiết cho sự sống.|A water|An water",
+            "[Cats] are popular pets.|Mèo là vật nuôi phổ biến.|A cats|An cats",
+            "[Music] helps me relax.|Âm nhạc giúp tôi thư giãn.|A music|An music",
+            "[Teachers] work hard.|Giáo viên làm việc chăm chỉ.|A teachers|An teachers",
+            "[Children] need enough sleep.|Trẻ em cần ngủ đủ.|A children|An children",
+            "[Air] is necessary for life.|Không khí cần cho sự sống.|An air|A air",
+            "[Books] can be expensive.|Sách có thể đắt.|A books|An books"
+          ]
+        },
+        {
+          "title": "Tên riêng và vật duy nhất",
+          "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+          "pattern": "the sun; Vietnam",
+          "pitfall": "Có ngoại lệ về tên quốc gia, như the United States.",
+          "items": [
+            "[The] sun rises in the east.|Mặt trời mọc ở phía đông.|A|An",
+            "We can see [the] moon tonight.|Tối nay chúng ta có thể thấy mặt trăng.|a|an",
+            "[Vietnam] is in Asia.|Việt Nam ở châu Á.|A vietnam|An vietnam",
+            "She lives in [the] United States.|Cô ấy sống ở Hoa Kỳ.|a|an",
+            "[Japan] is an island country.|Nhật Bản là quốc đảo.|A Japan|An Japan"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "articles-a-an"
+      ]
+    },
+    {
+      "id": "nouns-articles-review",
+      "title": "Tổng hợp danh từ và mạo từ",
+      "englishTitle": "Nouns and articles in context",
+      "description": "Kết hợp số lượng, tính đếm được và thông tin đã biết.",
+      "rules": [
+        {
+          "title": "Chọn dạng danh từ",
+          "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng.",
+          "pattern": "two buses; some bread",
+          "pitfall": "Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+          "items": [
+            "There are five [buses] at the station.|Có năm xe buýt ở bến.|bus|buss",
+            "Could you give me some [bread]?|Bạn cho tôi ít bánh mì được không?|breads|a bread",
+            "The [women] work in this office.|Những người phụ nữ làm việc trong văn phòng này.|womans|woman",
+            "I need two pieces of [equipment].|Tôi cần hai thiết bị.|equipments|an equipment",
+            "The two [mice] escaped.|Hai con chuột trốn thoát.|mouses|mouse",
+            "She needs some [furniture] for her room.|Cô ấy cần nội thất cho phòng.|furnitures|a furniture"
+          ]
+        },
+        {
+          "title": "Âm đầu và danh từ",
+          "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ.",
+          "pattern": "a European city; an hour",
+          "pitfall": "Chữ u hoặc e không tự động yêu cầu an.",
+          "items": [
+            "It is [a] European city.|Đó là một thành phố châu Âu.|an|many",
+            "She gave [an] interesting talk.|Cô ấy có một bài nói thú vị.|a|many",
+            "He wears [a] uniform.|Anh ấy mặc đồng phục.|an|many",
+            "We had [an] early lunch.|Chúng tôi ăn trưa sớm.|a|many",
+            "He is [an] actor.|Anh ấy là diễn viên.|a|many",
+            "I need [a] clean shirt.|Tôi cần áo sạch.|an|many"
+          ]
+        },
+        {
+          "title": "Thông tin trong ngữ cảnh",
+          "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an.",
+          "pattern": "a bag → the bag; ∅ advice",
+          "pitfall": "Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+          "items": [
+            "I saw a dog. [The] dog followed me.|Tôi thấy một con chó. Con chó ấy đi theo tôi.|An|Many",
+            "[Advice] can be helpful.|Lời khuyên có thể hữu ích.|A advice|An advice",
+            "[Elephants] are large animals.|Voi là động vật lớn.|A elephants|An elephants",
+            "She opened a book. [The] book was about space.|Cô ấy mở sách. Cuốn sách ấy nói về không gian.|An|Many",
+            "We rented a flat. [The] flat is near the river.|Chúng tôi thuê căn hộ. Căn hộ ấy gần sông.|An|Many",
+            "[Homework] takes time.|Bài tập về nhà tốn thời gian.|A homework|An homework"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "noun-plurals",
+        "articles-the-zero"
+      ]
+    }
+  ]
+}

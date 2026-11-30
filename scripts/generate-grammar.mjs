@@ -1,3 +1,4 @@
+import {expandGrammar} from './grammar-expansion.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -87,7 +88,7 @@ lesson('comparisons-review','comparisons','Tổng hợp so sánh','Comparisons i
  ['superlative','Nhất: est / most / bất quy tắc','So với toàn bộ nhóm; thường dùng the và phạm vi rõ ràng.','the tallest / the most useful / the best','She is the best player.','Cô ấy là người chơi giỏi nhất.','Không nhầm better với best.'],
  ['equal','Bằng: as ... as','Giữ tính từ hoặc trạng từ nguyên dạng; dùng many/much khi so sánh lượng.','as big as; not as fast as','My bike is as fast as yours.','Xe tôi nhanh bằng xe bạn.','Không thêm er vào giữa as…as.']
 ]);
-const topics=JSON.parse(fs.readFileSync(path.join(root,'content/grammar/topics.json'))).map(t=>grammarTopicSchema.parse(t));
+const topics=JSON.parse(fs.readFileSync(path.join(root,'content/grammar/topics.json'))).filter(t=>['prepositions','tenses','comparisons'].includes(t.id)).map(t=>grammarTopicSchema.parse(t));
 const banks=definitions.map(l=>({lesson:grammarLessonSchema.parse(l),questions:[]}));
 let bank;let n=0;let o=0;
 for(const raw of fs.readFileSync(path.join(root,'content/grammar/source/questions.txt'),'utf8').split('\n')){
@@ -123,15 +124,19 @@ for(const bank of banks)for(const q of bank.questions){
  const normalized=sentence.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
  q.variantGroupId=variantOverrides[q.id]?'time-'+variantOverrides[q.id]:'context-'+createHash('sha256').update(normalized).digest('hex').slice(0,16);
 }
-validateGrammar(topics,banks);
-for(const b of banks)if(b.questions.filter(q=>q.type==='multiple-choice').length!==30||b.questions.filter(q=>q.type==='sentence-order').length!==10)throw new Error(`Expected 30 choice + 10 ordering: ${b.lesson.id}`);
-const write=(file,data)=>fs.writeFileSync(path.join(root,'content/grammar',file),JSON.stringify(data,null,2)+'\n');
-for(const b of banks){write(`lessons/${b.lesson.id}.json`,b.lesson);write(`questions/${b.lesson.id}.json`,b.questions);}
-write('manifest.json',banks.map(({lesson,questions})=>{const {rules,notes,objectives,...summary}=lesson;return {...summary,questionCount:questions.length,choiceCount:questions.filter(q=>q.type==='multiple-choice').length,orderCount:questions.filter(q=>q.type==='sentence-order').length,keywords:rules.map(r=>r.title)};}));
-write('practice-sets.json',[
+const sets=[
  {id:'foundations',title:'Nền tảng hằng ngày',description:'Giờ giấc, thói quen và cấu tạo câu với be, do, does.',lessonIds:['time-prepositions','present-be','present-simple-verbs']},
  {id:'present-choice',title:'Thói quen hay đang diễn ra?',description:'Phân biệt hiện tại đơn và hiện tại tiếp diễn.',lessonIds:['present-simple-verbs','present-continuous','present-contrast']},
  {id:'preposition-mix',title:'Giới từ trong ngữ cảnh',description:'Kết hợp thời gian, nơi chốn và chuyển động.',lessonIds:banks.filter(b=>b.lesson.topicId==='prepositions').map(b=>b.lesson.id)},
  {id:'comparison-mix',title:'Chọn cách so sánh',description:'Phân biệt so sánh hơn, nhất và bằng.',lessonIds:banks.filter(b=>b.lesson.topicId==='comparisons').map(b=>b.lesson.id)}
-]);
+];
+expandGrammar(banks,topics,sets);
+sets.push(...JSON.parse(fs.readFileSync(path.join(root,'content/grammar/source/practice-sets.json'),'utf8')));
+for(const b of banks){b.lesson=grammarLessonSchema.parse(b.lesson);b.questions=b.questions.map(q=>grammarQuestionSchema.parse(q));}
+validateGrammar(topics,banks);
+const write=(file,data)=>fs.writeFileSync(path.join(root,'content/grammar',file),JSON.stringify(data,null,2)+'\n');
+write('topics.json',topics);
+for(const b of banks){write(`lessons/${b.lesson.id}.json`,b.lesson);write(`questions/${b.lesson.id}.json`,b.questions);}
+write('manifest.json',banks.map(({lesson,questions})=>{const {rules,notes,objectives,...summary}=lesson;return {...summary,questionCount:questions.length,choiceCount:questions.filter(q=>'options' in q).length,orderCount:questions.filter(q=>'tokens' in q).length,keywords:rules.map(r=>r.title)};}));
+write('practice-sets.json',sets);
 console.log(`Grammar generated: ${topics.length} groups, ${banks.length} lessons, ${banks.reduce((n,b)=>n+b.questions.length,0)} questions.`);

@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {grammarBanks as banks} from '../grammar/fixtures';
-import {createGrammarQuiz,questionCapacity} from './selection';
+import {createGrammarQuiz,questionCapacity,grammarHistory,grammarContextHistory} from './selection';
 import {gradeQuestion} from './grading';
 const topic=banks.filter(b=>b.lesson.topicId==='prepositions');
 describe('grammar question selection',()=>{
@@ -27,6 +27,16 @@ describe('grammar question selection',()=>{
   const retry=createGrammarQuiz([bank],2,'mixed',new Map(),{skillIds:[...new Set(wrong.map(e=>e.question.skillId))],previousIds:first.map(e=>e.question.id)});
   expect(retry).toHaveLength(2);expect(retry.every(e=>wrong.some(w=>w.question.skillId===e.question.skillId))).toBe(true);expect(retry.every(e=>!first.some(f=>f.question.id===e.question.id))).toBe(true);
   const tiny={...bank,questions:[bank.questions[0]]};const repeated=createGrammarQuiz([tiny],1,'multiple-choice',new Map(),{skillIds:[tiny.questions[0].skillId],previousIds:[tiny.questions[0].id]});expect(repeated[0].repeated).toBe(true);
+ });
+ it('avoids contexts across exercise formats and marks a reused context on retry',()=>{
+  grammarHistory.clear();grammarContextHistory.clear();
+  const bank=banks.find(b=>b.lesson.id==='noun-plurals')!;
+  const first=createGrammarQuiz([bank],5,'multiple-choice');const second=createGrammarQuiz([bank],5,'sentence-choice');
+  expect(second.every(e=>!first.some(f=>f.question.variantGroupId===e.question.variantGroupId))).toBe(true);
+  const q=bank.questions.find(q=>q.type==='multiple-choice')!;
+  const variant=bank.questions.find(v=>v.type==='sentence-choice'&&v.variantGroupId===q.variantGroupId)!;
+  const retry=createGrammarQuiz([{...bank,questions:[q,variant]}],1,'sentence-choice',new Map(),{skillIds:[q.skillId],previousIds:[q.id]});
+  expect(retry[0].repeated).toBe(true);
  });
  it('handles repeated identical words and rejects incomplete or duplicate-token submissions',()=>{
   const q={id:'q',lessonId:'l',skillId:'s',ruleId:'r',variantGroupId:'v',difficulty:1,type:'sentence-order' as const,prompt:'Order',translationVi:'Tôi thấy con mèo và con chó.',tokens:[{id:'a',text:'I saw'},{id:'b',text:'the'},{id:'c',text:'cat and'},{id:'d',text:'the'},{id:'e',text:'dog'}],acceptedOrders:[['a','b','c','d','e']],punctuation:'.' as const,explanationVi:'Two identical articles.'};

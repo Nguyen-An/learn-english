@@ -1,0 +1,55 @@
+{
+  "id": "relative-who",
+  "topicId": "relative-clauses",
+  "title": "Who: bổ nghĩa cho người",
+  "englishTitle": "Relative clauses with who",
+  "description": "Nối thông tin về người bằng who.",
+  "level": "B1",
+  "order": 0,
+  "objectives": [
+    "Nối thông tin về người bằng who.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "relative-who-r1",
+      "title": "Who làm chủ ngữ",
+      "explanationVi": "Who thay cho người làm chủ ngữ trong mệnh đề quan hệ; không lặp he/she/they.",
+      "pattern": "the person who lives here",
+      "examples": [
+        {
+          "text": "The woman who lives next door is a nurse.",
+          "translation": "Người phụ nữ sống cạnh nhà là y tá."
+        },
+        {
+          "text": "I know a man who repairs bicycles.",
+          "translation": "Tôi biết người sửa xe đạp."
+        }
+      ],
+      "pitfalls": [
+        "Who và that đều có thể đúng trong mệnh đề xác định; không đặt hai đáp án đó cạnh nhau."
+      ]
+    },
+    {
+      "id": "relative-who-r2",
+      "title": "Động từ theo danh từ được bổ nghĩa",
+      "explanationVi": "Động từ sau who làm chủ ngữ chia theo người hoặc nhóm người trước đó.",
+      "pattern": "a person who works; people who work",
+      "examples": [
+        {
+          "text": "The woman who works here is kind.",
+          "translation": "Người phụ nữ làm ở đây tốt bụng."
+        },
+        {
+          "text": "The people who live upstairs are quiet.",
+          "translation": "Những người sống tầng trên yên tĩnh."
+        }
+      ],
+      "pitfalls": [
+        "Không thêm một chủ ngữ he/she sau who trong cấu trúc này."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

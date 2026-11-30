@@ -1,0 +1,57 @@
+{
+  "id": "possessive-adjectives",
+  "topicId": "pronouns-ownership",
+  "title": "Tính từ sở hữu",
+  "englishTitle": "Possessive adjectives",
+  "description": "Dùng my/your/his/her/its/our/their trước danh từ.",
+  "level": "A1",
+  "order": 1,
+  "objectives": [
+    "Dùng my/your/his/her/its/our/their trước danh từ.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "possessive-adjectives-r1",
+      "title": "Đi cùng danh từ",
+      "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan.",
+      "pattern": "my bag; their house",
+      "examples": [
+        {
+          "text": "I keep my keys here.",
+          "translation": "Tôi để chìa khóa của tôi ở đây."
+        },
+        {
+          "text": "You can leave your bag here.",
+          "translation": "Bạn có thể để túi của bạn ở đây."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng mine hoặc yours ngay trước danh từ."
+      ]
+    },
+    {
+      "id": "possessive-adjectives-r2",
+      "title": "Chọn theo người sở hữu",
+      "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật.",
+      "pattern": "The dog ... its tail",
+      "examples": [
+        {
+          "text": "The dog is wagging its tail.",
+          "translation": "Con chó đang vẫy đuôi."
+        },
+        {
+          "text": "My sister is washing her car.",
+          "translation": "Chị tôi đang rửa xe của chị."
+        }
+      ],
+      "pitfalls": [
+        "Its chỉ sở hữu; it’s là it is hoặc it has."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "subject-object-pronouns"
+  ]
+}

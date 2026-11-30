@@ -1,0 +1,55 @@
+{
+  "id": "permission-requests",
+  "topicId": "modals",
+  "title": "Xin phép và nhờ giúp",
+  "englishTitle": "Permission and requests",
+  "description": "Dùng can/could trong yêu cầu và xin phép.",
+  "level": "A2",
+  "order": 1,
+  "objectives": [
+    "Dùng can/could trong yêu cầu và xin phép.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "permission-requests-r1",
+      "title": "Xin phép",
+      "explanationVi": "Can I/Could I + nguyên mẫu dùng để xin phép. Could thường lịch sự hơn.",
+      "pattern": "Could I sit here?",
+      "examples": [
+        {
+          "text": "Could I use your phone?",
+          "translation": "Tôi dùng điện thoại bạn được không?"
+        },
+        {
+          "text": "Can I open the window?",
+          "translation": "Tôi mở cửa sổ được không?"
+        }
+      ],
+      "pitfalls": [
+        "Could I không nhất thiết nói về quá khứ trong lời xin phép."
+      ]
+    },
+    {
+      "id": "permission-requests-r2",
+      "title": "Nhờ người khác",
+      "explanationVi": "Can you/Could you + nguyên mẫu là lời nhờ; thêm please để lịch sự.",
+      "pattern": "Could you help me, please?",
+      "examples": [
+        {
+          "text": "Could you carry this box, please?",
+          "translation": "Bạn mang hộp này giúp tôi được không?"
+        },
+        {
+          "text": "Can you repeat that, please?",
+          "translation": "Bạn nhắc lại được không?"
+        }
+      ],
+      "pitfalls": [
+        "Động từ sau could you vẫn là nguyên mẫu."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "first-conditional",
+  "topicId": "conditionals",
+  "title": "Điều kiện loại 1",
+  "englishTitle": "First conditional",
+  "description": "Nói điều kiện có thể xảy ra trong tương lai.",
+  "level": "A2",
+  "order": 1,
+  "objectives": [
+    "Nói điều kiện có thể xảy ra trong tương lai.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "first-conditional-r1",
+      "title": "If + hiện tại, will + V",
+      "explanationVi": "Mệnh đề if dùng hiện tại đơn; kết quả tương lai thường dùng will + nguyên mẫu.",
+      "pattern": "If it rains, I’ll stay home.",
+      "examples": [
+        {
+          "text": "If it rains tomorrow, we'll stay inside.",
+          "translation": "Nếu mai mưa, chúng tôi ở trong."
+        },
+        {
+          "text": "If you study, you will improve.",
+          "translation": "Nếu học, bạn sẽ tiến bộ."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng will trong mệnh đề if chỉ điều kiện cơ bản này."
+      ]
+    },
+    {
+      "id": "first-conditional-r2",
+      "title": "Phủ định và đổi thứ tự",
+      "explanationVi": "Có thể đưa mệnh đề kết quả lên đầu; will not/won’t phủ định kết quả.",
+      "pattern": "I won’t go if it rains.",
+      "examples": [
+        {
+          "text": "I won't go if I feel ill tomorrow.",
+          "translation": "Tôi sẽ không đi nếu mai thấy ốm."
+        },
+        {
+          "text": "If you don't leave now, you will be late.",
+          "translation": "Nếu không đi ngay, bạn sẽ muộn."
+        }
+      ],
+      "pitfalls": [
+        "Đổi thứ tự không thay đổi thì của mệnh đề if."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "zero-conditional",
+    "will-going-to"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "topic": {
+    "id": "determiners-quantity",
+    "title": "Từ chỉ định và số lượng",
+    "description": "Chỉ vật ở gần/xa và diễn đạt lượng phù hợp.",
+    "stage": "foundation",
+    "order": 5,
+    "color": "peach"
+  },
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "demonstratives",
+      "title": "This, that, these, those",
+      "englishTitle": "Demonstratives",
+      "description": "Chọn từ chỉ định theo khoảng cách và số lượng.",
+      "rules": [
+        {
+          "title": "Một vật",
+          "explanation": "This chỉ một vật gần; that chỉ một vật xa.",
+          "pattern": "this book; that house",
+          "pitfall": "This và that đi với danh từ số ít.",
+          "items": [
+            "[This] cup here in my hand is hot.|Cốc này trong tay tôi đang nóng.|These|Those",
+            "[That] tower over there is very tall.|Tòa tháp kia rất cao.|Those|These",
+            "Is [this] your phone here on my desk?|Điện thoại này trên bàn tôi là của bạn à?|these|those",
+            "Look at [that] bird over there.|Nhìn con chim kia kìa.|those|these",
+            "[This] chair beside me is free.|Ghế này cạnh tôi còn trống.|These|Those",
+            "[That] boat far away looks tiny.|Con thuyền xa kia trông nhỏ xíu.|Those|These",
+            "[This] ring here on my finger is silver.|Nhẫn trên ngón tay tôi bằng bạc.|These|Those",
+            "[That] hill far away is green.|Đồi xa kia xanh.|Those|These",
+            "[This] cake beside me smells good.|Bánh cạnh tôi thơm.|These|Those"
+          ]
+        },
+        {
+          "title": "Nhiều vật",
+          "explanation": "These chỉ nhiều vật gần; those chỉ nhiều vật xa.",
+          "pattern": "these shoes; those trees",
+          "pitfall": "These/those thường đi với are thay vì is.",
+          "items": [
+            "[These] shoes here are mine.|Những đôi giày này ở đây là của tôi.|This|That",
+            "[Those] mountains in the distance are snowy.|Những ngọn núi xa kia có tuyết.|That|This",
+            "Are [these] keys in my hand yours?|Những chìa khóa trong tay tôi là của bạn à?|this|that",
+            "[Those] people across the street are waiting.|Những người bên kia đường đang đợi.|That|This",
+            "[These] flowers beside you smell lovely.|Những bông hoa cạnh bạn thơm quá.|This|That",
+            "[Those] stars far above us are bright.|Những ngôi sao xa phía trên rất sáng.|That|This",
+            "[Those] boats across the bay are fishing boats.|Thuyền phía bên kia vịnh là thuyền cá.|That|This",
+            "[These] plates in front of us are clean.|Đĩa trước mặt chúng tôi sạch.|This|That",
+            "[Those] birds on the distant roof are pigeons.|Chim trên mái xa kia là bồ câu.|That|This"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "sentence-transform",
+          "source": "This apple is fresh.",
+          "target": "These apples / are / fresh",
+          "translation": "Những quả táo này tươi.",
+          "prompt": "Đổi sang số nhiều, giữ nghĩa ở gần.",
+          "explanation": "This → these; apple → apples; is → are.",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "some-any",
+      "title": "Some và any",
+      "englishTitle": "Some and any",
+      "description": "Chọn some/any trong khẳng định, phủ định, câu hỏi và lời mời.",
+      "rules": [
+        {
+          "title": "Khẳng định và phủ định",
+          "explanation": "Some thường dùng trong khẳng định; any thường dùng trong phủ định.",
+          "pattern": "some apples; not any milk",
+          "pitfall": "Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+          "items": [
+            "We have [some] bread for breakfast.|Chúng tôi có ít bánh mì ăn sáng.|a|an",
+            "There isn't [any] milk left.|Không còn chút sữa nào.|a|an",
+            "She bought [some] oranges.|Cô ấy mua vài quả cam.|a|an",
+            "I don't have [any] questions.|Tôi không có câu hỏi nào.|a|an",
+            "There are [some] towels in the cupboard.|Có vài khăn trong tủ.|a|an",
+            "He didn't make [any] mistakes.|Anh ấy không mắc lỗi nào.|a|an",
+            "There aren't [any] clean cups left.|Không còn cốc sạch nào.|a|an",
+            "We need [some] fresh vegetables.|Chúng tôi cần ít rau tươi.|a|an",
+            "I didn't receive [any] messages.|Tôi không nhận tin nhắn nào.|a|an",
+            "There is [some] cheese in the fridge.|Có ít phô mai trong tủ lạnh.|a|an",
+            "They haven't got [any] spare batteries.|Họ không có pin dự phòng nào.|a|an"
+          ]
+        },
+        {
+          "title": "Câu hỏi, lời mời và đề nghị",
+          "explanation": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng.",
+          "pattern": "Do you have any ...? Would you like some ...?",
+          "pitfall": "Some không bị cấm trong mọi câu hỏi.",
+          "items": [
+            "Do you have [any] questions at all?|Bạn có bất kỳ câu hỏi nào không?|a|an",
+            "Would you like [some] tea?|Bạn uống chút trà nhé?|a|an",
+            "Could I have [some] water, please?|Cho tôi xin chút nước được không?|a|an",
+            "Are there [any] shops open at all?|Có bất kỳ cửa hàng nào còn mở không?|a|an",
+            "Would you like [some] biscuits with your coffee?|Bạn dùng ít bánh quy với cà phê nhé?|a|an",
+            "Can I have [some] more rice, please?|Cho tôi xin thêm ít cơm nhé?|a|an",
+            "Can I have [some] orange juice, please?|Cho tôi xin ít nước cam nhé?|a|an"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "countable-nouns"
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: Would you like something to eat?\nB: ...",
+          "answer": "Some bread, please.",
+          "distractors": [
+            "A bread, please.",
+            "An bread, please."
+          ],
+          "explanation": "Bread không đếm được trong nghĩa này; dùng some bread."
+        }
+      ]
+    },
+    {
+      "id": "much-many",
+      "title": "Much, many và a lot of",
+      "englishTitle": "Quantity words",
+      "description": "Chọn từ chỉ lượng theo danh từ đếm được và không đếm được.",
+      "rules": [
+        {
+          "title": "Much và many",
+          "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được.",
+          "pattern": "many books; much time",
+          "pitfall": "Không dùng many money hoặc much people.",
+          "items": [
+            "How [many] emails did you send?|Bạn gửi bao nhiêu email?|much|a",
+            "How [much] money do we need?|Chúng ta cần bao nhiêu tiền?|many|an",
+            "There aren't [many] buses at night.|Ban đêm không có nhiều xe buýt.|much|a",
+            "I don't have [much] time.|Tôi không có nhiều thời gian.|many|an",
+            "How [many] chairs are missing?|Thiếu bao nhiêu chiếc ghế?|much|a",
+            "How [much] sugar do you want?|Bạn muốn bao nhiêu đường?|many|an",
+            "How [many] floors does the building have?|Tòa nhà có bao nhiêu tầng?|much|a",
+            "There isn't [much] space in the car.|Trong xe không có nhiều chỗ.|many|an",
+            "How [much] petrol is left?|Còn bao nhiêu xăng?|many|a"
+          ]
+        },
+        {
+          "title": "A lot of và lots of",
+          "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được.",
+          "pattern": "a lot of people; lots of water",
+          "pitfall": "Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+          "items": [
+            "She has a lot [of] friends.|Cô ấy có nhiều bạn.|to|for",
+            "We drank lots [of] water.|Chúng tôi uống nhiều nước.|to|at",
+            "There [are] a lot of cars outside.|Có nhiều xe bên ngoài.|is|am",
+            "There [is] a lot of traffic today.|Hôm nay giao thông đông đúc.|are|am",
+            "He reads [a lot of] books.|Anh ấy đọc nhiều sách.|much|a",
+            "We need [a lot of] patience.|Chúng ta cần nhiều kiên nhẫn.|many|an",
+            "We spent lots [of] money on repairs.|Chúng tôi tốn nhiều tiền sửa chữa.|to|for",
+            "There [are] lots of stars tonight.|Tối nay có nhiều sao.|is|am",
+            "There [is] a lot of noise outside.|Có nhiều tiếng ồn bên ngoài.|are|am"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "type": "dialogue",
+          "prompt": "Chọn lời đáp đúng ngữ pháp và phù hợp cuộc hội thoại.",
+          "context": "A: I need to buy tickets.\nB: ...",
+          "answer": "How many do you need?",
+          "distractors": [
+            "How much tickets do you need?",
+            "How many ticket do you need?"
+          ],
+          "explanation": "Tickets đếm được số nhiều; có thể lược danh từ đã rõ sau how many."
+        }
+      ]
+    },
+    {
+      "id": "few-little",
+      "title": "A few, a little, few, little",
+      "englishTitle": "Small quantities",
+      "description": "Phân biệt một ít đủ dùng và rất ít gần như không có.",
+      "rules": [
+        {
+          "title": "A few và a little",
+          "explanation": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được.",
+          "pattern": "a few eggs; a little milk",
+          "pitfall": "A few không đi với danh từ chỉ chất như milk.",
+          "items": [
+            "We have [a few] eggs left.|Chúng tôi còn vài quả trứng.|a little|much",
+            "Add [a little] salt.|Thêm một ít muối.|a few|many",
+            "I have [a few] ideas.|Tôi có vài ý tưởng.|a little|much",
+            "We need [a little] help.|Chúng tôi cần một ít trợ giúp.|a few|many",
+            "She invited [a few] neighbours.|Cô ấy mời vài hàng xóm.|a little|much",
+            "Take [a little] water with you.|Mang theo chút nước.|a few|many",
+            "We packed [a few] snacks for the walk.|Chúng tôi mang vài món ăn nhẹ để đi bộ.|a little|much",
+            "Could you lend me [a little] money?|Bạn cho tôi mượn ít tiền được không?|a few|many",
+            "Add [a few] drops of lemon juice.|Thêm vài giọt nước chanh.|a little|much",
+            "There is [a little] paint left in the tin.|Còn ít sơn trong lon.|a few|many"
+          ]
+        },
+        {
+          "title": "Few và little nhấn mạnh sự thiếu",
+          "explanation": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc.",
+          "pattern": "few opportunities; little hope",
+          "pitfall": "Few dùng với số nhiều; little dùng với không đếm được.",
+          "items": [
+            "There are [few] jobs here, so finding work is hard.|Ở đây ít việc nên tìm việc rất khó.|little|much",
+            "We have [little] time, so hurry.|Chúng ta có ít thời gian nên hãy nhanh lên.|few|many",
+            "He has [few] friends and feels lonely.|Anh ấy có ít bạn và thấy cô đơn.|little|much",
+            "There is [little] food, so we may go hungry.|Có ít thức ăn nên chúng ta có thể đói.|few|many",
+            "There were [few] visitors because of the storm.|Có ít khách vì bão.|little|much",
+            "She has [little] energy after the long trip.|Cô ấy còn ít sức sau chuyến đi dài.|few|many",
+            "There are [few] customers today, so sales are poor.|Hôm nay ít khách nên bán kém.|little|much",
+            "He has [little] experience, so he needs training.|Anh ấy ít kinh nghiệm nên cần đào tạo.|few|many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity-review",
+      "title": "Tổng hợp chỉ định và số lượng",
+      "englishTitle": "Determiners in context",
+      "description": "Kết hợp khoảng cách, số lượng và loại danh từ.",
+      "rules": [
+        {
+          "title": "Chỉ vật cụ thể",
+          "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách.",
+          "pattern": "this is; these are",
+          "pitfall": "Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+          "items": [
+            "[These] documents here need signing.|Những tài liệu này cần ký.|This|That",
+            "[That] island in the distance is uninhabited.|Hòn đảo xa kia không có người ở.|Those|These",
+            "[This] sandwich in my hand is yours.|Bánh trong tay tôi là của bạn.|These|Those",
+            "[Those] houses across the river look old.|Những ngôi nhà bên kia sông trông cũ.|That|This",
+            "[These] socks beside me are clean.|Những chiếc tất cạnh tôi sạch.|This|That",
+            "[That] plane high above us is landing.|Máy bay cao phía trên kia đang hạ cánh.|Those|These",
+            "[These] coins in my hand are old.|Tiền xu trong tay tôi đã cũ.|This|That",
+            "[That] building at the far end is a hospital.|Tòa ở đầu xa kia là bệnh viện.|Those|These"
+          ]
+        },
+        {
+          "title": "Lượng trong ngữ cảnh",
+          "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu.",
+          "pattern": "many apples; a little juice",
+          "pitfall": "Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+          "items": [
+            "How [many] bottles are in the fridge?|Có bao nhiêu chai trong tủ lạnh?|much|a little",
+            "We don't have [much] flour.|Chúng tôi không có nhiều bột.|many|a few",
+            "There are [a few] empty seats.|Có vài chỗ trống.|a little|much",
+            "Please add [a little] oil.|Hãy thêm một ít dầu.|a few|many",
+            "I haven't got [any] luggage.|Tôi không có hành lý nào.|a|an",
+            "Would you like [some] soup?|Bạn dùng chút súp nhé?|a|an",
+            "How [much] rain fell last night?|Tối qua mưa bao nhiêu?|many|a",
+            "How [many] copies should I print?|Tôi nên in bao nhiêu bản?|much|a little",
+            "There are [a few] biscuits on the plate.|Có vài bánh quy trên đĩa.|a little|much",
+            "We have [little] hope of catching the last train.|Chúng ta ít hy vọng kịp tàu cuối.|few|many"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "some-any",
+        "much-many",
+        "few-little"
+      ]
+    }
+  ]
+}

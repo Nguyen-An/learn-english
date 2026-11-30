@@ -1,0 +1,57 @@
+{
+  "id": "present-perfect",
+  "topicId": "tenses",
+  "title": "Hiện tại hoàn thành cơ bản",
+  "englishTitle": "Present perfect",
+  "description": "Nói trải nghiệm và kết quả có liên quan hiện tại.",
+  "level": "A2",
+  "order": 8,
+  "objectives": [
+    "Nói trải nghiệm và kết quả có liên quan hiện tại.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "present-perfect-r1",
+      "title": "Have/has + quá khứ phân từ",
+      "explanationVi": "Have/has + V3 tạo hiện tại hoàn thành; chọn trợ động từ theo chủ ngữ.",
+      "pattern": "She has finished; we have eaten",
+      "examples": [
+        {
+          "text": "She has finished her homework.",
+          "translation": "Cô ấy đã làm xong bài."
+        },
+        {
+          "text": "We have visited that museum.",
+          "translation": "Chúng tôi đã thăm bảo tàng đó."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng nguyên mẫu hoặc V2 khi V3 khác dạng."
+      ]
+    },
+    {
+      "id": "present-perfect-r2",
+      "title": "Ever, never, yet và since/for",
+      "explanationVi": "Ever hỏi trải nghiệm; never phủ định trải nghiệm; yet thường ở cuối câu hỏi/phủ định. Since chỉ mốc, for chỉ khoảng.",
+      "pattern": "Have you ever ...? for two years",
+      "examples": [
+        {
+          "text": "Have you ever been to London?",
+          "translation": "Bạn từng đến Luân Đôn chưa?"
+        },
+        {
+          "text": "She hasn't finished yet.",
+          "translation": "Cô ấy vẫn chưa xong."
+        }
+      ],
+      "pitfalls": [
+        "Không dùng have never not để phủ định kép."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "past-simple"
+  ]
+}

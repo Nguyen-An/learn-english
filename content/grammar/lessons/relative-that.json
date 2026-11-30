@@ -1,0 +1,57 @@
+{
+  "id": "relative-that",
+  "topicId": "relative-clauses",
+  "title": "That trong mệnh đề xác định",
+  "englishTitle": "Defining clauses with that",
+  "description": "Dùng that cho người/vật và nhận biết giới hạn của bài.",
+  "level": "B1",
+  "order": 2,
+  "objectives": [
+    "Dùng that cho người/vật và nhận biết giới hạn của bài.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "relative-that-r1",
+      "title": "That thay cho người hoặc vật",
+      "explanationVi": "Trong mệnh đề quan hệ xác định không có dấu phẩy, that có thể chỉ người hoặc vật.",
+      "pattern": "the person that ...; the book that ...",
+      "examples": [
+        {
+          "text": "The person that called is waiting.",
+          "translation": "Người vừa gọi đang đợi."
+        },
+        {
+          "text": "The bicycle that has a basket is mine.",
+          "translation": "Xe đạp có giỏ là của tôi."
+        }
+      ],
+      "pitfalls": [
+        "Bài này không mở rộng that sang mệnh đề không xác định có dấu phẩy."
+      ]
+    },
+    {
+      "id": "relative-that-r2",
+      "title": "Danh từ và động từ",
+      "explanationVi": "That làm chủ ngữ thay cho danh từ; không lặp chủ ngữ và chia động từ phù hợp.",
+      "pattern": "the bus that arrives; buses that arrive",
+      "examples": [
+        {
+          "text": "The dog that barks at night belongs to him.",
+          "translation": "Chó sủa ban đêm thuộc về anh ấy."
+        },
+        {
+          "text": "The houses that face the sea cost more.",
+          "translation": "Nhà hướng biển đắt hơn."
+        }
+      ],
+      "pitfalls": [
+        "Không bỏ that khi nó đang làm chủ ngữ của mệnh đề."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "relative-which"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "modals-review",
+  "topicId": "modals",
+  "title": "Tổng hợp động từ khuyết thiếu",
+  "englishTitle": "Modals in context",
+  "description": "Chọn cấu trúc theo khả năng, lời khuyên và quy định.",
+  "level": "A2",
+  "order": 5,
+  "objectives": [
+    "Chọn cấu trúc theo khả năng, lời khuyên và quy định.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "modals-review-r1",
+      "title": "Modal + nguyên mẫu",
+      "explanationVi": "Can/could/should/must không nhận đuôi s; sau chúng dùng động từ nguyên mẫu không to.",
+      "pattern": "modal + V",
+      "examples": [
+        {
+          "text": "You should save your work regularly.",
+          "translation": "Bạn nên lưu công việc thường xuyên."
+        },
+        {
+          "text": "Could she join us later?",
+          "translation": "Cô ấy có thể tham gia sau không?"
+        }
+      ],
+      "pitfalls": [
+        "Không chia động từ chính theo chủ ngữ sau modal."
+      ]
+    },
+    {
+      "id": "modals-review-r2",
+      "title": "Bắt buộc, cấm và tùy chọn",
+      "explanationVi": "Đọc tình huống để phân biệt mustn’t với don’t have to và chia have to đúng.",
+      "pattern": "mustn’t ≠ don’t have to",
+      "examples": [
+        {
+          "text": "You mustn't feed the animals; the sign forbids it.",
+          "translation": "Bạn không được cho động vật ăn; biển cấm việc đó."
+        },
+        {
+          "text": "We don't have to print the tickets; digital copies are accepted.",
+          "translation": "Chúng ta không cần in vé; vé điện tử được chấp nhận."
+        }
+      ],
+      "pitfalls": [
+        "Không dựa riêng vào từ không trong bản dịch."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "must-have-to",
+    "prohibition-no-obligation",
+    "should-advice"
+  ]
+}

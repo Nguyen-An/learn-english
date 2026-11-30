@@ -7,6 +7,7 @@
     "description": "Chọn giới từ cho giờ, ngày, tháng và khoảng thời gian.",
     "level": "A1",
     "order": 0,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -24,6 +25,7 @@
     "description": "Phân biệt bên trong, bề mặt và địa điểm.",
     "level": "A1",
     "order": 1,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -41,6 +43,7 @@
     "description": "Diễn tả bên trên, bên dưới, đối diện và giữa các vật.",
     "level": "A1",
     "order": 2,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -58,6 +61,7 @@
     "description": "Mô tả đích đến, đường đi và hướng chuyển động.",
     "level": "A2",
     "order": 3,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -75,6 +79,7 @@
     "description": "Phân biệt thời gian, vị trí và chuyển động trong ngữ cảnh.",
     "level": "A1",
     "order": 4,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -92,6 +97,7 @@
     "description": "Dùng am/is/are trong câu khẳng định, phủ định và câu hỏi.",
     "level": "A1",
     "order": 0,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -109,6 +115,7 @@
     "description": "Nói về thói quen, sự thật và lịch trình.",
     "level": "A1",
     "order": 1,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -126,6 +133,7 @@
     "description": "Nói về hành động đang diễn ra hoặc tình huống tạm thời.",
     "level": "A2",
     "order": 2,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -144,6 +152,7 @@
     "description": "Kể sự kiện và trạng thái đã kết thúc trong quá khứ.",
     "level": "A2",
     "order": 3,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -162,6 +171,7 @@
     "description": "Chọn theo ý nghĩa và ngữ cảnh, không chỉ từ dấu hiệu.",
     "level": "A2",
     "order": 4,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -180,6 +190,7 @@
     "description": "So sánh hai người, vật hoặc tình huống.",
     "level": "A2",
     "order": 0,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -198,6 +209,7 @@
     "description": "Chọn một đối tượng nổi bật nhất trong một nhóm.",
     "level": "A2",
     "order": 1,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -216,6 +228,7 @@
     "description": "Diễn đạt bằng nhau hoặc không bằng nhau về tính chất và số lượng.",
     "level": "A2",
     "order": 2,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -233,6 +246,7 @@
     "description": "Nhớ good/bad/far và cách so sánh lượng.",
     "level": "A2",
     "order": 3,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -251,6 +265,7 @@
     "description": "Phân biệt hơn, nhất và bằng trong cùng một lượt luyện.",
     "level": "A2",
     "order": 4,
+    "prerequisiteLessonIds": [],
     "questionCount": 40,
     "choiceCount": 30,
     "orderCount": 10,
@@ -258,6 +273,1151 @@
       "Hơn: er / more / bất quy tắc",
       "Nhất: est / most / bất quy tắc",
       "Bằng: as ... as"
+    ]
+  },
+  {
+    "id": "going-to",
+    "topicId": "tenses",
+    "title": "Tương lai với going to",
+    "englishTitle": "Future plans and evidence",
+    "description": "Nói về dự định và dự đoán dựa trên dấu hiệu.",
+    "level": "A2",
+    "order": 5,
+    "prerequisiteLessonIds": [
+      "present-be"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Dự định đã có",
+      "Dấu hiệu đang thấy"
+    ]
+  },
+  {
+    "id": "will-going-to",
+    "topicId": "tenses",
+    "title": "Will và going to",
+    "englishTitle": "Future decisions",
+    "description": "Dùng will cho quyết định tức thời, lời hứa và phân biệt dự định.",
+    "level": "A2",
+    "order": 6,
+    "prerequisiteLessonIds": [
+      "going-to"
+    ],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Will + nguyên mẫu",
+      "Cấu trúc dự định"
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "topicId": "tenses",
+    "title": "Quá khứ tiếp diễn và quá khứ đơn",
+    "englishTitle": "Past actions in progress",
+    "description": "Phân biệt hành động đang diễn ra và sự kiện xen vào.",
+    "level": "A2",
+    "order": 7,
+    "prerequisiteLessonIds": [
+      "past-simple",
+      "present-continuous"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Was/were + V-ing",
+      "Hành động xen vào"
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "topicId": "tenses",
+    "title": "Hiện tại hoàn thành cơ bản",
+    "englishTitle": "Present perfect",
+    "description": "Nói trải nghiệm và kết quả có liên quan hiện tại.",
+    "level": "A2",
+    "order": 8,
+    "prerequisiteLessonIds": [
+      "past-simple"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Have/has + quá khứ phân từ",
+      "Ever, never, yet và since/for"
+    ]
+  },
+  {
+    "id": "perfect-past-contrast",
+    "topicId": "tenses",
+    "title": "Hiện tại hoàn thành hay quá khứ đơn?",
+    "englishTitle": "Present perfect or past simple",
+    "description": "Phân biệt trải nghiệm và sự kiện có thời điểm đã kết thúc.",
+    "level": "A2",
+    "order": 9,
+    "prerequisiteLessonIds": [
+      "present-perfect",
+      "past-simple"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thời điểm quá khứ đã kết thúc",
+      "Trải nghiệm đến hiện tại"
+    ]
+  },
+  {
+    "id": "noun-plurals",
+    "topicId": "nouns-articles",
+    "title": "Danh từ số ít và số nhiều",
+    "englishTitle": "Singular and plural nouns",
+    "description": "Nhận biết dạng số nhiều thường gặp và chọn động từ phù hợp.",
+    "level": "A1",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Số nhiều thường",
+      "Đổi chính tả và bất quy tắc",
+      "Danh từ và động từ"
+    ]
+  },
+  {
+    "id": "countable-nouns",
+    "topicId": "nouns-articles",
+    "title": "Đếm được hay không đếm được?",
+    "englishTitle": "Countable and uncountable nouns",
+    "description": "Phân biệt danh từ đếm được, chất liệu và đơn vị đo.",
+    "level": "A1",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Danh từ đếm được",
+      "Danh từ không đếm được",
+      "Đơn vị đo"
+    ]
+  },
+  {
+    "id": "articles-a-an",
+    "topicId": "nouns-articles",
+    "title": "Chọn a hay an?",
+    "englishTitle": "Indefinite articles",
+    "description": "Chọn mạo từ theo âm đầu của danh từ hoặc cụm tính từ.",
+    "level": "A1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "countable-nouns"
+    ],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Âm phụ âm",
+      "Âm nguyên âm",
+      "Một đối tượng chưa xác định"
+    ]
+  },
+  {
+    "id": "articles-the-zero",
+    "topicId": "nouns-articles",
+    "title": "The hay không dùng mạo từ?",
+    "englishTitle": "Definite and zero articles",
+    "description": "Phân biệt đối tượng đã xác định và danh từ mang nghĩa chung.",
+    "level": "A1",
+    "order": 3,
+    "prerequisiteLessonIds": [
+      "articles-a-an"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Đã biết hoặc đã nhắc",
+      "Danh từ mang nghĩa chung",
+      "Tên riêng và vật duy nhất"
+    ]
+  },
+  {
+    "id": "nouns-articles-review",
+    "topicId": "nouns-articles",
+    "title": "Tổng hợp danh từ và mạo từ",
+    "englishTitle": "Nouns and articles in context",
+    "description": "Kết hợp số lượng, tính đếm được và thông tin đã biết.",
+    "level": "A1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "noun-plurals",
+      "articles-the-zero"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Chọn dạng danh từ",
+      "Âm đầu và danh từ",
+      "Thông tin trong ngữ cảnh"
+    ]
+  },
+  {
+    "id": "subject-object-pronouns",
+    "topicId": "pronouns-ownership",
+    "title": "Đại từ chủ ngữ và tân ngữ",
+    "englishTitle": "Subject and object pronouns",
+    "description": "Chọn I/me, he/him và các đại từ theo vị trí.",
+    "level": "A1",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Chủ ngữ",
+      "Tân ngữ"
+    ]
+  },
+  {
+    "id": "possessive-adjectives",
+    "topicId": "pronouns-ownership",
+    "title": "Tính từ sở hữu",
+    "englishTitle": "Possessive adjectives",
+    "description": "Dùng my/your/his/her/its/our/their trước danh từ.",
+    "level": "A1",
+    "order": 1,
+    "prerequisiteLessonIds": [
+      "subject-object-pronouns"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Đi cùng danh từ",
+      "Chọn theo người sở hữu"
+    ]
+  },
+  {
+    "id": "possessive-pronouns",
+    "topicId": "pronouns-ownership",
+    "title": "Đại từ sở hữu",
+    "englishTitle": "Possessive pronouns",
+    "description": "Dùng mine/yours/hers/ours/theirs thay cho cụm danh từ.",
+    "level": "A1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "possessive-adjectives"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Thay cho cụm danh từ",
+      "So sánh và xác định chủ sở hữu"
+    ]
+  },
+  {
+    "id": "possessive-s",
+    "topicId": "pronouns-ownership",
+    "title": "Sở hữu cách với dấu nháy",
+    "englishTitle": "Possessive apostrophes",
+    "description": "Phân biệt sở hữu số ít, số nhiều và of.",
+    "level": "A1",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Một người sở hữu",
+      "Nhiều người sở hữu"
+    ]
+  },
+  {
+    "id": "pronouns-review",
+    "topicId": "pronouns-ownership",
+    "title": "Tổng hợp đại từ và sở hữu",
+    "englishTitle": "Pronouns in context",
+    "description": "Chọn đại từ theo vai trò và người sở hữu.",
+    "level": "A1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "possessive-pronouns",
+      "possessive-s"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Ai làm gì cho ai?",
+      "Có hay không có danh từ?"
+    ]
+  },
+  {
+    "id": "demonstratives",
+    "topicId": "determiners-quantity",
+    "title": "This, that, these, those",
+    "englishTitle": "Demonstratives",
+    "description": "Chọn từ chỉ định theo khoảng cách và số lượng.",
+    "level": "A1",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Một vật",
+      "Nhiều vật"
+    ]
+  },
+  {
+    "id": "some-any",
+    "topicId": "determiners-quantity",
+    "title": "Some và any",
+    "englishTitle": "Some and any",
+    "description": "Chọn some/any trong khẳng định, phủ định, câu hỏi và lời mời.",
+    "level": "A1",
+    "order": 1,
+    "prerequisiteLessonIds": [
+      "countable-nouns"
+    ],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Khẳng định và phủ định",
+      "Câu hỏi, lời mời và đề nghị"
+    ]
+  },
+  {
+    "id": "much-many",
+    "topicId": "determiners-quantity",
+    "title": "Much, many và a lot of",
+    "englishTitle": "Quantity words",
+    "description": "Chọn từ chỉ lượng theo danh từ đếm được và không đếm được.",
+    "level": "A1",
+    "order": 2,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Much và many",
+      "A lot of và lots of"
+    ]
+  },
+  {
+    "id": "few-little",
+    "topicId": "determiners-quantity",
+    "title": "A few, a little, few, little",
+    "englishTitle": "Small quantities",
+    "description": "Phân biệt một ít đủ dùng và rất ít gần như không có.",
+    "level": "A1",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "A few và a little",
+      "Few và little nhấn mạnh sự thiếu"
+    ]
+  },
+  {
+    "id": "quantity-review",
+    "topicId": "determiners-quantity",
+    "title": "Tổng hợp chỉ định và số lượng",
+    "englishTitle": "Determiners in context",
+    "description": "Kết hợp khoảng cách, số lượng và loại danh từ.",
+    "level": "A1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "some-any",
+      "much-many",
+      "few-little"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Chỉ vật cụ thể",
+      "Lượng trong ngữ cảnh"
+    ]
+  },
+  {
+    "id": "word-order",
+    "topicId": "basic-sentences",
+    "title": "Trật tự từ trong câu",
+    "englishTitle": "Basic word order",
+    "description": "Đặt chủ ngữ, động từ, tân ngữ và bổ ngữ đúng vị trí.",
+    "level": "A1",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Chủ ngữ – động từ – tân ngữ",
+      "Be và bổ ngữ"
+    ]
+  },
+  {
+    "id": "there-is-are",
+    "topicId": "basic-sentences",
+    "title": "There is và there are",
+    "englishTitle": "Existence",
+    "description": "Nói có gì ở đâu, đặt câu hỏi và phủ định.",
+    "level": "A1",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Số ít và số nhiều",
+      "Câu hỏi và phủ định"
+    ]
+  },
+  {
+    "id": "have-has",
+    "topicId": "basic-sentences",
+    "title": "Have và has",
+    "englishTitle": "Possession with have",
+    "description": "Nói về sở hữu và dùng do/does khi hỏi hoặc phủ định.",
+    "level": "A1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "present-simple-verbs"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Khẳng định",
+      "Hỏi và phủ định với do/does"
+    ]
+  },
+  {
+    "id": "imperatives-lets",
+    "topicId": "basic-sentences",
+    "title": "Mệnh lệnh và let’s",
+    "englishTitle": "Instructions and suggestions",
+    "description": "Đưa chỉ dẫn, yêu cầu lịch sự và gợi ý cùng làm.",
+    "level": "A1",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Mệnh lệnh",
+      "Đề nghị với let’s"
+    ]
+  },
+  {
+    "id": "basic-sentences-review",
+    "topicId": "basic-sentences",
+    "title": "Tổng hợp cấu trúc câu",
+    "englishTitle": "Everyday sentence patterns",
+    "description": "Kết hợp mô tả, sự tồn tại, sở hữu và chỉ dẫn.",
+    "level": "A1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "word-order",
+      "there-is-are",
+      "have-has",
+      "imperatives-lets"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Mô tả và sự tồn tại",
+      "Chỉ dẫn và đề nghị"
+    ]
+  },
+  {
+    "id": "yes-no-questions",
+    "topicId": "questions",
+    "title": "Câu hỏi Yes/No và trả lời ngắn",
+    "englishTitle": "Yes/no questions",
+    "description": "Chọn trợ động từ và trả lời nhất quán với câu hỏi.",
+    "level": "A1",
+    "order": 0,
+    "prerequisiteLessonIds": [
+      "present-be",
+      "present-simple-verbs",
+      "past-simple"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Chọn trợ động từ",
+      "Trả lời ngắn"
+    ]
+  },
+  {
+    "id": "wh-questions",
+    "topicId": "questions",
+    "title": "Câu hỏi với từ hỏi",
+    "englishTitle": "Wh-questions",
+    "description": "Chọn từ hỏi theo thông tin cần biết.",
+    "level": "A1",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Người, nơi và thời gian",
+      "Lý do, vật và cách thức"
+    ]
+  },
+  {
+    "id": "how-much-many",
+    "topicId": "questions",
+    "title": "Hỏi giá và số lượng",
+    "englishTitle": "How much and how many",
+    "description": "Hỏi lượng theo loại danh từ và hỏi giá.",
+    "level": "A1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "much-many"
+    ],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Số lượng đếm được",
+      "Lượng và giá"
+    ]
+  },
+  {
+    "id": "choice-questions",
+    "topicId": "questions",
+    "title": "Câu hỏi lựa chọn",
+    "englishTitle": "Alternative questions",
+    "description": "Đưa hai lựa chọn và trả lời đúng thông tin được hỏi.",
+    "level": "A1",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Nối hai lựa chọn",
+      "Chọn trợ động từ phù hợp"
+    ]
+  },
+  {
+    "id": "questions-review",
+    "topicId": "questions",
+    "title": "Tổng hợp câu hỏi",
+    "englishTitle": "Questions in conversation",
+    "description": "Chọn cấu trúc và từ hỏi dựa vào câu trả lời.",
+    "level": "A1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "yes-no-questions",
+      "wh-questions",
+      "how-much-many",
+      "choice-questions"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thông tin cần hỏi",
+      "Trợ động từ và lượng"
+    ]
+  },
+  {
+    "id": "can-could-ability",
+    "topicId": "modals",
+    "title": "Can và could: khả năng",
+    "englishTitle": "Ability",
+    "description": "Nói về khả năng hiện tại và khả năng chung trong quá khứ.",
+    "level": "A2",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Can ở hiện tại",
+      "Could ở quá khứ"
+    ]
+  },
+  {
+    "id": "permission-requests",
+    "topicId": "modals",
+    "title": "Xin phép và nhờ giúp",
+    "englishTitle": "Permission and requests",
+    "description": "Dùng can/could trong yêu cầu và xin phép.",
+    "level": "A2",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Xin phép",
+      "Nhờ người khác"
+    ]
+  },
+  {
+    "id": "should-advice",
+    "topicId": "modals",
+    "title": "Lời khuyên với should",
+    "englishTitle": "Advice",
+    "description": "Đưa lời khuyên và nhận diện cấu trúc should/shouldn’t.",
+    "level": "A2",
+    "order": 2,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Nên làm",
+      "Không nên và hỏi lời khuyên"
+    ]
+  },
+  {
+    "id": "must-have-to",
+    "topicId": "modals",
+    "title": "Must và have to",
+    "englishTitle": "Obligation",
+    "description": "Diễn tả nghĩa vụ hiện tại và quá khứ.",
+    "level": "A2",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Nghĩa vụ hiện tại",
+      "Nghĩa vụ trong quá khứ"
+    ]
+  },
+  {
+    "id": "prohibition-no-obligation",
+    "topicId": "modals",
+    "title": "Mustn’t hay don’t have to?",
+    "englishTitle": "Prohibition and no obligation",
+    "description": "Phân biệt bị cấm và không bắt buộc.",
+    "level": "A2",
+    "order": 4,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Bị cấm",
+      "Không bắt buộc"
+    ]
+  },
+  {
+    "id": "modals-review",
+    "topicId": "modals",
+    "title": "Tổng hợp động từ khuyết thiếu",
+    "englishTitle": "Modals in context",
+    "description": "Chọn cấu trúc theo khả năng, lời khuyên và quy định.",
+    "level": "A2",
+    "order": 5,
+    "prerequisiteLessonIds": [
+      "must-have-to",
+      "prohibition-no-obligation",
+      "should-advice"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Modal + nguyên mẫu",
+      "Bắt buộc, cấm và tùy chọn"
+    ]
+  },
+  {
+    "id": "adjective-position",
+    "topicId": "adjectives-adverbs",
+    "title": "Vị trí tính từ",
+    "englishTitle": "Adjective position",
+    "description": "Dùng tính từ trước danh từ và sau động từ nối.",
+    "level": "A2",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Trước danh từ",
+      "Sau động từ nối"
+    ]
+  },
+  {
+    "id": "manner-adverbs",
+    "topicId": "adjectives-adverbs",
+    "title": "Trạng từ chỉ cách thức",
+    "englishTitle": "Adverbs of manner",
+    "description": "Dùng trạng từ để nói hành động diễn ra thế nào.",
+    "level": "A2",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Tính từ hay trạng từ",
+      "Dạng đặc biệt"
+    ]
+  },
+  {
+    "id": "frequency-adverbs",
+    "topicId": "adjectives-adverbs",
+    "title": "Trạng từ tần suất",
+    "englishTitle": "Frequency adverbs",
+    "description": "Đặt always/usually/often/never đúng vị trí.",
+    "level": "A2",
+    "order": 2,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Trước động từ thường",
+      "Sau be và nghĩa tần suất"
+    ]
+  },
+  {
+    "id": "ed-ing-adjectives",
+    "topicId": "adjectives-adverbs",
+    "title": "Tính từ đuôi -ed và -ing",
+    "englishTitle": "Feelings and causes",
+    "description": "Phân biệt cảm xúc và điều gây ra cảm xúc.",
+    "level": "A2",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Cảm xúc của người",
+      "Điều gây cảm xúc"
+    ]
+  },
+  {
+    "id": "too-enough",
+    "topicId": "adjectives-adverbs",
+    "title": "Too và enough",
+    "englishTitle": "Degree",
+    "description": "Nói quá mức hoặc đủ để thực hiện việc gì.",
+    "level": "A2",
+    "order": 4,
+    "prerequisiteLessonIds": [],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Too trước tính từ",
+      "Vị trí enough"
+    ]
+  },
+  {
+    "id": "and-but-or",
+    "topicId": "conjunctions",
+    "title": "And, but và or",
+    "englishTitle": "Coordinating conjunctions",
+    "description": "Thêm ý, diễn đạt tương phản và đưa lựa chọn.",
+    "level": "A2",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thêm ý và tương phản",
+      "Lựa chọn với or"
+    ]
+  },
+  {
+    "id": "because-so",
+    "topicId": "conjunctions",
+    "title": "Because và so",
+    "englishTitle": "Reasons and results",
+    "description": "Phân biệt mệnh đề chỉ nguyên nhân và kết quả.",
+    "level": "A2",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 75,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Because nêu lý do",
+      "So nêu kết quả"
+    ]
+  },
+  {
+    "id": "although",
+    "topicId": "conjunctions",
+    "title": "Although và sự tương phản",
+    "englishTitle": "Concession",
+    "description": "Diễn đạt mặc dù và tránh lặp liên từ.",
+    "level": "A2",
+    "order": 2,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Although + mệnh đề",
+      "Đủ chủ ngữ và động từ"
+    ]
+  },
+  {
+    "id": "time-conjunctions",
+    "topicId": "conjunctions",
+    "title": "When, before và after",
+    "englishTitle": "Time clauses",
+    "description": "Nối các hành động theo thứ tự và nói về tương lai.",
+    "level": "A2",
+    "order": 3,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thứ tự sự kiện",
+      "Mệnh đề thời gian tương lai"
+    ]
+  },
+  {
+    "id": "to-infinitive",
+    "topicId": "verb-patterns",
+    "title": "Want, need và to V",
+    "englishTitle": "To-infinitive patterns",
+    "description": "Dùng to V sau want, need, decide, hope và plan.",
+    "level": "A2",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "To + nguyên mẫu",
+      "Phủ định và động từ chính"
+    ]
+  },
+  {
+    "id": "gerund-patterns",
+    "topicId": "verb-patterns",
+    "title": "Enjoy, like và V-ing",
+    "englishTitle": "Gerund patterns",
+    "description": "Dùng V-ing sau enjoy và nhận biết các lựa chọn với like.",
+    "level": "A2",
+    "order": 1,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Enjoy và các mẫu V-ing",
+      "Like và giới từ"
+    ]
+  },
+  {
+    "id": "verb-patterns-review",
+    "topicId": "verb-patterns",
+    "title": "Tổng hợp chọn dạng động từ",
+    "englishTitle": "Verb patterns in context",
+    "description": "Phân biệt to V, V-ing và nguyên mẫu sau modal.",
+    "level": "A2",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "to-infinitive",
+      "gerund-patterns",
+      "can-could-ability"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Theo động từ phía trước",
+      "Modal và giới từ"
+    ]
+  },
+  {
+    "id": "zero-conditional",
+    "topicId": "conditionals",
+    "title": "Điều kiện loại 0",
+    "englishTitle": "Zero conditional",
+    "description": "Nói sự thật và kết quả thường xuyên xảy ra.",
+    "level": "A2",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "If + hiện tại, hiện tại",
+      "Thói quen và phủ định"
+    ]
+  },
+  {
+    "id": "first-conditional",
+    "topicId": "conditionals",
+    "title": "Điều kiện loại 1",
+    "englishTitle": "First conditional",
+    "description": "Nói điều kiện có thể xảy ra trong tương lai.",
+    "level": "A2",
+    "order": 1,
+    "prerequisiteLessonIds": [
+      "zero-conditional",
+      "will-going-to"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "If + hiện tại, will + V",
+      "Phủ định và đổi thứ tự"
+    ]
+  },
+  {
+    "id": "conditional-contrast",
+    "topicId": "conditionals",
+    "title": "Phân biệt điều kiện loại 0 và 1",
+    "englishTitle": "General truths and future possibilities",
+    "description": "Đọc ngữ cảnh để phân biệt quy luật và một tình huống sắp tới.",
+    "level": "A2",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "first-conditional"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Quy luật và thói quen",
+      "Tương lai cụ thể"
+    ]
+  },
+  {
+    "id": "unless",
+    "topicId": "conditionals",
+    "title": "Điều kiện với unless",
+    "englishTitle": "Unless",
+    "description": "Dùng unless với nghĩa if ... not trong ngữ cảnh phù hợp.",
+    "level": "B1",
+    "order": 3,
+    "prerequisiteLessonIds": [
+      "first-conditional"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Unless nghĩa là nếu không",
+      "Đổi if not sang unless"
+    ]
+  },
+  {
+    "id": "conditionals-review",
+    "topicId": "conditionals",
+    "title": "Tổng hợp câu điều kiện",
+    "englishTitle": "Conditions in context",
+    "description": "Chọn cấu trúc theo nghĩa và chuyển đổi unless.",
+    "level": "B1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "conditional-contrast",
+      "unless"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thì trong mệnh đề điều kiện",
+      "Kiểm tra ý nghĩa"
+    ]
+  },
+  {
+    "id": "passive-present",
+    "topicId": "passive",
+    "title": "Bị động hiện tại đơn",
+    "englishTitle": "Present simple passive",
+    "description": "Dùng am/is/are + V3 để mô tả quy trình và hoạt động.",
+    "level": "B1",
+    "order": 0,
+    "prerequisiteLessonIds": [
+      "present-be",
+      "present-perfect"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Be theo chủ ngữ",
+      "Quá khứ phân từ"
+    ]
+  },
+  {
+    "id": "passive-past",
+    "topicId": "passive",
+    "title": "Bị động quá khứ đơn",
+    "englishTitle": "Past simple passive",
+    "description": "Dùng was/were + V3 để kể sự việc đã xảy ra.",
+    "level": "B1",
+    "order": 1,
+    "prerequisiteLessonIds": [
+      "passive-present",
+      "past-simple"
+    ],
+    "questionCount": 74,
+    "choiceCount": 55,
+    "orderCount": 19,
+    "keywords": [
+      "Was và were",
+      "V3 và phủ định"
+    ]
+  },
+  {
+    "id": "active-passive",
+    "topicId": "passive",
+    "title": "Chủ động hay bị động?",
+    "englishTitle": "Active or passive",
+    "description": "Xác định chủ ngữ thực hiện hay nhận hành động.",
+    "level": "B1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "passive-past"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Ai làm hành động?",
+      "Tác nhân với by"
+    ]
+  },
+  {
+    "id": "passive-review",
+    "topicId": "passive",
+    "title": "Tổng hợp câu bị động",
+    "englishTitle": "Passive in context",
+    "description": "Chọn thì, be và V3 theo vai trò của chủ ngữ.",
+    "level": "B1",
+    "order": 3,
+    "prerequisiteLessonIds": [
+      "active-passive"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Thời gian và số lượng",
+      "Vai trò chủ ngữ"
+    ]
+  },
+  {
+    "id": "relative-who",
+    "topicId": "relative-clauses",
+    "title": "Who: bổ nghĩa cho người",
+    "englishTitle": "Relative clauses with who",
+    "description": "Nối thông tin về người bằng who.",
+    "level": "B1",
+    "order": 0,
+    "prerequisiteLessonIds": [],
+    "questionCount": 73,
+    "choiceCount": 55,
+    "orderCount": 18,
+    "keywords": [
+      "Who làm chủ ngữ",
+      "Động từ theo danh từ được bổ nghĩa"
+    ]
+  },
+  {
+    "id": "relative-which",
+    "topicId": "relative-clauses",
+    "title": "Which: bổ nghĩa cho vật",
+    "englishTitle": "Relative clauses with which",
+    "description": "Nối thông tin xác định về đồ vật hoặc sự vật.",
+    "level": "B1",
+    "order": 1,
+    "prerequisiteLessonIds": [
+      "relative-who"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Which chỉ vật",
+      "Không lặp chủ ngữ"
+    ]
+  },
+  {
+    "id": "relative-that",
+    "topicId": "relative-clauses",
+    "title": "That trong mệnh đề xác định",
+    "englishTitle": "Defining clauses with that",
+    "description": "Dùng that cho người/vật và nhận biết giới hạn của bài.",
+    "level": "B1",
+    "order": 2,
+    "prerequisiteLessonIds": [
+      "relative-which"
+    ],
+    "questionCount": 72,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "That thay cho người hoặc vật",
+      "Danh từ và động từ"
+    ]
+  },
+  {
+    "id": "relative-joining",
+    "topicId": "relative-clauses",
+    "title": "Nối hai câu bằng mệnh đề quan hệ",
+    "englishTitle": "Joining sentences",
+    "description": "Bỏ thành phần lặp và nối thông tin vào đúng danh từ.",
+    "level": "B1",
+    "order": 3,
+    "prerequisiteLessonIds": [
+      "relative-that"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 19,
+    "keywords": [
+      "Thay chủ ngữ lặp",
+      "Gắn vào danh từ được mô tả"
+    ]
+  },
+  {
+    "id": "relative-review",
+    "topicId": "relative-clauses",
+    "title": "Tổng hợp mệnh đề quan hệ",
+    "englishTitle": "Relative clauses in context",
+    "description": "Chọn đại từ, động từ và cách nối không lặp chủ ngữ.",
+    "level": "B1",
+    "order": 4,
+    "prerequisiteLessonIds": [
+      "relative-joining"
+    ],
+    "questionCount": 73,
+    "choiceCount": 54,
+    "orderCount": 18,
+    "keywords": [
+      "Người hay vật?",
+      "Một chủ ngữ cho mệnh đề"
     ]
   }
 ]

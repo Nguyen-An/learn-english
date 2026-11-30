@@ -5,10 +5,10 @@ import userEvent from '@testing-library/user-event';
 import {MemoryRouter} from 'react-router-dom';
 import {grammarBanks} from '../grammar/fixtures';
 import {GrammarSession} from './session';
-import {grammarHistory} from './selection';
+import {grammarHistory,grammarContextHistory} from './selection';
 const bank=grammarBanks.find(b=>b.lesson.id==='time-prepositions')!;
 function mount(){render(<MemoryRouter><GrammarSession banks={[bank]} title="Giới từ thời gian" backTo="/grammar/lessons/time-prepositions"/></MemoryRouter>);}
-beforeEach(()=>grammarHistory.clear());afterEach(()=>{cleanup();vi.restoreAllMocks();});
+beforeEach(()=>{grammarHistory.clear();grammarContextHistory.clear();});afterEach(()=>{cleanup();vi.restoreAllMocks();});
 describe('grammar practice interface',()=>{
  it('lets learners change choices, checks once, shows explanations and retries wrong skills',async()=>{
   const user=userEvent.setup();const storage=vi.spyOn(Storage.prototype,'setItem');mount();

@@ -1,0 +1,57 @@
+{
+  "id": "how-much-many",
+  "topicId": "questions",
+  "title": "Hỏi giá và số lượng",
+  "englishTitle": "How much and how many",
+  "description": "Hỏi lượng theo loại danh từ và hỏi giá.",
+  "level": "A1",
+  "order": 2,
+  "objectives": [
+    "Hỏi lượng theo loại danh từ và hỏi giá.",
+    "Chọn cấu trúc phù hợp và nhận ra lỗi thường gặp."
+  ],
+  "rules": [
+    {
+      "id": "how-much-many-r1",
+      "title": "Số lượng đếm được",
+      "explanationVi": "How many đi với danh từ đếm được số nhiều.",
+      "pattern": "How many + plural noun ...?",
+      "examples": [
+        {
+          "text": "How many students are in your class?",
+          "translation": "Lớp bạn có bao nhiêu học sinh?"
+        },
+        {
+          "text": "How many days will you stay?",
+          "translation": "Bạn sẽ ở bao nhiêu ngày?"
+        }
+      ],
+      "pitfalls": [
+        "Không giữ danh từ số ít sau how many trong cấu trúc này."
+      ]
+    },
+    {
+      "id": "how-much-many-r2",
+      "title": "Lượng và giá",
+      "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá.",
+      "pattern": "How much water ...? How much is ...?",
+      "examples": [
+        {
+          "text": "How much water do you drink?",
+          "translation": "Bạn uống bao nhiêu nước?"
+        },
+        {
+          "text": "How much is this scarf?",
+          "translation": "Khăn này giá bao nhiêu?"
+        }
+      ],
+      "pitfalls": [
+        "Much không đứng trước danh từ số nhiều đếm được như apples."
+      ]
+    }
+  ],
+  "notes": [],
+  "prerequisiteLessonIds": [
+    "much-many"
+  ]
+}
