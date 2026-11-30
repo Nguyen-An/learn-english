@@ -6,7 +6,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-650fd8c47eca07ef",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “sister's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “sister's”.",
     "type": "multiple-choice",
     "prompt": "This is my _____ room.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-650fd8c47eca07ef",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “sister's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “sister's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đây là phòng của chị tôi.",
     "options": [
@@ -60,21 +60,29 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-650fd8c47eca07ef",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “sister's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “sister's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đây là phòng của chị tôi.",
     "tokens": [
       {
         "id": "possessive-s-r1-q1-t0",
-        "text": "This is my"
+        "text": "This"
       },
       {
         "id": "possessive-s-r1-q1-t1",
-        "text": "sister's"
+        "text": "is"
       },
       {
         "id": "possessive-s-r1-q1-t2",
+        "text": "my"
+      },
+      {
+        "id": "possessive-s-r1-q1-t3",
+        "text": "sister's"
+      },
+      {
+        "id": "possessive-s-r1-q1-t4",
         "text": "room"
       }
     ],
@@ -82,7 +90,9 @@
       [
         "possessive-s-r1-q1-t0",
         "possessive-s-r1-q1-t1",
-        "possessive-s-r1-q1-t2"
+        "possessive-s-r1-q1-t2",
+        "possessive-s-r1-q1-t3",
+        "possessive-s-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-650fd8c47eca07ef",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “sister's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “sister's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This is my sisters room.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-ad3bc59a35a2d355",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “child's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “child's”.",
     "type": "multiple-choice",
     "prompt": "The _____ toy is broken.",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-ad3bc59a35a2d355",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “child's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “child's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đồ chơi của đứa trẻ bị hỏng.",
     "options": [
@@ -189,8 +199,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-ad3bc59a35a2d355",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “child's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “child's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đồ chơi của đứa trẻ bị hỏng.",
@@ -205,14 +215,24 @@
       },
       {
         "id": "possessive-s-r1-q2-t2",
-        "text": "toy is broken"
+        "text": "toy"
+      },
+      {
+        "id": "possessive-s-r1-q2-t3",
+        "text": "is"
+      },
+      {
+        "id": "possessive-s-r1-q2-t4",
+        "text": "broken"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r1-q2-t0",
         "possessive-s-r1-q2-t1",
-        "possessive-s-r1-q2-t2"
+        "possessive-s-r1-q2-t2",
+        "possessive-s-r1-q2-t3",
+        "possessive-s-r1-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -223,8 +243,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-ad3bc59a35a2d355",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “child's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “child's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The child toy is broken.",
     "segments": [
@@ -265,8 +285,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-4f63ae6e4ceb3746",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “children's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “children's”.",
     "type": "multiple-choice",
     "prompt": "We sell _____ shoes.",
     "options": [
@@ -292,8 +312,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-4f63ae6e4ceb3746",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “children's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “children's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi bán giày trẻ em.",
     "options": [
@@ -314,47 +334,13 @@
     "completedSentence": "We sell children's shoes."
   },
   {
-    "id": "possessive-s-r1-q3-order",
-    "lessonId": "possessive-s",
-    "skillId": "possessive-s-r1",
-    "ruleId": "possessive-s-r1",
-    "variantGroupId": "context-4f63ae6e4ceb3746",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “children's”. Không nhầm sở hữu với danh từ số nhiều.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi bán giày trẻ em.",
-    "tokens": [
-      {
-        "id": "possessive-s-r1-q3-t0",
-        "text": "We sell"
-      },
-      {
-        "id": "possessive-s-r1-q3-t1",
-        "text": "children's"
-      },
-      {
-        "id": "possessive-s-r1-q3-t2",
-        "text": "shoes"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-s-r1-q3-t0",
-        "possessive-s-r1-q3-t1",
-        "possessive-s-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-s-r1-q3-error",
     "lessonId": "possessive-s",
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-4f63ae6e4ceb3746",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “children's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “children's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We sell childrens shoes.",
     "segments": [
@@ -396,7 +382,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-158b1fc8b97b9dda",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “James's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “James's”.",
     "type": "multiple-choice",
     "prompt": "That is _____ bicycle.",
     "options": [
@@ -423,7 +409,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-158b1fc8b97b9dda",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “James's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “James's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đó là xe của James.",
     "options": [
@@ -444,47 +430,13 @@
     "completedSentence": "That is James's bicycle."
   },
   {
-    "id": "possessive-s-r1-q4-order",
-    "lessonId": "possessive-s",
-    "skillId": "possessive-s-r1",
-    "ruleId": "possessive-s-r1",
-    "variantGroupId": "context-158b1fc8b97b9dda",
-    "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “James's”. Không nhầm sở hữu với danh từ số nhiều.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Đó là xe của James.",
-    "tokens": [
-      {
-        "id": "possessive-s-r1-q4-t0",
-        "text": "That is"
-      },
-      {
-        "id": "possessive-s-r1-q4-t1",
-        "text": "James's"
-      },
-      {
-        "id": "possessive-s-r1-q4-t2",
-        "text": "bicycle"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-s-r1-q4-t0",
-        "possessive-s-r1-q4-t1",
-        "possessive-s-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-s-r1-q4-error",
     "lessonId": "possessive-s",
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-158b1fc8b97b9dda",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “James's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “James's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: That is James bicycle.",
     "segments": [
@@ -525,8 +477,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-9d8835351997fcb2",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “woman's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “woman's”.",
     "type": "multiple-choice",
     "prompt": "The _____ coat is red.",
     "options": [
@@ -552,8 +504,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-9d8835351997fcb2",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “woman's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “woman's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Áo của người phụ nữ màu đỏ.",
     "options": [
@@ -579,8 +531,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-9d8835351997fcb2",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “woman's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “woman's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Áo của người phụ nữ màu đỏ.",
@@ -595,14 +547,24 @@
       },
       {
         "id": "possessive-s-r1-q5-t2",
-        "text": "coat is red"
+        "text": "coat"
+      },
+      {
+        "id": "possessive-s-r1-q5-t3",
+        "text": "is"
+      },
+      {
+        "id": "possessive-s-r1-q5-t4",
+        "text": "red"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r1-q5-t0",
         "possessive-s-r1-q5-t1",
-        "possessive-s-r1-q5-t2"
+        "possessive-s-r1-q5-t2",
+        "possessive-s-r1-q5-t3",
+        "possessive-s-r1-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -613,8 +575,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-9d8835351997fcb2",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “woman's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “woman's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The womans coat is red.",
     "segments": [
@@ -655,8 +617,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-af5a1c32f672b196",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “father's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “father's”.",
     "type": "multiple-choice",
     "prompt": "My _____ phone is ringing.",
     "options": [
@@ -682,8 +644,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-af5a1c32f672b196",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “father's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “father's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Điện thoại bố tôi đang reo.",
     "options": [
@@ -709,8 +671,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-af5a1c32f672b196",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “father's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “father's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Điện thoại bố tôi đang reo.",
@@ -725,14 +687,24 @@
       },
       {
         "id": "possessive-s-r1-q6-t2",
-        "text": "phone is ringing"
+        "text": "phone"
+      },
+      {
+        "id": "possessive-s-r1-q6-t3",
+        "text": "is"
+      },
+      {
+        "id": "possessive-s-r1-q6-t4",
+        "text": "ringing"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r1-q6-t0",
         "possessive-s-r1-q6-t1",
-        "possessive-s-r1-q6-t2"
+        "possessive-s-r1-q6-t2",
+        "possessive-s-r1-q6-t3",
+        "possessive-s-r1-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -743,8 +715,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-af5a1c32f672b196",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “father's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “father's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My fathers phone is ringing.",
     "segments": [
@@ -786,7 +758,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-21fcd50ae94858f5",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “uncle's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “uncle's”.",
     "type": "multiple-choice",
     "prompt": "That is my _____ shop.",
     "options": [
@@ -813,7 +785,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-21fcd50ae94858f5",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “uncle's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “uncle's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đó là cửa hàng của chú tôi.",
     "options": [
@@ -840,21 +812,29 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-21fcd50ae94858f5",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “uncle's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “uncle's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đó là cửa hàng của chú tôi.",
     "tokens": [
       {
         "id": "possessive-s-r1-q7-t0",
-        "text": "That is my"
+        "text": "That"
       },
       {
         "id": "possessive-s-r1-q7-t1",
-        "text": "uncle's"
+        "text": "is"
       },
       {
         "id": "possessive-s-r1-q7-t2",
+        "text": "my"
+      },
+      {
+        "id": "possessive-s-r1-q7-t3",
+        "text": "uncle's"
+      },
+      {
+        "id": "possessive-s-r1-q7-t4",
         "text": "shop"
       }
     ],
@@ -862,7 +842,9 @@
       [
         "possessive-s-r1-q7-t0",
         "possessive-s-r1-q7-t1",
-        "possessive-s-r1-q7-t2"
+        "possessive-s-r1-q7-t2",
+        "possessive-s-r1-q7-t3",
+        "possessive-s-r1-q7-t4"
       ]
     ],
     "punctuation": "."
@@ -874,7 +856,7 @@
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-21fcd50ae94858f5",
     "difficulty": 1,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “uncle's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “uncle's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: That is my uncles shop.",
     "segments": [
@@ -915,8 +897,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-f5f9b64de5973bf1",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “dog's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “dog's”.",
     "type": "multiple-choice",
     "prompt": "The _____ bowl is empty.",
     "options": [
@@ -942,8 +924,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-f5f9b64de5973bf1",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “dog's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “dog's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bát của con chó rỗng.",
     "options": [
@@ -969,8 +951,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-f5f9b64de5973bf1",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “dog's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “dog's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bát của con chó rỗng.",
@@ -985,14 +967,24 @@
       },
       {
         "id": "possessive-s-r1-q8-t2",
-        "text": "bowl is empty"
+        "text": "bowl"
+      },
+      {
+        "id": "possessive-s-r1-q8-t3",
+        "text": "is"
+      },
+      {
+        "id": "possessive-s-r1-q8-t4",
+        "text": "empty"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r1-q8-t0",
         "possessive-s-r1-q8-t1",
-        "possessive-s-r1-q8-t2"
+        "possessive-s-r1-q8-t2",
+        "possessive-s-r1-q8-t3",
+        "possessive-s-r1-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -1003,8 +995,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-f5f9b64de5973bf1",
-    "difficulty": 2,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “dog's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “dog's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The dogs bowl is empty.",
     "segments": [
@@ -1045,8 +1037,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-7698e4c235344660",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “men's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “men's”.",
     "type": "multiple-choice",
     "prompt": "The _____ changing room is upstairs.",
     "options": [
@@ -1072,8 +1064,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-7698e4c235344660",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “men's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “men's”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phòng thay đồ nam ở tầng trên.",
     "options": [
@@ -1099,8 +1091,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-7698e4c235344660",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “men's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “men's”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Phòng thay đồ nam ở tầng trên.",
@@ -1115,14 +1107,29 @@
       },
       {
         "id": "possessive-s-r1-q9-t2",
-        "text": "changing room is upstairs"
+        "text": "changing"
+      },
+      {
+        "id": "possessive-s-r1-q9-t3",
+        "text": "room"
+      },
+      {
+        "id": "possessive-s-r1-q9-t4",
+        "text": "is"
+      },
+      {
+        "id": "possessive-s-r1-q9-t5",
+        "text": "upstairs"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r1-q9-t0",
         "possessive-s-r1-q9-t1",
-        "possessive-s-r1-q9-t2"
+        "possessive-s-r1-q9-t2",
+        "possessive-s-r1-q9-t3",
+        "possessive-s-r1-q9-t4",
+        "possessive-s-r1-q9-t5"
       ]
     ],
     "punctuation": "."
@@ -1133,8 +1140,8 @@
     "skillId": "possessive-s-r1",
     "ruleId": "possessive-s-r1",
     "variantGroupId": "context-7698e4c235344660",
-    "difficulty": 3,
-    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Trong câu này dùng “men's”. Không nhầm sở hữu với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “men's”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The mens changing room is upstairs.",
     "segments": [
@@ -1175,8 +1182,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ac8aafe09359a015",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “teachers'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “teachers'”.",
     "type": "multiple-choice",
     "prompt": "Both teachers share the _____ room.",
     "options": [
@@ -1202,8 +1209,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ac8aafe09359a015",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “teachers'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “teachers'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai giáo viên dùng chung phòng giáo viên.",
     "options": [
@@ -1229,22 +1236,34 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ac8aafe09359a015",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “teachers'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “teachers'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hai giáo viên dùng chung phòng giáo viên.",
     "tokens": [
       {
         "id": "possessive-s-r2-q1-t0",
-        "text": "Both teachers share the"
+        "text": "Both"
       },
       {
         "id": "possessive-s-r2-q1-t1",
-        "text": "teachers'"
+        "text": "teachers"
       },
       {
         "id": "possessive-s-r2-q1-t2",
+        "text": "share"
+      },
+      {
+        "id": "possessive-s-r2-q1-t3",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q1-t4",
+        "text": "teachers'"
+      },
+      {
+        "id": "possessive-s-r2-q1-t5",
         "text": "room"
       }
     ],
@@ -1252,7 +1271,10 @@
       [
         "possessive-s-r2-q1-t0",
         "possessive-s-r2-q1-t1",
-        "possessive-s-r2-q1-t2"
+        "possessive-s-r2-q1-t2",
+        "possessive-s-r2-q1-t3",
+        "possessive-s-r2-q1-t4",
+        "possessive-s-r2-q1-t5"
       ]
     ],
     "punctuation": "."
@@ -1263,8 +1285,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ac8aafe09359a015",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “teachers'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “teachers'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Both teachers share the teacher's room.",
     "segments": [
@@ -1306,7 +1328,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3985438b8e064a4e",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “boys'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “boys'”.",
     "type": "multiple-choice",
     "prompt": "The two boys left their bags in the _____ bedroom.",
     "options": [
@@ -1333,7 +1355,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3985438b8e064a4e",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “boys'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “boys'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai cậu bé để túi trong phòng của họ.",
     "options": [
@@ -1360,29 +1382,49 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3985438b8e064a4e",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “boys'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “boys'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hai cậu bé để túi trong phòng của họ.",
     "tokens": [
       {
         "id": "possessive-s-r2-q2-t0",
-        "text": "The two boys left their bags in the"
+        "text": "The"
       },
       {
         "id": "possessive-s-r2-q2-t1",
-        "text": "boys'"
+        "text": "two"
       },
       {
         "id": "possessive-s-r2-q2-t2",
-        "text": "bedroom"
+        "text": "boys"
+      },
+      {
+        "id": "possessive-s-r2-q2-t3",
+        "text": "left"
+      },
+      {
+        "id": "possessive-s-r2-q2-t4",
+        "text": "their"
+      },
+      {
+        "id": "possessive-s-r2-q2-t5",
+        "text": "bags"
+      },
+      {
+        "id": "possessive-s-r2-q2-t6",
+        "text": "in the boys' bedroom"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q2-t0",
         "possessive-s-r2-q2-t1",
-        "possessive-s-r2-q2-t2"
+        "possessive-s-r2-q2-t2",
+        "possessive-s-r2-q2-t3",
+        "possessive-s-r2-q2-t4",
+        "possessive-s-r2-q2-t5",
+        "possessive-s-r2-q2-t6"
       ]
     ],
     "punctuation": "."
@@ -1394,7 +1436,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3985438b8e064a4e",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “boys'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “boys'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The two boys left their bags in the boy's bedroom.",
     "segments": [
@@ -1435,8 +1477,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ad7c00df7d5d536f",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “students'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “students'”.",
     "type": "multiple-choice",
     "prompt": "The _____ exams are on the desk; all thirty students finished.",
     "options": [
@@ -1462,8 +1504,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ad7c00df7d5d536f",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “students'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “students'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bài thi của cả ba mươi học sinh ở trên bàn.",
     "options": [
@@ -1489,8 +1531,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ad7c00df7d5d536f",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “students'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “students'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bài thi của cả ba mươi học sinh ở trên bàn.",
@@ -1505,14 +1547,24 @@
       },
       {
         "id": "possessive-s-r2-q3-t2",
-        "text": "exams are on the desk; all thirty students finished"
+        "text": "exams"
+      },
+      {
+        "id": "possessive-s-r2-q3-t3",
+        "text": "are"
+      },
+      {
+        "id": "possessive-s-r2-q3-t4",
+        "text": "on the desk; all thirty students finished"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q3-t0",
         "possessive-s-r2-q3-t1",
-        "possessive-s-r2-q3-t2"
+        "possessive-s-r2-q3-t2",
+        "possessive-s-r2-q3-t3",
+        "possessive-s-r2-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -1523,8 +1575,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-ad7c00df7d5d536f",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “students'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “students'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The student's exams are on the desk; all thirty students finished.",
     "segments": [
@@ -1565,8 +1617,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-7cae2866c256876f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “girls'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “girls'”.",
     "type": "multiple-choice",
     "prompt": "The _____ team includes all six girls.",
     "options": [
@@ -1592,8 +1644,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-7cae2866c256876f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “girls'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “girls'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đội nữ gồm cả sáu cô gái.",
     "options": [
@@ -1619,8 +1671,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-7cae2866c256876f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “girls'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “girls'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đội nữ gồm cả sáu cô gái.",
@@ -1635,14 +1687,34 @@
       },
       {
         "id": "possessive-s-r2-q4-t2",
-        "text": "team includes all six girls"
+        "text": "team"
+      },
+      {
+        "id": "possessive-s-r2-q4-t3",
+        "text": "includes"
+      },
+      {
+        "id": "possessive-s-r2-q4-t4",
+        "text": "all"
+      },
+      {
+        "id": "possessive-s-r2-q4-t5",
+        "text": "six"
+      },
+      {
+        "id": "possessive-s-r2-q4-t6",
+        "text": "girls"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q4-t0",
         "possessive-s-r2-q4-t1",
-        "possessive-s-r2-q4-t2"
+        "possessive-s-r2-q4-t2",
+        "possessive-s-r2-q4-t3",
+        "possessive-s-r2-q4-t4",
+        "possessive-s-r2-q4-t5",
+        "possessive-s-r2-q4-t6"
       ]
     ],
     "punctuation": "."
@@ -1653,8 +1725,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-7cae2866c256876f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “girls'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “girls'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The girl's team includes all six girls.",
     "segments": [
@@ -1696,7 +1768,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-037493d01981c134",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "The roof _____ the house needs repair.",
     "options": [
@@ -1723,7 +1795,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-037493d01981c134",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mái nhà cần sửa.",
     "options": [
@@ -1750,29 +1822,49 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-037493d01981c134",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Mái nhà cần sửa.",
     "tokens": [
       {
         "id": "possessive-s-r2-q5-t0",
-        "text": "The roof"
+        "text": "The"
       },
       {
         "id": "possessive-s-r2-q5-t1",
-        "text": "of"
+        "text": "roof"
       },
       {
         "id": "possessive-s-r2-q5-t2",
-        "text": "the house needs repair"
+        "text": "of"
+      },
+      {
+        "id": "possessive-s-r2-q5-t3",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q5-t4",
+        "text": "house"
+      },
+      {
+        "id": "possessive-s-r2-q5-t5",
+        "text": "needs"
+      },
+      {
+        "id": "possessive-s-r2-q5-t6",
+        "text": "repair"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q5-t0",
         "possessive-s-r2-q5-t1",
-        "possessive-s-r2-q5-t2"
+        "possessive-s-r2-q5-t2",
+        "possessive-s-r2-q5-t3",
+        "possessive-s-r2-q5-t4",
+        "possessive-s-r2-q5-t5",
+        "possessive-s-r2-q5-t6"
       ]
     ],
     "punctuation": "."
@@ -1784,7 +1876,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-037493d01981c134",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The roof 's the house needs repair.",
     "segments": [
@@ -1825,8 +1917,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3ed90bfd115b8a37",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "The end _____ the film surprised me.",
     "options": [
@@ -1852,8 +1944,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3ed90bfd115b8a37",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phần kết phim khiến tôi bất ngờ.",
     "options": [
@@ -1879,30 +1971,50 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3ed90bfd115b8a37",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Phần kết phim khiến tôi bất ngờ.",
     "tokens": [
       {
         "id": "possessive-s-r2-q6-t0",
-        "text": "The end"
+        "text": "The"
       },
       {
         "id": "possessive-s-r2-q6-t1",
-        "text": "of"
+        "text": "end"
       },
       {
         "id": "possessive-s-r2-q6-t2",
-        "text": "the film surprised me"
+        "text": "of"
+      },
+      {
+        "id": "possessive-s-r2-q6-t3",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q6-t4",
+        "text": "film"
+      },
+      {
+        "id": "possessive-s-r2-q6-t5",
+        "text": "surprised"
+      },
+      {
+        "id": "possessive-s-r2-q6-t6",
+        "text": "me"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q6-t0",
         "possessive-s-r2-q6-t1",
-        "possessive-s-r2-q6-t2"
+        "possessive-s-r2-q6-t2",
+        "possessive-s-r2-q6-t3",
+        "possessive-s-r2-q6-t4",
+        "possessive-s-r2-q6-t5",
+        "possessive-s-r2-q6-t6"
       ]
     ],
     "punctuation": "."
@@ -1913,8 +2025,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-3ed90bfd115b8a37",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The end 's the film surprised me.",
     "segments": [
@@ -1955,8 +2067,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-5f7063765b4506ea",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “employees'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “employees'”.",
     "type": "multiple-choice",
     "prompt": "All four employees use the _____ entrance.",
     "options": [
@@ -1982,8 +2094,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-5f7063765b4506ea",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “employees'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “employees'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cả bốn nhân viên dùng lối nhân viên.",
     "options": [
@@ -2009,22 +2121,38 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-5f7063765b4506ea",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “employees'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “employees'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cả bốn nhân viên dùng lối nhân viên.",
     "tokens": [
       {
         "id": "possessive-s-r2-q7-t0",
-        "text": "All four employees use the"
+        "text": "All"
       },
       {
         "id": "possessive-s-r2-q7-t1",
-        "text": "employees'"
+        "text": "four"
       },
       {
         "id": "possessive-s-r2-q7-t2",
+        "text": "employees"
+      },
+      {
+        "id": "possessive-s-r2-q7-t3",
+        "text": "use"
+      },
+      {
+        "id": "possessive-s-r2-q7-t4",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q7-t5",
+        "text": "employees'"
+      },
+      {
+        "id": "possessive-s-r2-q7-t6",
         "text": "entrance"
       }
     ],
@@ -2032,7 +2160,11 @@
       [
         "possessive-s-r2-q7-t0",
         "possessive-s-r2-q7-t1",
-        "possessive-s-r2-q7-t2"
+        "possessive-s-r2-q7-t2",
+        "possessive-s-r2-q7-t3",
+        "possessive-s-r2-q7-t4",
+        "possessive-s-r2-q7-t5",
+        "possessive-s-r2-q7-t6"
       ]
     ],
     "punctuation": "."
@@ -2043,8 +2175,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-5f7063765b4506ea",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “employees'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “employees'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: All four employees use the employee's entrance.",
     "segments": [
@@ -2086,7 +2218,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-e93fde8453b0ed24",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "The pages _____ the book are yellow.",
     "options": [
@@ -2113,7 +2245,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-e93fde8453b0ed24",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trang sách bị vàng.",
     "options": [
@@ -2140,29 +2272,49 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-e93fde8453b0ed24",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Trang sách bị vàng.",
     "tokens": [
       {
         "id": "possessive-s-r2-q8-t0",
-        "text": "The pages"
+        "text": "The"
       },
       {
         "id": "possessive-s-r2-q8-t1",
-        "text": "of"
+        "text": "pages"
       },
       {
         "id": "possessive-s-r2-q8-t2",
-        "text": "the book are yellow"
+        "text": "of"
+      },
+      {
+        "id": "possessive-s-r2-q8-t3",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q8-t4",
+        "text": "book"
+      },
+      {
+        "id": "possessive-s-r2-q8-t5",
+        "text": "are"
+      },
+      {
+        "id": "possessive-s-r2-q8-t6",
+        "text": "yellow"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-s-r2-q8-t0",
         "possessive-s-r2-q8-t1",
-        "possessive-s-r2-q8-t2"
+        "possessive-s-r2-q8-t2",
+        "possessive-s-r2-q8-t3",
+        "possessive-s-r2-q8-t4",
+        "possessive-s-r2-q8-t5",
+        "possessive-s-r2-q8-t6"
       ]
     ],
     "punctuation": "."
@@ -2174,7 +2326,7 @@
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-e93fde8453b0ed24",
     "difficulty": 2,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “of”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The pages 's the book are yellow.",
     "segments": [
@@ -2215,8 +2367,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-c311a2689b83dc7d",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “sisters'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “sisters'”.",
     "type": "multiple-choice",
     "prompt": "The two sisters share the _____ desk.",
     "options": [
@@ -2242,8 +2394,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-c311a2689b83dc7d",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “sisters'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “sisters'”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai chị em dùng chung bàn của họ.",
     "options": [
@@ -2269,22 +2421,38 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-c311a2689b83dc7d",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “sisters'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “sisters'”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hai chị em dùng chung bàn của họ.",
     "tokens": [
       {
         "id": "possessive-s-r2-q9-t0",
-        "text": "The two sisters share the"
+        "text": "The"
       },
       {
         "id": "possessive-s-r2-q9-t1",
-        "text": "sisters'"
+        "text": "two"
       },
       {
         "id": "possessive-s-r2-q9-t2",
+        "text": "sisters"
+      },
+      {
+        "id": "possessive-s-r2-q9-t3",
+        "text": "share"
+      },
+      {
+        "id": "possessive-s-r2-q9-t4",
+        "text": "the"
+      },
+      {
+        "id": "possessive-s-r2-q9-t5",
+        "text": "sisters'"
+      },
+      {
+        "id": "possessive-s-r2-q9-t6",
         "text": "desk"
       }
     ],
@@ -2292,7 +2460,11 @@
       [
         "possessive-s-r2-q9-t0",
         "possessive-s-r2-q9-t1",
-        "possessive-s-r2-q9-t2"
+        "possessive-s-r2-q9-t2",
+        "possessive-s-r2-q9-t3",
+        "possessive-s-r2-q9-t4",
+        "possessive-s-r2-q9-t5",
+        "possessive-s-r2-q9-t6"
       ]
     ],
     "punctuation": "."
@@ -2303,8 +2475,8 @@
     "skillId": "possessive-s-r2",
     "ruleId": "possessive-s-r2",
     "variantGroupId": "context-c311a2689b83dc7d",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Trong câu này dùng “sisters'”. The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “sisters'”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The two sisters share the sister's desk.",
     "segments": [

@@ -5,7 +5,7 @@ export const ruleSchema=z.object({id:text,title:text,explanationVi:text,pattern:
 export const grammarLessonSchema=z.object({id:text,topicId:text,title:text,englishTitle:text,description:text,level:z.enum(['A1','A2','B1']),order:z.number().int(),objectives:z.array(text).min(1),rules:z.array(ruleSchema).min(1),notes:z.array(text),prerequisiteLessonIds:z.array(text).default([])});
 const option=z.object({id:text,text});
 const ordering={translationVi:text,tokens:z.array(option).min(2),acceptedOrders:z.array(z.array(text).min(2)).min(1),punctuation:z.enum(['.','?','!'])};
-const common={id:text,lessonId:text,skillId:text,ruleId:text,variantGroupId:text,difficulty:z.number().int().min(1).max(3),explanationVi:text};
+const common={id:text,lessonId:text,skillId:text,ruleId:text,variantGroupId:text,contextVi:text.optional(),difficulty:z.number().int().min(1).max(3),explanationVi:text};
 export const grammarQuestionSchema=z.discriminatedUnion('type',[
  z.object({...common,type:z.literal('multiple-choice'),prompt:text,options:z.array(z.object({id:text,text})).min(2),correctOptionId:text,completedSentence:text}),
  z.object({...common,type:z.literal('sentence-order'),prompt:text,...ordering}),

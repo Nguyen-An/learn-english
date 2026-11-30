@@ -106,7 +106,8 @@
             "If it will rain, I’ll stay home.",
             "If it rain, I’ll stay home."
           ],
-          "explanation": "Điều kiện tương lai dùng hiện tại đơn trong mệnh đề if."
+          "explanation": "Điều kiện tương lai dùng hiện tại đơn trong mệnh đề if.",
+          "rule": 0
         },
         {
           "type": "pair-match",
@@ -129,7 +130,8 @@
             ]
           ],
           "prompt": "Ghép điều kiện và kết quả theo đúng tình huống.",
-          "explanation": "Mệnh đề if dùng hiện tại đơn; kết quả dùng will + nguyên mẫu."
+          "explanation": "Mệnh đề if dùng hiện tại đơn; kết quả dùng will + nguyên mẫu.",
+          "rule": 0
         }
       ]
     },
@@ -231,7 +233,8 @@
           "translation": "Nếu không mặc áo khoác, bạn sẽ lạnh.",
           "prompt": "Viết lại bắt đầu bằng Unless, giữ nguyên nghĩa.",
           "explanation": "Unless thay if ... not; không giữ do not sau unless.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },

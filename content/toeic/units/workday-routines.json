@@ -1,0 +1,1814 @@
+{
+  "unit": {
+    "id": "workday-routines",
+    "stageId": "foundation",
+    "status": "ready",
+    "title": "Sinh hoạt và lịch làm việc",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: sinh hoạt và lịch làm việc.",
+    "order": 5,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Sinh hoạt và lịch làm việc.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "present-simple-verbs",
+      "present-contrast",
+      "frequency-adverbs"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "workday-routines-picture",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 1,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-picture",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 1",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/workday-routines-picture.mp3",
+        "transcript": "A. A person is pushing a trolley. B. Books are stacked on a desk. C. People are swimming in a pool. D. A person is holding a paint roller against a wall.",
+        "translationVi": "Đáp án mô tả đúng chi tiết có thể quan sát trong hình.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "A. A person is pushing a trolley. B. Books are stacked on a desk. C. People are swimming in a pool. D. A person is holding a paint roller against a wall."
+          }
+        ]
+      },
+      "image": {
+        "src": "/toeic/images/wall-painting.svg",
+        "alt": "Hình minh họa cho bài luyện mô tả",
+        "description": "A person is holding a paint roller against a wall."
+      },
+      "questions": [
+        {
+          "id": "workday-routines-picture-q",
+          "prompt": "Choose the description that matches the illustration.",
+          "options": [
+            {
+              "id": "workday-routines-picture-o1",
+              "text": "A person is pushing a trolley."
+            },
+            {
+              "id": "workday-routines-picture-o2",
+              "text": "Books are stacked on a desk."
+            },
+            {
+              "id": "workday-routines-picture-o3",
+              "text": "People are swimming in a pool."
+            },
+            {
+              "id": "workday-routines-picture-o0",
+              "text": "A person is holding a paint roller against a wall."
+            }
+          ],
+          "correctOptionId": "workday-routines-picture-o0",
+          "skill": "visual-detail",
+          "explanationVi": "Đối chiếu người, đồ vật và vị trí nhìn thấy trong hình; không tự suy đoán hành động ngoài hình.",
+          "evidence": [
+            {
+              "sourceId": "image",
+              "quote": "A person is holding a paint roller against a wall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-1",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-0",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The staff members at Northgate Office _____ ready to help.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-1-o0",
+              "text": "are"
+            },
+            {
+              "id": "workday-routines-p5-1-o1",
+              "text": "is"
+            },
+            {
+              "id": "workday-routines-p5-1-o2",
+              "text": "am"
+            },
+            {
+              "id": "workday-routines-p5-1-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Staff members là chủ ngữ số nhiều; dùng are.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-1-text",
+              "quote": "The staff members at Northgate Office _____ ready to help."
+            }
+          ],
+          "grammarLessonId": "present-be"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-2",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-1",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please _____ your identification to Northgate Office.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-2-o0",
+              "text": "bring"
+            },
+            {
+              "id": "workday-routines-p5-2-o1",
+              "text": "brings"
+            },
+            {
+              "id": "workday-routines-p5-2-o2",
+              "text": "bringing"
+            },
+            {
+              "id": "workday-routines-p5-2-o3",
+              "text": "to bring"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh lệnh dùng động từ nguyên mẫu không to.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-2-text",
+              "quote": "Please _____ your identification to Northgate Office."
+            }
+          ],
+          "grammarLessonId": "imperatives-lets"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-3",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-2",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "There _____ a reception desk at Northgate Office.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-3-o0",
+              "text": "is"
+            },
+            {
+              "id": "workday-routines-p5-3-o1",
+              "text": "are"
+            },
+            {
+              "id": "workday-routines-p5-3-o2",
+              "text": "am"
+            },
+            {
+              "id": "workday-routines-p5-3-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "A reception desk là danh từ số ít nên dùng there is.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-3-text",
+              "quote": "There _____ a reception desk at Northgate Office."
+            }
+          ],
+          "grammarLessonId": "there-is-are"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-4",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-3",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The manager at Northgate Office _____ the schedule every morning.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-4-o0",
+              "text": "checks"
+            },
+            {
+              "id": "workday-routines-p5-4-o1",
+              "text": "check"
+            },
+            {
+              "id": "workday-routines-p5-4-o2",
+              "text": "checking"
+            },
+            {
+              "id": "workday-routines-p5-4-o3",
+              "text": "to check"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Hiện tại đơn, chủ ngữ the manager số ít nên thêm s.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-4-text",
+              "quote": "The manager at Northgate Office _____ the schedule every morning."
+            }
+          ],
+          "grammarLessonId": "present-simple-verbs"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-5",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-4",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "Visitors must show _____ passes at Northgate Office.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-5-o0",
+              "text": "their"
+            },
+            {
+              "id": "workday-routines-p5-5-o1",
+              "text": "theirs"
+            },
+            {
+              "id": "workday-routines-p5-5-o2",
+              "text": "them"
+            },
+            {
+              "id": "workday-routines-p5-5-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Trước danh từ passes cần tính từ sở hữu their.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-5-text",
+              "quote": "Visitors must show _____ passes at Northgate Office."
+            }
+          ],
+          "grammarLessonId": "possessive-adjectives"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-6",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-5",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The team at Northgate Office needs two _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-6-o0",
+              "text": "assistants"
+            },
+            {
+              "id": "workday-routines-p5-6-o1",
+              "text": "assistant"
+            },
+            {
+              "id": "workday-routines-p5-6-o2",
+              "text": "an assistant"
+            },
+            {
+              "id": "workday-routines-p5-6-o3",
+              "text": "assisting"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau two cần danh từ số nhiều assistants.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-6-text",
+              "quote": "The team at Northgate Office needs two _____."
+            }
+          ],
+          "grammarLessonId": "noun-plurals"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-7",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-6",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "Please arrive at Northgate Office _____ nine o'clock.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-7-o0",
+              "text": "at"
+            },
+            {
+              "id": "workday-routines-p5-7-o1",
+              "text": "on"
+            },
+            {
+              "id": "workday-routines-p5-7-o2",
+              "text": "in"
+            },
+            {
+              "id": "workday-routines-p5-7-o3",
+              "text": "by the"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-7-o0",
+          "skill": "prepositions",
+          "explanationVi": "Trước giờ cụ thể dùng at.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-7-text",
+              "quote": "Please arrive at Northgate Office _____ nine o'clock."
+            }
+          ],
+          "grammarLessonId": "time-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-8",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-7",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The keys for Northgate Office are _____ the drawer, inside a small box.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-8-o0",
+              "text": "in"
+            },
+            {
+              "id": "workday-routines-p5-8-o1",
+              "text": "on"
+            },
+            {
+              "id": "workday-routines-p5-8-o2",
+              "text": "above"
+            },
+            {
+              "id": "workday-routines-p5-8-o3",
+              "text": "towards"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-8-o0",
+          "skill": "prepositions",
+          "explanationVi": "Inside xác định vị trí bên trong ngăn kéo.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-8-text",
+              "quote": "The keys for Northgate Office are _____ the drawer, inside a small box."
+            }
+          ],
+          "grammarLessonId": "place-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-9",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-8",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "Does Northgate Office _____ a visitor car park?",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-9-o0",
+              "text": "have"
+            },
+            {
+              "id": "workday-routines-p5-9-o1",
+              "text": "has"
+            },
+            {
+              "id": "workday-routines-p5-9-o2",
+              "text": "having"
+            },
+            {
+              "id": "workday-routines-p5-9-o3",
+              "text": "had"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau does dùng nguyên mẫu have.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-9-text",
+              "quote": "Does Northgate Office _____ a visitor car park?"
+            }
+          ],
+          "grammarLessonId": "have-has"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-10",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-9",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The guide at Northgate Office will help _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-10-o0",
+              "text": "you"
+            },
+            {
+              "id": "workday-routines-p5-10-o1",
+              "text": "your"
+            },
+            {
+              "id": "workday-routines-p5-10-o2",
+              "text": "yours"
+            },
+            {
+              "id": "workday-routines-p5-10-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Help cần tân ngữ you trong mẫu này.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-10-text",
+              "quote": "The guide at Northgate Office will help _____."
+            }
+          ],
+          "grammarLessonId": "subject-object-pronouns"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-11",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-10",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The doors at Northgate Office _____ locked at eight last night.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-11-o0",
+              "text": "were"
+            },
+            {
+              "id": "workday-routines-p5-11-o1",
+              "text": "was"
+            },
+            {
+              "id": "workday-routines-p5-11-o2",
+              "text": "are being"
+            },
+            {
+              "id": "workday-routines-p5-11-o3",
+              "text": "is"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Doors số nhiều và mốc tối qua yêu cầu were.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-11-text",
+              "quote": "The doors at Northgate Office _____ locked at eight last night."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p5-12",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-11",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "workday-routines-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please keep the entrance to Northgate Office _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "workday-routines-p5-12-o0",
+              "text": "clear"
+            },
+            {
+              "id": "workday-routines-p5-12-o1",
+              "text": "clearly"
+            },
+            {
+              "id": "workday-routines-p5-12-o2",
+              "text": "clearness"
+            },
+            {
+              "id": "workday-routines-p5-12-o3",
+              "text": "clearingly"
+            }
+          ],
+          "correctOptionId": "workday-routines-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Keep + tân ngữ + tính từ: giữ lối vào thông thoáng.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p5-12-text",
+              "quote": "Please keep the entrance to Northgate Office _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-p6",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-class-booking",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "workday-routines-p6-text",
+          "title": "Class booking",
+          "body": "Our evening class [[1]] at six. There are twelve [[2]] available. Please book [[3]] Friday so we can prepare enough materials. [[4]] Bring this email with you to the first lesson.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "workday-routines-p6-q1-o0",
+              "text": "starts"
+            },
+            {
+              "id": "workday-routines-p6-q1-o1",
+              "text": "start"
+            },
+            {
+              "id": "workday-routines-p6-q1-o2",
+              "text": "starting"
+            },
+            {
+              "id": "workday-routines-p6-q1-o3",
+              "text": "to start"
+            }
+          ],
+          "correctOptionId": "workday-routines-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Class số ít dùng starts.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p6-text",
+              "quote": "class [[1]] at six"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "workday-routines-p6-q2-o0",
+              "text": "places"
+            },
+            {
+              "id": "workday-routines-p6-q2-o1",
+              "text": "place"
+            },
+            {
+              "id": "workday-routines-p6-q2-o2",
+              "text": "a place"
+            },
+            {
+              "id": "workday-routines-p6-q2-o3",
+              "text": "placing"
+            }
+          ],
+          "correctOptionId": "workday-routines-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau twelve dùng danh từ số nhiều places.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p6-text",
+              "quote": "twelve [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "workday-routines-p6-q3-o0",
+              "text": "by"
+            },
+            {
+              "id": "workday-routines-p6-q3-o1",
+              "text": "during"
+            },
+            {
+              "id": "workday-routines-p6-q3-o2",
+              "text": "since"
+            },
+            {
+              "id": "workday-routines-p6-q3-o3",
+              "text": "between"
+            }
+          ],
+          "correctOptionId": "workday-routines-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "By đặt hạn cuối trước hoặc vào thứ Sáu.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p6-text",
+              "quote": "Please book [[3]] Friday"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "workday-routines-p6-q4-o0",
+              "text": "We will send a confirmation email after you book."
+            },
+            {
+              "id": "workday-routines-p6-q4-o1",
+              "text": "We never send emails to students."
+            },
+            {
+              "id": "workday-routines-p6-q4-o2",
+              "text": "No booking is necessary for this class."
+            },
+            {
+              "id": "workday-routines-p6-q4-o3",
+              "text": "All lessons ended last year."
+            }
+          ],
+          "correctOptionId": "workday-routines-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu này giới thiệu email được nhắc lại bằng this email ở câu sau.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-p6-text",
+              "quote": "Bring this email with you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-reading",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-reading",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "workday-routines-reading-text",
+          "title": "Morning shift",
+          "body": "Morning shift\nThe café opens at seven. Staff arrive thirty minutes earlier to prepare the tables. Noor checks the deliveries, and Ben makes the coffee. On Fridays, the manager also checks stock before opening. Staff should put personal bags in the locker room.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-reading-q1",
+          "prompt": "When do staff arrive?",
+          "options": [
+            {
+              "id": "workday-routines-reading-q1-o0",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-reading-q1-o1",
+              "text": "Noor"
+            },
+            {
+              "id": "workday-routines-reading-q1-o2",
+              "text": "In the locker room"
+            },
+            {
+              "id": "workday-routines-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Quán mở 7 giờ và nhân viên đến sớm 30 phút, tức 6:30.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-reading-text",
+              "quote": "thirty minutes earlier"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-reading-q2",
+          "prompt": "Who checks deliveries?",
+          "options": [
+            {
+              "id": "workday-routines-reading-q2-o0",
+              "text": "Noor"
+            },
+            {
+              "id": "workday-routines-reading-q2-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-reading-q2-o2",
+              "text": "In the locker room"
+            },
+            {
+              "id": "workday-routines-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Noor phụ trách kiểm hàng giao đến.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-reading-text",
+              "quote": "Noor checks the deliveries"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-reading-q3",
+          "prompt": "Where should staff put their bags?",
+          "options": [
+            {
+              "id": "workday-routines-reading-q3-o0",
+              "text": "In the locker room"
+            },
+            {
+              "id": "workday-routines-reading-q3-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-reading-q3-o2",
+              "text": "Noor"
+            },
+            {
+              "id": "workday-routines-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Túi cá nhân phải để ở phòng tủ đồ.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-reading-text",
+              "quote": "in the locker room"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-multi",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "workday-routines-multi-a",
+          "title": "Morning shift",
+          "body": "Morning shift\nThe café opens at seven. Staff arrive thirty minutes earlier to prepare the tables. Noor checks the deliveries, and Ben makes the coffee. On Fridays, the manager also checks stock before opening. Staff should put personal bags in the locker room.",
+          "kind": "email"
+        },
+        {
+          "id": "workday-routines-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-006. Please send written confirmation to coordination6@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-multi-q1",
+          "prompt": "When do staff arrive?",
+          "options": [
+            {
+              "id": "workday-routines-multi-q1-o0",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-multi-q1-o1",
+              "text": "coordination6@example.com"
+            },
+            {
+              "id": "workday-routines-multi-q1-o2",
+              "text": "REF-006"
+            },
+            {
+              "id": "workday-routines-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "workday-routines-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Quán mở 7 giờ và nhân viên đến sớm 30 phút, tức 6:30.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-multi-a",
+              "quote": "thirty minutes earlier"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "workday-routines-multi-q2-o0",
+              "text": "coordination6@example.com"
+            },
+            {
+              "id": "workday-routines-multi-q2-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-multi-q2-o2",
+              "text": "REF-006"
+            },
+            {
+              "id": "workday-routines-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "workday-routines-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-multi-b",
+              "quote": "coordination6@example.com"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "workday-routines-multi-q3-o0",
+              "text": "REF-006"
+            },
+            {
+              "id": "workday-routines-multi-q3-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-multi-q3-o2",
+              "text": "coordination6@example.com"
+            },
+            {
+              "id": "workday-routines-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "workday-routines-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-multi-b",
+              "quote": "REF-006"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "workday-routines-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "workday-routines-multi-q4-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-multi-q4-o2",
+              "text": "coordination6@example.com"
+            },
+            {
+              "id": "workday-routines-multi-q4-o3",
+              "text": "REF-006"
+            }
+          ],
+          "correctOptionId": "workday-routines-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "workday-routines-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "workday-routines-multi-q5-o1",
+              "text": "At six thirty"
+            },
+            {
+              "id": "workday-routines-multi-q5-o2",
+              "text": "coordination6@example.com"
+            },
+            {
+              "id": "workday-routines-multi-q5-o3",
+              "text": "REF-006"
+            }
+          ],
+          "correctOptionId": "workday-routines-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-dialogue",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/workday-routines-dialogue.mp3",
+        "transcript": "Speaker 1: Do you usually start work at eight?\nSpeaker 2: Yes, but this week I am starting at seven to help with the stock count.\nSpeaker 1: Are you finishing earlier too?\nSpeaker 2: Yes, at three instead of four.",
+        "translationVi": "Lịch tạm thời là bắt đầu 7 giờ thay vì 8 giờ. Lý do là hỗ trợ kiểm kê. Giờ kết thúc tạm thời là 3 giờ.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Do you usually start work at eight?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes, but this week I am starting at seven to help with the stock count."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Are you finishing earlier too?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes, at three instead of four."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "workday-routines-dialogue-q1",
+          "prompt": "What is different this week?",
+          "options": [
+            {
+              "id": "workday-routines-dialogue-q1-o0",
+              "text": "The speaker starts work earlier"
+            },
+            {
+              "id": "workday-routines-dialogue-q1-o1",
+              "text": "To help count stock"
+            },
+            {
+              "id": "workday-routines-dialogue-q1-o2",
+              "text": "At three"
+            },
+            {
+              "id": "workday-routines-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Lịch tạm thời là bắt đầu 7 giờ thay vì 8 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "starting at seven"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-dialogue-q2",
+          "prompt": "Why has the schedule changed?",
+          "options": [
+            {
+              "id": "workday-routines-dialogue-q2-o0",
+              "text": "To help count stock"
+            },
+            {
+              "id": "workday-routines-dialogue-q2-o1",
+              "text": "The speaker starts work earlier"
+            },
+            {
+              "id": "workday-routines-dialogue-q2-o2",
+              "text": "At three"
+            },
+            {
+              "id": "workday-routines-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-dialogue-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Lý do là hỗ trợ kiểm kê.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "help with the stock count"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-dialogue-q3",
+          "prompt": "When will the speaker finish this week?",
+          "options": [
+            {
+              "id": "workday-routines-dialogue-q3-o0",
+              "text": "At three"
+            },
+            {
+              "id": "workday-routines-dialogue-q3-o1",
+              "text": "The speaker starts work earlier"
+            },
+            {
+              "id": "workday-routines-dialogue-q3-o2",
+              "text": "To help count stock"
+            },
+            {
+              "id": "workday-routines-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Giờ kết thúc tạm thời là 3 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "at three instead of four"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-response1",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/workday-routines-response1.mp3",
+        "transcript": "What is different this week? A. Yes, I have already sent it. B. The speaker starts work earlier. C. The office is closed on public holidays.",
+        "translationVi": "Lịch tạm thời là bắt đầu 7 giờ thay vì 8 giờ.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What is different this week? A. Yes, I have already sent it. B. The speaker starts work earlier. C. The office is closed on public holidays."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "workday-routines-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "workday-routines-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "workday-routines-response1-o0",
+              "text": "The speaker starts work earlier."
+            },
+            {
+              "id": "workday-routines-response1-o1",
+              "text": "The office is closed on public holidays."
+            }
+          ],
+          "correctOptionId": "workday-routines-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Lịch tạm thời là bắt đầu 7 giờ thay vì 8 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The speaker starts work earlier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-response2",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Sinh hoạt và lịch làm việc · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/workday-routines-response2.mp3",
+        "transcript": "Why has the schedule changed? A. To help count stock. B. Please leave your coat by the door. C. I have not ordered lunch yet.",
+        "translationVi": "Lý do là hỗ trợ kiểm kê.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why has the schedule changed? A. To help count stock. B. Please leave your coat by the door. C. I have not ordered lunch yet."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "workday-routines-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "workday-routines-response2-o0",
+              "text": "To help count stock."
+            },
+            {
+              "id": "workday-routines-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "workday-routines-response2-o2",
+              "text": "I have not ordered lunch yet."
+            }
+          ],
+          "correctOptionId": "workday-routines-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Lý do là hỗ trợ kiểm kê.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "To help count stock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-talk",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Sinh hoạt và lịch làm việc · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/workday-routines-talk.mp3",
+        "transcript": "Attention morning-shift employees at Northgate Office. A cleaning team will work in the main lobby. Enter through the delivery entrance. Please show your staff card to security. You should do this before your shift on Monday. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Enter through the delivery entrance. Yêu cầu: show your staff card to security. Thời điểm: before your shift on Monday.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention morning-shift employees at Northgate Office. A cleaning team will work in the main lobby. Enter through the delivery entrance. Please show your staff card to security. You should do this before your shift on Monday. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "workday-routines-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "workday-routines-talk-q1-o0",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-talk-q1-o1",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-talk-q1-o2",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "morning-shift employees"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "workday-routines-talk-q2-o0",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-talk-q2-o1",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-talk-q2-o2",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Enter through the delivery entrance"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "workday-routines-talk-q3-o0",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-talk-q3-o1",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-talk-q3-o2",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “show your staff card to security”; mốc thực hiện: before your shift on Monday.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "show your staff card to security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workday-routines-checkpoint-reading",
+      "unitId": "workday-routines",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "workday-routines-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Sinh hoạt và lịch làm việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "workday-routines-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention morning-shift employees at Northgate Office. A cleaning team will work in the main lobby. Enter through the delivery entrance. Please show your staff card to security. You should do this before your shift on Monday. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "workday-routines-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "workday-routines-checkpoint-q1-o0",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-checkpoint-q1-o1",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-checkpoint-q1-o2",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-checkpoint-text",
+              "quote": "morning-shift employees"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "workday-routines-checkpoint-q2-o0",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-checkpoint-q2-o1",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-checkpoint-q2-o2",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-checkpoint-text",
+              "quote": "Enter through the delivery entrance"
+            }
+          ]
+        },
+        {
+          "id": "workday-routines-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "workday-routines-checkpoint-q3-o0",
+              "text": "show your staff card to security"
+            },
+            {
+              "id": "workday-routines-checkpoint-q3-o1",
+              "text": "morning-shift employees"
+            },
+            {
+              "id": "workday-routines-checkpoint-q3-o2",
+              "text": "Enter through the delivery entrance"
+            },
+            {
+              "id": "workday-routines-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "workday-routines-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “show your staff card to security”; mốc thực hiện: before your shift on Monday.",
+          "evidence": [
+            {
+              "sourceId": "workday-routines-checkpoint-text",
+              "quote": "show your staff card to security"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

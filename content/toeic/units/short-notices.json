@@ -1,0 +1,1758 @@
+{
+  "unit": {
+    "id": "short-notices",
+    "stageId": "foundation",
+    "status": "ready",
+    "title": "Tin nhắn và thông báo ngắn",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: tin nhắn và thông báo ngắn.",
+    "order": 6,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Tin nhắn và thông báo ngắn.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "imperatives-lets",
+      "some-any",
+      "much-many"
+    ],
+    "vocabulary": [
+      {
+        "term": "appointment",
+        "meaningVi": "cuộc hẹn",
+        "example": "Your appointment is at ten."
+      },
+      {
+        "term": "reschedule",
+        "meaningVi": "đổi lịch",
+        "example": "Can we reschedule the visit?"
+      },
+      {
+        "term": "enquiry",
+        "meaningVi": "câu hỏi, yêu cầu thông tin",
+        "example": "Send your enquiry to reception."
+      },
+      {
+        "term": "complaint",
+        "meaningVi": "khiếu nại",
+        "example": "We received a complaint about the delay."
+      },
+      {
+        "term": "replacement",
+        "meaningVi": "sản phẩm thay thế",
+        "example": "A replacement will arrive tomorrow."
+      },
+      {
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Keep the receipt for your records."
+      },
+      {
+        "term": "assistance",
+        "meaningVi": "sự trợ giúp",
+        "example": "Ask the desk for assistance."
+      },
+      {
+        "term": "available",
+        "meaningVi": "còn chỗ, sẵn có",
+        "example": "A technician is available on Tuesday."
+      },
+      {
+        "term": "waive",
+        "meaningVi": "miễn một khoản phí",
+        "example": "The company agreed to waive the fee."
+      },
+      {
+        "term": "resolve",
+        "meaningVi": "giải quyết",
+        "example": "The team resolved the booking problem."
+      },
+      {
+        "term": "vegetarian",
+        "meaningVi": "chay, không ăn thịt",
+        "example": "I would like to order a vegetarian meal."
+      },
+      {
+        "term": "vegan",
+        "meaningVi": "thuần chay",
+        "example": "I would like to choose a vegan dessert."
+      },
+      {
+        "term": "allergy",
+        "meaningVi": "dị ứng",
+        "example": "I would like to mention my nut allergy."
+      },
+      {
+        "term": "portion",
+        "meaningVi": "khẩu phần",
+        "example": "I would like to order a smaller portion."
+      },
+      {
+        "term": "takeaway",
+        "meaningVi": "đồ ăn mang đi",
+        "example": "I would like to order a takeaway after work."
+      },
+      {
+        "term": "refill",
+        "meaningVi": "lần rót thêm",
+        "example": "I would like to ask for a free refill."
+      },
+      {
+        "term": "napkin",
+        "meaningVi": "khăn ăn",
+        "example": "I would like to ask for an extra napkin."
+      },
+      {
+        "term": "fork",
+        "meaningVi": "nĩa",
+        "example": "I would like to ask for a clean fork."
+      },
+      {
+        "term": "spoon",
+        "meaningVi": "thìa",
+        "example": "I would like to stir soup with a spoon."
+      },
+      {
+        "term": "chopsticks",
+        "meaningVi": "đũa",
+        "example": "I would like to eat noodles with chopsticks."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "short-notices-p5-1",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-0",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The staff members at Maple Shopping Arcade _____ ready to help.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-1-o0",
+              "text": "are"
+            },
+            {
+              "id": "short-notices-p5-1-o1",
+              "text": "is"
+            },
+            {
+              "id": "short-notices-p5-1-o2",
+              "text": "am"
+            },
+            {
+              "id": "short-notices-p5-1-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Staff members là chủ ngữ số nhiều; dùng are.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-1-text",
+              "quote": "The staff members at Maple Shopping Arcade _____ ready to help."
+            }
+          ],
+          "grammarLessonId": "present-be"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-2",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-1",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please _____ your identification to Maple Shopping Arcade.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-2-o0",
+              "text": "bring"
+            },
+            {
+              "id": "short-notices-p5-2-o1",
+              "text": "brings"
+            },
+            {
+              "id": "short-notices-p5-2-o2",
+              "text": "bringing"
+            },
+            {
+              "id": "short-notices-p5-2-o3",
+              "text": "to bring"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh lệnh dùng động từ nguyên mẫu không to.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-2-text",
+              "quote": "Please _____ your identification to Maple Shopping Arcade."
+            }
+          ],
+          "grammarLessonId": "imperatives-lets"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-3",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-2",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "There _____ a reception desk at Maple Shopping Arcade.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-3-o0",
+              "text": "is"
+            },
+            {
+              "id": "short-notices-p5-3-o1",
+              "text": "are"
+            },
+            {
+              "id": "short-notices-p5-3-o2",
+              "text": "am"
+            },
+            {
+              "id": "short-notices-p5-3-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "A reception desk là danh từ số ít nên dùng there is.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-3-text",
+              "quote": "There _____ a reception desk at Maple Shopping Arcade."
+            }
+          ],
+          "grammarLessonId": "there-is-are"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-4",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-3",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The manager at Maple Shopping Arcade _____ the schedule every morning.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-4-o0",
+              "text": "checks"
+            },
+            {
+              "id": "short-notices-p5-4-o1",
+              "text": "check"
+            },
+            {
+              "id": "short-notices-p5-4-o2",
+              "text": "checking"
+            },
+            {
+              "id": "short-notices-p5-4-o3",
+              "text": "to check"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Hiện tại đơn, chủ ngữ the manager số ít nên thêm s.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-4-text",
+              "quote": "The manager at Maple Shopping Arcade _____ the schedule every morning."
+            }
+          ],
+          "grammarLessonId": "present-simple-verbs"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-5",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-4",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "Visitors must show _____ passes at Maple Shopping Arcade.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-5-o0",
+              "text": "their"
+            },
+            {
+              "id": "short-notices-p5-5-o1",
+              "text": "theirs"
+            },
+            {
+              "id": "short-notices-p5-5-o2",
+              "text": "them"
+            },
+            {
+              "id": "short-notices-p5-5-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Trước danh từ passes cần tính từ sở hữu their.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-5-text",
+              "quote": "Visitors must show _____ passes at Maple Shopping Arcade."
+            }
+          ],
+          "grammarLessonId": "possessive-adjectives"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-6",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-5",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The team at Maple Shopping Arcade needs two _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-6-o0",
+              "text": "assistants"
+            },
+            {
+              "id": "short-notices-p5-6-o1",
+              "text": "assistant"
+            },
+            {
+              "id": "short-notices-p5-6-o2",
+              "text": "an assistant"
+            },
+            {
+              "id": "short-notices-p5-6-o3",
+              "text": "assisting"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau two cần danh từ số nhiều assistants.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-6-text",
+              "quote": "The team at Maple Shopping Arcade needs two _____."
+            }
+          ],
+          "grammarLessonId": "noun-plurals"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-7",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-6",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "Please arrive at Maple Shopping Arcade _____ nine o'clock.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-7-o0",
+              "text": "at"
+            },
+            {
+              "id": "short-notices-p5-7-o1",
+              "text": "on"
+            },
+            {
+              "id": "short-notices-p5-7-o2",
+              "text": "in"
+            },
+            {
+              "id": "short-notices-p5-7-o3",
+              "text": "by the"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-7-o0",
+          "skill": "prepositions",
+          "explanationVi": "Trước giờ cụ thể dùng at.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-7-text",
+              "quote": "Please arrive at Maple Shopping Arcade _____ nine o'clock."
+            }
+          ],
+          "grammarLessonId": "time-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-8",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-7",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The keys for Maple Shopping Arcade are _____ the drawer, inside a small box.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-8-o0",
+              "text": "in"
+            },
+            {
+              "id": "short-notices-p5-8-o1",
+              "text": "on"
+            },
+            {
+              "id": "short-notices-p5-8-o2",
+              "text": "above"
+            },
+            {
+              "id": "short-notices-p5-8-o3",
+              "text": "towards"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-8-o0",
+          "skill": "prepositions",
+          "explanationVi": "Inside xác định vị trí bên trong ngăn kéo.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-8-text",
+              "quote": "The keys for Maple Shopping Arcade are _____ the drawer, inside a small box."
+            }
+          ],
+          "grammarLessonId": "place-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-9",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-8",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "Does Maple Shopping Arcade _____ a visitor car park?",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-9-o0",
+              "text": "have"
+            },
+            {
+              "id": "short-notices-p5-9-o1",
+              "text": "has"
+            },
+            {
+              "id": "short-notices-p5-9-o2",
+              "text": "having"
+            },
+            {
+              "id": "short-notices-p5-9-o3",
+              "text": "had"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau does dùng nguyên mẫu have.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-9-text",
+              "quote": "Does Maple Shopping Arcade _____ a visitor car park?"
+            }
+          ],
+          "grammarLessonId": "have-has"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-10",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-9",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The guide at Maple Shopping Arcade will help _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-10-o0",
+              "text": "you"
+            },
+            {
+              "id": "short-notices-p5-10-o1",
+              "text": "your"
+            },
+            {
+              "id": "short-notices-p5-10-o2",
+              "text": "yours"
+            },
+            {
+              "id": "short-notices-p5-10-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Help cần tân ngữ you trong mẫu này.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-10-text",
+              "quote": "The guide at Maple Shopping Arcade will help _____."
+            }
+          ],
+          "grammarLessonId": "subject-object-pronouns"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-11",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-10",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The doors at Maple Shopping Arcade _____ locked at eight last night.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-11-o0",
+              "text": "were"
+            },
+            {
+              "id": "short-notices-p5-11-o1",
+              "text": "was"
+            },
+            {
+              "id": "short-notices-p5-11-o2",
+              "text": "are being"
+            },
+            {
+              "id": "short-notices-p5-11-o3",
+              "text": "is"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Doors số nhiều và mốc tối qua yêu cầu were.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-11-text",
+              "quote": "The doors at Maple Shopping Arcade _____ locked at eight last night."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p5-12",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-11",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "short-notices-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please keep the entrance to Maple Shopping Arcade _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "short-notices-p5-12-o0",
+              "text": "clear"
+            },
+            {
+              "id": "short-notices-p5-12-o1",
+              "text": "clearly"
+            },
+            {
+              "id": "short-notices-p5-12-o2",
+              "text": "clearness"
+            },
+            {
+              "id": "short-notices-p5-12-o3",
+              "text": "clearingly"
+            }
+          ],
+          "correctOptionId": "short-notices-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Keep + tân ngữ + tính từ: giữ lối vào thông thoáng.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p5-12-text",
+              "quote": "Please keep the entrance to Maple Shopping Arcade _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "short-notices-p6",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-visitor-arrival",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "short-notices-p6-text",
+          "title": "Visitor arrival",
+          "body": "Welcome to Maple Shopping Arcade. Please [[1]] your name at reception. The receptionist will give you a visitor [[2]]. Keep it visible [[3]] your visit. [[4]] Please return it before you leave.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "short-notices-p6-q1-o0",
+              "text": "write"
+            },
+            {
+              "id": "short-notices-p6-q1-o1",
+              "text": "writes"
+            },
+            {
+              "id": "short-notices-p6-q1-o2",
+              "text": "writing"
+            },
+            {
+              "id": "short-notices-p6-q1-o3",
+              "text": "wrote"
+            }
+          ],
+          "correctOptionId": "short-notices-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau please dùng nguyên mẫu write.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p6-text",
+              "quote": "Please [[1]] your name"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "short-notices-p6-q2-o0",
+              "text": "badge"
+            },
+            {
+              "id": "short-notices-p6-q2-o1",
+              "text": "badges are"
+            },
+            {
+              "id": "short-notices-p6-q2-o2",
+              "text": "badging"
+            },
+            {
+              "id": "short-notices-p6-q2-o3",
+              "text": "badged"
+            }
+          ],
+          "correctOptionId": "short-notices-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a visitor cần danh từ số ít badge.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p6-text",
+              "quote": "a visitor [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "short-notices-p6-q3-o0",
+              "text": "during"
+            },
+            {
+              "id": "short-notices-p6-q3-o1",
+              "text": "while"
+            },
+            {
+              "id": "short-notices-p6-q3-o2",
+              "text": "between of"
+            },
+            {
+              "id": "short-notices-p6-q3-o3",
+              "text": "since of"
+            }
+          ],
+          "correctOptionId": "short-notices-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "During đi với cụm danh từ your visit.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p6-text",
+              "quote": "[[3]] your visit"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "short-notices-p6-q4-o0",
+              "text": "The badge shows that you are a visitor."
+            },
+            {
+              "id": "short-notices-p6-q4-o1",
+              "text": "The building has no reception desk."
+            },
+            {
+              "id": "short-notices-p6-q4-o2",
+              "text": "All badges must be returned before they are issued."
+            },
+            {
+              "id": "short-notices-p6-q4-o3",
+              "text": "Visitors should remove their names from the list."
+            }
+          ],
+          "correctOptionId": "short-notices-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng tiếp tục nói về thẻ; it ở câu cuối chỉ badge.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-p6-text",
+              "quote": "Please return it before you leave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-reading",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-reading",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "short-notices-reading-text",
+          "title": "Notice to residents",
+          "body": "Notice to residents\nThe water will be turned off on Wednesday from 9 a.m. to noon while a pipe is repaired. Please store enough water for drinking before work begins. The laundry room will also be closed during this time. Call the building office if you have questions.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-reading-q1",
+          "prompt": "Why will the water be turned off?",
+          "options": [
+            {
+              "id": "short-notices-reading-q1-o0",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-reading-q1-o1",
+              "text": "Three hours"
+            },
+            {
+              "id": "short-notices-reading-q1-o2",
+              "text": "Store drinking water"
+            },
+            {
+              "id": "short-notices-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-reading-q1-o0",
+          "skill": "purpose",
+          "explanationVi": "Việc cắt nước phục vụ sửa đường ống.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-reading-text",
+              "quote": "a pipe is repaired"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-reading-q2",
+          "prompt": "How long is the interruption planned to last?",
+          "options": [
+            {
+              "id": "short-notices-reading-q2-o0",
+              "text": "Three hours"
+            },
+            {
+              "id": "short-notices-reading-q2-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-reading-q2-o2",
+              "text": "Store drinking water"
+            },
+            {
+              "id": "short-notices-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Từ 9 giờ đến 12 giờ là ba giờ.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-reading-text",
+              "quote": "from 9 a.m. to noon"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-reading-q3",
+          "prompt": "What should residents do in advance?",
+          "options": [
+            {
+              "id": "short-notices-reading-q3-o0",
+              "text": "Store drinking water"
+            },
+            {
+              "id": "short-notices-reading-q3-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-reading-q3-o2",
+              "text": "Three hours"
+            },
+            {
+              "id": "short-notices-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-reading-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Thông báo yêu cầu chuẩn bị nước trước.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-reading-text",
+              "quote": "store enough water for drinking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-multi",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "short-notices-multi-a",
+          "title": "Notice to residents",
+          "body": "Notice to residents\nThe water will be turned off on Wednesday from 9 a.m. to noon while a pipe is repaired. Please store enough water for drinking before work begins. The laundry room will also be closed during this time. Call the building office if you have questions.",
+          "kind": "notice"
+        },
+        {
+          "id": "short-notices-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-007. Please send written confirmation to coordination7@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-multi-q1",
+          "prompt": "Why will the water be turned off?",
+          "options": [
+            {
+              "id": "short-notices-multi-q1-o0",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-multi-q1-o1",
+              "text": "coordination7@example.com"
+            },
+            {
+              "id": "short-notices-multi-q1-o2",
+              "text": "REF-007"
+            },
+            {
+              "id": "short-notices-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "short-notices-multi-q1-o0",
+          "skill": "purpose",
+          "explanationVi": "Việc cắt nước phục vụ sửa đường ống.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-multi-a",
+              "quote": "a pipe is repaired"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "short-notices-multi-q2-o0",
+              "text": "coordination7@example.com"
+            },
+            {
+              "id": "short-notices-multi-q2-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-multi-q2-o2",
+              "text": "REF-007"
+            },
+            {
+              "id": "short-notices-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "short-notices-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-multi-b",
+              "quote": "coordination7@example.com"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "short-notices-multi-q3-o0",
+              "text": "REF-007"
+            },
+            {
+              "id": "short-notices-multi-q3-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-multi-q3-o2",
+              "text": "coordination7@example.com"
+            },
+            {
+              "id": "short-notices-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "short-notices-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-multi-b",
+              "quote": "REF-007"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "short-notices-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "short-notices-multi-q4-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-multi-q4-o2",
+              "text": "coordination7@example.com"
+            },
+            {
+              "id": "short-notices-multi-q4-o3",
+              "text": "REF-007"
+            }
+          ],
+          "correctOptionId": "short-notices-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "short-notices-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "short-notices-multi-q5-o1",
+              "text": "To repair a pipe"
+            },
+            {
+              "id": "short-notices-multi-q5-o2",
+              "text": "coordination7@example.com"
+            },
+            {
+              "id": "short-notices-multi-q5-o3",
+              "text": "REF-007"
+            }
+          ],
+          "correctOptionId": "short-notices-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-dialogue",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/short-notices-dialogue.mp3",
+        "transcript": "Speaker 1: Did you see the note on the kitchen door?\nSpeaker 2: Yes. The fridge will be cleaned at two today.\nSpeaker 1: Should we take our food out now?\nSpeaker 2: Please do. You can use the small fridge upstairs until four.",
+        "translationVi": "Tủ lạnh sẽ được vệ sinh lúc 2 giờ. Nhân viên cần lấy thức ăn ra. Có tủ lạnh nhỏ ở tầng trên để dùng tạm.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Did you see the note on the kitchen door?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes. The fridge will be cleaned at two today."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should we take our food out now?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Please do. You can use the small fridge upstairs until four."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "short-notices-dialogue-q1",
+          "prompt": "What will happen at two?",
+          "options": [
+            {
+              "id": "short-notices-dialogue-q1-o0",
+              "text": "The fridge will be cleaned"
+            },
+            {
+              "id": "short-notices-dialogue-q1-o1",
+              "text": "Their food"
+            },
+            {
+              "id": "short-notices-dialogue-q1-o2",
+              "text": "Upstairs"
+            },
+            {
+              "id": "short-notices-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tủ lạnh sẽ được vệ sinh lúc 2 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "cleaned at two"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-dialogue-q2",
+          "prompt": "What should the staff remove?",
+          "options": [
+            {
+              "id": "short-notices-dialogue-q2-o0",
+              "text": "Their food"
+            },
+            {
+              "id": "short-notices-dialogue-q2-o1",
+              "text": "The fridge will be cleaned"
+            },
+            {
+              "id": "short-notices-dialogue-q2-o2",
+              "text": "Upstairs"
+            },
+            {
+              "id": "short-notices-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Nhân viên cần lấy thức ăn ra.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "take our food out"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-dialogue-q3",
+          "prompt": "Where is the temporary fridge?",
+          "options": [
+            {
+              "id": "short-notices-dialogue-q3-o0",
+              "text": "Upstairs"
+            },
+            {
+              "id": "short-notices-dialogue-q3-o1",
+              "text": "The fridge will be cleaned"
+            },
+            {
+              "id": "short-notices-dialogue-q3-o2",
+              "text": "Their food"
+            },
+            {
+              "id": "short-notices-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Có tủ lạnh nhỏ ở tầng trên để dùng tạm.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "upstairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-response1",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/short-notices-response1.mp3",
+        "transcript": "What will happen at two? A. The fridge will be cleaned. B. The office is closed on public holidays. C. Yes, I have already sent it.",
+        "translationVi": "Tủ lạnh sẽ được vệ sinh lúc 2 giờ.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What will happen at two? A. The fridge will be cleaned. B. The office is closed on public holidays. C. Yes, I have already sent it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "short-notices-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "short-notices-response1-o0",
+              "text": "The fridge will be cleaned."
+            },
+            {
+              "id": "short-notices-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "short-notices-response1-o2",
+              "text": "Yes, I have already sent it."
+            }
+          ],
+          "correctOptionId": "short-notices-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Tủ lạnh sẽ được vệ sinh lúc 2 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The fridge will be cleaned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-response2",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Tin nhắn và thông báo ngắn · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/short-notices-response2.mp3",
+        "transcript": "What should the staff remove? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Their food.",
+        "translationVi": "Nhân viên cần lấy thức ăn ra.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What should the staff remove? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Their food."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "short-notices-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "short-notices-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "short-notices-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "short-notices-response2-o0",
+              "text": "Their food."
+            }
+          ],
+          "correctOptionId": "short-notices-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Nhân viên cần lấy thức ăn ra.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Their food."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-talk",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Tin nhắn và thông báo ngắn · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/short-notices-talk.mp3",
+        "transcript": "Attention customers at Maple Shopping Arcade. The payment terminals are being updated. Use cash at the information desk. Please keep your receipt. You should do this until the terminals reopen at 2 p.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Use cash at the information desk. Yêu cầu: keep your receipt. Thời điểm: until the terminals reopen at 2 p.m..",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention customers at Maple Shopping Arcade. The payment terminals are being updated. Use cash at the information desk. Please keep your receipt. You should do this until the terminals reopen at 2 p.m.. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "short-notices-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "short-notices-talk-q1-o0",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-talk-q1-o1",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-talk-q1-o2",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "customers"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "short-notices-talk-q2-o0",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-talk-q2-o1",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-talk-q2-o2",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Use cash at the information desk"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "short-notices-talk-q3-o0",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-talk-q3-o1",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-talk-q3-o2",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep your receipt”; mốc thực hiện: until the terminals reopen at 2 p.m..",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "keep your receipt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-notices-checkpoint-reading",
+      "unitId": "short-notices",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "short-notices-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Tin nhắn và thông báo ngắn · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "short-notices-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention customers at Maple Shopping Arcade. The payment terminals are being updated. Use cash at the information desk. Please keep your receipt. You should do this until the terminals reopen at 2 p.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "short-notices-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "short-notices-checkpoint-q1-o0",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-checkpoint-q1-o1",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-checkpoint-q1-o2",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-checkpoint-text",
+              "quote": "customers"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "short-notices-checkpoint-q2-o0",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-checkpoint-q2-o1",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-checkpoint-q2-o2",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "short-notices-checkpoint-text",
+              "quote": "Use cash at the information desk"
+            }
+          ]
+        },
+        {
+          "id": "short-notices-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "short-notices-checkpoint-q3-o0",
+              "text": "keep your receipt"
+            },
+            {
+              "id": "short-notices-checkpoint-q3-o1",
+              "text": "customers"
+            },
+            {
+              "id": "short-notices-checkpoint-q3-o2",
+              "text": "Use cash at the information desk"
+            },
+            {
+              "id": "short-notices-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "short-notices-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep your receipt”; mốc thực hiện: until the terminals reopen at 2 p.m..",
+          "evidence": [
+            {
+              "sourceId": "short-notices-checkpoint-text",
+              "quote": "keep your receipt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

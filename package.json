@@ -8,10 +8,12 @@
     "build": "npm run content:check && npm test && tsc -b && vite build",
     "test": "vitest run",
     "content:generate": "node scripts/generate-content.mjs",
-    "content:check": "node scripts/validate-content.mjs && npm run grammar:check",
+    "content:check": "node scripts/validate-content.mjs && npm run grammar:check && npm run toeic:check",
     "grammar:generate": "node scripts/generate-grammar.mjs",
     "grammar:check": "node scripts/validate-grammar.mjs",
-    "ci": "npm run build"
+    "ci": "npm run build",
+    "toeic:generate": "node scripts/generate-toeic.mjs",
+    "toeic:check": "node scripts/validate-toeic.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

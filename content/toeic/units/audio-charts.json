@@ -1,0 +1,1783 @@
+{
+  "unit": {
+    "id": "audio-charts",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Kết hợp audio và bảng thông tin",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: kết hợp audio và bảng thông tin.",
+    "order": 26,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Kết hợp audio và bảng thông tin.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "how-much-many",
+      "comparisons-review",
+      "prepositions-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "maintenance",
+        "meaningVi": "bảo trì",
+        "example": "Regular maintenance prevents breakdowns."
+      },
+      {
+        "term": "inspection",
+        "meaningVi": "kiểm tra",
+        "example": "The inspection will take an hour."
+      },
+      {
+        "term": "capacity",
+        "meaningVi": "sức chứa, công suất",
+        "example": "The room has a capacity of thirty people."
+      },
+      {
+        "term": "authorisation",
+        "meaningVi": "sự cho phép chính thức",
+        "example": "Written authorisation is required."
+      },
+      {
+        "term": "sensor",
+        "meaningVi": "cảm biến",
+        "example": "A worn sensor caused the fault."
+      },
+      {
+        "term": "manual",
+        "meaningVi": "thủ công, bằng tay",
+        "example": "The door has a manual control."
+      },
+      {
+        "term": "disruption",
+        "meaningVi": "sự gián đoạn",
+        "example": "The work will cause minimal disruption."
+      },
+      {
+        "term": "contingency",
+        "meaningVi": "phương án dự phòng",
+        "example": "We need a contingency plan for late delivery."
+      },
+      {
+        "term": "compatible",
+        "meaningVi": "tương thích",
+        "example": "The new device is compatible with the system."
+      },
+      {
+        "term": "implementation",
+        "meaningVi": "việc triển khai",
+        "example": "Implementation will begin after approval."
+      },
+      {
+        "term": "printer",
+        "meaningVi": "máy in",
+        "example": "I need to load paper into the printer."
+      },
+      {
+        "term": "scanner",
+        "meaningVi": "máy quét",
+        "example": "I need to scan a document with the scanner."
+      },
+      {
+        "term": "keyboard",
+        "meaningVi": "bàn phím",
+        "example": "I need to type on a wireless keyboard."
+      },
+      {
+        "term": "mouse",
+        "meaningVi": "chuột máy tính",
+        "example": "I need to connect the mouse to my laptop."
+      },
+      {
+        "term": "monitor",
+        "meaningVi": "màn hình máy tính",
+        "example": "I need to adjust the height of the monitor."
+      },
+      {
+        "term": "stapler",
+        "meaningVi": "dập ghim",
+        "example": "I need to use a stapler to join the pages."
+      },
+      {
+        "term": "folder",
+        "meaningVi": "bìa hồ sơ",
+        "example": "I need to put documents in a folder."
+      },
+      {
+        "term": "whiteboard",
+        "meaningVi": "bảng trắng",
+        "example": "I need to write ideas on the whiteboard."
+      },
+      {
+        "term": "photocopier",
+        "meaningVi": "máy photocopy",
+        "example": "I need to copy a form on the photocopier."
+      },
+      {
+        "term": "stationery",
+        "meaningVi": "văn phòng phẩm",
+        "example": "I need to order stationery for the office."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "audio-charts-p5-1",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Fieldstone Conference Centre is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "audio-charts-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "audio-charts-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "audio-charts-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-1-text",
+              "quote": "Approval of the proposal from Fieldstone Conference Centre is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-2",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Fieldstone Conference Centre is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "audio-charts-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "audio-charts-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "audio-charts-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-2-text",
+              "quote": "The quotation from Fieldstone Conference Centre is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-3",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Fieldstone Conference Centre will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "audio-charts-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "audio-charts-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "audio-charts-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-3-text",
+              "quote": "Fieldstone Conference Centre will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-4",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Fieldstone Conference Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "audio-charts-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "audio-charts-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "audio-charts-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Fieldstone Conference Centre."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-5",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Fieldstone Conference Centre for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "audio-charts-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "audio-charts-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "audio-charts-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-5-text",
+              "quote": "The board asked Fieldstone Conference Centre for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-6",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Fieldstone Conference Centre is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "audio-charts-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "audio-charts-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "audio-charts-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-6-text",
+              "quote": "The maintenance charge from Fieldstone Conference Centre is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-7",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Fieldstone Conference Centre have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "audio-charts-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "audio-charts-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "audio-charts-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-7-text",
+              "quote": "The terms negotiated with Fieldstone Conference Centre have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-8",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Fieldstone Conference Centre is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "audio-charts-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "audio-charts-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "audio-charts-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-8-text",
+              "quote": "The evidence from Fieldstone Conference Centre is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-9",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Fieldstone Conference Centre cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "audio-charts-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "audio-charts-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "audio-charts-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-9-text",
+              "quote": "The inspection at Fieldstone Conference Centre cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-10",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Fieldstone Conference Centre is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "audio-charts-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "audio-charts-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "audio-charts-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-10-text",
+              "quote": "The replacement proposed by Fieldstone Conference Centre is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-11",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Fieldstone Conference Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "audio-charts-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "audio-charts-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "audio-charts-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Fieldstone Conference Centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p5-12",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "audio-charts-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Fieldstone Conference Centre will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "audio-charts-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "audio-charts-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "audio-charts-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "audio-charts-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "audio-charts-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p5-12-text",
+              "quote": "The review at Fieldstone Conference Centre will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-p6",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-approval-conditions",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "audio-charts-p6-text",
+          "title": "Conditional approval",
+          "body": "The panel at Fieldstone Conference Centre has endorsed the technical approach but has not yet authorised expenditure. Approval remains [[1]] upon receipt of a detailed cost schedule. The recurring charges should be listed [[2]] from the initial installation fee, [[3]] reviewers can distinguish the two. [[4]] Until then, no purchase order should be issued.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "audio-charts-p6-q1-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "audio-charts-p6-q1-o1",
+              "text": "condition"
+            },
+            {
+              "id": "audio-charts-p6-q1-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "audio-charts-p6-q1-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "audio-charts-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon là phụ thuộc vào điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p6-text",
+              "quote": "[[1]] upon receipt"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "audio-charts-p6-q2-o0",
+              "text": "separately"
+            },
+            {
+              "id": "audio-charts-p6-q2-o1",
+              "text": "separate"
+            },
+            {
+              "id": "audio-charts-p6-q2-o2",
+              "text": "separation"
+            },
+            {
+              "id": "audio-charts-p6-q2-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "audio-charts-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p6-text",
+              "quote": "listed [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "audio-charts-p6-q3-o0",
+              "text": "so that"
+            },
+            {
+              "id": "audio-charts-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "audio-charts-p6-q3-o2",
+              "text": "because of"
+            },
+            {
+              "id": "audio-charts-p6-q3-o3",
+              "text": "in spite"
+            }
+          ],
+          "correctOptionId": "audio-charts-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "So that dẫn mệnh đề mục đích.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p6-text",
+              "quote": "reviewers can distinguish the two"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "audio-charts-p6-q4-o0",
+              "text": "The finance team will reconsider the request once that information is available."
+            },
+            {
+              "id": "audio-charts-p6-q4-o1",
+              "text": "All purchases were approved without review."
+            },
+            {
+              "id": "audio-charts-p6-q4-o2",
+              "text": "The supplier should ignore the request for a cost schedule."
+            },
+            {
+              "id": "audio-charts-p6-q4-o3",
+              "text": "The schedule need not identify any recurring charges."
+            }
+          ],
+          "correctOptionId": "audio-charts-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Until then chỉ thời điểm có thông tin và được xem xét lại.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-p6-text",
+              "quote": "Until then, no purchase order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-reading",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-capacity-case",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "audio-charts-reading-text",
+          "title": "Capacity planning note",
+          "body": "Capacity planning note\nThe initial plan assigned twenty-four delegates to Room Cedar, which has twenty seats. Room Birch can seat thirty but is unavailable before noon. Room Maple has twenty-five seats and is free all morning. Please make the smallest change that accommodates everyone without delaying the 10 a.m. start. Additional seating cannot be added because the fire-safety limit applies to each room.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-reading-q1",
+          "prompt": "Which room meets the requirements?",
+          "options": [
+            {
+              "id": "audio-charts-reading-q1-o0",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-reading-q1-o1",
+              "text": "There is a room safety limit"
+            },
+            {
+              "id": "audio-charts-reading-q1-o2",
+              "text": "The original start time"
+            },
+            {
+              "id": "audio-charts-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Maple đủ 24 người và không phải chờ đến trưa.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-reading-text",
+              "quote": "twenty-five seats and is free all morning"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-reading-q2",
+          "prompt": "Why can extra chairs not solve the problem?",
+          "options": [
+            {
+              "id": "audio-charts-reading-q2-o0",
+              "text": "There is a room safety limit"
+            },
+            {
+              "id": "audio-charts-reading-q2-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-reading-q2-o2",
+              "text": "The original start time"
+            },
+            {
+              "id": "audio-charts-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-reading-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Giới hạn an toàn áp dụng cả khi có thêm ghế.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-reading-text",
+              "quote": "fire-safety limit"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-reading-q3",
+          "prompt": "What is the writer trying to preserve?",
+          "options": [
+            {
+              "id": "audio-charts-reading-q3-o0",
+              "text": "The original start time"
+            },
+            {
+              "id": "audio-charts-reading-q3-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-reading-q3-o2",
+              "text": "There is a room safety limit"
+            },
+            {
+              "id": "audio-charts-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Ưu tiên giữ lịch 10 giờ.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-reading-text",
+              "quote": "without delaying the 10 a.m. start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-multi",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-capacity-case",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "audio-charts-multi-a",
+          "title": "Capacity planning note",
+          "body": "Capacity planning note\nThe initial plan assigned twenty-four delegates to Room Cedar, which has twenty seats. Room Birch can seat thirty but is unavailable before noon. Room Maple has twenty-five seats and is free all morning. Please make the smallest change that accommodates everyone without delaying the 10 a.m. start. Additional seating cannot be added because the fire-safety limit applies to each room.",
+          "kind": "email"
+        },
+        {
+          "id": "audio-charts-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-027. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination27@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "audio-charts-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-027\nThank you for your enquiry. We will send written confirmation to coordination27@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-027. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-multi-q1",
+          "prompt": "Which room meets the requirements?",
+          "options": [
+            {
+              "id": "audio-charts-multi-q1-o0",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-multi-q1-o1",
+              "text": "coordination27@example.com"
+            },
+            {
+              "id": "audio-charts-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "audio-charts-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "audio-charts-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Maple đủ 24 người và không phải chờ đến trưa.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-multi-a",
+              "quote": "twenty-five seats and is free all morning"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "audio-charts-multi-q2-o0",
+              "text": "coordination27@example.com"
+            },
+            {
+              "id": "audio-charts-multi-q2-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "audio-charts-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "audio-charts-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-multi-b",
+              "quote": "coordination27@example.com"
+            },
+            {
+              "sourceId": "audio-charts-multi-c",
+              "quote": "coordination27@example.com"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "audio-charts-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "audio-charts-multi-q3-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-multi-q3-o2",
+              "text": "coordination27@example.com"
+            },
+            {
+              "id": "audio-charts-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "audio-charts-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "audio-charts-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "audio-charts-multi-q4-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-multi-q4-o2",
+              "text": "coordination27@example.com"
+            },
+            {
+              "id": "audio-charts-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "audio-charts-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "audio-charts-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "audio-charts-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "audio-charts-multi-q5-o1",
+              "text": "Room Maple"
+            },
+            {
+              "id": "audio-charts-multi-q5-o2",
+              "text": "coordination27@example.com"
+            },
+            {
+              "id": "audio-charts-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "audio-charts-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-dialogue",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-capacity-case",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "audio-charts-chart",
+          "title": "Room capacity and availability",
+          "body": "Cedar | 20 seats | Available all morning\nBirch | 30 seats | Available from noon\nMaple | 25 seats | Available from 9 a.m.",
+          "kind": "chart"
+        }
+      ],
+      "audio": {
+        "src": "/toeic/audio/audio-charts-dialogue.mp3",
+        "transcript": "Speaker 1: The client has increased attendance to twenty-four. Can we keep the ten o'clock start?\nSpeaker 2: We need a room that can hold everyone and is already available at ten. Look at the capacity chart.\nSpeaker 1: I would prefer the smallest suitable room so we do not pay for unused space.\nSpeaker 2: Agreed. Please reserve that room and send the updated location to the trainer.",
+        "translationVi": "Số người được nêu trong audio là hai mươi bốn. Audio yêu cầu phòng dùng được lúc 10 giờ; bảng cho biết Birch chỉ trống từ trưa. Audio yêu cầu phòng nhỏ nhất đủ 24 người và trống lúc 10 giờ. Bảng cho biết Maple có 25 chỗ và trống từ 9 giờ; Cedar chỉ có 20 chỗ, Birch trống quá muộn.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The client has increased attendance to twenty-four. Can we keep the ten o'clock start?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "We need a room that can hold everyone and is already available at ten. Look at the capacity chart."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I would prefer the smallest suitable room so we do not pay for unused space."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Agreed. Please reserve that room and send the updated location to the trainer."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "audio-charts-dialogue-q1",
+          "prompt": "How many people need seats?",
+          "options": [
+            {
+              "id": "audio-charts-dialogue-q1-o0",
+              "text": "Twenty-four"
+            },
+            {
+              "id": "audio-charts-dialogue-q1-o1",
+              "text": "It is not available by the required start time"
+            },
+            {
+              "id": "audio-charts-dialogue-q1-o2",
+              "text": "Maple"
+            },
+            {
+              "id": "audio-charts-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Số người được nêu trong audio là hai mươi bốn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "twenty-four"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-dialogue-q2",
+          "prompt": "Why is Room Birch unsuitable?",
+          "options": [
+            {
+              "id": "audio-charts-dialogue-q2-o0",
+              "text": "It is not available by the required start time"
+            },
+            {
+              "id": "audio-charts-dialogue-q2-o1",
+              "text": "Twenty-four"
+            },
+            {
+              "id": "audio-charts-dialogue-q2-o2",
+              "text": "Maple"
+            },
+            {
+              "id": "audio-charts-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-dialogue-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Audio yêu cầu phòng dùng được lúc 10 giờ; bảng cho biết Birch chỉ trống từ trưa.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "available at ten"
+            },
+            {
+              "sourceId": "audio-charts-chart",
+              "quote": "Birch | 30 seats | Available from noon"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-dialogue-q3",
+          "prompt": "Which room should be reserved?",
+          "options": [
+            {
+              "id": "audio-charts-dialogue-q3-o0",
+              "text": "Maple"
+            },
+            {
+              "id": "audio-charts-dialogue-q3-o1",
+              "text": "Twenty-four"
+            },
+            {
+              "id": "audio-charts-dialogue-q3-o2",
+              "text": "It is not available by the required start time"
+            },
+            {
+              "id": "audio-charts-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-dialogue-q3-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Audio yêu cầu phòng nhỏ nhất đủ 24 người và trống lúc 10 giờ. Bảng cho biết Maple có 25 chỗ và trống từ 9 giờ; Cedar chỉ có 20 chỗ, Birch trống quá muộn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "smallest suitable room"
+            },
+            {
+              "sourceId": "audio-charts-chart",
+              "quote": "Maple | 25 seats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-response1",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-capacity-case",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/audio-charts-response1.mp3",
+        "transcript": "Would Cedar be large enough for twenty-four delegates? A. The invoice was sent on Tuesday. B. It only has twenty seats. C. Yes, the delegate spoke clearly.",
+        "translationVi": "Số người được nêu trong audio là hai mươi bốn.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Would Cedar be large enough for twenty-four delegates? A. The invoice was sent on Tuesday. B. It only has twenty seats. C. Yes, the delegate spoke clearly."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "audio-charts-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "audio-charts-response1-o2",
+              "text": "The invoice was sent on Tuesday."
+            },
+            {
+              "id": "audio-charts-response1-o0",
+              "text": "It only has twenty seats."
+            },
+            {
+              "id": "audio-charts-response1-o1",
+              "text": "Yes, the delegate spoke clearly."
+            }
+          ],
+          "correctOptionId": "audio-charts-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Sức chứa hai mươi là cách từ chối gián tiếp vì không đủ cho hai mươi bốn người.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "It only has twenty seats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-response2",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-capacity-case",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Kết hợp audio và bảng thông tin · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/audio-charts-response2.mp3",
+        "transcript": "Can we keep the ten o'clock start? A. Maple is available from nine. B. The clock needs a new battery. C. I started here five years ago.",
+        "translationVi": "Audio yêu cầu phòng dùng được lúc 10 giờ; bảng cho biết Birch chỉ trống từ trưa.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can we keep the ten o'clock start? A. Maple is available from nine. B. The clock needs a new battery. C. I started here five years ago."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "audio-charts-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "audio-charts-response2-o0",
+              "text": "Maple is available from nine."
+            },
+            {
+              "id": "audio-charts-response2-o1",
+              "text": "The clock needs a new battery."
+            },
+            {
+              "id": "audio-charts-response2-o2",
+              "text": "I started here five years ago."
+            }
+          ],
+          "correctOptionId": "audio-charts-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Phòng trống từ chín cho phép giữ giờ bắt đầu mười; các câu còn lại chỉ lặp từ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Maple is available from nine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-talk",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Kết hợp audio và bảng thông tin · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/audio-charts-talk.mp3",
+        "transcript": "Attention event organisers at Fieldstone Conference Centre. The first room allocation exceeds the published capacity. Choose a room with enough seats and an unchanged start time. Please consult the capacity chart at reception. You should do this before confirming the booking. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Choose a room with enough seats and an unchanged start time. Yêu cầu: consult the capacity chart at reception. Thời điểm: before confirming the booking.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention event organisers at Fieldstone Conference Centre. The first room allocation exceeds the published capacity. Choose a room with enough seats and an unchanged start time. Please consult the capacity chart at reception. You should do this before confirming the booking. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "audio-charts-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "audio-charts-talk-q1-o0",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-talk-q1-o1",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-talk-q1-o2",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "event organisers"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "audio-charts-talk-q2-o0",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-talk-q2-o1",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-talk-q2-o2",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Choose a room with enough seats and an unchanged start time"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "audio-charts-talk-q3-o0",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-talk-q3-o1",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-talk-q3-o2",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “consult the capacity chart at reception”; mốc thực hiện: before confirming the booking.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "consult the capacity chart at reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio-charts-checkpoint-reading",
+      "unitId": "audio-charts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "audio-charts-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Kết hợp audio và bảng thông tin · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "audio-charts-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention event organisers at Fieldstone Conference Centre. The first room allocation exceeds the published capacity. Choose a room with enough seats and an unchanged start time. Please consult the capacity chart at reception. You should do this before confirming the booking. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "audio-charts-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "audio-charts-checkpoint-q1-o0",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-checkpoint-q1-o1",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-checkpoint-q1-o2",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-checkpoint-text",
+              "quote": "event organisers"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "audio-charts-checkpoint-q2-o0",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-checkpoint-q2-o1",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-checkpoint-q2-o2",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-checkpoint-text",
+              "quote": "Choose a room with enough seats and an unchanged start time"
+            }
+          ]
+        },
+        {
+          "id": "audio-charts-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "audio-charts-checkpoint-q3-o0",
+              "text": "consult the capacity chart at reception"
+            },
+            {
+              "id": "audio-charts-checkpoint-q3-o1",
+              "text": "event organisers"
+            },
+            {
+              "id": "audio-charts-checkpoint-q3-o2",
+              "text": "Choose a room with enough seats and an unchanged start time"
+            },
+            {
+              "id": "audio-charts-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "audio-charts-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “consult the capacity chart at reception”; mốc thực hiện: before confirming the booking.",
+          "evidence": [
+            {
+              "sourceId": "audio-charts-checkpoint-text",
+              "quote": "consult the capacity chart at reception"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

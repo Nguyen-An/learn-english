@@ -1,0 +1,1814 @@
+{
+  "unit": {
+    "id": "office-meetings",
+    "stageId": "building",
+    "status": "ready",
+    "title": "Văn phòng và cuộc họp",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: văn phòng và cuộc họp.",
+    "order": 10,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Văn phòng và cuộc họp.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "must-have-to",
+      "there-is-are",
+      "to-infinitive"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "office-meetings-picture",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 1,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-picture",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 1",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/office-meetings-picture.mp3",
+        "transcript": "A. A person is writing on a board. B. Tables are covered with food. C. Several empty chairs are arranged in a row. D. People are carrying chairs upstairs.",
+        "translationVi": "Đáp án mô tả đúng chi tiết có thể quan sát trong hình.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "A. A person is writing on a board. B. Tables are covered with food. C. Several empty chairs are arranged in a row. D. People are carrying chairs upstairs."
+          }
+        ]
+      },
+      "image": {
+        "src": "/toeic/images/empty-chairs.svg",
+        "alt": "Hình minh họa cho bài luyện mô tả",
+        "description": "Several empty chairs are arranged in a row."
+      },
+      "questions": [
+        {
+          "id": "office-meetings-picture-q",
+          "prompt": "Choose the description that matches the illustration.",
+          "options": [
+            {
+              "id": "office-meetings-picture-o2",
+              "text": "A person is writing on a board."
+            },
+            {
+              "id": "office-meetings-picture-o3",
+              "text": "Tables are covered with food."
+            },
+            {
+              "id": "office-meetings-picture-o0",
+              "text": "Several empty chairs are arranged in a row."
+            },
+            {
+              "id": "office-meetings-picture-o1",
+              "text": "People are carrying chairs upstairs."
+            }
+          ],
+          "correctOptionId": "office-meetings-picture-o0",
+          "skill": "visual-detail",
+          "explanationVi": "Đối chiếu người, đồ vật và vị trí nhìn thấy trong hình; không tự suy đoán hành động ngoài hình.",
+          "evidence": [
+            {
+              "sourceId": "image",
+              "quote": "Several empty chairs are arranged in a row."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-1",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The receptionist at Summit Office answered the question _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-1-o0",
+              "text": "politely"
+            },
+            {
+              "id": "office-meetings-p5-1-o1",
+              "text": "polite"
+            },
+            {
+              "id": "office-meetings-p5-1-o2",
+              "text": "politeness"
+            },
+            {
+              "id": "office-meetings-p5-1-o3",
+              "text": "politer"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ bổ nghĩa cho answered.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-1-text",
+              "quote": "The receptionist at Summit Office answered the question _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-2",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please send a booking _____ to Summit Office.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-2-o0",
+              "text": "confirmation"
+            },
+            {
+              "id": "office-meetings-p5-2-o1",
+              "text": "confirm"
+            },
+            {
+              "id": "office-meetings-p5-2-o2",
+              "text": "confirmed"
+            },
+            {
+              "id": "office-meetings-p5-2-o3",
+              "text": "confidently"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a booking cần danh từ confirmation.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-2-text",
+              "quote": "Please send a booking _____ to Summit Office."
+            }
+          ],
+          "grammarLessonId": "countable-nouns"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-3",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The equipment at Summit Office _____ every week.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-3-o0",
+              "text": "is checked"
+            },
+            {
+              "id": "office-meetings-p5-3-o1",
+              "text": "checks"
+            },
+            {
+              "id": "office-meetings-p5-3-o2",
+              "text": "check"
+            },
+            {
+              "id": "office-meetings-p5-3-o3",
+              "text": "are checked"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Equipment không đếm được và nhận hành động: is checked.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-3-text",
+              "quote": "The equipment at Summit Office _____ every week."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-4",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "We will call Summit Office when the delivery _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-4-o0",
+              "text": "arrives"
+            },
+            {
+              "id": "office-meetings-p5-4-o1",
+              "text": "will arrive"
+            },
+            {
+              "id": "office-meetings-p5-4-o2",
+              "text": "arrive"
+            },
+            {
+              "id": "office-meetings-p5-4-o3",
+              "text": "arriving"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề thời gian tương lai dùng hiện tại đơn.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-4-text",
+              "quote": "We will call Summit Office when the delivery _____."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-5",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The team at Summit Office decided _____ the meeting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-5-o0",
+              "text": "to postpone"
+            },
+            {
+              "id": "office-meetings-p5-5-o1",
+              "text": "postponing"
+            },
+            {
+              "id": "office-meetings-p5-5-o2",
+              "text": "postponed"
+            },
+            {
+              "id": "office-meetings-p5-5-o3",
+              "text": "postpones"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Decide đi với to V trong nghĩa quyết định làm gì.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-5-text",
+              "quote": "The team at Summit Office decided _____ the meeting."
+            }
+          ],
+          "grammarLessonId": "to-infinitive"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-6",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The assistant at Summit Office finished _____ the labels.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-6-o0",
+              "text": "printing"
+            },
+            {
+              "id": "office-meetings-p5-6-o1",
+              "text": "to print"
+            },
+            {
+              "id": "office-meetings-p5-6-o2",
+              "text": "prints"
+            },
+            {
+              "id": "office-meetings-p5-6-o3",
+              "text": "print"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-6-o0",
+          "skill": "verb-form",
+          "explanationVi": "Finish đi với V-ing.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-6-text",
+              "quote": "The assistant at Summit Office finished _____ the labels."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-7",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The new room at Summit Office is _____ than the old one.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-7-o0",
+              "text": "larger"
+            },
+            {
+              "id": "office-meetings-p5-7-o1",
+              "text": "largest"
+            },
+            {
+              "id": "office-meetings-p5-7-o2",
+              "text": "large"
+            },
+            {
+              "id": "office-meetings-p5-7-o3",
+              "text": "more larger"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Than đánh dấu so sánh hơn; không thêm more trước larger.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-7-text",
+              "quote": "The new room at Summit Office is _____ than the old one."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-8",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Visitors to Summit Office do not _____ register; entry is unrestricted.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-8-o0",
+              "text": "have to"
+            },
+            {
+              "id": "office-meetings-p5-8-o1",
+              "text": "has to"
+            },
+            {
+              "id": "office-meetings-p5-8-o2",
+              "text": "had to"
+            },
+            {
+              "id": "office-meetings-p5-8-o3",
+              "text": "having to"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-8-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau do not dùng nguyên mẫu have; ngữ cảnh nói không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-8-text",
+              "quote": "Visitors to Summit Office do not _____ register; entry is unrestricted."
+            }
+          ],
+          "grammarLessonId": "prohibition-no-obligation"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-9",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The invoice from Summit Office has _____ been paid.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-9-o0",
+              "text": "already"
+            },
+            {
+              "id": "office-meetings-p5-9-o1",
+              "text": "yet since"
+            },
+            {
+              "id": "office-meetings-p5-9-o2",
+              "text": "ever since yesterday ago"
+            },
+            {
+              "id": "office-meetings-p5-9-o3",
+              "text": "ago"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-9-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Already phù hợp để nói khoản tiền đã được trả.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-9-text",
+              "quote": "The invoice from Summit Office has _____ been paid."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-10",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "Summit Office will close early _____ the water supply is being repaired.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-10-o0",
+              "text": "because"
+            },
+            {
+              "id": "office-meetings-p5-10-o1",
+              "text": "so"
+            },
+            {
+              "id": "office-meetings-p5-10-o2",
+              "text": "although of"
+            },
+            {
+              "id": "office-meetings-p5-10-o3",
+              "text": "despite of"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-10-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because dẫn mệnh đề nguyên nhân đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-10-text",
+              "quote": "Summit Office will close early _____ the water supply is being repaired."
+            }
+          ],
+          "grammarLessonId": "because-so"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-11",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The technician at Summit Office _____ repaired the printer.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-11-o0",
+              "text": "has"
+            },
+            {
+              "id": "office-meetings-p5-11-o1",
+              "text": "have"
+            },
+            {
+              "id": "office-meetings-p5-11-o2",
+              "text": "is"
+            },
+            {
+              "id": "office-meetings-p5-11-o3",
+              "text": "does"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Chủ ngữ số ít dùng has + V3.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-11-text",
+              "quote": "The technician at Summit Office _____ repaired the printer."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p5-12",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "office-meetings-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please wait at Summit Office _____ the technician returns.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "office-meetings-p5-12-o0",
+              "text": "until"
+            },
+            {
+              "id": "office-meetings-p5-12-o1",
+              "text": "during"
+            },
+            {
+              "id": "office-meetings-p5-12-o2",
+              "text": "since of"
+            },
+            {
+              "id": "office-meetings-p5-12-o3",
+              "text": "by of"
+            }
+          ],
+          "correctOptionId": "office-meetings-p5-12-o0",
+          "skill": "prepositions",
+          "explanationVi": "Until diễn tả chờ cho đến khi một sự việc xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p5-12-text",
+              "quote": "Please wait at Summit Office _____ the technician returns."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-p6",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-delivery-delay",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "office-meetings-p6-text",
+          "title": "Delivery update",
+          "body": "Your order has been [[1]]. However, heavy traffic may cause a short [[2]]. The driver will call you [[3]] arriving at your address. [[4]] Please quote that number if you contact our support team.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "office-meetings-p6-q1-o0",
+              "text": "dispatched"
+            },
+            {
+              "id": "office-meetings-p6-q1-o1",
+              "text": "dispatch"
+            },
+            {
+              "id": "office-meetings-p6-q1-o2",
+              "text": "dispatching"
+            },
+            {
+              "id": "office-meetings-p6-q1-o3",
+              "text": "dispatches"
+            }
+          ],
+          "correctOptionId": "office-meetings-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Has been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p6-text",
+              "quote": "has been [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "office-meetings-p6-q2-o0",
+              "text": "delay"
+            },
+            {
+              "id": "office-meetings-p6-q2-o1",
+              "text": "delayed"
+            },
+            {
+              "id": "office-meetings-p6-q2-o2",
+              "text": "delaying"
+            },
+            {
+              "id": "office-meetings-p6-q2-o3",
+              "text": "delays are"
+            }
+          ],
+          "correctOptionId": "office-meetings-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a short cần danh từ delay.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p6-text",
+              "quote": "a short [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "office-meetings-p6-q3-o0",
+              "text": "before"
+            },
+            {
+              "id": "office-meetings-p6-q3-o1",
+              "text": "because"
+            },
+            {
+              "id": "office-meetings-p6-q3-o2",
+              "text": "although"
+            },
+            {
+              "id": "office-meetings-p6-q3-o3",
+              "text": "since of"
+            }
+          ],
+          "correctOptionId": "office-meetings-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "Before + V-ing diễn tả trước khi đến.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p6-text",
+              "quote": "[[3]] arriving"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "office-meetings-p6-q4-o0",
+              "text": "Your tracking number appears at the top of this email."
+            },
+            {
+              "id": "office-meetings-p6-q4-o1",
+              "text": "All order numbers have been deleted."
+            },
+            {
+              "id": "office-meetings-p6-q4-o2",
+              "text": "Our team cannot identify any orders."
+            },
+            {
+              "id": "office-meetings-p6-q4-o3",
+              "text": "You must not contact the driver or support team."
+            }
+          ],
+          "correctOptionId": "office-meetings-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "That number cần một mã đã được giới thiệu ở câu trước.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-p6-text",
+              "quote": "quote that number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-reading",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "office-meetings-reading-text",
+          "title": "Team meeting agenda",
+          "body": "Team meeting agenda\nThe monthly sales meeting will take place in Room 8 at 10 a.m. on Monday. Bring the latest regional figures. The first twenty minutes will be used to compare results, followed by a discussion of customer feedback. If you are working remotely, use the meeting link in your calendar invitation.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-reading-q1",
+          "prompt": "What should participants bring?",
+          "options": [
+            {
+              "id": "office-meetings-reading-q1-o0",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-reading-q1-o1",
+              "text": "Customer feedback"
+            },
+            {
+              "id": "office-meetings-reading-q1-o2",
+              "text": "Through the calendar meeting link"
+            },
+            {
+              "id": "office-meetings-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Số liệu mới nhất cần cho phần so sánh kết quả.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-reading-text",
+              "quote": "latest regional figures"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-reading-q2",
+          "prompt": "What will be discussed after the results?",
+          "options": [
+            {
+              "id": "office-meetings-reading-q2-o0",
+              "text": "Customer feedback"
+            },
+            {
+              "id": "office-meetings-reading-q2-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-reading-q2-o2",
+              "text": "Through the calendar meeting link"
+            },
+            {
+              "id": "office-meetings-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Phản hồi khách hàng là mục tiếp theo.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-reading-text",
+              "quote": "followed by a discussion of customer feedback"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-reading-q3",
+          "prompt": "How can remote staff attend?",
+          "options": [
+            {
+              "id": "office-meetings-reading-q3-o0",
+              "text": "Through the calendar meeting link"
+            },
+            {
+              "id": "office-meetings-reading-q3-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-reading-q3-o2",
+              "text": "Customer feedback"
+            },
+            {
+              "id": "office-meetings-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Đường dẫn nằm trong lời mời trên lịch.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-reading-text",
+              "quote": "meeting link in your calendar invitation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-multi",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "office-meetings-multi-a",
+          "title": "Team meeting agenda",
+          "body": "Team meeting agenda\nThe monthly sales meeting will take place in Room 8 at 10 a.m. on Monday. Bring the latest regional figures. The first twenty minutes will be used to compare results, followed by a discussion of customer feedback. If you are working remotely, use the meeting link in your calendar invitation.",
+          "kind": "email"
+        },
+        {
+          "id": "office-meetings-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-011. Please send written confirmation to coordination11@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-multi-q1",
+          "prompt": "What should participants bring?",
+          "options": [
+            {
+              "id": "office-meetings-multi-q1-o0",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-multi-q1-o1",
+              "text": "coordination11@example.com"
+            },
+            {
+              "id": "office-meetings-multi-q1-o2",
+              "text": "REF-011"
+            },
+            {
+              "id": "office-meetings-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "office-meetings-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Số liệu mới nhất cần cho phần so sánh kết quả.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-multi-a",
+              "quote": "latest regional figures"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "office-meetings-multi-q2-o0",
+              "text": "coordination11@example.com"
+            },
+            {
+              "id": "office-meetings-multi-q2-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-multi-q2-o2",
+              "text": "REF-011"
+            },
+            {
+              "id": "office-meetings-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "office-meetings-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-multi-b",
+              "quote": "coordination11@example.com"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "office-meetings-multi-q3-o0",
+              "text": "REF-011"
+            },
+            {
+              "id": "office-meetings-multi-q3-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-multi-q3-o2",
+              "text": "coordination11@example.com"
+            },
+            {
+              "id": "office-meetings-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "office-meetings-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-multi-b",
+              "quote": "REF-011"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "office-meetings-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "office-meetings-multi-q4-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-multi-q4-o2",
+              "text": "coordination11@example.com"
+            },
+            {
+              "id": "office-meetings-multi-q4-o3",
+              "text": "REF-011"
+            }
+          ],
+          "correctOptionId": "office-meetings-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "office-meetings-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "office-meetings-multi-q5-o1",
+              "text": "The latest regional figures"
+            },
+            {
+              "id": "office-meetings-multi-q5-o2",
+              "text": "coordination11@example.com"
+            },
+            {
+              "id": "office-meetings-multi-q5-o3",
+              "text": "REF-011"
+            }
+          ],
+          "correctOptionId": "office-meetings-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-dialogue",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/office-meetings-dialogue.mp3",
+        "transcript": "Speaker 1: The meeting room has only one power socket near the table.\nSpeaker 2: I will bring an extension lead. Do you need the projector as well?\nSpeaker 1: No, this meeting is just a discussion. Could you print eight copies of the agenda?\nSpeaker 2: Of course. I will leave them by the door before ten.",
+        "translationVi": "Ổ cắm gần bàn ít nên cần dây nối. Buổi họp chỉ thảo luận nên không cần máy chiếu. Yêu cầu in tám bản chương trình họp.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The meeting room has only one power socket near the table."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "I will bring an extension lead. Do you need the projector as well?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "No, this meeting is just a discussion. Could you print eight copies of the agenda?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Of course. I will leave them by the door before ten."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "office-meetings-dialogue-q1",
+          "prompt": "What will the second speaker bring?",
+          "options": [
+            {
+              "id": "office-meetings-dialogue-q1-o0",
+              "text": "An extension lead"
+            },
+            {
+              "id": "office-meetings-dialogue-q1-o1",
+              "text": "A projector"
+            },
+            {
+              "id": "office-meetings-dialogue-q1-o2",
+              "text": "Eight copies"
+            },
+            {
+              "id": "office-meetings-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Ổ cắm gần bàn ít nên cần dây nối.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "bring an extension lead"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-dialogue-q2",
+          "prompt": "What is not needed?",
+          "options": [
+            {
+              "id": "office-meetings-dialogue-q2-o0",
+              "text": "A projector"
+            },
+            {
+              "id": "office-meetings-dialogue-q2-o1",
+              "text": "An extension lead"
+            },
+            {
+              "id": "office-meetings-dialogue-q2-o2",
+              "text": "Eight copies"
+            },
+            {
+              "id": "office-meetings-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Buổi họp chỉ thảo luận nên không cần máy chiếu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "No, this meeting is just a discussion"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-dialogue-q3",
+          "prompt": "How many agendas are requested?",
+          "options": [
+            {
+              "id": "office-meetings-dialogue-q3-o0",
+              "text": "Eight copies"
+            },
+            {
+              "id": "office-meetings-dialogue-q3-o1",
+              "text": "An extension lead"
+            },
+            {
+              "id": "office-meetings-dialogue-q3-o2",
+              "text": "A projector"
+            },
+            {
+              "id": "office-meetings-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Yêu cầu in tám bản chương trình họp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "eight copies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-response1",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/office-meetings-response1.mp3",
+        "transcript": "What will the second speaker bring? A. The office is closed on public holidays. B. Yes, I have already sent it. C. An extension lead.",
+        "translationVi": "Ổ cắm gần bàn ít nên cần dây nối.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What will the second speaker bring? A. The office is closed on public holidays. B. Yes, I have already sent it. C. An extension lead."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "office-meetings-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "office-meetings-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "office-meetings-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "office-meetings-response1-o0",
+              "text": "An extension lead."
+            }
+          ],
+          "correctOptionId": "office-meetings-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Ổ cắm gần bàn ít nên cần dây nối.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "An extension lead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-response2",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Văn phòng và cuộc họp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/office-meetings-response2.mp3",
+        "transcript": "What is not needed? A. I have not ordered lunch yet. B. A projector. C. Please leave your coat by the door.",
+        "translationVi": "Buổi họp chỉ thảo luận nên không cần máy chiếu.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What is not needed? A. I have not ordered lunch yet. B. A projector. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "office-meetings-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "office-meetings-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "office-meetings-response2-o0",
+              "text": "A projector."
+            },
+            {
+              "id": "office-meetings-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "office-meetings-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Buổi họp chỉ thảo luận nên không cần máy chiếu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "A projector."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-talk",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Văn phòng và cuộc họp · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/office-meetings-talk.mp3",
+        "transcript": "Attention staff attending the budget meeting at Summit Office. The conference room is unavailable. The meeting will be held online. Please use the link in the updated invitation. You should do this at 11 a.m. on Tuesday. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The meeting will be held online. Yêu cầu: use the link in the updated invitation. Thời điểm: at 11 a.m. on Tuesday.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention staff attending the budget meeting at Summit Office. The conference room is unavailable. The meeting will be held online. Please use the link in the updated invitation. You should do this at 11 a.m. on Tuesday. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "office-meetings-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "office-meetings-talk-q1-o0",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-talk-q1-o1",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-talk-q1-o2",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "staff attending the budget meeting"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "office-meetings-talk-q2-o0",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-talk-q2-o1",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-talk-q2-o2",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The meeting will be held online"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "office-meetings-talk-q3-o0",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-talk-q3-o1",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-talk-q3-o2",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “use the link in the updated invitation”; mốc thực hiện: at 11 a.m. on Tuesday.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "use the link in the updated invitation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-meetings-checkpoint-reading",
+      "unitId": "office-meetings",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "office-meetings-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Văn phòng và cuộc họp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "office-meetings-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention staff attending the budget meeting at Summit Office. The conference room is unavailable. The meeting will be held online. Please use the link in the updated invitation. You should do this at 11 a.m. on Tuesday. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "office-meetings-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "office-meetings-checkpoint-q1-o0",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-checkpoint-q1-o1",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-checkpoint-q1-o2",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-checkpoint-text",
+              "quote": "staff attending the budget meeting"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "office-meetings-checkpoint-q2-o0",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-checkpoint-q2-o1",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-checkpoint-q2-o2",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-checkpoint-text",
+              "quote": "The meeting will be held online"
+            }
+          ]
+        },
+        {
+          "id": "office-meetings-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "office-meetings-checkpoint-q3-o0",
+              "text": "use the link in the updated invitation"
+            },
+            {
+              "id": "office-meetings-checkpoint-q3-o1",
+              "text": "staff attending the budget meeting"
+            },
+            {
+              "id": "office-meetings-checkpoint-q3-o2",
+              "text": "The meeting will be held online"
+            },
+            {
+              "id": "office-meetings-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "office-meetings-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “use the link in the updated invitation”; mốc thực hiện: at 11 a.m. on Tuesday.",
+          "evidence": [
+            {
+              "sourceId": "office-meetings-checkpoint-text",
+              "quote": "use the link in the updated invitation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

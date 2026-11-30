@@ -21,14 +21,562 @@
           "pattern": "S + V + O",
           "pitfall": "Không dùng trật tự câu hỏi trong câu khẳng định.",
           "items": [
-            "[She reads] the newspaper every morning.|Cô ấy đọc báo mỗi sáng.|Reads she|She read",
-            "[They play] football after school.|Họ chơi bóng sau giờ học.|Play they|They plays",
-            "[He drinks] tea at breakfast.|Anh ấy uống trà lúc ăn sáng.|Drinks he|He drink",
-            "[We watch] films on Fridays.|Chúng tôi xem phim vào thứ Sáu.|Watch we|We watches",
-            "[I study] English at home.|Tôi học tiếng Anh ở nhà.|Study I|I studies",
-            "[My mother cooks] dinner at six.|Mẹ tôi nấu bữa tối lúc sáu giờ.|Cooks my mother|My mother cook",
-            "[He teaches] history at this school.|Anh ấy dạy sử ở trường này.|Teaches he|He teach",
-            "[We need] more information.|Chúng tôi cần thêm thông tin.|Need we|We needs"
+            {
+              "id": "r1-q1",
+              "marked": "[She reads] the newspaper every morning, as part of her current routine.",
+              "translation": "Cô ấy đọc báo mỗi sáng.",
+              "distractors": [
+                "Reads she",
+                "She reading"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “She reads”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường."
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[They play] football after school.",
+              "translation": "Họ chơi bóng sau giờ học.",
+              "distractors": [
+                "Play they",
+                "They plays"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “They play”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "play",
+                "football",
+                "after school"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[He drinks] tea at breakfast.",
+              "translation": "Anh ấy uống trà lúc ăn sáng.",
+              "distractors": [
+                "Drinks he",
+                "He drink"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He drinks”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "drinks",
+                "tea",
+                "at breakfast"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[We watch] films on Fridays.",
+              "translation": "Chúng tôi xem phim vào thứ Sáu.",
+              "distractors": [
+                "Watch we",
+                "We watches"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We watch”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "watch",
+                "films",
+                "on Fridays"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[I study] English at home.",
+              "translation": "Tôi học tiếng Anh ở nhà.",
+              "distractors": [
+                "Study I",
+                "I studies"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “I study”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "study",
+                "English",
+                "at home"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[My mother cooks] dinner at six.",
+              "translation": "Mẹ tôi nấu bữa tối lúc sáu giờ.",
+              "distractors": [
+                "Cooks my mother",
+                "My mother cook"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “My mother cooks”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "mother",
+                "cooks",
+                "dinner",
+                "at six"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[He teaches] history at this school.",
+              "translation": "Anh ấy dạy sử ở trường này.",
+              "distractors": [
+                "Teaches he",
+                "He teach"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He teaches”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "teaches",
+                "history",
+                "at this school"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[We need] more information.",
+              "translation": "Chúng tôi cần thêm thông tin.",
+              "distractors": [
+                "Need we",
+                "We needs"
+              ],
+              "difficulty": 1,
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We need”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ],
+              "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường."
+            },
+            {
+              "id": "review-1",
+              "marked": "[The receptionist checks] the bookings every morning.",
+              "translation": "Lễ tân kiểm đặt chỗ mỗi sáng.",
+              "distractors": [
+                "Checks the receptionist",
+                "The receptionist checking"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The receptionist",
+                "checks",
+                "the bookings",
+                "every morning"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-2",
+              "marked": "[Our team needs] a larger meeting room.",
+              "translation": "Đội chúng tôi cần phòng họp lớn hơn.",
+              "distractors": [
+                "Needs our team",
+                "Our team needing"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Our team",
+                "needs",
+                "a larger",
+                "meeting room"
+              ]
+            },
+            {
+              "id": "review-3",
+              "marked": "[The courier delivers] parcels before lunch.",
+              "translation": "Người giao hàng giao bưu kiện trước trưa.",
+              "distractors": [
+                "Delivers the courier",
+                "The courier delivering"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The courier",
+                "delivers",
+                "parcels",
+                "before lunch"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-4",
+              "marked": "[We discuss] customer feedback at meetings.",
+              "translation": "Chúng tôi thảo luận phản hồi khách hàng trong cuộc họp.",
+              "distractors": [
+                "Discuss we",
+                "We discusses"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "discuss",
+                "customer feedback",
+                "at meetings"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-5",
+              "marked": "[The manager signs] the forms after checking them.",
+              "translation": "Quản lý ký mẫu sau khi kiểm tra.",
+              "distractors": [
+                "Signs the manager",
+                "The manager signing"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The manager",
+                "signs",
+                "the forms",
+                "after checking them"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-6",
+              "marked": "[The volunteers carry] supplies to the hall.",
+              "translation": "Tình nguyện viên mang đồ đến hội trường.",
+              "distractors": [
+                "Carry the volunteers",
+                "The volunteers carries"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The volunteers",
+                "carry",
+                "supplies",
+                "to the hall"
+              ]
+            },
+            {
+              "id": "review-7",
+              "marked": "[She sends] a reminder before each appointment.",
+              "translation": "Cô ấy gửi nhắc nhở trước mỗi cuộc hẹn.",
+              "distractors": [
+                "Sends she",
+                "She sending"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "sends",
+                "a reminder",
+                "before each appointment"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-8",
+              "marked": "[They prepare] the equipment before opening.",
+              "translation": "Họ chuẩn bị thiết bị trước giờ mở.",
+              "distractors": [
+                "Prepare they",
+                "They prepares"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "prepare",
+                "the equipment",
+                "before opening"
+              ],
+              "acceptedTokenOrders": [
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "review-9",
+              "marked": "[The technician repairs] faulty printers.",
+              "translation": "Kỹ thuật viên sửa máy in lỗi.",
+              "distractors": [
+                "Repairs the technician",
+                "The technician repairing"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The technician",
+                "repairs",
+                "faulty",
+                "printers"
+              ]
+            }
           ]
         },
         {
@@ -37,16 +585,386 @@
           "pattern": "S + be + adjective; adjective + noun",
           "pitfall": "Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
           "items": [
-            "She is [happy].|Cô ấy vui.|happily|happiness",
-            "He bought a [red car].|Anh ấy mua xe đỏ.|car red|redly car",
-            "They live in a [small house].|Họ sống trong nhà nhỏ.|house small|smallly house",
-            "The soup is [hot].|Súp nóng.|hotly|heat",
-            "We need a [quiet room].|Chúng tôi cần phòng yên tĩnh.|room quiet|quietly room",
-            "The children are [tired].|Bọn trẻ mệt.|tiredly|tire",
-            "They bought a [large tent].|Họ mua lều lớn.|tent large|largely tent",
-            "The weather is [pleasant].|Thời tiết dễ chịu.|pleasantly|pleasure",
-            "She has a [friendly dog].|Cô ấy có chó thân thiện.|dog friendly|friendliness dog",
-            "The floor is [wet].|Sàn ướt.|wetly|wetness"
+            {
+              "id": "r2-q1",
+              "marked": "She is [happy].",
+              "translation": "Cô ấy vui.",
+              "distractors": [
+                "happily",
+                "happiness"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “happy”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "He bought a [red car].",
+              "translation": "Anh ấy mua xe đỏ.",
+              "distractors": [
+                "car red",
+                "redly car"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “red car”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "bought",
+                "a",
+                "red",
+                "car"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "They live in a [small house].",
+              "translation": "Họ sống trong nhà nhỏ.",
+              "distractors": [
+                "house small",
+                "smallly house"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “small house”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "live",
+                "in",
+                "a",
+                "small",
+                "house"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "The soup is [hot].",
+              "translation": "Súp nóng.",
+              "distractors": [
+                "hotly",
+                "heat"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “hot”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "We need a [quiet room].",
+              "translation": "Chúng tôi cần phòng yên tĩnh.",
+              "distractors": [
+                "room quiet",
+                "quietly room"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “quiet room”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "need",
+                "a",
+                "quiet",
+                "room"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "The children are [tired].",
+              "translation": "Bọn trẻ mệt.",
+              "distractors": [
+                "tiredly",
+                "tire"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “tired”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "They bought a [large tent].",
+              "translation": "Họ mua lều lớn.",
+              "distractors": [
+                "tent large",
+                "largely tent"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “large tent”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "bought",
+                "a",
+                "large",
+                "tent"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "The weather is [pleasant].",
+              "translation": "Thời tiết dễ chịu.",
+              "distractors": [
+                "pleasantly",
+                "pleasure"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “pleasant”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "She has a [friendly dog].",
+              "translation": "Cô ấy có chó thân thiện.",
+              "distractors": [
+                "dog friendly",
+                "friendliness dog"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “friendly dog”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "has",
+                "a",
+                "friendly",
+                "dog"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "The floor is [wet].",
+              "translation": "Sàn ướt.",
+              "distractors": [
+                "wetly",
+                "wetness"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “wet”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "review-10",
+              "marked": "The office has a [secure entrance].",
+              "translation": "Văn phòng có lối vào an toàn.",
+              "distractors": [
+                "entrance secure",
+                "securely entrance"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The office",
+                "has",
+                "a secure",
+                "entrance"
+              ]
+            },
+            {
+              "id": "review-11",
+              "marked": "We need [accurate figures] for the report.",
+              "translation": "Chúng tôi cần số liệu chính xác cho báo cáo.",
+              "distractors": [
+                "figures accurate",
+                "accurately figures"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "need",
+                "accurate figures",
+                "for the report"
+              ]
+            },
+            {
+              "id": "review-12",
+              "marked": "The delivery arrived in a [large box].",
+              "translation": "Hàng đến trong hộp lớn.",
+              "distractors": [
+                "box large",
+                "largely box"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The delivery",
+                "arrived",
+                "in a",
+                "large box"
+              ]
+            },
+            {
+              "id": "review-13",
+              "marked": "The instructions seem [clear].",
+              "translation": "Chỉ dẫn có vẻ rõ ràng.",
+              "distractors": [
+                "clearly",
+                "clarity"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-14",
+              "marked": "The meeting room is [available].",
+              "translation": "Phòng họp còn trống.",
+              "distractors": [
+                "availability",
+                "availably"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-15",
+              "marked": "Please use the [rear entrance].",
+              "translation": "Hãy dùng lối sau.",
+              "distractors": [
+                "entrance rear",
+                "rearwardly entrance"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Please",
+                "use",
+                "the rear",
+                "entrance"
+              ]
+            },
+            {
+              "id": "review-16",
+              "marked": "The coffee tastes [strong].",
+              "translation": "Cà phê có vị đậm.",
+              "distractors": [
+                "strongly",
+                "strength"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-17",
+              "marked": "They ordered a [portable screen].",
+              "translation": "Họ đặt màn chiếu di động.",
+              "distractors": [
+                "screen portable",
+                "portably screen"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "ordered",
+                "a portable",
+                "screen"
+              ]
+            },
+            {
+              "id": "review-18",
+              "marked": "The new uniforms look [smart].",
+              "translation": "Đồng phục mới trông lịch sự.",
+              "distractors": [
+                "smartly",
+                "smartness"
+              ],
+              "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+              "explanation": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         }
       ]
@@ -63,14 +981,202 @@
           "pattern": "There is a ...; There are two ...",
           "pitfall": "Trong bài cơ bản dùng there are với danh từ số nhiều.",
           "items": [
-            "There [is] a café near the station.|Có quán cà phê gần ga.|are|am",
-            "There [are] two windows in this room.|Có hai cửa sổ trong phòng.|is|am",
-            "There [is] some milk in the fridge.|Có ít sữa trong tủ lạnh.|are|am",
-            "There [are] three messages for you.|Có ba tin nhắn cho bạn.|is|am",
-            "There [is] a problem with the printer.|Có vấn đề với máy in.|are|am",
-            "There [are] several parks nearby.|Có vài công viên gần đây.|is|am",
-            "There [is] a letter for you.|Có thư cho bạn.|are|am",
-            "There [are] twelve months in a year.|Có mười hai tháng trong năm.|is|am"
+            {
+              "id": "r1-q1",
+              "marked": "There [is] a café near the station.",
+              "translation": "Có quán cà phê gần ga.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "café",
+                "near the station"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "There [are] two windows in this room.",
+              "translation": "Có hai cửa sổ trong phòng.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "two",
+                "windows",
+                "in this room"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "There [is] some milk in the fridge.",
+              "translation": "Có ít sữa trong tủ lạnh.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "some",
+                "milk",
+                "in the fridge"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "There [are] three messages for you.",
+              "translation": "Có ba tin nhắn cho bạn.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "three",
+                "messages",
+                "for",
+                "you"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "There [is] a problem with the printer.",
+              "translation": "Có vấn đề với máy in.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "problem",
+                "with",
+                "the",
+                "printer"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "There [are] several parks nearby.",
+              "translation": "Có vài công viên gần đây.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "several",
+                "parks",
+                "nearby"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "There [is] a letter for you.",
+              "translation": "Có thư cho bạn.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "letter",
+                "for",
+                "you"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "There [are] twelve months in a year.",
+              "translation": "Có mười hai tháng trong năm.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "twelve",
+                "months",
+                "in a year"
+              ]
+            }
           ]
         },
         {
@@ -79,16 +1185,238 @@
           "pattern": "Is there ...? There isn’t ...",
           "pitfall": "There không phải chủ ngữ chỉ người như he/she.",
           "items": [
-            "[Is] there a bank on this street?|Có ngân hàng trên phố này không?|Are|Am",
-            "[Are] there any towels in the bathroom?|Có khăn nào trong phòng tắm không?|Is|Am",
-            "There [isn't] any coffee left.|Không còn cà phê.|aren't|don't",
-            "There [aren't] any chairs outside.|Không có ghế bên ngoài.|isn't|doesn't",
-            "[Is] there enough time?|Có đủ thời gian không?|Are|Am",
-            "[Are] there many guests tonight?|Tối nay có nhiều khách không?|Is|Am",
-            "[Is] there a lift in this building?|Tòa này có thang máy không?|Are|Am",
-            "There [isn't] any soap in the bathroom.|Không có xà phòng trong phòng tắm.|aren't|don't",
-            "[Are] there any mushrooms in the soup?|Trong súp có nấm không?|Is|Am",
-            "There [aren't] any buses after midnight.|Không có xe buýt sau nửa đêm.|isn't|doesn't"
+            {
+              "id": "r2-q1",
+              "marked": "[Is] there a bank on this street?",
+              "translation": "Có ngân hàng trên phố này không?",
+              "distractors": [
+                "Are",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "there",
+                "a",
+                "bank",
+                "on this street"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[Are] there any towels in the bathroom?",
+              "translation": "Có khăn nào trong phòng tắm không?",
+              "distractors": [
+                "Is",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "there",
+                "any",
+                "towels",
+                "in the bathroom"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "There [isn't] any coffee left.",
+              "translation": "Không còn cà phê.",
+              "distractors": [
+                "aren't",
+                "don't"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "isn't",
+                "any",
+                "coffee",
+                "left"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "There [aren't] any chairs outside.",
+              "translation": "Không có ghế bên ngoài.",
+              "distractors": [
+                "isn't",
+                "doesn't"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "aren't",
+                "any",
+                "chairs",
+                "outside"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Is] there enough time?",
+              "translation": "Có đủ thời gian không?",
+              "distractors": [
+                "Are",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[Are] there many guests tonight?",
+              "translation": "Tối nay có nhiều khách không?",
+              "distractors": [
+                "Is",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "there",
+                "many",
+                "guests",
+                "tonight"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "[Is] there a lift in this building?",
+              "translation": "Tòa này có thang máy không?",
+              "distractors": [
+                "Are",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "there",
+                "a",
+                "lift",
+                "in this building"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "There [isn't] any soap in the bathroom.",
+              "translation": "Không có xà phòng trong phòng tắm.",
+              "distractors": [
+                "aren't",
+                "don't"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "isn't",
+                "any",
+                "soap",
+                "in the bathroom"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "[Are] there any mushrooms in the soup?",
+              "translation": "Trong súp có nấm không?",
+              "distractors": [
+                "Is",
+                "Am"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "there",
+                "any",
+                "mushrooms",
+                "in the soup"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "There [aren't] any buses after midnight.",
+              "translation": "Không có xe buýt sau nửa đêm.",
+              "distractors": [
+                "isn't",
+                "doesn't"
+              ],
+              "difficulty": 2,
+              "explanation": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "aren't",
+                "any",
+                "buses",
+                "after midnight"
+              ]
+            }
           ]
         }
       ],
@@ -102,7 +1430,8 @@
             "Yes, there are one next to the bank.",
             "Yes, there do one next to the bank."
           ],
-          "explanation": "Câu hỏi Is there được trả lời bằng there is với một địa điểm."
+          "explanation": "Câu hỏi Is there được trả lời bằng there is với một địa điểm.",
+          "rule": 1
         },
         {
           "type": "sentence-transform",
@@ -111,7 +1440,8 @@
           "translation": "Có cửa hàng nào gần đây không?",
           "prompt": "Đổi thành câu hỏi trung lập.",
           "explanation": "Đảo are lên đầu; some chuyển thành any trong câu hỏi trung lập.",
-          "punctuation": "?"
+          "punctuation": "?",
+          "rule": 1
         }
       ]
     },
@@ -127,15 +1457,207 @@
           "pattern": "She has; they have",
           "pitfall": "Không thêm s vào have để tạo haves.",
           "items": [
-            "My sister [has] a bicycle.|Chị tôi có xe đạp.|have|haves",
-            "We [have] a small garden.|Chúng tôi có vườn nhỏ.|has|having",
-            "The hotel [has] a swimming pool.|Khách sạn có hồ bơi.|have|haves",
-            "I [have] two brothers.|Tôi có hai anh em trai.|has|having",
-            "They [have] a meeting today.|Họ có cuộc họp hôm nay.|has|having",
-            "He [has] a headache.|Anh ấy đau đầu.|have|haves",
-            "The library [has] free internet.|Thư viện có mạng miễn phí.|have|haves",
-            "You [have] a beautiful voice.|Bạn có giọng đẹp.|has|having",
-            "Our cat [has] green eyes.|Mèo chúng tôi có mắt xanh.|have|haves"
+            {
+              "id": "r1-q1",
+              "marked": "My sister [has] a bicycle.",
+              "translation": "Chị tôi có xe đạp.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "sister",
+                "has",
+                "a",
+                "bicycle"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "We [have] a small garden.",
+              "translation": "Chúng tôi có vườn nhỏ.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "have",
+                "a",
+                "small",
+                "garden"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "The hotel [has] a swimming pool.",
+              "translation": "Khách sạn có hồ bơi.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "hotel",
+                "has",
+                "a",
+                "swimming",
+                "pool"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "I [have] two brothers.",
+              "translation": "Tôi có hai anh em trai.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "They [have] a meeting today.",
+              "translation": "Họ có cuộc họp hôm nay.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "have",
+                "a",
+                "meeting",
+                "today"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "He [has] a headache.",
+              "translation": "Anh ấy đau đầu.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "The library [has] free internet.",
+              "translation": "Thư viện có mạng miễn phí.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "library",
+                "has",
+                "free",
+                "internet"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "You [have] a beautiful voice.",
+              "translation": "Bạn có giọng đẹp.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "You",
+                "have",
+                "a",
+                "beautiful",
+                "voice"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "Our cat [has] green eyes.",
+              "translation": "Mèo chúng tôi có mắt xanh.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Our",
+                "cat",
+                "has",
+                "green",
+                "eyes"
+              ]
+            }
           ]
         },
         {
@@ -144,15 +1666,224 @@
           "pattern": "Does she have ...?",
           "pitfall": "Không dùng does she has trong mẫu này.",
           "items": [
-            "Does your flat [have] a balcony?|Căn hộ bạn có ban công không?|has|having",
-            "She doesn't [have] a passport.|Cô ấy không có hộ chiếu.|has|having",
-            "Do they [have] any children?|Họ có con không?|has|having",
-            "We don't [have] enough chairs.|Chúng tôi không có đủ ghế.|has|having",
-            "Does he [have] your number?|Anh ấy có số của bạn không?|has|having",
-            "I don't [have] a car.|Tôi không có xe hơi.|has|having",
-            "Does the school [have] a playground?|Trường có sân chơi không?|has|having",
-            "He doesn't [have] any cash.|Anh ấy không có tiền mặt.|has|having",
-            "Do we [have] enough fuel?|Chúng ta có đủ nhiên liệu không?|has|having"
+            {
+              "id": "r2-q1",
+              "marked": "Does your flat [have] a balcony?",
+              "translation": "Căn hộ bạn có ban công không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "your",
+                "flat",
+                "have",
+                "a",
+                "balcony"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "She doesn't [have] a passport.",
+              "translation": "Cô ấy không có hộ chiếu.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "doesn't",
+                "have",
+                "a",
+                "passport"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Do they [have] any children?",
+              "translation": "Họ có con không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "they",
+                "have",
+                "any",
+                "children"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "We don't [have] enough chairs.",
+              "translation": "Chúng tôi không có đủ ghế.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "don't",
+                "have",
+                "enough",
+                "chairs"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "Does he [have] your number?",
+              "translation": "Anh ấy có số của bạn không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "he",
+                "have",
+                "your",
+                "number"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "I don't [have] a car.",
+              "translation": "Tôi không có xe hơi.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "don't",
+                "have",
+                "a",
+                "car"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "Does the school [have] a playground?",
+              "translation": "Trường có sân chơi không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "the",
+                "school",
+                "have",
+                "a",
+                "playground"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "He doesn't [have] any cash.",
+              "translation": "Anh ấy không có tiền mặt.",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "doesn't",
+                "have",
+                "any",
+                "cash"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "Do we [have] enough fuel?",
+              "translation": "Chúng ta có đủ nhiên liệu không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "we",
+                "have",
+                "enough",
+                "fuel"
+              ]
+            }
           ]
         }
       ],
@@ -169,7 +1900,8 @@
             "Yes, it has does.",
             "Yes, it do."
           ],
-          "explanation": "Câu hỏi dùng does nên trả lời ngắn dùng does."
+          "explanation": "Câu hỏi dùng does nên trả lời ngắn dùng does.",
+          "rule": 1
         },
         {
           "type": "sentence-transform",
@@ -178,7 +1910,8 @@
           "translation": "Cô ấy không có xe hơi.",
           "prompt": "Đổi thành câu phủ định dùng does not.",
           "explanation": "Sau does not dùng nguyên mẫu have.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 1
         }
       ]
     },
@@ -194,16 +1927,200 @@
           "pattern": "Open ...; Don’t open ...",
           "pitfall": "Không thêm to hoặc s vào động từ mệnh lệnh.",
           "items": [
-            "Please [open] the window.|Hãy mở cửa sổ.|opens|to open",
-            "[Turn] left at the lights.|Rẽ trái ở đèn giao thông.|Turns|To turn",
-            "Don't [touch] the wire.|Đừng chạm dây điện.|touches|to touch",
-            "Please [wait] here.|Hãy đợi ở đây.|waits|to wait",
-            "Don't [forget] your keys.|Đừng quên chìa khóa.|forgets|to forget",
-            "[Keep] the door closed.|Hãy giữ cửa đóng.|Keeps|To keep",
-            "[Read] the instructions carefully.|Hãy đọc kỹ chỉ dẫn.|Reads|To read",
-            "Don't [lean] out of the window.|Đừng nghiêng ra ngoài cửa sổ.|leans|to lean",
-            "Please [sign] at the bottom.|Hãy ký cuối trang.|signs|to sign",
-            "[Follow] the signs to the exit.|Hãy theo biển ra lối thoát.|Follows|To follow"
+            {
+              "id": "r1-q1",
+              "marked": "Please [open] the window.",
+              "translation": "Hãy mở cửa sổ.",
+              "distractors": [
+                "opens",
+                "to open"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “open”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[Turn] left at the lights.",
+              "translation": "Rẽ trái ở đèn giao thông.",
+              "distractors": [
+                "Turns",
+                "To turn"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “Turn”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Turn",
+                "left",
+                "at",
+                "the",
+                "lights"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "Don't [touch] the wire.",
+              "translation": "Đừng chạm dây điện.",
+              "distractors": [
+                "touches",
+                "to touch"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “touch”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "Please [wait] here.",
+              "translation": "Hãy đợi ở đây.",
+              "distractors": [
+                "waits",
+                "to wait"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “wait”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "Don't [forget] your keys.",
+              "translation": "Đừng quên chìa khóa.",
+              "distractors": [
+                "forgets",
+                "to forget"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “forget”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[Keep] the door closed.",
+              "translation": "Hãy giữ cửa đóng.",
+              "distractors": [
+                "Keeps",
+                "To keep"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “Keep”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[Read] the instructions carefully.",
+              "translation": "Hãy đọc kỹ chỉ dẫn.",
+              "distractors": [
+                "Reads",
+                "To read"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “Read”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "Don't [lean] out of the window.",
+              "translation": "Đừng nghiêng ra ngoài cửa sổ.",
+              "distractors": [
+                "leans",
+                "to lean"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “lean”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Don't",
+                "lean",
+                "out",
+                "of",
+                "the",
+                "window"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "Please [sign] at the bottom.",
+              "translation": "Hãy ký cuối trang.",
+              "distractors": [
+                "signs",
+                "to sign"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “sign”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Please",
+                "sign",
+                "at",
+                "the",
+                "bottom"
+              ]
+            },
+            {
+              "id": "r1-q10",
+              "marked": "[Follow] the signs to the exit.",
+              "translation": "Hãy theo biển ra lối thoát.",
+              "distractors": [
+                "Follows",
+                "To follow"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng động từ nguyên mẫu để đưa chỉ dẫn; don’t + nguyên mẫu để ngăn một hành động. Cụm cần dùng là “Follow”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Follow",
+                "the",
+                "signs",
+                "to",
+                "the",
+                "exit"
+              ]
+            }
           ]
         },
         {
@@ -212,14 +2129,166 @@
           "pattern": "Let’s go; let’s not wait",
           "pitfall": "Let’s là let us; không dùng lets trong câu đề nghị.",
           "items": [
-            "Let's [take] a break.|Chúng ta nghỉ chút nhé.|takes|to take",
-            "Let's not [argue] about it.|Chúng ta đừng tranh cãi chuyện đó.|argues|to argue",
-            "Let's [meet] at the entrance.|Chúng ta gặp ở lối vào nhé.|meets|to meet",
-            "Let's [try] the new café.|Chúng ta thử quán mới nhé.|tries|to try",
-            "Let's not [waste] water.|Chúng ta đừng lãng phí nước.|wastes|to waste",
-            "Let's [walk] home.|Chúng ta đi bộ về nhé.|walks|to walk",
-            "Let's [share] a taxi.|Chúng ta đi chung taxi nhé.|shares|to share",
-            "Let's not [make] a mess.|Chúng ta đừng bày bừa.|makes|to make"
+            {
+              "id": "r2-q1",
+              "marked": "Let's [take] a break.",
+              "translation": "Chúng ta nghỉ chút nhé.",
+              "distractors": [
+                "takes",
+                "to take"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “take”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "Let's not [argue] about it.",
+              "translation": "Chúng ta đừng tranh cãi chuyện đó.",
+              "distractors": [
+                "argues",
+                "to argue"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “argue”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "not",
+                "argue",
+                "about",
+                "it"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Let's [meet] at the entrance.",
+              "translation": "Chúng ta gặp ở lối vào nhé.",
+              "distractors": [
+                "meets",
+                "to meet"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “meet”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "meet",
+                "at",
+                "the",
+                "entrance"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Let's [try] the new café.",
+              "translation": "Chúng ta thử quán mới nhé.",
+              "distractors": [
+                "tries",
+                "to try"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “try”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "try",
+                "the",
+                "new",
+                "café"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "Let's not [waste] water.",
+              "translation": "Chúng ta đừng lãng phí nước.",
+              "distractors": [
+                "wastes",
+                "to waste"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “waste”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Let's [walk] home.",
+              "translation": "Chúng ta đi bộ về nhé.",
+              "distractors": [
+                "walks",
+                "to walk"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “walk”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "Let's [share] a taxi.",
+              "translation": "Chúng ta đi chung taxi nhé.",
+              "distractors": [
+                "shares",
+                "to share"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “share”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Let's not [make] a mess.",
+              "translation": "Chúng ta đừng bày bừa.",
+              "distractors": [
+                "makes",
+                "to make"
+              ],
+              "difficulty": 2,
+              "explanation": "Let’s + nguyên mẫu gợi ý người nói và người nghe cùng làm; let’s not + nguyên mẫu để đề nghị không làm. Cụm cần dùng là “make”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "not",
+                "make",
+                "a",
+                "mess"
+              ]
+            }
           ]
         }
       ]
@@ -236,16 +2305,248 @@
           "pattern": "There is ...; she has ...",
           "pitfall": "Chọn động từ theo danh từ đi sau there hoặc chủ ngữ của have.",
           "items": [
-            "There [are] four cups on the shelf.|Có bốn cốc trên giá.|is|am",
-            "The apartment [has] two bedrooms.|Căn hộ có hai phòng ngủ.|have|haves",
-            "There [is] a spider on the wall.|Có nhện trên tường.|are|am",
-            "Our neighbours [have] a dog.|Hàng xóm chúng tôi có chó.|has|haves",
-            "There [is] some juice in the jug.|Có ít nước ép trong bình.|are|am",
-            "Does the room [have] a desk?|Phòng có bàn không?|has|having",
-            "The cottage [has] a fireplace.|Nhà nhỏ có lò sưởi.|have|haves",
-            "There [are] many books on that shelf.|Có nhiều sách trên giá kia.|is|am",
-            "She is [kind].|Cô ấy tốt bụng.|kindly person is|kindness",
-            "Does your bag [have] wheels?|Túi bạn có bánh xe không?|has|having"
+            {
+              "id": "r1-q1",
+              "marked": "There [are] four cups on the shelf.",
+              "translation": "Có bốn cốc trên giá.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "four",
+                "cups",
+                "on the shelf"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "The apartment [has] two bedrooms.",
+              "translation": "Căn hộ có hai phòng ngủ.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "apartment",
+                "has",
+                "two",
+                "bedrooms"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "There [is] a spider on the wall.",
+              "translation": "Có nhện trên tường.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "spider",
+                "on the wall"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "Our neighbours [have] a dog.",
+              "translation": "Hàng xóm chúng tôi có chó.",
+              "distractors": [
+                "has",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Our",
+                "neighbours",
+                "have",
+                "a",
+                "dog"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "There [is] some juice in the jug.",
+              "translation": "Có ít nước ép trong bình.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "some",
+                "juice",
+                "in the jug"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "Does the room [have] a desk?",
+              "translation": "Phòng có bàn không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "the",
+                "room",
+                "have",
+                "a",
+                "desk"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "The cottage [has] a fireplace.",
+              "translation": "Nhà nhỏ có lò sưởi.",
+              "distractors": [
+                "have",
+                "haves"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "cottage",
+                "has",
+                "a",
+                "fireplace"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "There [are] many books on that shelf.",
+              "translation": "Có nhiều sách trên giá kia.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "many",
+                "books",
+                "on that shelf"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "The guesthouse [has] a shared kitchen.",
+              "translation": "Nhà khách có bếp dùng chung.",
+              "distractors": [
+                "have",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “has”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "guesthouse",
+                "has",
+                "a",
+                "shared",
+                "kitchen"
+              ]
+            },
+            {
+              "id": "r1-q10",
+              "marked": "Does your bag [have] wheels?",
+              "translation": "Túi bạn có bánh xe không?",
+              "distractors": [
+                "has",
+                "having"
+              ],
+              "difficulty": 1,
+              "explanation": "Phân biệt there is/are để giới thiệu sự vật với have/has để nói sở hữu. Cụm cần dùng là “have”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "your",
+                "bag",
+                "have",
+                "wheels"
+              ]
+            }
           ]
         },
         {
@@ -254,14 +2555,165 @@
           "pattern": "Please sit; let’s sit",
           "pitfall": "Không thêm s dù đang nói với một người.",
           "items": [
-            "Please [sit] down.|Mời ngồi.|sits|to sit",
-            "Let's [order] lunch.|Chúng ta gọi bữa trưa nhé.|orders|to order",
-            "Don't [run] near the pool.|Đừng chạy gần hồ bơi.|runs|to run",
-            "Let's not [drive] in the storm.|Chúng ta đừng lái xe trong bão.|drives|to drive",
-            "[Write] your name here.|Hãy viết tên ở đây.|Writes|To write",
-            "Please [bring] your notebook.|Hãy mang vở.|brings|to bring",
-            "Let's [catch] the early train.|Chúng ta bắt tàu sớm nhé.|catches|to catch",
-            "Don't [leave] the tap running.|Đừng để vòi chảy.|leaves|to leave"
+            {
+              "id": "r2-q1",
+              "marked": "Please [sit] down.",
+              "translation": "Mời ngồi.",
+              "distractors": [
+                "sits",
+                "to sit"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “sit”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "Let's [order] lunch.",
+              "translation": "Chúng ta gọi bữa trưa nhé.",
+              "distractors": [
+                "orders",
+                "to order"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “order”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Don't [run] near the pool.",
+              "translation": "Đừng chạy gần hồ bơi.",
+              "distractors": [
+                "runs",
+                "to run"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “run”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Don't",
+                "run",
+                "near",
+                "the",
+                "pool"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Let's not [drive] in the storm.",
+              "translation": "Chúng ta đừng lái xe trong bão.",
+              "distractors": [
+                "drives",
+                "to drive"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “drive”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "not",
+                "drive",
+                "in the storm"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Write] your name here.",
+              "translation": "Hãy viết tên ở đây.",
+              "distractors": [
+                "Writes",
+                "To write"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “Write”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Please [bring] your notebook.",
+              "translation": "Hãy mang vở.",
+              "distractors": [
+                "brings",
+                "to bring"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “bring”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "Let's [catch] the early train.",
+              "translation": "Chúng ta bắt tàu sớm nhé.",
+              "distractors": [
+                "catches",
+                "to catch"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “catch”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Let's",
+                "catch",
+                "the",
+                "early",
+                "train"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Don't [leave] the tap running.",
+              "translation": "Đừng để vòi chảy.",
+              "distractors": [
+                "leaves",
+                "to leave"
+              ],
+              "difficulty": 2,
+              "explanation": "Mệnh lệnh và let’s đều dùng nguyên mẫu không to trong các mẫu này. Cụm cần dùng là “leave”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Don't",
+                "leave",
+                "the",
+                "tap",
+                "running"
+              ]
+            }
           ]
         }
       ],

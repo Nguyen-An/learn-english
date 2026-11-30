@@ -21,15 +21,183 @@
           "pattern": "She knows him.",
           "pitfall": "Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
           "items": [
-            "[She] works at the library.|Cô ấy làm việc ở thư viện.|Her|Hers",
-            "[They] are my neighbours.|Họ là hàng xóm của tôi.|Them|Their",
-            "[We] live near the park.|Chúng tôi sống gần công viên.|Us|Our",
-            "[He] likes cooking.|Anh ấy thích nấu ăn.|Him|His",
-            "[It] is raining.|Trời đang mưa.|Its|Them",
-            "[I] can help you.|Tôi có thể giúp bạn.|Me|My",
-            "[They] travel by train every week.|Họ đi tàu mỗi tuần.|Them|Their",
-            "[He] is waiting downstairs.|Anh ấy đang đợi dưới nhà.|Him|His",
-            "[We] are planning a trip.|Chúng tôi đang lên kế hoạch đi chơi.|Us|Our"
+            {
+              "id": "r1-q1",
+              "marked": "[She] works at the library.",
+              "translation": "Cô ấy làm việc ở thư viện.",
+              "distractors": [
+                "Her",
+                "Hers"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “She”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "works",
+                "at",
+                "the",
+                "library"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[They] are my neighbours.",
+              "translation": "Họ là hàng xóm của tôi.",
+              "distractors": [
+                "Them",
+                "Their"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[We] live near the park.",
+              "translation": "Chúng tôi sống gần công viên.",
+              "distractors": [
+                "Us",
+                "Our"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "live",
+                "near",
+                "the",
+                "park"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[He] likes cooking.",
+              "translation": "Anh ấy thích nấu ăn.",
+              "distractors": [
+                "Him",
+                "His"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[It] is raining.",
+              "translation": "Trời đang mưa.",
+              "distractors": [
+                "Its",
+                "Them"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “It”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[I] can help you.",
+              "translation": "Tôi có thể giúp bạn.",
+              "distractors": [
+                "Me",
+                "My"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “I”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[They] travel by train every week.",
+              "translation": "Họ đi tàu mỗi tuần.",
+              "distractors": [
+                "Them",
+                "Their"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "travel",
+                "by",
+                "train",
+                "every",
+                "week"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[He] is waiting downstairs.",
+              "translation": "Anh ấy đang đợi dưới nhà.",
+              "distractors": [
+                "Him",
+                "His"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "[We] are planning a trip.",
+              "translation": "Chúng tôi đang lên kế hoạch đi chơi.",
+              "distractors": [
+                "Us",
+                "Our"
+              ],
+              "difficulty": 1,
+              "explanation": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "are",
+                "planning",
+                "a",
+                "trip"
+              ]
+            }
           ]
         },
         {
@@ -38,15 +206,200 @@
           "pattern": "Call me; with them",
           "pitfall": "You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
           "items": [
-            "Please call [me] tomorrow.|Hãy gọi tôi ngày mai.|I|my",
-            "We invited [them] to dinner.|Chúng tôi mời họ ăn tối.|they|their",
-            "This letter is for [her].|Lá thư này dành cho cô ấy.|she|hers",
-            "Come with [us].|Hãy đi cùng chúng tôi.|we|our",
-            "I often see [him] on the bus.|Tôi thường gặp anh ấy trên xe buýt.|he|his",
-            "She sat next to [me].|Cô ấy ngồi cạnh tôi.|I|my",
-            "Can you help [us]?|Bạn giúp chúng tôi được không?|we|our",
-            "I sent a postcard to [her].|Tôi gửi bưu thiếp cho cô ấy.|she|hers",
-            "The teacher asked [them] to wait.|Giáo viên bảo họ đợi.|they|their"
+            {
+              "id": "r2-q1",
+              "marked": "Please call [me] tomorrow.",
+              "translation": "Hãy gọi tôi ngày mai.",
+              "distractors": [
+                "I",
+                "my"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "We invited [them] to dinner.",
+              "translation": "Chúng tôi mời họ ăn tối.",
+              "distractors": [
+                "they",
+                "their"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "invited",
+                "them",
+                "to",
+                "dinner"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "This letter is for [her].",
+              "translation": "Lá thư này dành cho cô ấy.",
+              "distractors": [
+                "she",
+                "hers"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "letter",
+                "is",
+                "for",
+                "her"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Come with [us].",
+              "translation": "Hãy đi cùng chúng tôi.",
+              "distractors": [
+                "we",
+                "our"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "I often see [him] on the bus.",
+              "translation": "Tôi thường gặp anh ấy trên xe buýt.",
+              "distractors": [
+                "he",
+                "his"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “him”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "often",
+                "see",
+                "him",
+                "on the bus"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "She sat next to [me].",
+              "translation": "Cô ấy ngồi cạnh tôi.",
+              "distractors": [
+                "I",
+                "my"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "sat",
+                "next",
+                "to",
+                "me"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "Can you help [us]?",
+              "translation": "Bạn giúp chúng tôi được không?",
+              "distractors": [
+                "we",
+                "our"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "I sent a postcard to [her].",
+              "translation": "Tôi gửi bưu thiếp cho cô ấy.",
+              "distractors": [
+                "she",
+                "hers"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "sent",
+                "a",
+                "postcard",
+                "to",
+                "her"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "The teacher asked [them] to wait.",
+              "translation": "Giáo viên bảo họ đợi.",
+              "distractors": [
+                "they",
+                "their"
+              ],
+              "difficulty": 2,
+              "explanation": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "teacher",
+                "asked",
+                "them",
+                "to",
+                "wait"
+              ]
+            }
           ]
         }
       ],
@@ -60,7 +413,8 @@
             "Please give it to she.",
             "Please give it to hers."
           ],
-          "explanation": "Sau to cần đại từ tân ngữ her."
+          "explanation": "Sau to cần đại từ tân ngữ her.",
+          "rule": 1
         },
         {
           "type": "sentence-transform",
@@ -69,7 +423,8 @@
           "translation": "Họ ở trong vườn.",
           "prompt": "Thay Lan and Mai bằng một đại từ chủ ngữ.",
           "explanation": "Hai người được thay bằng they.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -85,17 +440,234 @@
           "pattern": "my bag; their house",
           "pitfall": "Không dùng mine hoặc yours ngay trước danh từ.",
           "items": [
-            "I keep [my] keys here.|Tôi để chìa khóa của tôi ở đây.|mine|me",
-            "You can leave [your] bag here.|Bạn có thể để túi của bạn ở đây.|yours|you",
-            "We love [our] hometown.|Chúng tôi yêu quê hương của mình.|ours|us",
-            "They sold [their] car.|Họ bán xe của họ.|theirs|them",
-            "She forgot [her] umbrella.|Cô ấy quên ô của mình.|hers|she",
-            "He lost [his] ticket.|Anh ấy mất vé của mình.|him|he",
-            "He is proud of [his] daughter.|Anh ấy tự hào về con gái mình.|him|he",
-            "We invited [our] cousins.|Chúng tôi mời anh em họ.|ours|us",
-            "I left [my] shoes by the door.|Tôi để giày của mình cạnh cửa.|mine|me",
-            "She is visiting [her] grandparents.|Cô ấy đang thăm ông bà mình.|hers|she",
-            "They are doing [their] best.|Họ đang cố hết sức.|theirs|them"
+            {
+              "id": "r1-q1",
+              "marked": "I keep [my] keys here.",
+              "translation": "Tôi để chìa khóa của tôi ở đây.",
+              "distractors": [
+                "mine",
+                "me"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "keep",
+                "my",
+                "keys",
+                "here"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "You can leave [your] bag here.",
+              "translation": "Bạn có thể để túi của bạn ở đây.",
+              "distractors": [
+                "yours",
+                "you"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “your”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "You",
+                "can",
+                "leave",
+                "your",
+                "bag",
+                "here"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We love [our] hometown.",
+              "translation": "Chúng tôi yêu quê hương của mình.",
+              "distractors": [
+                "ours",
+                "us"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "They sold [their] car.",
+              "translation": "Họ bán xe của họ.",
+              "distractors": [
+                "theirs",
+                "them"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "She forgot [her] umbrella.",
+              "translation": "Cô ấy quên ô của mình.",
+              "distractors": [
+                "hers",
+                "she"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "He lost [his] ticket.",
+              "translation": "Anh ấy mất vé của mình.",
+              "distractors": [
+                "him",
+                "he"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "He is proud of [his] daughter.",
+              "translation": "Anh ấy tự hào về con gái mình.",
+              "distractors": [
+                "him",
+                "he"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "is",
+                "proud",
+                "of",
+                "his",
+                "daughter"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "We invited [our] cousins.",
+              "translation": "Chúng tôi mời anh em họ.",
+              "distractors": [
+                "ours",
+                "us"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "I left [my] shoes by the door.",
+              "translation": "Tôi để giày của mình cạnh cửa.",
+              "distractors": [
+                "mine",
+                "me"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "left",
+                "my",
+                "shoes",
+                "by",
+                "the",
+                "door"
+              ]
+            },
+            {
+              "id": "r1-q10",
+              "marked": "She is visiting [her] grandparents.",
+              "translation": "Cô ấy đang thăm ông bà mình.",
+              "distractors": [
+                "hers",
+                "she"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "is",
+                "visiting",
+                "her",
+                "grandparents"
+              ]
+            },
+            {
+              "id": "r1-q11",
+              "marked": "They are doing [their] best.",
+              "translation": "Họ đang cố hết sức.",
+              "distractors": [
+                "theirs",
+                "them"
+              ],
+              "difficulty": 1,
+              "explanation": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "They",
+                "are",
+                "doing",
+                "their",
+                "best"
+              ]
+            }
           ]
         },
         {
@@ -104,13 +676,169 @@
           "pattern": "The dog ... its tail",
           "pitfall": "Its chỉ sở hữu; it’s là it is hoặc it has.",
           "items": [
-            "The dog is wagging [its] tail.|Con chó đang vẫy đuôi.|it's|it",
-            "My sister is washing [her] car.|Chị tôi đang rửa xe của chị.|she|hers",
-            "My parents are painting [their] kitchen.|Bố mẹ tôi đang sơn bếp của họ.|them|theirs",
-            "My brother called [his] friends.|Anh tôi gọi cho bạn của anh ấy.|he|him",
-            "We finished [our] homework.|Chúng tôi hoàn thành bài tập của mình.|us|ours",
-            "Did you bring [your] glasses?|Bạn có mang kính của bạn không?|yours|you",
-            "The bird spread [its] wings.|Chim dang cánh.|it's|it"
+            {
+              "id": "r2-q1",
+              "marked": "The dog is wagging [its] tail.",
+              "translation": "Con chó đang vẫy đuôi.",
+              "distractors": [
+                "it's",
+                "it"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "dog",
+                "is",
+                "wagging",
+                "its",
+                "tail"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "My sister is washing [her] car.",
+              "translation": "Chị tôi đang rửa xe của chị.",
+              "distractors": [
+                "she",
+                "hers"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "sister",
+                "is",
+                "washing",
+                "her",
+                "car"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "My parents are painting [their] kitchen.",
+              "translation": "Bố mẹ tôi đang sơn bếp của họ.",
+              "distractors": [
+                "them",
+                "theirs"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “their”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "parents",
+                "are",
+                "painting",
+                "their",
+                "kitchen"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "My brother called [his] friends.",
+              "translation": "Anh tôi gọi cho bạn của anh ấy.",
+              "distractors": [
+                "he",
+                "him"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “his”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "brother",
+                "called",
+                "his",
+                "friends"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "We finished [our] homework.",
+              "translation": "Chúng tôi hoàn thành bài tập của mình.",
+              "distractors": [
+                "us",
+                "ours"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “our”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Did you bring [your] glasses?",
+              "translation": "Bạn có mang kính của bạn không?",
+              "distractors": [
+                "yours",
+                "you"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “your”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "you",
+                "bring",
+                "your",
+                "glasses"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "The bird spread [its] wings.",
+              "translation": "Chim dang cánh.",
+              "distractors": [
+                "it's",
+                "it"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "bird",
+                "spread",
+                "its",
+                "wings"
+              ]
+            }
           ]
         }
       ],
@@ -130,15 +858,161 @@
           "pattern": "my book → mine",
           "pitfall": "His có thể là tính từ hoặc đại từ sở hữu.",
           "items": [
-            "This pen belongs to me. It is [mine].|Bút này thuộc về tôi. Nó là của tôi.|my|me",
-            "That seat belongs to you. It is [yours].|Chỗ đó thuộc về bạn. Nó là của bạn.|your|you",
-            "The blue bike belongs to her. It is [hers].|Xe xanh thuộc về cô ấy. Nó là của cô ấy.|her|she",
-            "This garden belongs to us. It is [ours].|Vườn này thuộc về chúng tôi. Nó là của chúng tôi.|our|us",
-            "Those suitcases belong to them. They are [theirs].|Những va li đó thuộc về họ.|their|them",
-            "The coat belongs to him. It is [his].|Áo khoác thuộc về anh ấy.|him|he",
-            "That house belongs to them. It is [theirs].|Nhà ấy của họ.|their|them",
-            "The red tent is [ours]; we bought it.|Lều đỏ là của chúng tôi; chúng tôi đã mua nó.|our|us",
-            "Those boots belong to her. They are [hers].|Đôi bốt ấy của cô ấy.|her|she"
+            {
+              "id": "r1-q1",
+              "marked": "This pen belongs to me. It is [mine].",
+              "translation": "Bút này thuộc về tôi. Nó là của tôi.",
+              "distractors": [
+                "my",
+                "me"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "That seat belongs to you. It is [yours].",
+              "translation": "Chỗ đó thuộc về bạn. Nó là của bạn.",
+              "distractors": [
+                "your",
+                "you"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “yours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "The blue bike belongs to her. It is [hers].",
+              "translation": "Xe xanh thuộc về cô ấy. Nó là của cô ấy.",
+              "distractors": [
+                "her",
+                "she"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “hers”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "This garden belongs to us. It is [ours].",
+              "translation": "Vườn này thuộc về chúng tôi. Nó là của chúng tôi.",
+              "distractors": [
+                "our",
+                "us"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “ours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "Those suitcases belong to them. They are [theirs].",
+              "translation": "Những va li đó thuộc về họ.",
+              "distractors": [
+                "their",
+                "them"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “theirs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "The coat belongs to him. It is [his].",
+              "translation": "Áo khoác thuộc về anh ấy.",
+              "distractors": [
+                "him",
+                "he"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “his”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "That house belongs to them. It is [theirs].",
+              "translation": "Nhà ấy của họ.",
+              "distractors": [
+                "their",
+                "them"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “theirs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "The red tent is [ours]; we bought it.",
+              "translation": "Lều đỏ là của chúng tôi; chúng tôi đã mua nó.",
+              "distractors": [
+                "our",
+                "us"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “ours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "red",
+                "tent",
+                "is",
+                "ours;",
+                "we",
+                "bought",
+                "it"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "Those boots belong to her. They are [hers].",
+              "translation": "Đôi bốt ấy của cô ấy.",
+              "distractors": [
+                "her",
+                "she"
+              ],
+              "difficulty": 1,
+              "explanation": "Đại từ sở hữu đứng độc lập; không có danh từ ngay sau. Cụm cần dùng là “hers”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         },
         {
@@ -147,15 +1021,224 @@
           "pattern": "a friend of mine",
           "pitfall": "Không viết mine bag hoặc her khi muốn đứng độc lập thay her bag.",
           "items": [
-            "Your room is larger than [mine].|Phòng bạn lớn hơn phòng tôi.|my|me",
-            "This is your cup; that one is [hers].|Đây là cốc của bạn; chiếc kia của cô ấy.|her|she",
-            "Our car is older than [theirs].|Xe chúng tôi cũ hơn xe họ.|their|them",
-            "He is a friend of [mine].|Anh ấy là một người bạn của tôi.|my|I",
-            "Is this scarf [yours]?|Khăn này của bạn phải không?|your|you",
-            "Their office is next to [ours].|Văn phòng họ cạnh văn phòng chúng tôi.|our|us",
-            "My phone is newer than [yours].|Điện thoại tôi mới hơn của bạn.|your|you",
-            "Her handwriting is clearer than [mine].|Chữ cô ấy rõ hơn chữ tôi.|my|me",
-            "His idea is different from [yours].|Ý anh ấy khác ý bạn.|your|you"
+            {
+              "id": "r2-q1",
+              "marked": "Your room is larger than [mine].",
+              "translation": "Phòng bạn lớn hơn phòng tôi.",
+              "distractors": [
+                "my",
+                "me"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Your",
+                "room",
+                "is",
+                "larger",
+                "than",
+                "mine"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "This is your cup; that one is [hers].",
+              "translation": "Đây là cốc của bạn; chiếc kia của cô ấy.",
+              "distractors": [
+                "her",
+                "she"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “hers”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "is",
+                "your",
+                "cup;",
+                "that",
+                "one",
+                "is",
+                "hers"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Our car is older than [theirs].",
+              "translation": "Xe chúng tôi cũ hơn xe họ.",
+              "distractors": [
+                "their",
+                "them"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “theirs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Our",
+                "car",
+                "is",
+                "older",
+                "than",
+                "theirs"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "He is a friend of [mine].",
+              "translation": "Anh ấy là một người bạn của tôi.",
+              "distractors": [
+                "my",
+                "I"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "is",
+                "a",
+                "friend",
+                "of",
+                "mine"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "Is this scarf [yours]?",
+              "translation": "Khăn này của bạn phải không?",
+              "distractors": [
+                "your",
+                "you"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “yours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Their office is next to [ours].",
+              "translation": "Văn phòng họ cạnh văn phòng chúng tôi.",
+              "distractors": [
+                "our",
+                "us"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “ours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Their",
+                "office",
+                "is",
+                "next",
+                "to",
+                "ours"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "My phone is newer than [yours].",
+              "translation": "Điện thoại tôi mới hơn của bạn.",
+              "distractors": [
+                "your",
+                "you"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “yours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "phone",
+                "is",
+                "newer",
+                "than",
+                "yours"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Her handwriting is clearer than [mine].",
+              "translation": "Chữ cô ấy rõ hơn chữ tôi.",
+              "distractors": [
+                "my",
+                "me"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Her",
+                "handwriting",
+                "is",
+                "clearer",
+                "than",
+                "mine"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "His idea is different from [yours].",
+              "translation": "Ý anh ấy khác ý bạn.",
+              "distractors": [
+                "your",
+                "you"
+              ],
+              "difficulty": 2,
+              "explanation": "Sau be hoặc giới từ có thể dùng đại từ sở hữu thay cho danh từ đã biết. Cụm cần dùng là “yours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "His",
+                "idea",
+                "is",
+                "different",
+                "from",
+                "yours"
+              ]
+            }
           ]
         }
       ],
@@ -172,7 +1255,8 @@
             "it is my.",
             "it is me."
           ],
-          "explanation": "Mine đứng độc lập thay cho my umbrella."
+          "explanation": "Mine đứng độc lập thay cho my umbrella.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -181,7 +1265,8 @@
           "translation": "Áo khoác này là của tôi.",
           "prompt": "Viết lại bằng đại từ sở hữu mine.",
           "explanation": "Mine thay cho my jacket và không có danh từ sau.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -197,15 +1282,207 @@
           "pattern": "the girl’s hat; children’s books",
           "pitfall": "Không nhầm sở hữu với danh từ số nhiều.",
           "items": [
-            "This is my [sister's] room.|Đây là phòng của chị tôi.|sisters|sister",
-            "The [child's] toy is broken.|Đồ chơi của đứa trẻ bị hỏng.|child|childs",
-            "We sell [children's] shoes.|Chúng tôi bán giày trẻ em.|childrens|childrens'",
-            "That is [James's] bicycle.|Đó là xe của James.|James|Jamess",
-            "The [woman's] coat is red.|Áo của người phụ nữ màu đỏ.|womans|woman",
-            "My [father's] phone is ringing.|Điện thoại bố tôi đang reo.|fathers|father",
-            "That is my [uncle's] shop.|Đó là cửa hàng của chú tôi.|uncles|uncle",
-            "The [dog's] bowl is empty.|Bát của con chó rỗng.|dogs|dog",
-            "The [men's] changing room is upstairs.|Phòng thay đồ nam ở tầng trên.|mens|mens'"
+            {
+              "id": "r1-q1",
+              "marked": "This is my [sister's] room.",
+              "translation": "Đây là phòng của chị tôi.",
+              "distractors": [
+                "sisters",
+                "sister"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “sister's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "is",
+                "my",
+                "sister's",
+                "room"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "The [child's] toy is broken.",
+              "translation": "Đồ chơi của đứa trẻ bị hỏng.",
+              "distractors": [
+                "child",
+                "childs"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “child's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "child's",
+                "toy",
+                "is",
+                "broken"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We sell [children's] shoes.",
+              "translation": "Chúng tôi bán giày trẻ em.",
+              "distractors": [
+                "childrens",
+                "childrens'"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “children's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "That is [James's] bicycle.",
+              "translation": "Đó là xe của James.",
+              "distractors": [
+                "James",
+                "Jamess"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “James's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "The [woman's] coat is red.",
+              "translation": "Áo của người phụ nữ màu đỏ.",
+              "distractors": [
+                "womans",
+                "woman"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “woman's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "woman's",
+                "coat",
+                "is",
+                "red"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "My [father's] phone is ringing.",
+              "translation": "Điện thoại bố tôi đang reo.",
+              "distractors": [
+                "fathers",
+                "father"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “father's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "My",
+                "father's",
+                "phone",
+                "is",
+                "ringing"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "That is my [uncle's] shop.",
+              "translation": "Đó là cửa hàng của chú tôi.",
+              "distractors": [
+                "uncles",
+                "uncle"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “uncle's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "That",
+                "is",
+                "my",
+                "uncle's",
+                "shop"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "The [dog's] bowl is empty.",
+              "translation": "Bát của con chó rỗng.",
+              "distractors": [
+                "dogs",
+                "dog"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “dog's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "dog's",
+                "bowl",
+                "is",
+                "empty"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "The [men's] changing room is upstairs.",
+              "translation": "Phòng thay đồ nam ở tầng trên.",
+              "distractors": [
+                "mens",
+                "mens'"
+              ],
+              "difficulty": 1,
+              "explanation": "Thêm ’s vào danh từ số ít hoặc số nhiều bất quy tắc không tận cùng s. Cụm cần dùng là “men's”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "men's",
+                "changing",
+                "room",
+                "is",
+                "upstairs"
+              ]
+            }
           ]
         },
         {
@@ -214,15 +1491,237 @@
           "pattern": "the teachers’ room; the roof of the house",
           "pitfall": "The teacher’s là của một giáo viên; the teachers’ là của nhiều giáo viên.",
           "items": [
-            "Both teachers share the [teachers'] room.|Hai giáo viên dùng chung phòng giáo viên.|teacher's|teachers",
-            "The two boys left their bags in the [boys'] bedroom.|Hai cậu bé để túi trong phòng của họ.|boy's|boys",
-            "The [students'] exams are on the desk; all thirty students finished.|Bài thi của cả ba mươi học sinh ở trên bàn.|student's|students",
-            "The [girls'] team includes all six girls.|Đội nữ gồm cả sáu cô gái.|girl's|girls",
-            "The roof [of] the house needs repair.|Mái nhà cần sửa.|'s|to",
-            "The end [of] the film surprised me.|Phần kết phim khiến tôi bất ngờ.|'s|for",
-            "All four employees use the [employees'] entrance.|Cả bốn nhân viên dùng lối nhân viên.|employee's|employees",
-            "The pages [of] the book are yellow.|Trang sách bị vàng.|'s|to",
-            "The two sisters share the [sisters'] desk.|Hai chị em dùng chung bàn của họ.|sister's|sisters"
+            {
+              "id": "r2-q1",
+              "marked": "Both teachers share the [teachers'] room.",
+              "translation": "Hai giáo viên dùng chung phòng giáo viên.",
+              "distractors": [
+                "teacher's",
+                "teachers"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “teachers'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Both",
+                "teachers",
+                "share",
+                "the",
+                "teachers'",
+                "room"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "The two boys left their bags in the [boys'] bedroom.",
+              "translation": "Hai cậu bé để túi trong phòng của họ.",
+              "distractors": [
+                "boy's",
+                "boys"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “boys'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "two",
+                "boys",
+                "left",
+                "their",
+                "bags",
+                "in the boys' bedroom"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "The [students'] exams are on the desk; all thirty students finished.",
+              "translation": "Bài thi của cả ba mươi học sinh ở trên bàn.",
+              "distractors": [
+                "student's",
+                "students"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “students'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "students'",
+                "exams",
+                "are",
+                "on the desk; all thirty students finished"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "The [girls'] team includes all six girls.",
+              "translation": "Đội nữ gồm cả sáu cô gái.",
+              "distractors": [
+                "girl's",
+                "girls"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “girls'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "girls'",
+                "team",
+                "includes",
+                "all",
+                "six",
+                "girls"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "The roof [of] the house needs repair.",
+              "translation": "Mái nhà cần sửa.",
+              "distractors": [
+                "'s",
+                "to"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "roof",
+                "of",
+                "the",
+                "house",
+                "needs",
+                "repair"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "The end [of] the film surprised me.",
+              "translation": "Phần kết phim khiến tôi bất ngờ.",
+              "distractors": [
+                "'s",
+                "for"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "end",
+                "of",
+                "the",
+                "film",
+                "surprised",
+                "me"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "All four employees use the [employees'] entrance.",
+              "translation": "Cả bốn nhân viên dùng lối nhân viên.",
+              "distractors": [
+                "employee's",
+                "employees"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “employees'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "All",
+                "four",
+                "employees",
+                "use",
+                "the",
+                "employees'",
+                "entrance"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "The pages [of] the book are yellow.",
+              "translation": "Trang sách bị vàng.",
+              "distractors": [
+                "'s",
+                "to"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "pages",
+                "of",
+                "the",
+                "book",
+                "are",
+                "yellow"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "The two sisters share the [sisters'] desk.",
+              "translation": "Hai chị em dùng chung bàn của họ.",
+              "distractors": [
+                "sister's",
+                "sisters"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số nhiều tận cùng s chỉ thêm dấu nháy; of thường dùng cho bộ phận của vật. Cụm cần dùng là “sisters'”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "two",
+                "sisters",
+                "share",
+                "the",
+                "sisters'",
+                "desk"
+              ]
+            }
           ]
         }
       ]
@@ -239,14 +1738,175 @@
           "pattern": "They called us.",
           "pitfall": "Đừng chọn đại từ chỉ dựa vào người được nói đến; cần xem vị trí.",
           "items": [
-            "[We] visited our grandparents.|Chúng tôi thăm ông bà.|Us|Our",
-            "Please listen to [him].|Hãy nghe anh ấy.|he|his",
-            "[They] helped me move.|Họ giúp tôi chuyển nhà.|Them|Their",
-            "The manager spoke to [us].|Quản lý nói chuyện với chúng tôi.|we|our",
-            "[She] sent him a message.|Cô ấy gửi anh ấy tin nhắn.|Her|Hers",
-            "Can you wait for [me]?|Bạn đợi tôi được không?|I|my",
-            "[He] gave me a lift.|Anh ấy cho tôi đi nhờ.|Him|His",
-            "The letter is addressed to [them].|Lá thư đề tên họ.|they|their"
+            {
+              "id": "r1-q1",
+              "marked": "[We] visited our grandparents.",
+              "translation": "Chúng tôi thăm ông bà.",
+              "distractors": [
+                "Us",
+                "Our"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “We”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "Please listen to [him].",
+              "translation": "Hãy nghe anh ấy.",
+              "distractors": [
+                "he",
+                "his"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “him”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[They] helped me move.",
+              "translation": "Họ giúp tôi chuyển nhà.",
+              "distractors": [
+                "Them",
+                "Their"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “They”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "The manager spoke to [us].",
+              "translation": "Quản lý nói chuyện với chúng tôi.",
+              "distractors": [
+                "we",
+                "our"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “us”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "manager",
+                "spoke",
+                "to",
+                "us"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[She] sent him a message.",
+              "translation": "Cô ấy gửi anh ấy tin nhắn.",
+              "distractors": [
+                "Her",
+                "Hers"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “She”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "sent",
+                "him",
+                "a",
+                "message"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "Can you wait for [me]?",
+              "translation": "Bạn đợi tôi được không?",
+              "distractors": [
+                "I",
+                "my"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “me”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Can",
+                "you",
+                "wait",
+                "for",
+                "me"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[He] gave me a lift.",
+              "translation": "Anh ấy cho tôi đi nhờ.",
+              "distractors": [
+                "Him",
+                "His"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “He”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "gave",
+                "me",
+                "a",
+                "lift"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "The letter is addressed to [them].",
+              "translation": "Lá thư đề tên họ.",
+              "distractors": [
+                "they",
+                "their"
+              ],
+              "difficulty": 1,
+              "explanation": "Chủ ngữ thực hiện hành động; tân ngữ nhận hành động hoặc đi sau giới từ. Cụm cần dùng là “them”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "letter",
+                "is",
+                "addressed",
+                "to",
+                "them"
+              ]
+            }
           ]
         },
         {
@@ -255,16 +1915,236 @@
           "pattern": "their desk; the desk is theirs",
           "pitfall": "Đại từ sở hữu không có dấu nháy.",
           "items": [
-            "We have finished [our] project.|Chúng tôi đã xong dự án của mình.|ours|us",
-            "This laptop belongs to me. It is [mine].|Máy tính này là của tôi.|my|me",
-            "She is looking for [her] wallet.|Cô ấy đang tìm ví của mình.|hers|she",
-            "These gloves belong to you. They are [yours].|Những chiếc găng này của bạn.|your|you",
-            "The cat is cleaning [its] paws.|Con mèo đang liếm chân nó.|it's|it",
-            "Their apartment is above [ours].|Căn hộ họ ở trên căn hộ chúng tôi.|our|us",
-            "This suitcase is [mine]; my name is on it.|Va li này của tôi; tên tôi ở trên.|my|me",
-            "She put on [her] glasses.|Cô ấy đeo kính của mình.|hers|she",
-            "Our garden is smaller than [theirs].|Vườn chúng tôi nhỏ hơn vườn họ.|their|them",
-            "The rabbit hurt [its] leg.|Thỏ bị đau chân.|it's|it"
+            {
+              "id": "r2-q1",
+              "marked": "We have finished [our] project.",
+              "translation": "Chúng tôi đã xong dự án của mình.",
+              "distractors": [
+                "ours",
+                "us"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “our”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "have",
+                "finished",
+                "our",
+                "project"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "This laptop belongs to me. It is [mine].",
+              "translation": "Máy tính này là của tôi.",
+              "distractors": [
+                "my",
+                "me"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "She is looking for [her] wallet.",
+              "translation": "Cô ấy đang tìm ví của mình.",
+              "distractors": [
+                "hers",
+                "she"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "is",
+                "looking",
+                "for",
+                "her",
+                "wallet"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "These gloves belong to you. They are [yours].",
+              "translation": "Những chiếc găng này của bạn.",
+              "distractors": [
+                "your",
+                "you"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “yours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "The cat is cleaning [its] paws.",
+              "translation": "Con mèo đang liếm chân nó.",
+              "distractors": [
+                "it's",
+                "it"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “its”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "cat",
+                "is",
+                "cleaning",
+                "its",
+                "paws"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Their apartment is above [ours].",
+              "translation": "Căn hộ họ ở trên căn hộ chúng tôi.",
+              "distractors": [
+                "our",
+                "us"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “ours”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Their",
+                "apartment",
+                "is",
+                "above",
+                "ours"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "This suitcase is [mine]; my name is on it.",
+              "translation": "Va li này của tôi; tên tôi ở trên.",
+              "distractors": [
+                "my",
+                "me"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “mine”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "suitcase",
+                "is",
+                "mine;",
+                "my",
+                "name",
+                "is",
+                "on it"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "She put on [her] glasses.",
+              "translation": "Cô ấy đeo kính của mình.",
+              "distractors": [
+                "hers",
+                "she"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “her”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "put",
+                "on",
+                "her",
+                "glasses"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "Our garden is smaller than [theirs].",
+              "translation": "Vườn chúng tôi nhỏ hơn vườn họ.",
+              "distractors": [
+                "their",
+                "them"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “theirs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Our",
+                "garden",
+                "is",
+                "smaller",
+                "than",
+                "theirs"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "The rabbit hurt [its] leg.",
+              "translation": "Thỏ bị đau chân.",
+              "distractors": [
+                "it's",
+                "it"
+              ],
+              "difficulty": 2,
+              "explanation": "Có danh từ phía sau dùng my/your/their; đứng độc lập dùng mine/yours/theirs. Cụm cần dùng là “its”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "rabbit",
+                "hurt",
+                "its",
+                "leg"
+              ]
+            }
           ]
         }
       ],

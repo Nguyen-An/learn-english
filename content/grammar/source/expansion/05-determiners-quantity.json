@@ -21,15 +21,398 @@
           "pattern": "this book; that house",
           "pitfall": "This và that đi với danh từ số ít.",
           "items": [
-            "[This] cup here in my hand is hot.|Cốc này trong tay tôi đang nóng.|These|Those",
-            "[That] tower over there is very tall.|Tòa tháp kia rất cao.|Those|These",
-            "Is [this] your phone here on my desk?|Điện thoại này trên bàn tôi là của bạn à?|these|those",
-            "Look at [that] bird over there.|Nhìn con chim kia kìa.|those|these",
-            "[This] chair beside me is free.|Ghế này cạnh tôi còn trống.|These|Those",
-            "[That] boat far away looks tiny.|Con thuyền xa kia trông nhỏ xíu.|Those|These",
-            "[This] ring here on my finger is silver.|Nhẫn trên ngón tay tôi bằng bạc.|These|Those",
-            "[That] hill far away is green.|Đồi xa kia xanh.|Those|These",
-            "[This] cake beside me smells good.|Bánh cạnh tôi thơm.|These|Those"
+            {
+              "id": "r1-q1",
+              "marked": "[This] cup here in my hand is hot.",
+              "translation": "Cốc này trong tay tôi đang nóng.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "This",
+                "cup",
+                "here",
+                "in my hand is hot"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[That] tower over there is very tall.",
+              "translation": "Tòa tháp kia rất cao.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "That",
+                "tower",
+                "over",
+                "there",
+                "is",
+                "very",
+                "tall"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q3",
+              "marked": "Is [this] your phone here on my desk?",
+              "translation": "Điện thoại này trên bàn tôi là của bạn à?",
+              "distractors": [
+                "that",
+                "these",
+                "those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Is",
+                "this",
+                "your",
+                "phone",
+                "here",
+                "on my desk"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q4",
+              "marked": "Look at [that] bird over there.",
+              "translation": "Nhìn con chim kia kìa.",
+              "distractors": [
+                "this",
+                "these",
+                "those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Look",
+                "at",
+                "that",
+                "bird",
+                "over",
+                "there"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[This] chair beside me is free.",
+              "translation": "Ghế này cạnh tôi còn trống.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "This",
+                "chair",
+                "beside",
+                "me",
+                "is",
+                "free"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[That] boat far away looks tiny.",
+              "translation": "Con thuyền xa kia trông nhỏ xíu.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "That",
+                "boat",
+                "far",
+                "away",
+                "looks",
+                "tiny"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[This] ring here on my finger is silver.",
+              "translation": "Nhẫn trên ngón tay tôi bằng bạc.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "This",
+                "ring",
+                "here",
+                "on my finger is silver"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[That] hill far away is green.",
+              "translation": "Đồi xa kia xanh.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "That",
+                "hill",
+                "far",
+                "away",
+                "is",
+                "green"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r1-q9",
+              "marked": "[This] cake beside me smells good.",
+              "translation": "Bánh cạnh tôi thơm.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "This",
+                "cake",
+                "beside",
+                "me",
+                "smells",
+                "good"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "review-1",
+              "marked": "[This] form here on my clipboard needs signing.",
+              "translation": "Tờ mẫu này trên bảng kẹp của tôi cần ký.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-2",
+              "marked": "[That] crane on the far side of the harbour is moving.",
+              "translation": "Cần cẩu ở bờ xa kia đang hoạt động.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-5",
+              "marked": "[This] device beside the keyboard is a scanner.",
+              "translation": "Thiết bị cạnh bàn phím này là máy quét.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-6",
+              "marked": "[That] sign at the far end of the corridor says Exit.",
+              "translation": "Biển cuối hành lang xa kia ghi Lối ra.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-9",
+              "marked": "Is [this] card here in my hand yours?",
+              "translation": "Thẻ trong tay tôi là của bạn à?",
+              "distractors": [
+                "that",
+                "these",
+                "those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-10",
+              "marked": "[That] balcony on the opposite building is empty.",
+              "translation": "Ban công tòa đối diện kia trống.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-13",
+              "marked": "Please take [this] leaflet I am handing you.",
+              "translation": "Hãy nhận tờ rơi tôi đang đưa bạn.",
+              "distractors": [
+                "that",
+                "these",
+                "those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-14",
+              "marked": "[That] ship far out at sea is a ferry.",
+              "translation": "Tàu xa ngoài biển kia là phà.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-17",
+              "marked": "[This] parcel beside my chair is for reception.",
+              "translation": "Bưu kiện cạnh ghế tôi dành cho lễ tân.",
+              "distractors": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-18",
+              "marked": "[That] statue at the far end of the garden is new.",
+              "translation": "Tượng ở cuối vườn xa kia mới.",
+              "distractors": [
+                "This",
+                "These",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         },
         {
@@ -38,15 +421,373 @@
           "pattern": "these shoes; those trees",
           "pitfall": "These/those thường đi với are thay vì is.",
           "items": [
-            "[These] shoes here are mine.|Những đôi giày này ở đây là của tôi.|This|That",
-            "[Those] mountains in the distance are snowy.|Những ngọn núi xa kia có tuyết.|That|This",
-            "Are [these] keys in my hand yours?|Những chìa khóa trong tay tôi là của bạn à?|this|that",
-            "[Those] people across the street are waiting.|Những người bên kia đường đang đợi.|That|This",
-            "[These] flowers beside you smell lovely.|Những bông hoa cạnh bạn thơm quá.|This|That",
-            "[Those] stars far above us are bright.|Những ngôi sao xa phía trên rất sáng.|That|This",
-            "[Those] boats across the bay are fishing boats.|Thuyền phía bên kia vịnh là thuyền cá.|That|This",
-            "[These] plates in front of us are clean.|Đĩa trước mặt chúng tôi sạch.|This|That",
-            "[Those] birds on the distant roof are pigeons.|Chim trên mái xa kia là bồ câu.|That|This"
+            {
+              "id": "r2-q1",
+              "marked": "[These] shoes here are mine.",
+              "translation": "Những đôi giày này ở đây là của tôi.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "These",
+                "shoes",
+                "here",
+                "are",
+                "mine"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[Those] mountains in the distance are snowy.",
+              "translation": "Những ngọn núi xa kia có tuyết.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Those",
+                "mountains",
+                "in",
+                "the",
+                "distance",
+                "are",
+                "snowy"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Are [these] keys in my hand yours?",
+              "translation": "Những chìa khóa trong tay tôi là của bạn à?",
+              "distractors": [
+                "this",
+                "that",
+                "those"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Are",
+                "these",
+                "keys",
+                "in my hand yours"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q4",
+              "marked": "[Those] people across the street are waiting.",
+              "translation": "Những người bên kia đường đang đợi.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Those",
+                "people",
+                "across",
+                "the",
+                "street",
+                "are",
+                "waiting"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[These] flowers beside you smell lovely.",
+              "translation": "Những bông hoa cạnh bạn thơm quá.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "These",
+                "flowers",
+                "beside",
+                "you",
+                "smell",
+                "lovely"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[Those] stars far above us are bright.",
+              "translation": "Những ngôi sao xa phía trên rất sáng.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Those",
+                "stars",
+                "far",
+                "above",
+                "us",
+                "are",
+                "bright"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q7",
+              "marked": "[Those] boats across the bay are fishing boats.",
+              "translation": "Thuyền phía bên kia vịnh là thuyền cá.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Those",
+                "boats",
+                "across",
+                "the",
+                "bay",
+                "are",
+                "fishing",
+                "boats"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q8",
+              "marked": "[These] plates in front of us are clean.",
+              "translation": "Đĩa trước mặt chúng tôi sạch.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "These",
+                "plates",
+                "in",
+                "front",
+                "of",
+                "us",
+                "are",
+                "clean"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "r2-q9",
+              "marked": "[Those] birds on the distant roof are pigeons.",
+              "translation": "Chim trên mái xa kia là bồ câu.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "difficulty": 2,
+              "explanation": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Those",
+                "birds",
+                "on",
+                "the",
+                "distant",
+                "roof",
+                "are",
+                "pigeons"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa."
+            },
+            {
+              "id": "review-3",
+              "marked": "Please scan [these] receipts here in my hand.",
+              "translation": "Hãy quét các biên lai trong tay tôi.",
+              "distractors": [
+                "this",
+                "that",
+                "those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-4",
+              "marked": "Can you see [those] flags across the field?",
+              "translation": "Bạn thấy những lá cờ bên kia sân không?",
+              "distractors": [
+                "this",
+                "that",
+                "these"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-7",
+              "marked": "[These] samples in front of us are free.",
+              "translation": "Mẫu ngay trước chúng ta miễn phí.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-8",
+              "marked": "[Those] boxes across the warehouse belong to dispatch.",
+              "translation": "Hộp bên kia nhà kho thuộc bộ phận gửi hàng.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-11",
+              "marked": "[These] cups next to my elbow are clean.",
+              "translation": "Cốc sát khuỷu tay tôi sạch.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-12",
+              "marked": "[Those] windows on the distant tower are open.",
+              "translation": "Cửa sổ trên tháp xa kia mở.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-15",
+              "marked": "[These] documents here on my lap are confidential.",
+              "translation": "Tài liệu trên đùi tôi là bảo mật.",
+              "distractors": [
+                "This",
+                "That",
+                "Those"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-16",
+              "marked": "[Those] buses across the square go to the airport.",
+              "translation": "Xe buýt bên kia quảng trường đi sân bay.",
+              "distractors": [
+                "This",
+                "That",
+                "These"
+              ],
+              "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+              "explanation": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         }
       ],
@@ -58,7 +799,8 @@
           "translation": "Những quả táo này tươi.",
           "prompt": "Đổi sang số nhiều, giữ nghĩa ở gần.",
           "explanation": "This → these; apple → apples; is → are.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 1
         }
       ]
     },
@@ -74,17 +816,294 @@
           "pattern": "some apples; not any milk",
           "pitfall": "Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
           "items": [
-            "We have [some] bread for breakfast.|Chúng tôi có ít bánh mì ăn sáng.|a|an",
-            "There isn't [any] milk left.|Không còn chút sữa nào.|a|an",
-            "She bought [some] oranges.|Cô ấy mua vài quả cam.|a|an",
-            "I don't have [any] questions.|Tôi không có câu hỏi nào.|a|an",
-            "There are [some] towels in the cupboard.|Có vài khăn trong tủ.|a|an",
-            "He didn't make [any] mistakes.|Anh ấy không mắc lỗi nào.|a|an",
-            "There aren't [any] clean cups left.|Không còn cốc sạch nào.|a|an",
-            "We need [some] fresh vegetables.|Chúng tôi cần ít rau tươi.|a|an",
-            "I didn't receive [any] messages.|Tôi không nhận tin nhắn nào.|a|an",
-            "There is [some] cheese in the fridge.|Có ít phô mai trong tủ lạnh.|a|an",
-            "They haven't got [any] spare batteries.|Họ không có pin dự phòng nào.|a|an"
+            {
+              "id": "review-1",
+              "marked": "We have [some] bread left.",
+              "translation": "Chúng tôi còn một ít bánh mì.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Khẳng định có một lượng bánh mì, không phải lựa chọn tùy ý.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-2",
+              "marked": "There isn't [any] juice in the bottle.",
+              "translation": "Không còn chút nước ép nào trong chai.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định hoàn toàn lượng nước ép.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-6",
+              "marked": "We didn't find [any] empty seats.",
+              "translation": "Chúng tôi không tìm được chỗ trống nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Người nói xác nhận không tìm thấy dù chỉ một chỗ.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-7",
+              "marked": "She has [some] useful suggestions.",
+              "translation": "Cô ấy có vài gợi ý hữu ích.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Khẳng định tồn tại một số gợi ý cụ thể.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-8",
+              "marked": "There aren't [any] clean towels left.",
+              "translation": "Không còn khăn sạch nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Thông báo không còn khăn sạch.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-12",
+              "marked": "We haven't ordered [any] new furniture.",
+              "translation": "Chúng tôi chưa đặt nội thất mới nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định việc đặt mua bất kỳ món nội thất mới nào.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-13",
+              "marked": "They bought [some] batteries for the microphones.",
+              "translation": "Họ mua vài pin cho micro.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Khẳng định một lượng pin đã được mua.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-14",
+              "marked": "I don't need [any] help with this task.",
+              "translation": "Tôi không cần chút trợ giúp nào cho việc này.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Người nói phủ định hoàn toàn nhu cầu trợ giúp.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-18",
+              "marked": "There wasn't [any] damage after the storm.",
+              "translation": "Không có thiệt hại nào sau bão.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định hoàn toàn thiệt hại.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-19",
+              "marked": "We have [some] spare chairs in storage.",
+              "translation": "Chúng tôi có vài ghế dự phòng trong kho.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Xác nhận tồn tại ghế dự phòng để sử dụng.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-20",
+              "marked": "The printer hasn't produced [any] copies yet.",
+              "translation": "Máy in chưa in ra bản nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Chưa có dù một bản in.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-24",
+              "marked": "We couldn't hear [any] announcements from outside.",
+              "translation": "Chúng tôi không nghe được thông báo nào từ bên ngoài.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định khả năng nghe được dù một thông báo.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-25",
+              "marked": "She left [some] notes beside the phone.",
+              "translation": "Cô ấy để lại vài ghi chú cạnh điện thoại.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Khẳng định một số ghi chú đã được để lại.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-26",
+              "marked": "There isn't [any] room for another desk.",
+              "translation": "Không còn chút chỗ nào cho bàn nữa.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Room ở đây là không gian và bị phủ định hoàn toàn.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-30",
+              "marked": "They didn't leave [any] instructions for us.",
+              "translation": "Họ không để lại chỉ dẫn nào cho chúng tôi.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Không có dù một chỉ dẫn được để lại.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-31",
+              "marked": "We received [some] positive feedback.",
+              "translation": "Chúng tôi nhận được một ít phản hồi tích cực.",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Khẳng định đã nhận được phản hồi tích cực.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-32",
+              "marked": "I haven't made [any] travel arrangements yet.",
+              "translation": "Tôi chưa sắp xếp chuyến đi nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định mọi sắp xếp đến hiện tại.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-36",
+              "marked": "We didn't spend [any] money on delivery.",
+              "translation": "Chúng tôi không tốn chút tiền giao hàng nào.",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Phủ định hoàn toàn chi phí giao hàng.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         },
         {
@@ -93,13 +1112,294 @@
           "pattern": "Do you have any ...? Would you like some ...?",
           "pitfall": "Some không bị cấm trong mọi câu hỏi.",
           "items": [
-            "Do you have [any] questions at all?|Bạn có bất kỳ câu hỏi nào không?|a|an",
-            "Would you like [some] tea?|Bạn uống chút trà nhé?|a|an",
-            "Could I have [some] water, please?|Cho tôi xin chút nước được không?|a|an",
-            "Are there [any] shops open at all?|Có bất kỳ cửa hàng nào còn mở không?|a|an",
-            "Would you like [some] biscuits with your coffee?|Bạn dùng ít bánh quy với cà phê nhé?|a|an",
-            "Can I have [some] more rice, please?|Cho tôi xin thêm ít cơm nhé?|a|an",
-            "Can I have [some] orange juice, please?|Cho tôi xin ít nước cam nhé?|a|an"
+            {
+              "id": "review-3",
+              "marked": "Did you receive [any] messages at all?",
+              "translation": "Bạn có nhận được bất kỳ tin nhắn nào không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Câu hỏi trung lập, người hỏi chưa biết có tin nhắn hay không.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-4",
+              "marked": "Would you like [some] tea?",
+              "translation": "Bạn dùng chút trà nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Chọn cách dùng thông thường khi chủ nhà chủ động mời trà và mong khách nhận lời.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-5",
+              "marked": "Could I have [some] soup, please?",
+              "translation": "Cho tôi xin chút súp nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Chọn cách nói thông thường khi xin một phần súp mà người nói mong được phục vụ.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-9",
+              "marked": "Are there [any] tickets available at all?",
+              "translation": "Còn bất kỳ vé nào không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Hỏi trung lập về sự tồn tại của vé, chưa biết kết quả.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-10",
+              "marked": "Would you like [some] more rice?",
+              "translation": "Bạn dùng thêm chút cơm nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Người phục vụ đang mời thêm cơm; chọn mẫu lời mời thông thường.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-11",
+              "marked": "Can I borrow [some] paper, please?",
+              "translation": "Cho tôi xin ít giấy nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Người nói đề nghị được cho một lượng giấy, không hỏi chọn bất kỳ loại nào.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-15",
+              "marked": "Do you have [any] questions at all?",
+              "translation": "Bạn có bất kỳ câu hỏi nào không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Hỏi trung lập xem có câu hỏi hay không.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-16",
+              "marked": "Would you like [some] biscuits with your coffee?",
+              "translation": "Bạn dùng ít bánh quy với cà phê nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Lời mời thông thường từ chủ nhà, không phải hỏi về khả năng có bánh.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-17",
+              "marked": "Could you lend me [some] change for the machine?",
+              "translation": "Bạn cho tôi mượn ít tiền lẻ dùng máy nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Lời nhờ người nghe cung cấp một lượng tiền lẻ.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-21",
+              "marked": "Are there [any] lockers available at all?",
+              "translation": "Còn bất kỳ tủ đồ nào không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Người hỏi chưa biết có tủ còn trống.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-22",
+              "marked": "Would you like [some] fruit after lunch?",
+              "translation": "Bạn dùng ít trái cây sau bữa trưa nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Chọn mẫu lời mời thân thiện thông thường.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-23",
+              "marked": "May I have [some] information about the course?",
+              "translation": "Cho tôi xin ít thông tin khóa học nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Đề nghị cung cấp thông tin, với mong đợi được đáp ứng.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-27",
+              "marked": "Has the supplier sent [any] updates at all?",
+              "translation": "Nhà cung cấp có gửi cập nhật nào không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Câu hỏi trung lập, chưa biết đã có cập nhật.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-28",
+              "marked": "Would you like [some] help with those boxes?",
+              "translation": "Bạn có muốn tôi giúp mang mấy hộp đó không?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Người nói chủ động đề nghị giúp; chọn cách nói thông thường.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-29",
+              "marked": "Could I have [some] extra time to finish?",
+              "translation": "Cho tôi xin thêm ít thời gian để hoàn thành nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Đề nghị được cấp thêm một lượng thời gian.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-33",
+              "marked": "Is there [any] parking nearby at all?",
+              "translation": "Có bất kỳ chỗ đỗ xe nào gần đây không?",
+              "distractors": [
+                "some",
+                "no"
+              ],
+              "contextVi": "Người hỏi chưa biết nơi đó có chỗ đỗ hay không.",
+              "explanation": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-34",
+              "marked": "Would you like [some] coffee while you wait?",
+              "translation": "Bạn dùng chút cà phê trong lúc đợi nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Chọn lời mời đồ uống thông thường.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-35",
+              "marked": "Can I have [some] fresh towels, please?",
+              "translation": "Cho tôi xin vài khăn sạch nhé?",
+              "distractors": [
+                "any",
+                "no"
+              ],
+              "contextVi": "Lời yêu cầu được cung cấp khăn với mong đợi người nghe đáp ứng.",
+              "explanation": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         }
       ],
@@ -116,7 +1416,8 @@
             "A bread, please.",
             "An bread, please."
           ],
-          "explanation": "Bread không đếm được trong nghĩa này; dùng some bread."
+          "explanation": "Bread không đếm được trong nghĩa này; dùng some bread.",
+          "rule": 1
         }
       ]
     },
@@ -132,15 +1433,227 @@
           "pattern": "many books; much time",
           "pitfall": "Không dùng many money hoặc much people.",
           "items": [
-            "How [many] emails did you send?|Bạn gửi bao nhiêu email?|much|a",
-            "How [much] money do we need?|Chúng ta cần bao nhiêu tiền?|many|an",
-            "There aren't [many] buses at night.|Ban đêm không có nhiều xe buýt.|much|a",
-            "I don't have [much] time.|Tôi không có nhiều thời gian.|many|an",
-            "How [many] chairs are missing?|Thiếu bao nhiêu chiếc ghế?|much|a",
-            "How [much] sugar do you want?|Bạn muốn bao nhiêu đường?|many|an",
-            "How [many] floors does the building have?|Tòa nhà có bao nhiêu tầng?|much|a",
-            "There isn't [much] space in the car.|Trong xe không có nhiều chỗ.|many|an",
-            "How [much] petrol is left?|Còn bao nhiêu xăng?|many|a"
+            {
+              "id": "r1-q1",
+              "marked": "How [many] emails did you send?",
+              "translation": "Bạn gửi bao nhiêu email?",
+              "distractors": [
+                "much",
+                "a"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "emails",
+                "did",
+                "you",
+                "send"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "How [much] money do we need?",
+              "translation": "Chúng ta cần bao nhiêu tiền?",
+              "distractors": [
+                "many",
+                "an"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "money",
+                "do",
+                "we",
+                "need"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "There aren't [many] buses at night.",
+              "translation": "Ban đêm không có nhiều xe buýt.",
+              "distractors": [
+                "much",
+                "a"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "aren't",
+                "many",
+                "buses",
+                "at night"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "I don't have [much] time.",
+              "translation": "Tôi không có nhiều thời gian.",
+              "distractors": [
+                "many",
+                "an"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "don't",
+                "have",
+                "much",
+                "time"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "How [many] chairs are missing?",
+              "translation": "Thiếu bao nhiêu chiếc ghế?",
+              "distractors": [
+                "much",
+                "a"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "chairs",
+                "are",
+                "missing"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "How [much] sugar do you want?",
+              "translation": "Bạn muốn bao nhiêu đường?",
+              "distractors": [
+                "many",
+                "an"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "sugar",
+                "do",
+                "you",
+                "want"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "How [many] floors does the building have?",
+              "translation": "Tòa nhà có bao nhiêu tầng?",
+              "distractors": [
+                "much",
+                "a"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "floors",
+                "does",
+                "the",
+                "building",
+                "have"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "There isn't [much] space in the car.",
+              "translation": "Trong xe không có nhiều chỗ.",
+              "distractors": [
+                "many",
+                "an"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "isn't",
+                "much",
+                "space",
+                "in the car"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "How [much] petrol is left?",
+              "translation": "Còn bao nhiêu xăng?",
+              "distractors": [
+                "many",
+                "a"
+              ],
+              "difficulty": 1,
+              "explanation": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "petrol",
+                "is",
+                "left"
+              ]
+            }
           ]
         },
         {
@@ -149,15 +1662,233 @@
           "pattern": "a lot of people; lots of water",
           "pitfall": "Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
           "items": [
-            "She has a lot [of] friends.|Cô ấy có nhiều bạn.|to|for",
-            "We drank lots [of] water.|Chúng tôi uống nhiều nước.|to|at",
-            "There [are] a lot of cars outside.|Có nhiều xe bên ngoài.|is|am",
-            "There [is] a lot of traffic today.|Hôm nay giao thông đông đúc.|are|am",
-            "He reads [a lot of] books.|Anh ấy đọc nhiều sách.|much|a",
-            "We need [a lot of] patience.|Chúng ta cần nhiều kiên nhẫn.|many|an",
-            "We spent lots [of] money on repairs.|Chúng tôi tốn nhiều tiền sửa chữa.|to|for",
-            "There [are] lots of stars tonight.|Tối nay có nhiều sao.|is|am",
-            "There [is] a lot of noise outside.|Có nhiều tiếng ồn bên ngoài.|are|am"
+            {
+              "id": "r2-q1",
+              "marked": "She has a lot [of] friends.",
+              "translation": "Cô ấy có nhiều bạn.",
+              "distractors": [
+                "to",
+                "for"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "has",
+                "a",
+                "lot",
+                "of",
+                "friends"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "We drank lots [of] water.",
+              "translation": "Chúng tôi uống nhiều nước.",
+              "distractors": [
+                "to",
+                "at"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "drank",
+                "lots",
+                "of",
+                "water"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "There [are] a lot of cars outside.",
+              "translation": "Có nhiều xe bên ngoài.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "a",
+                "lot",
+                "of",
+                "cars",
+                "outside"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "There [is] a lot of traffic today.",
+              "translation": "Hôm nay giao thông đông đúc.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "lot",
+                "of",
+                "traffic",
+                "today"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "He reads [a lot of] books.",
+              "translation": "Anh ấy đọc nhiều sách.",
+              "distractors": [
+                "much",
+                "a"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "reads",
+                "a",
+                "lot",
+                "of",
+                "books"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "We need [a lot of] patience.",
+              "translation": "Chúng ta cần nhiều kiên nhẫn.",
+              "distractors": [
+                "many",
+                "an"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "need",
+                "a",
+                "lot",
+                "of",
+                "patience"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "We spent lots [of] money on repairs.",
+              "translation": "Chúng tôi tốn nhiều tiền sửa chữa.",
+              "distractors": [
+                "to",
+                "for"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "spent",
+                "lots",
+                "of",
+                "money",
+                "on repairs"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "There [are] lots of stars tonight.",
+              "translation": "Tối nay có nhiều sao.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "lots",
+                "of",
+                "stars",
+                "tonight"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "There [is] a lot of noise outside.",
+              "translation": "Có nhiều tiếng ồn bên ngoài.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "lot",
+                "of",
+                "noise",
+                "outside"
+              ]
+            }
           ]
         }
       ],
@@ -171,7 +1902,8 @@
             "How much tickets do you need?",
             "How many ticket do you need?"
           ],
-          "explanation": "Tickets đếm được số nhiều; có thể lược danh từ đã rõ sau how many."
+          "explanation": "Tickets đếm được số nhiều; có thể lược danh từ đã rõ sau how many.",
+          "rule": 0
         }
       ]
     },
@@ -179,7 +1911,7 @@
       "id": "few-little",
       "title": "A few, a little, few, little",
       "englishTitle": "Small quantities",
-      "description": "Phân biệt một ít đủ dùng và rất ít gần như không có.",
+      "description": "Phân biệt lượng ít và sắc thái vẫn có một ít hoặc nhấn mạnh sự thiếu hụt.",
       "rules": [
         {
           "title": "A few và a little",
@@ -187,16 +1919,420 @@
           "pattern": "a few eggs; a little milk",
           "pitfall": "A few không đi với danh từ chỉ chất như milk.",
           "items": [
-            "We have [a few] eggs left.|Chúng tôi còn vài quả trứng.|a little|much",
-            "Add [a little] salt.|Thêm một ít muối.|a few|many",
-            "I have [a few] ideas.|Tôi có vài ý tưởng.|a little|much",
-            "We need [a little] help.|Chúng tôi cần một ít trợ giúp.|a few|many",
-            "She invited [a few] neighbours.|Cô ấy mời vài hàng xóm.|a little|much",
-            "Take [a little] water with you.|Mang theo chút nước.|a few|many",
-            "We packed [a few] snacks for the walk.|Chúng tôi mang vài món ăn nhẹ để đi bộ.|a little|much",
-            "Could you lend me [a little] money?|Bạn cho tôi mượn ít tiền được không?|a few|many",
-            "Add [a few] drops of lemon juice.|Thêm vài giọt nước chanh.|a little|much",
-            "There is [a little] paint left in the tin.|Còn ít sơn trong lon.|a few|many"
+            {
+              "id": "r1-q1",
+              "marked": "We have [a few] eggs left.",
+              "translation": "Chúng tôi còn vài quả trứng.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "We",
+                "have",
+                "a",
+                "few",
+                "eggs",
+                "left"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q2",
+              "marked": "Add [a little] salt.",
+              "translation": "Thêm một ít muối.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q3",
+              "marked": "I have [a few] ideas.",
+              "translation": "Tôi có vài ý tưởng.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "I",
+                "have",
+                "a",
+                "few",
+                "ideas"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q4",
+              "marked": "We need [a little] help.",
+              "translation": "Chúng tôi cần một ít trợ giúp.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "We",
+                "need",
+                "a",
+                "little",
+                "help"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q5",
+              "marked": "She invited [a few] neighbours.",
+              "translation": "Cô ấy mời vài hàng xóm.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "She",
+                "invited",
+                "a",
+                "few",
+                "neighbours"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q6",
+              "marked": "Take [a little] water with you.",
+              "translation": "Mang theo chút nước.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Take",
+                "a",
+                "little",
+                "water",
+                "with",
+                "you"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q7",
+              "marked": "We packed [a few] snacks for the walk.",
+              "translation": "Chúng tôi mang vài món ăn nhẹ để đi bộ.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "We",
+                "packed",
+                "a",
+                "few",
+                "snacks",
+                "for",
+                "the",
+                "walk"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q8",
+              "marked": "Could you lend me [a little] money?",
+              "translation": "Bạn cho tôi mượn ít tiền được không?",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Could",
+                "you",
+                "lend",
+                "me",
+                "a",
+                "little",
+                "money"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q9",
+              "marked": "Add [a few] drops of lemon juice.",
+              "translation": "Thêm vài giọt nước chanh.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Add",
+                "a",
+                "few",
+                "drops",
+                "of",
+                "lemon",
+                "juice"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "r1-q10",
+              "marked": "There is [a little] paint left in the tin.",
+              "translation": "Còn ít sơn trong lon.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "difficulty": 1,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "little",
+                "paint",
+                "left",
+                "in the tin"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ."
+            },
+            {
+              "id": "review-1",
+              "marked": "There are [a few] seats left, so we can still book together.",
+              "translation": "Còn vài chỗ nên chúng ta vẫn đặt cùng nhau được.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-2",
+              "marked": "We have [a little] time before the visitor arrives, so I can show you the office.",
+              "translation": "Còn chút thời gian trước khi khách đến nên tôi có thể dẫn bạn xem văn phòng.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-5",
+              "marked": "There are [a few] alternatives worth considering.",
+              "translation": "Vẫn có vài phương án đáng xem xét.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-6",
+              "marked": "There is [a little] space in the van for your bag.",
+              "translation": "Trong xe vẫn còn một ít chỗ cho túi bạn.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-9",
+              "marked": "I printed [a few] copies for the visitors who forgot theirs.",
+              "translation": "Tôi in vài bản cho khách quên mang tài liệu.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-10",
+              "marked": "We have [a little] money available for refreshments.",
+              "translation": "Chúng tôi vẫn có chút tiền để mua đồ ăn nhẹ.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-13",
+              "marked": "There are [a few] opportunities for staff to join the pilot.",
+              "translation": "Vẫn có vài cơ hội cho nhân viên tham gia thử nghiệm.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-14",
+              "marked": "There is [a little] water in the jug if you are thirsty.",
+              "translation": "Trong bình vẫn có một ít nước nếu bạn khát.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-17",
+              "marked": "We have [a few] tools that may help with the repair.",
+              "translation": "Chúng tôi có vài dụng cụ có thể giúp sửa chữa.",
+              "distractors": [
+                "few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-18",
+              "marked": "She has [a little] experience with the system and can handle basic requests.",
+              "translation": "Cô ấy có chút kinh nghiệm hệ thống và xử lý được yêu cầu cơ bản.",
+              "distractors": [
+                "few",
+                "a few",
+                "little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         },
         {
@@ -205,14 +2341,356 @@
           "pattern": "few opportunities; little hope",
           "pitfall": "Few dùng với số nhiều; little dùng với không đếm được.",
           "items": [
-            "There are [few] jobs here, so finding work is hard.|Ở đây ít việc nên tìm việc rất khó.|little|much",
-            "We have [little] time, so hurry.|Chúng ta có ít thời gian nên hãy nhanh lên.|few|many",
-            "He has [few] friends and feels lonely.|Anh ấy có ít bạn và thấy cô đơn.|little|much",
-            "There is [little] food, so we may go hungry.|Có ít thức ăn nên chúng ta có thể đói.|few|many",
-            "There were [few] visitors because of the storm.|Có ít khách vì bão.|little|much",
-            "She has [little] energy after the long trip.|Cô ấy còn ít sức sau chuyến đi dài.|few|many",
-            "There are [few] customers today, so sales are poor.|Hôm nay ít khách nên bán kém.|little|much",
-            "He has [little] experience, so he needs training.|Anh ấy ít kinh nghiệm nên cần đào tạo.|few|many"
+            {
+              "id": "r2-q1",
+              "marked": "There are [few] jobs here, so finding work is hard.",
+              "translation": "Ở đây ít việc nên tìm việc rất khó.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "few",
+                "jobs",
+                "here,",
+                "so",
+                "finding",
+                "work",
+                "is",
+                "hard"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q2",
+              "marked": "We have [little] time, so hurry.",
+              "translation": "Chúng ta có ít thời gian nên hãy nhanh lên.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "We",
+                "have",
+                "little",
+                "time,",
+                "so",
+                "hurry"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q3",
+              "marked": "He has [few] friends and feels lonely.",
+              "translation": "Anh ấy có ít bạn và thấy cô đơn.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "He",
+                "has",
+                "few",
+                "friends",
+                "and",
+                "feels",
+                "lonely"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q4",
+              "marked": "There is [little] food, so we may go hungry.",
+              "translation": "Có ít thức ăn nên chúng ta có thể đói.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "little",
+                "food,",
+                "so",
+                "we",
+                "may",
+                "go",
+                "hungry"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q5",
+              "marked": "There were [few] visitors because of the storm.",
+              "translation": "Có ít khách vì bão.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "There",
+                "were",
+                "few",
+                "visitors",
+                "because",
+                "of",
+                "the",
+                "storm"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q6",
+              "marked": "She has [little] energy after the long trip.",
+              "translation": "Cô ấy còn ít sức sau chuyến đi dài.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "She",
+                "has",
+                "little",
+                "energy",
+                "after the long trip"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q7",
+              "marked": "There are [few] customers today, so sales are poor.",
+              "translation": "Hôm nay ít khách nên bán kém.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "few",
+                "customers",
+                "today,",
+                "so",
+                "sales",
+                "are",
+                "poor"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "r2-q8",
+              "marked": "He has [little] experience, so he needs training.",
+              "translation": "Anh ấy ít kinh nghiệm nên cần đào tạo.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "He",
+                "has",
+                "little",
+                "experience,",
+                "so",
+                "he",
+                "needs",
+                "training"
+              ],
+              "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc."
+            },
+            {
+              "id": "review-3",
+              "marked": "[Few] volunteers signed up, so we need to recruit more.",
+              "translation": "Rất ít tình nguyện viên đăng ký nên cần tuyển thêm.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-4",
+              "marked": "We have [little] fuel left, so we should stop at the next station.",
+              "translation": "Chúng ta còn rất ít nhiên liệu nên cần dừng ở trạm tiếp theo.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-7",
+              "marked": "[Few] customers came on opening day, and sales were disappointing.",
+              "translation": "Rất ít khách đến ngày mở cửa và doanh thu gây thất vọng.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-8",
+              "marked": "There is [little] support for the proposal, so it cannot proceed yet.",
+              "translation": "Đề xuất nhận rất ít ủng hộ nên chưa thể tiến hành.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-11",
+              "marked": "[Few] suppliers stock this part, making replacements difficult to find.",
+              "translation": "Rất ít nhà cung cấp có linh kiện này nên khó tìm đồ thay.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-12",
+              "marked": "She has [little] patience for repeated delays and wants a firm date.",
+              "translation": "Cô ấy gần như hết kiên nhẫn với chậm trễ và muốn ngày chắc chắn.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-15",
+              "marked": "[Few] applications arrived, so the recruitment deadline was extended.",
+              "translation": "Rất ít hồ sơ đến nên hạn tuyển được kéo dài.",
+              "distractors": [
+                "a few",
+                "little",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-16",
+              "marked": "There is [little] evidence to support a permanent rollout.",
+              "translation": "Có rất ít bằng chứng để ủng hộ triển khai lâu dài.",
+              "distractors": [
+                "few",
+                "a few",
+                "a little"
+              ],
+              "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+              "explanation": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         }
       ]
@@ -229,14 +2707,213 @@
           "pattern": "this is; these are",
           "pitfall": "Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
           "items": [
-            "[These] documents here need signing.|Những tài liệu này cần ký.|This|That",
-            "[That] island in the distance is uninhabited.|Hòn đảo xa kia không có người ở.|Those|These",
-            "[This] sandwich in my hand is yours.|Bánh trong tay tôi là của bạn.|These|Those",
-            "[Those] houses across the river look old.|Những ngôi nhà bên kia sông trông cũ.|That|This",
-            "[These] socks beside me are clean.|Những chiếc tất cạnh tôi sạch.|This|That",
-            "[That] plane high above us is landing.|Máy bay cao phía trên kia đang hạ cánh.|Those|These",
-            "[These] coins in my hand are old.|Tiền xu trong tay tôi đã cũ.|This|That",
-            "[That] building at the far end is a hospital.|Tòa ở đầu xa kia là bệnh viện.|Those|These"
+            {
+              "id": "r1-q1",
+              "marked": "[These] documents here need signing.",
+              "translation": "Những tài liệu này cần ký.",
+              "distractors": [
+                "This",
+                "That"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "These",
+                "documents",
+                "here",
+                "need",
+                "signing"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[That] island in the distance is uninhabited.",
+              "translation": "Hòn đảo xa kia không có người ở.",
+              "distractors": [
+                "Those",
+                "These"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "That",
+                "island",
+                "in",
+                "the",
+                "distance",
+                "is",
+                "uninhabited"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[This] sandwich in my hand is yours.",
+              "translation": "Bánh trong tay tôi là của bạn.",
+              "distractors": [
+                "These",
+                "Those"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “This”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "sandwich",
+                "in",
+                "my",
+                "hand",
+                "is",
+                "yours"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[Those] houses across the river look old.",
+              "translation": "Những ngôi nhà bên kia sông trông cũ.",
+              "distractors": [
+                "That",
+                "This"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “Those”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Those",
+                "houses",
+                "across",
+                "the",
+                "river",
+                "look",
+                "old"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[These] socks beside me are clean.",
+              "translation": "Những chiếc tất cạnh tôi sạch.",
+              "distractors": [
+                "This",
+                "That"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "These",
+                "socks",
+                "beside",
+                "me",
+                "are",
+                "clean"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[That] plane high above us is landing.",
+              "translation": "Máy bay cao phía trên kia đang hạ cánh.",
+              "distractors": [
+                "Those",
+                "These"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "That",
+                "plane",
+                "high",
+                "above",
+                "us",
+                "is",
+                "landing"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[These] coins in my hand are old.",
+              "translation": "Tiền xu trong tay tôi đã cũ.",
+              "distractors": [
+                "This",
+                "That"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "These",
+                "coins",
+                "in",
+                "my",
+                "hand",
+                "are",
+                "old"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[That] building at the far end is a hospital.",
+              "translation": "Tòa ở đầu xa kia là bệnh viện.",
+              "distractors": [
+                "Those",
+                "These"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "That",
+                "building",
+                "at",
+                "the",
+                "far",
+                "end",
+                "is",
+                "a",
+                "hospital"
+              ]
+            }
           ]
         },
         {
@@ -245,16 +2922,254 @@
           "pattern": "many apples; a little juice",
           "pitfall": "Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
           "items": [
-            "How [many] bottles are in the fridge?|Có bao nhiêu chai trong tủ lạnh?|much|a little",
-            "We don't have [much] flour.|Chúng tôi không có nhiều bột.|many|a few",
-            "There are [a few] empty seats.|Có vài chỗ trống.|a little|much",
-            "Please add [a little] oil.|Hãy thêm một ít dầu.|a few|many",
-            "I haven't got [any] luggage.|Tôi không có hành lý nào.|a|an",
-            "Would you like [some] soup?|Bạn dùng chút súp nhé?|a|an",
-            "How [much] rain fell last night?|Tối qua mưa bao nhiêu?|many|a",
-            "How [many] copies should I print?|Tôi nên in bao nhiêu bản?|much|a little",
-            "There are [a few] biscuits on the plate.|Có vài bánh quy trên đĩa.|a little|much",
-            "We have [little] hope of catching the last train.|Chúng ta ít hy vọng kịp tàu cuối.|few|many"
+            {
+              "id": "r2-q1",
+              "marked": "How [many] bottles are in the fridge?",
+              "translation": "Có bao nhiêu chai trong tủ lạnh?",
+              "distractors": [
+                "much",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "bottles",
+                "are",
+                "in the fridge"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "We don't have [much] flour.",
+              "translation": "Chúng tôi không có nhiều bột.",
+              "distractors": [
+                "many",
+                "a few"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "don't",
+                "have",
+                "much",
+                "flour"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "There are [a few] empty seats.",
+              "translation": "Có vài chỗ trống.",
+              "distractors": [
+                "a little",
+                "much"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "a",
+                "few",
+                "empty",
+                "seats"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Please add [a little] oil.",
+              "translation": "Hãy thêm một ít dầu.",
+              "distractors": [
+                "a few",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a little”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Please",
+                "add",
+                "a",
+                "little",
+                "oil"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "I haven't got [any] luggage.",
+              "translation": "Tôi không có hành lý nào.",
+              "distractors": [
+                "a",
+                "an"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “any”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "haven't",
+                "got",
+                "any",
+                "luggage"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Would you like [some] soup?",
+              "translation": "Bạn dùng chút súp nhé?",
+              "distractors": [
+                "a",
+                "an"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “some”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Would",
+                "you",
+                "like",
+                "some",
+                "soup"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "How [much] rain fell last night?",
+              "translation": "Tối qua mưa bao nhiêu?",
+              "distractors": [
+                "many",
+                "a"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "rain",
+                "fell",
+                "last",
+                "night"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "How [many] copies should I print?",
+              "translation": "Tôi nên in bao nhiêu bản?",
+              "distractors": [
+                "much",
+                "a little"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "copies",
+                "should",
+                "I",
+                "print"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "There are [a few] biscuits on the plate.",
+              "translation": "Có vài bánh quy trên đĩa.",
+              "distractors": [
+                "a little",
+                "much"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "a",
+                "few",
+                "biscuits",
+                "on the plate"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "We have [little] hope of catching the last train.",
+              "translation": "Chúng ta ít hy vọng kịp tàu cuối.",
+              "distractors": [
+                "few",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “little”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "have",
+                "little",
+                "hope",
+                "of",
+                "catching",
+                "the",
+                "last",
+                "train"
+              ]
+            }
           ]
         }
       ],

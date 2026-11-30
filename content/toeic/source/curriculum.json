@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "sentence-foundations",
+    "stageId": "foundation",
+    "title": "Nhận diện cấu tạo câu",
+    "topic": "office",
+    "grammarLessonIds": [
+      "word-order",
+      "present-be",
+      "subject-object-pronouns"
+    ],
+    "reading": "Staff notice: Welcome desk\nThe welcome desk is on the ground floor, opposite the lifts. New employees can collect their name badges there from 8:30 a.m. Please bring a photo ID. The desk closes at 10 a.m. After collecting a badge, go to Room 12 for a short introduction.",
+    "readingFacts": [
+      {
+        "prompt": "Where is the welcome desk?",
+        "answer": "On the ground floor",
+        "quote": "on the ground floor",
+        "explanationVi": "Thông báo nêu rõ tầng trệt, không phải phòng giới thiệu."
+      },
+      {
+        "prompt": "What should new employees bring?",
+        "answer": "A photo ID",
+        "quote": "bring a photo ID",
+        "explanationVi": "Cần giấy tờ có ảnh để nhận thẻ tên."
+      },
+      {
+        "prompt": "What should employees do after getting a badge?",
+        "answer": "Go to Room 12",
+        "quote": "go to Room 12",
+        "explanationVi": "Đây là bước tiếp theo sau khi nhận thẻ."
+      }
+    ],
+    "conversation": [
+      "Hello, is this seat free?",
+      "Yes. The training starts at nine in this room.",
+      "Great. Do I need a notebook?",
+      "No, we will give everyone a workbook."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "When does the training start?",
+        "answer": "At nine",
+        "quote": "starts at nine",
+        "explanationVi": "Giờ bắt đầu được nói trực tiếp."
+      },
+      {
+        "prompt": "Where will the training take place?",
+        "answer": "In the room where the speakers are",
+        "quote": "in this room",
+        "explanationVi": "This room chỉ nơi hai người đang đứng."
+      },
+      {
+        "prompt": "What will participants receive?",
+        "answer": "A workbook",
+        "quote": "give everyone a workbook",
+        "explanationVi": "Người tham gia không cần mang vở vì được phát sách bài tập."
+      }
+    ],
+    "talk": [
+      "Elm Library",
+      "new library members",
+      "The main entrance is being painted",
+      "Use the side door on Oak Street",
+      "bring a membership card",
+      "before 6 p.m. today"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "people-actions",
+    "stageId": "foundation",
+    "title": "Người, đồ vật và hành động",
+    "topic": "office",
+    "grammarLessonIds": [
+      "present-continuous",
+      "there-is-are",
+      "noun-plurals"
+    ],
+    "reading": "Equipment room\nThere are six laptops in the equipment room. Two are on the charging shelf and four are in the cupboard. Staff may borrow a laptop for one day. Write your name on the sheet beside the door and return the device before leaving work.",
+    "readingFacts": [
+      {
+        "prompt": "How many laptops are in the room?",
+        "answer": "Six",
+        "quote": "six laptops",
+        "explanationVi": "Tổng số là sáu; hai và bốn chỉ các vị trí khác nhau."
+      },
+      {
+        "prompt": "Where are four of the laptops?",
+        "answer": "In the cupboard",
+        "quote": "four are in the cupboard",
+        "explanationVi": "Văn bản phân biệt ngăn tủ với giá sạc."
+      },
+      {
+        "prompt": "When should a borrowed laptop be returned?",
+        "answer": "Before leaving work",
+        "quote": "before leaving work",
+        "explanationVi": "Thiết bị cần được trả trong ngày."
+      }
+    ],
+    "conversation": [
+      "What is the man near the window doing?",
+      "He is checking the printer. It stopped working this morning.",
+      "Should I bring more paper?",
+      "No, there is enough paper. Please call the repair team."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is the man checking?",
+        "answer": "A printer",
+        "quote": "checking the printer",
+        "explanationVi": "Người đàn ông đang kiểm tra máy in."
+      },
+      {
+        "prompt": "When did the problem begin?",
+        "answer": "This morning",
+        "quote": "this morning",
+        "explanationVi": "Sự cố bắt đầu sáng nay."
+      },
+      {
+        "prompt": "What is the listener asked to do?",
+        "answer": "Call the repair team",
+        "quote": "call the repair team",
+        "explanationVi": "Không cần thêm giấy; cần gọi đội sửa chữa."
+      }
+    ],
+    "talk": [
+      "Westside Workshop",
+      "visitors",
+      "Two machines are being tested",
+      "Wait behind the yellow line",
+      "wear the safety glasses provided",
+      "before entering the work area"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "numbers-calendar",
+    "stageId": "foundation",
+    "title": "Số, giờ và lịch",
+    "topic": "travel",
+    "grammarLessonIds": [
+      "time-prepositions",
+      "how-much-many",
+      "demonstratives"
+    ],
+    "reading": "Community class schedule\nThe beginner class meets on Tuesdays at 6:15 p.m. in Room 4. Each lesson lasts one hour. A four-week course costs $48, including materials. Pay at reception before your first lesson. Classes begin on 7 May.",
+    "readingFacts": [
+      {
+        "prompt": "On which day does the class meet?",
+        "answer": "Tuesday",
+        "quote": "on Tuesdays",
+        "explanationVi": "Lớp diễn ra thứ Ba hằng tuần."
+      },
+      {
+        "prompt": "How much does the four-week course cost?",
+        "answer": "$48",
+        "quote": "costs $48",
+        "explanationVi": "Đây là phí cả khóa, đã gồm tài liệu."
+      },
+      {
+        "prompt": "Where should students pay?",
+        "answer": "At reception",
+        "quote": "Pay at reception",
+        "explanationVi": "Quầy lễ tân nhận thanh toán."
+      }
+    ],
+    "conversation": [
+      "What time is the next bus to the museum?",
+      "It leaves at ten thirty from stop three.",
+      "How much is a return ticket?",
+      "Six dollars. You can buy one from the driver."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "When does the bus leave?",
+        "answer": "At ten thirty",
+        "quote": "at ten thirty",
+        "explanationVi": "Giờ khởi hành là 10:30."
+      },
+      {
+        "prompt": "Which stop should the passenger use?",
+        "answer": "Stop three",
+        "quote": "stop three",
+        "explanationVi": "Số ba là điểm đón, không phải giờ khởi hành."
+      },
+      {
+        "prompt": "Where can a return ticket be bought?",
+        "answer": "From the driver",
+        "quote": "from the driver",
+        "explanationVi": "Có thể mua vé khứ hồi trên xe từ tài xế."
+      }
+    ],
+    "talk": [
+      "Harbour Sports Centre",
+      "swimming class participants",
+      "The small pool is unavailable",
+      "Classes will use lane four in the large pool",
+      "check in at reception",
+      "by 5:45 p.m. on Thursday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "short-responses",
+    "stageId": "foundation",
+    "title": "Câu hỏi và lời đáp",
+    "topic": "service",
+    "grammarLessonIds": [
+      "yes-no-questions",
+      "wh-questions",
+      "choice-questions"
+    ],
+    "reading": "Reception message\nTo: Daniel\nA customer named Ms Park called at 11:20. She wants to collect her repaired watch this afternoon. Please call her before lunch to confirm that it is ready. Her number is written on the repair form, not on this message.",
+    "readingFacts": [
+      {
+        "prompt": "Who called Daniel?",
+        "answer": "Ms Park",
+        "quote": "Ms Park called",
+        "explanationVi": "Người gọi là khách hàng Ms Park."
+      },
+      {
+        "prompt": "Why did the customer call?",
+        "answer": "To collect a repaired watch",
+        "quote": "collect her repaired watch",
+        "explanationVi": "Khách muốn nhận đồng hồ đã sửa."
+      },
+      {
+        "prompt": "Where can Daniel find the phone number?",
+        "answer": "On the repair form",
+        "quote": "on the repair form",
+        "explanationVi": "Số điện thoại nằm ở phiếu sửa chữa."
+      }
+    ],
+    "conversation": [
+      "Who is taking the new visitors around?",
+      "Mina is. She is meeting them at the front gate.",
+      "Will she need any help?",
+      "Yes. Could you bring the visitor badges to her?"
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Who will show the visitors around?",
+        "answer": "Mina",
+        "quote": "Mina is",
+        "explanationVi": "Mina là người phụ trách đưa khách đi xem."
+      },
+      {
+        "prompt": "Where will the visitors be met?",
+        "answer": "At the front gate",
+        "quote": "at the front gate",
+        "explanationVi": "Điểm gặp là cổng trước."
+      },
+      {
+        "prompt": "What does the listener need to bring?",
+        "answer": "Visitor badges",
+        "quote": "bring the visitor badges",
+        "explanationVi": "Yêu cầu là mang thẻ khách cho Mina."
+      }
+    ],
+    "talk": [
+      "Birch Clinic",
+      "patients with afternoon appointments",
+      "The reception phone is not working",
+      "Send appointment questions by email",
+      "include your full name",
+      "before noon tomorrow"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "places-directions",
+    "stageId": "foundation",
+    "title": "Địa điểm và chỉ dẫn",
+    "topic": "travel",
+    "grammarLessonIds": [
+      "place-prepositions",
+      "position-prepositions",
+      "movement-prepositions"
+    ],
+    "reading": "Finding the visitor centre\nFrom the railway station, cross Market Road and walk along River Street. The visitor centre is between a pharmacy and a bookshop. Maps are free, but guided walks cost $8. The centre is closed on Mondays.",
+    "readingFacts": [
+      {
+        "prompt": "Where is the visitor centre?",
+        "answer": "Between a pharmacy and a bookshop",
+        "quote": "between a pharmacy and a bookshop",
+        "explanationVi": "Hai cửa hàng xác định vị trí trung tâm."
+      },
+      {
+        "prompt": "What can visitors get for free?",
+        "answer": "Maps",
+        "quote": "Maps are free",
+        "explanationVi": "Chỉ bản đồ miễn phí; chuyến đi bộ có phí."
+      },
+      {
+        "prompt": "When is the centre closed?",
+        "answer": "On Mondays",
+        "quote": "closed on Mondays",
+        "explanationVi": "Trung tâm đóng cửa thứ Hai."
+      }
+    ],
+    "conversation": [
+      "Excuse me, where is the meeting room?",
+      "Go past the lifts and turn right. It is beside the kitchen.",
+      "Is there a sign on the door?",
+      "Yes, it says Room B. The meeting starts in five minutes."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is the visitor looking for?",
+        "answer": "A meeting room",
+        "quote": "the meeting room",
+        "explanationVi": "Khách cần tìm phòng họp."
+      },
+      {
+        "prompt": "Where should the visitor turn?",
+        "answer": "To the right",
+        "quote": "turn right",
+        "explanationVi": "Chỉ dẫn yêu cầu đi qua thang máy rồi rẽ phải."
+      },
+      {
+        "prompt": "What is written on the door?",
+        "answer": "Room B",
+        "quote": "Room B",
+        "explanationVi": "Biển cửa ghi tên phòng B."
+      }
+    ],
+    "talk": [
+      "Central Gardens",
+      "tour participants",
+      "The west path is closed for repairs",
+      "Follow the blue signs to the east gate",
+      "meet the guide beside the fountain",
+      "at 10 a.m. on Saturday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "workday-routines",
+    "stageId": "foundation",
+    "title": "Sinh hoạt và lịch làm việc",
+    "topic": "office",
+    "grammarLessonIds": [
+      "present-simple-verbs",
+      "present-contrast",
+      "frequency-adverbs"
+    ],
+    "reading": "Morning shift\nThe café opens at seven. Staff arrive thirty minutes earlier to prepare the tables. Noor checks the deliveries, and Ben makes the coffee. On Fridays, the manager also checks stock before opening. Staff should put personal bags in the locker room.",
+    "readingFacts": [
+      {
+        "prompt": "When do staff arrive?",
+        "answer": "At six thirty",
+        "quote": "thirty minutes earlier",
+        "explanationVi": "Quán mở 7 giờ và nhân viên đến sớm 30 phút, tức 6:30."
+      },
+      {
+        "prompt": "Who checks deliveries?",
+        "answer": "Noor",
+        "quote": "Noor checks the deliveries",
+        "explanationVi": "Noor phụ trách kiểm hàng giao đến."
+      },
+      {
+        "prompt": "Where should staff put their bags?",
+        "answer": "In the locker room",
+        "quote": "in the locker room",
+        "explanationVi": "Túi cá nhân phải để ở phòng tủ đồ."
+      }
+    ],
+    "conversation": [
+      "Do you usually start work at eight?",
+      "Yes, but this week I am starting at seven to help with the stock count.",
+      "Are you finishing earlier too?",
+      "Yes, at three instead of four."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is different this week?",
+        "answer": "The speaker starts work earlier",
+        "quote": "starting at seven",
+        "explanationVi": "Lịch tạm thời là bắt đầu 7 giờ thay vì 8 giờ."
+      },
+      {
+        "prompt": "Why has the schedule changed?",
+        "answer": "To help count stock",
+        "quote": "help with the stock count",
+        "explanationVi": "Lý do là hỗ trợ kiểm kê."
+      },
+      {
+        "prompt": "When will the speaker finish this week?",
+        "answer": "At three",
+        "quote": "at three instead of four",
+        "explanationVi": "Giờ kết thúc tạm thời là 3 giờ."
+      }
+    ],
+    "talk": [
+      "Northgate Office",
+      "morning-shift employees",
+      "A cleaning team will work in the main lobby",
+      "Enter through the delivery entrance",
+      "show your staff card to security",
+      "before your shift on Monday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "short-notices",
+    "stageId": "foundation",
+    "title": "Tin nhắn và thông báo ngắn",
+    "topic": "service",
+    "grammarLessonIds": [
+      "imperatives-lets",
+      "some-any",
+      "much-many"
+    ],
+    "reading": "Notice to residents\nThe water will be turned off on Wednesday from 9 a.m. to noon while a pipe is repaired. Please store enough water for drinking before work begins. The laundry room will also be closed during this time. Call the building office if you have questions.",
+    "readingFacts": [
+      {
+        "prompt": "Why will the water be turned off?",
+        "answer": "To repair a pipe",
+        "quote": "a pipe is repaired",
+        "explanationVi": "Việc cắt nước phục vụ sửa đường ống."
+      },
+      {
+        "prompt": "How long is the interruption planned to last?",
+        "answer": "Three hours",
+        "quote": "from 9 a.m. to noon",
+        "explanationVi": "Từ 9 giờ đến 12 giờ là ba giờ."
+      },
+      {
+        "prompt": "What should residents do in advance?",
+        "answer": "Store drinking water",
+        "quote": "store enough water for drinking",
+        "explanationVi": "Thông báo yêu cầu chuẩn bị nước trước."
+      }
+    ],
+    "conversation": [
+      "Did you see the note on the kitchen door?",
+      "Yes. The fridge will be cleaned at two today.",
+      "Should we take our food out now?",
+      "Please do. You can use the small fridge upstairs until four."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What will happen at two?",
+        "answer": "The fridge will be cleaned",
+        "quote": "cleaned at two",
+        "explanationVi": "Tủ lạnh sẽ được vệ sinh lúc 2 giờ."
+      },
+      {
+        "prompt": "What should the staff remove?",
+        "answer": "Their food",
+        "quote": "take our food out",
+        "explanationVi": "Nhân viên cần lấy thức ăn ra."
+      },
+      {
+        "prompt": "Where is the temporary fridge?",
+        "answer": "Upstairs",
+        "quote": "upstairs",
+        "explanationVi": "Có tủ lạnh nhỏ ở tầng trên để dùng tạm."
+      }
+    ],
+    "talk": [
+      "Maple Shopping Arcade",
+      "customers",
+      "The payment terminals are being updated",
+      "Use cash at the information desk",
+      "keep your receipt",
+      "until the terminals reopen at 2 p.m."
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "foundation-application",
+    "stageId": "foundation",
+    "title": "Vận dụng nền tảng",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "basic-sentences-review",
+      "questions-review",
+      "nouns-articles-review"
+    ],
+    "reading": "Volunteer day\nPlease arrive at Green Park at 8:45 on Sunday. We will plant flowers near the east entrance. Gloves and tools are provided, but bring your own lunch and a bottle of water. If it rains, the event will move to the following Sunday. Updates will be posted on the park website.",
+    "readingFacts": [
+      {
+        "prompt": "What will volunteers do?",
+        "answer": "Plant flowers",
+        "quote": "plant flowers",
+        "explanationVi": "Nhiệm vụ là trồng hoa gần lối đông."
+      },
+      {
+        "prompt": "What should volunteers bring?",
+        "answer": "Lunch and water",
+        "quote": "your own lunch and a bottle of water",
+        "explanationVi": "Găng và dụng cụ được cung cấp, nhưng đồ ăn và nước phải tự mang."
+      },
+      {
+        "prompt": "Where will changes be announced?",
+        "answer": "On the park website",
+        "quote": "on the park website",
+        "explanationVi": "Thông tin cập nhật được đăng trên trang công viên."
+      }
+    ],
+    "conversation": [
+      "Have we got everything for the presentation?",
+      "Almost. There are ten chairs, but twelve people are coming.",
+      "I will get two more from the next room.",
+      "Thanks. The projector is ready, and the handouts are on the table."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "How many people are expected?",
+        "answer": "Twelve",
+        "quote": "twelve people",
+        "explanationVi": "Số người là 12; 10 là số ghế hiện có."
+      },
+      {
+        "prompt": "What will the speaker get?",
+        "answer": "Two more chairs",
+        "quote": "two more",
+        "explanationVi": "Cần bổ sung hai ghế còn thiếu."
+      },
+      {
+        "prompt": "Where are the handouts?",
+        "answer": "On the table",
+        "quote": "on the table",
+        "explanationVi": "Tài liệu đã được đặt trên bàn."
+      }
+    ],
+    "talk": [
+      "Pine Community Hall",
+      "volunteers",
+      "More guests have registered than expected",
+      "The welcome session will move to the larger room",
+      "bring the extra chairs from storage",
+      "before 8:30 a.m. on Sunday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "word-families",
+    "stageId": "building",
+    "title": "Từ loại và họ từ",
+    "topic": "office",
+    "grammarLessonIds": [
+      "adjective-position",
+      "manner-adverbs",
+      "verb-patterns-review"
+    ],
+    "reading": "Training update\nThe writing workshop is open to all staff. Participants will practise preparing clear reports and replying politely to customer emails. Please submit a short writing sample with your registration by 14 June. The sample helps the trainer select suitable activities; it is not used to decide who may attend.",
+    "readingFacts": [
+      {
+        "prompt": "What is the workshop about?",
+        "answer": "Workplace writing",
+        "quote": "clear reports and replying politely",
+        "explanationVi": "Báo cáo và email khách hàng là các dạng viết trong công việc."
+      },
+      {
+        "prompt": "What must accompany registration?",
+        "answer": "A short writing sample",
+        "quote": "a short writing sample",
+        "explanationVi": "Cần gửi một mẫu viết cùng đăng ký."
+      },
+      {
+        "prompt": "Why is a sample requested?",
+        "answer": "To choose suitable activities",
+        "quote": "select suitable activities",
+        "explanationVi": "Mẫu giúp chọn hoạt động, không dùng để loại người đăng ký."
+      }
+    ],
+    "conversation": [
+      "Could you look at my report before I send it?",
+      "Certainly. The figures are clear, but the introduction is quite long.",
+      "Should I add another chart?",
+      "That is not necessary. Just shorten the first paragraph and check the spelling in the final section."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is being reviewed?",
+        "answer": "A report",
+        "quote": "my report",
+        "explanationVi": "Hai người đang xem lại báo cáo."
+      },
+      {
+        "prompt": "What does the reviewer think of the figures?",
+        "answer": "They are clear",
+        "quote": "figures are clear",
+        "explanationVi": "Số liệu đã rõ; vấn đề nằm ở phần mở đầu."
+      },
+      {
+        "prompt": "What should the writer do?",
+        "answer": "Shorten the first paragraph",
+        "quote": "shorten the first paragraph",
+        "explanationVi": "Không cần thêm biểu đồ; cần rút ngắn đoạn đầu."
+      }
+    ],
+    "talk": [
+      "Brook Training Centre",
+      "course applicants",
+      "The registration form has a new section",
+      "Include a brief description of your work",
+      "email the completed form to the course office",
+      "by 4 p.m. on Friday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "appointments-changes",
+    "stageId": "building",
+    "title": "Lịch hẹn và thay đổi kế hoạch",
+    "topic": "service",
+    "grammarLessonIds": [
+      "time-prepositions",
+      "permission-requests",
+      "going-to"
+    ],
+    "reading": "Email from City Dental\nYour appointment with Dr Hale has been moved from Tuesday morning to Thursday at 2:30 p.m. because the dentist must attend a training course. If the new time is unsuitable, reply to this email or call reception. You will not be charged for changing to another available appointment.",
+    "readingFacts": [
+      {
+        "prompt": "When is the new appointment?",
+        "answer": "Thursday at 2:30 p.m.",
+        "quote": "Thursday at 2:30 p.m.",
+        "explanationVi": "Thứ Ba là lịch cũ; lịch mới là chiều thứ Năm."
+      },
+      {
+        "prompt": "Why was the appointment moved?",
+        "answer": "The dentist has a training course",
+        "quote": "attend a training course",
+        "explanationVi": "Lý do thay lịch là khóa đào tạo của nha sĩ."
+      },
+      {
+        "prompt": "What can the patient do if the time is unsuitable?",
+        "answer": "Contact the clinic to choose another time",
+        "quote": "reply to this email or call reception",
+        "explanationVi": "Có thể liên hệ để đổi sang lịch khác, không mất phí đổi."
+      }
+    ],
+    "conversation": [
+      "I am calling about our equipment demonstration on Monday.",
+      "Would Wednesday afternoon work instead? The technician cannot come on Monday.",
+      "Wednesday is fine. Shall we keep the same room?",
+      "Yes, Room 6. I will send everyone an updated invitation."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is being rescheduled?",
+        "answer": "An equipment demonstration",
+        "quote": "equipment demonstration",
+        "explanationVi": "Cuộc gọi nói về buổi trình diễn thiết bị."
+      },
+      {
+        "prompt": "Why does the schedule need to change?",
+        "answer": "The technician is unavailable on Monday",
+        "quote": "technician cannot come on Monday",
+        "explanationVi": "Kỹ thuật viên không đến được vào thứ Hai."
+      },
+      {
+        "prompt": "What will the speaker do next?",
+        "answer": "Send an updated invitation",
+        "quote": "send everyone an updated invitation",
+        "explanationVi": "Người nói sẽ gửi lời mời đã cập nhật."
+      }
+    ],
+    "talk": [
+      "Lakeside Repairs",
+      "customers with Friday bookings",
+      "The service engineer is delayed",
+      "Appointments will begin one hour later",
+      "reply if the later time is unsuitable",
+      "by Thursday afternoon"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "office-meetings",
+    "stageId": "building",
+    "title": "Văn phòng và cuộc họp",
+    "topic": "office",
+    "grammarLessonIds": [
+      "must-have-to",
+      "there-is-are",
+      "to-infinitive"
+    ],
+    "reading": "Team meeting agenda\nThe monthly sales meeting will take place in Room 8 at 10 a.m. on Monday. Bring the latest regional figures. The first twenty minutes will be used to compare results, followed by a discussion of customer feedback. If you are working remotely, use the meeting link in your calendar invitation.",
+    "readingFacts": [
+      {
+        "prompt": "What should participants bring?",
+        "answer": "The latest regional figures",
+        "quote": "latest regional figures",
+        "explanationVi": "Số liệu mới nhất cần cho phần so sánh kết quả."
+      },
+      {
+        "prompt": "What will be discussed after the results?",
+        "answer": "Customer feedback",
+        "quote": "followed by a discussion of customer feedback",
+        "explanationVi": "Phản hồi khách hàng là mục tiếp theo."
+      },
+      {
+        "prompt": "How can remote staff attend?",
+        "answer": "Through the calendar meeting link",
+        "quote": "meeting link in your calendar invitation",
+        "explanationVi": "Đường dẫn nằm trong lời mời trên lịch."
+      }
+    ],
+    "conversation": [
+      "The meeting room has only one power socket near the table.",
+      "I will bring an extension lead. Do you need the projector as well?",
+      "No, this meeting is just a discussion. Could you print eight copies of the agenda?",
+      "Of course. I will leave them by the door before ten."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What will the second speaker bring?",
+        "answer": "An extension lead",
+        "quote": "bring an extension lead",
+        "explanationVi": "Ổ cắm gần bàn ít nên cần dây nối."
+      },
+      {
+        "prompt": "What is not needed?",
+        "answer": "A projector",
+        "quote": "No, this meeting is just a discussion",
+        "explanationVi": "Buổi họp chỉ thảo luận nên không cần máy chiếu."
+      },
+      {
+        "prompt": "How many agendas are requested?",
+        "answer": "Eight copies",
+        "quote": "eight copies",
+        "explanationVi": "Yêu cầu in tám bản chương trình họp."
+      }
+    ],
+    "talk": [
+      "Summit Office",
+      "staff attending the budget meeting",
+      "The conference room is unavailable",
+      "The meeting will be held online",
+      "use the link in the updated invitation",
+      "at 11 a.m. on Tuesday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "orders-payments",
+    "stageId": "building",
+    "title": "Mua hàng và thanh toán",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "countable-nouns",
+      "much-many",
+      "passive-present"
+    ],
+    "reading": "Order confirmation\nThank you for ordering twelve desk lamps from Bright Supply. Your total is $240, including delivery. We will dispatch the lamps within two working days after payment is received. Please include order number BS214 with your bank transfer so that we can match it to your purchase.",
+    "readingFacts": [
+      {
+        "prompt": "What has been ordered?",
+        "answer": "Twelve desk lamps",
+        "quote": "twelve desk lamps",
+        "explanationVi": "Đơn hàng gồm 12 đèn bàn."
+      },
+      {
+        "prompt": "What is included in the total price?",
+        "answer": "Delivery",
+        "quote": "including delivery",
+        "explanationVi": "Phí giao hàng đã nằm trong tổng tiền."
+      },
+      {
+        "prompt": "Why should the order number be included?",
+        "answer": "To identify the payment",
+        "quote": "match it to your purchase",
+        "explanationVi": "Mã đơn giúp đối chiếu khoản chuyển tiền."
+      }
+    ],
+    "conversation": [
+      "I ordered ten notebooks, but the invoice shows twelve.",
+      "I am sorry. I will correct the invoice now. Have you paid it yet?",
+      "Not yet. I noticed the mistake before making the transfer.",
+      "Good. Please wait for the revised invoice before paying."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is wrong with the invoice?",
+        "answer": "The quantity is incorrect",
+        "quote": "invoice shows twelve",
+        "explanationVi": "Đã đặt 10 nhưng hóa đơn ghi 12."
+      },
+      {
+        "prompt": "Has the customer paid?",
+        "answer": "No, payment has not been made",
+        "quote": "Not yet",
+        "explanationVi": "Khách chưa chuyển tiền."
+      },
+      {
+        "prompt": "What should the customer do next?",
+        "answer": "Wait for the revised invoice",
+        "quote": "wait for the revised invoice",
+        "explanationVi": "Cần đợi hóa đơn sửa trước khi thanh toán."
+      }
+    ],
+    "talk": [
+      "Market House",
+      "online customers",
+      "A payment confirmation system is being updated",
+      "Receipts may arrive the following morning",
+      "keep the reference shown on the payment screen",
+      "until the receipt arrives"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "delivery-support",
+    "stageId": "building",
+    "title": "Giao hàng và dịch vụ",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "past-simple",
+      "should-advice",
+      "passive-past"
+    ],
+    "reading": "Delivery notice\nWe attempted to deliver parcel HX72 at 3:15 p.m., but nobody was available to sign for it. Your parcel is now at the Hill Street collection point. Bring this notice and photo identification. It will be held for seven days before being returned to the sender.",
+    "readingFacts": [
+      {
+        "prompt": "Why was the parcel not delivered?",
+        "answer": "Nobody could sign for it",
+        "quote": "nobody was available to sign",
+        "explanationVi": "Cần chữ ký nhưng không có người nhận."
+      },
+      {
+        "prompt": "Where is the parcel now?",
+        "answer": "At the Hill Street collection point",
+        "quote": "Hill Street collection point",
+        "explanationVi": "Bưu kiện đang ở điểm nhận Hill Street."
+      },
+      {
+        "prompt": "What must the customer bring?",
+        "answer": "The notice and photo identification",
+        "quote": "this notice and photo identification",
+        "explanationVi": "Cần mang cả thông báo và giấy tờ có ảnh."
+      }
+    ],
+    "conversation": [
+      "The chair we received has a damaged leg.",
+      "Could you email a photograph and the order number? We can arrange a replacement.",
+      "Do I need to send the chair back myself?",
+      "No, our driver will collect it when the new chair is delivered."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What problem is reported?",
+        "answer": "A chair is damaged",
+        "quote": "a damaged leg",
+        "explanationVi": "Chân ghế bị hỏng."
+      },
+      {
+        "prompt": "What does the company request?",
+        "answer": "A photograph and the order number",
+        "quote": "a photograph and the order number",
+        "explanationVi": "Thông tin này giúp xử lý đổi hàng."
+      },
+      {
+        "prompt": "How will the damaged item be returned?",
+        "answer": "The driver will collect it",
+        "quote": "our driver will collect it",
+        "explanationVi": "Khách không cần tự gửi lại."
+      }
+    ],
+    "talk": [
+      "Cedar Courier",
+      "parcel recipients",
+      "A collection locker is temporarily offline",
+      "Parcels are available at the staffed counter",
+      "bring your collection code",
+      "within five working days"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "travel-stays",
+    "stageId": "building",
+    "title": "Du lịch và lưu trú",
+    "topic": "travel",
+    "grammarLessonIds": [
+      "comparatives",
+      "permission-requests",
+      "prepositions-review"
+    ],
+    "reading": "Hotel information\nBreakfast is served from 6:30 to 9:30 in the garden restaurant. Guests leaving before 6:30 may request a breakfast box at reception the evening before. The airport shuttle departs every hour, but seats must be reserved at least one day ahead. There is no charge for the shuttle.",
+    "readingFacts": [
+      {
+        "prompt": "Where is breakfast served?",
+        "answer": "In the garden restaurant",
+        "quote": "garden restaurant",
+        "explanationVi": "Nhà hàng sân vườn phục vụ bữa sáng."
+      },
+      {
+        "prompt": "What should early-departing guests do?",
+        "answer": "Request a breakfast box the previous evening",
+        "quote": "the evening before",
+        "explanationVi": "Cần đặt hộp ăn sáng từ tối hôm trước."
+      },
+      {
+        "prompt": "How far in advance must shuttle seats be booked?",
+        "answer": "At least one day",
+        "quote": "at least one day ahead",
+        "explanationVi": "Xe miễn phí nhưng phải đặt chỗ trước ít nhất một ngày."
+      }
+    ],
+    "conversation": [
+      "I booked a room for two nights, but I need to stay one more night.",
+      "Let me check. Your current room is available, so you will not need to move.",
+      "Will the extra night be at the same rate?",
+      "Yes. Please confirm the extension at reception before noon tomorrow."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What does the guest want?",
+        "answer": "To extend a stay by one night",
+        "quote": "stay one more night",
+        "explanationVi": "Khách muốn ở thêm một đêm."
+      },
+      {
+        "prompt": "Will the guest have to change rooms?",
+        "answer": "No, the current room is available",
+        "quote": "current room is available",
+        "explanationVi": "Không cần chuyển phòng."
+      },
+      {
+        "prompt": "When should the extension be confirmed?",
+        "answer": "Before noon tomorrow",
+        "quote": "before noon tomorrow",
+        "explanationVi": "Hạn xác nhận là trước trưa ngày mai."
+      }
+    ],
+    "talk": [
+      "Meadow Hotel",
+      "departing guests",
+      "Roadworks are delaying the airport shuttle",
+      "Allow an extra thirty minutes for the journey",
+      "reserve a shuttle seat at reception",
+      "the evening before departure"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "linking-texts",
+    "stageId": "building",
+    "title": "Liên kết câu và đoạn",
+    "topic": "office",
+    "grammarLessonIds": [
+      "because-so",
+      "although",
+      "relative-who"
+    ],
+    "reading": "Email: New online forms\nStarting next month, leave requests must be submitted through the staff portal. Paper forms will no longer be accepted. The online form sends a copy directly to your supervisor, so you do not need to forward it separately. A guide is available on the portal home page. Staff who need assistance can contact the help desk.",
+    "readingFacts": [
+      {
+        "prompt": "What will change next month?",
+        "answer": "Leave requests must be submitted online",
+        "quote": "through the staff portal",
+        "explanationVi": "Yêu cầu nghỉ phép chuyển sang cổng nhân viên."
+      },
+      {
+        "prompt": "Why is a separate email unnecessary?",
+        "answer": "The system sends a copy to the supervisor",
+        "quote": "sends a copy directly to your supervisor",
+        "explanationVi": "Hệ thống tự chuyển bản sao cho người duyệt."
+      },
+      {
+        "prompt": "Where is the guide?",
+        "answer": "On the portal home page",
+        "quote": "portal home page",
+        "explanationVi": "Hướng dẫn ở trang chủ cổng nhân viên."
+      }
+    ],
+    "conversation": [
+      "I cannot find the attachment you mentioned in your email.",
+      "Sorry, I forgot to include it. I will send it now.",
+      "Thanks. Is it the final version of the schedule?",
+      "Almost. The room numbers are final, but two session times may still change."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Why is the attachment missing?",
+        "answer": "The sender forgot to include it",
+        "quote": "forgot to include it",
+        "explanationVi": "Đây là lỗi quên đính kèm, không phải lỗi tải xuống."
+      },
+      {
+        "prompt": "What information is confirmed?",
+        "answer": "The room numbers",
+        "quote": "room numbers are final",
+        "explanationVi": "Số phòng đã chốt."
+      },
+      {
+        "prompt": "What may change?",
+        "answer": "Two session times",
+        "quote": "two session times may still change",
+        "explanationVi": "Hai giờ học vẫn có thể đổi."
+      }
+    ],
+    "talk": [
+      "Silverline IT",
+      "staff using the booking portal",
+      "The portal will be unavailable during maintenance",
+      "Use the temporary email request form",
+      "download the form from the staff noticeboard",
+      "before maintenance starts at 7 p.m."
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "building-application",
+    "stageId": "building",
+    "title": "Vận dụng 350–500",
+    "topic": "service",
+    "grammarLessonIds": [
+      "modals-review",
+      "verb-patterns-review",
+      "present-perfect"
+    ],
+    "reading": "Customer workshop\nOur free repair workshop will teach you how to maintain a bicycle. Bring your bicycle, but leave large bags at home because storage is limited. Tools will be supplied. Places are limited to fifteen people. Register online by Wednesday; confirmation emails will be sent on Thursday. The workshop takes place on Saturday morning.",
+    "readingFacts": [
+      {
+        "prompt": "What will participants learn?",
+        "answer": "How to maintain a bicycle",
+        "quote": "maintain a bicycle",
+        "explanationVi": "Chủ đề là bảo dưỡng xe đạp."
+      },
+      {
+        "prompt": "Why should large bags be left at home?",
+        "answer": "There is limited storage",
+        "quote": "storage is limited",
+        "explanationVi": "Không gian cất đồ hạn chế."
+      },
+      {
+        "prompt": "When will registration be confirmed?",
+        "answer": "On Thursday",
+        "quote": "confirmation emails will be sent on Thursday",
+        "explanationVi": "Thứ Tư là hạn đăng ký, thứ Năm mới gửi xác nhận."
+      }
+    ],
+    "conversation": [
+      "Has the customer survey been sent out?",
+      "Yes, yesterday. We have already received thirty replies.",
+      "Should we start preparing the summary?",
+      "Not yet. The deadline is Friday, so let's wait until Monday to include the remaining responses."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "When was the survey sent?",
+        "answer": "Yesterday",
+        "quote": "yesterday",
+        "explanationVi": "Khảo sát được gửi hôm qua."
+      },
+      {
+        "prompt": "How many responses have arrived?",
+        "answer": "Thirty",
+        "quote": "thirty replies",
+        "explanationVi": "Hiện có ba mươi phản hồi."
+      },
+      {
+        "prompt": "Why will the summary be delayed?",
+        "answer": "To include the remaining responses",
+        "quote": "include the remaining responses",
+        "explanationVi": "Chờ sau hạn chót để có thêm phản hồi."
+      }
+    ],
+    "talk": [
+      "Riverside Centre",
+      "workshop participants",
+      "The bicycle practice area is being resurfaced",
+      "The workshop will take place in the rear courtyard",
+      "follow the signs from reception",
+      "before the session begins at 9 a.m."
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "paraphrase-basics",
+    "stageId": "developing",
+    "title": "Nhận diện diễn đạt tương đương",
+    "topic": "office",
+    "grammarLessonIds": [
+      "relative-review",
+      "passive-present",
+      "adjective-position"
+    ],
+    "reading": "Membership renewal\nOur annual membership fee remains unchanged this year. However, members who renew before 30 September will receive a complimentary guest pass. The pass may be used once during October and cannot be exchanged for cash. Existing members do not need to complete a new application form; confirming their contact details on the renewal page is sufficient. Anyone whose employer pays the fee should ask for an invoice before making a personal payment.",
+    "readingFacts": [
+      {
+        "prompt": "What has stayed the same?",
+        "answer": "The annual fee",
+        "quote": "fee remains unchanged",
+        "explanationVi": "Remains unchanged tương đương has stayed the same."
+      },
+      {
+        "prompt": "What is offered for early renewal?",
+        "answer": "Free admission for one guest",
+        "quote": "a complimentary guest pass",
+        "explanationVi": "Complimentary nghĩa là miễn phí, không phải giảm phí thành viên."
+      },
+      {
+        "prompt": "What must existing members update or confirm?",
+        "answer": "Their contact information",
+        "quote": "confirming their contact details",
+        "explanationVi": "Thành viên cũ xác nhận liên hệ, không phải nộp hồ sơ mới."
+      }
+    ],
+    "conversation": [
+      "The supplier says the replacement screens will be here by the end of the week.",
+      "That is earlier than expected. Could we bring the installation forward?",
+      "Possibly, but the meeting rooms are fully booked until Friday afternoon.",
+      "Then let's keep the original installation date. We cannot interrupt those meetings."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What news has the supplier provided?",
+        "answer": "The screens will arrive sooner than expected",
+        "quote": "earlier than expected",
+        "explanationVi": "Sooner và earlier diễn đạt cùng ý."
+      },
+      {
+        "prompt": "Why is an earlier installation difficult?",
+        "answer": "The rooms are already reserved",
+        "quote": "fully booked",
+        "explanationVi": "Fully booked nghĩa là đã kín lịch."
+      },
+      {
+        "prompt": "What do the speakers decide?",
+        "answer": "Not to change the installation date",
+        "quote": "keep the original installation date",
+        "explanationVi": "Giữ ngày ban đầu thay vì đẩy sớm."
+      }
+    ],
+    "talk": [
+      "Willow Museum",
+      "annual members",
+      "Membership cards are being replaced",
+      "Existing cards remain valid until the new ones arrive",
+      "confirm your postal address online",
+      "by the end of this month"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "purpose-audience",
+    "stageId": "developing",
+    "title": "Mục đích và đối tượng",
+    "topic": "service",
+    "grammarLessonIds": [
+      "wh-questions",
+      "relative-who",
+      "passive-past"
+    ],
+    "reading": "Email to exhibition vendors\nWe are writing to confirm arrangements for the Saturday market. You may unload goods at the east entrance between 7 and 8 a.m., after which the entrance must remain clear for customers. Each stall has one power outlet. If your equipment requires additional power, tell us by Tuesday so our electrician can assess the request. This email is for stallholders; general visitor information will be published separately.",
+    "readingFacts": [
+      {
+        "prompt": "Who is the email intended for?",
+        "answer": "People selling goods at the market",
+        "quote": "for stallholders",
+        "explanationVi": "Stallholders là người có quầy bán, không phải khách tham quan."
+      },
+      {
+        "prompt": "What is the main purpose of the email?",
+        "answer": "To explain arrangements for participating vendors",
+        "quote": "confirm arrangements",
+        "explanationVi": "Nội dung hướng dẫn chuẩn bị và sử dụng quầy."
+      },
+      {
+        "prompt": "Why should extra power needs be reported?",
+        "answer": "So an electrician can assess them",
+        "quote": "our electrician can assess the request",
+        "explanationVi": "Cần đánh giá kỹ thuật trước sự kiện."
+      }
+    ],
+    "conversation": [
+      "Hello, I received your email about the building inspection. Is it for all tenants?",
+      "Only those on floors five and six. The inspectors need access to the shared ventilation controls.",
+      "Do we need to move our furniture?",
+      "No, just make sure the small control cupboard near the kitchen is not blocked."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Who needs to act on the email?",
+        "answer": "Tenants on two floors",
+        "quote": "floors five and six",
+        "explanationVi": "Email chỉ yêu cầu người thuê tầng 5 và 6 thực hiện."
+      },
+      {
+        "prompt": "What is the inspection concerned with?",
+        "answer": "Ventilation controls",
+        "quote": "ventilation controls",
+        "explanationVi": "Đây là hệ thống thông gió."
+      },
+      {
+        "prompt": "What preparation is requested?",
+        "answer": "Keep a control cupboard accessible",
+        "quote": "is not blocked",
+        "explanationVi": "Không cần chuyển toàn bộ đồ, chỉ cần lối vào tủ điều khiển."
+      }
+    ],
+    "talk": [
+      "Granite Exhibition Hall",
+      "registered exhibitors",
+      "Delivery times now overlap with a public event",
+      "All unloading must finish before visitors arrive",
+      "send vehicle registration details to the coordinator",
+      "by Wednesday noon"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "details-next-actions",
+    "stageId": "developing",
+    "title": "Chi tiết và hành động tiếp theo",
+    "topic": "office",
+    "grammarLessonIds": [
+      "past-continuous",
+      "perfect-past-contrast",
+      "first-conditional"
+    ],
+    "reading": "Project handover\nThe design files have been uploaded to the shared folder, but the printer has asked us to confirm the final paper size before production begins. Please review the two samples on my desk and email your preference by 2 p.m. today. Once I receive your choice, I will approve the order. The delivery date remains Friday, provided approval is sent this afternoon.",
+    "readingFacts": [
+      {
+        "prompt": "What is preventing production from starting?",
+        "answer": "The paper size has not been confirmed",
+        "quote": "confirm the final paper size",
+        "explanationVi": "Tệp đã được tải lên; khổ giấy mới là điều cần xác nhận."
+      },
+      {
+        "prompt": "What should the recipient do?",
+        "answer": "Choose between two samples",
+        "quote": "review the two samples",
+        "explanationVi": "Người nhận cần xem mẫu và gửi lựa chọn."
+      },
+      {
+        "prompt": "What will the sender do after receiving a choice?",
+        "answer": "Approve the order",
+        "quote": "I will approve the order",
+        "explanationVi": "Việc duyệt đơn phụ thuộc vào phản hồi chọn mẫu."
+      }
+    ],
+    "conversation": [
+      "I have checked the stock list. We have enough microphones, but one stand is missing.",
+      "The events team borrowed it for yesterday's reception. I will ask them to return it.",
+      "Could you also confirm the delivery time for the speakers?",
+      "Certainly. I will call the hire company as soon as I have spoken to the events team."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What item is currently missing?",
+        "answer": "A microphone stand",
+        "quote": "one stand is missing",
+        "explanationVi": "Thiếu chân đỡ, không thiếu micro."
+      },
+      {
+        "prompt": "Who borrowed the item?",
+        "answer": "The events team",
+        "quote": "events team borrowed it",
+        "explanationVi": "Đội sự kiện đã mượn cho buổi đón khách."
+      },
+      {
+        "prompt": "What will the second speaker do first?",
+        "answer": "Contact the events team",
+        "quote": "as soon as I have spoken to the events team",
+        "explanationVi": "Liên hệ đội sự kiện trước, rồi mới gọi công ty cho thuê."
+      }
+    ],
+    "talk": [
+      "Beacon Printworks",
+      "clients awaiting proofs",
+      "One colour reference is missing from the order",
+      "Production will start after the colour is confirmed",
+      "approve the digital proof by email",
+      "before 3 p.m. today"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "recruitment-training",
+    "stageId": "developing",
+    "title": "Tuyển dụng và đào tạo",
+    "topic": "recruitment",
+    "grammarLessonIds": [
+      "to-infinitive",
+      "gerund-patterns",
+      "relative-who"
+    ],
+    "reading": "Vacancy: Customer support coordinator\nWe seek an organised colleague to handle booking enquiries and update customer records. Previous experience in hospitality is useful but not essential; training on our reservation system will be provided. Applicants should send a CV and a short letter explaining how they have resolved a customer problem. Interviews will be held online, although the successful applicant will work at our city office. Applications close on 18 August.",
+    "readingFacts": [
+      {
+        "prompt": "Which experience is optional?",
+        "answer": "Hospitality experience",
+        "quote": "useful but not essential",
+        "explanationVi": "Kinh nghiệm khách sạn là lợi thế, không bắt buộc."
+      },
+      {
+        "prompt": "What should the covering letter describe?",
+        "answer": "A customer problem the applicant resolved",
+        "quote": "resolved a customer problem",
+        "explanationVi": "Thư cần ví dụ giải quyết vấn đề khách hàng."
+      },
+      {
+        "prompt": "Where will the successful applicant work?",
+        "answer": "At the city office",
+        "quote": "work at our city office",
+        "explanationVi": "Phỏng vấn trực tuyến nhưng công việc ở văn phòng."
+      }
+    ],
+    "conversation": [
+      "Have all the new assistants completed the safety course?",
+      "Everyone except Leo. He was away on a delivery when the session took place.",
+      "Can he join next month's class?",
+      "He needs the certificate before then. I will ask the trainer to arrange an individual session this week."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Why did Leo miss the course?",
+        "answer": "He was making a delivery",
+        "quote": "away on a delivery",
+        "explanationVi": "Leo vắng vì công việc giao hàng."
+      },
+      {
+        "prompt": "Why is next month's class unsuitable?",
+        "answer": "The certificate is needed sooner",
+        "quote": "before then",
+        "explanationVi": "Cần chứng nhận trước thời điểm lớp tháng sau."
+      },
+      {
+        "prompt": "What will be requested?",
+        "answer": "An individual training session",
+        "quote": "an individual session this week",
+        "explanationVi": "Giải pháp là buổi đào tạo riêng trong tuần."
+      }
+    ],
+    "talk": [
+      "Crescent Recruitment",
+      "shortlisted applicants",
+      "The original interview room is being renovated",
+      "Interviews will take place in the training suite",
+      "confirm whether you require step-free access",
+      "when replying to your interview invitation"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "events-advertising",
+    "stageId": "developing",
+    "title": "Sự kiện và quảng cáo",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "comparisons-review",
+      "too-enough",
+      "although"
+    ],
+    "reading": "Business breakfast\nJoin local business owners for a morning discussion on reducing packaging waste. Tickets cost $25 and include breakfast. Register by 10 April to receive the speaker's digital workbook in advance; later registrants will receive it at the event. The venue has limited parking, so attendees are encouraged to use the tram. Tickets may be transferred to a colleague, but refunds are not available after 15 April.",
+    "readingFacts": [
+      {
+        "prompt": "What does the ticket price include?",
+        "answer": "Breakfast",
+        "quote": "include breakfast",
+        "explanationVi": "Giá vé có bữa sáng."
+      },
+      {
+        "prompt": "What advantage do early registrants receive?",
+        "answer": "Earlier access to the digital workbook",
+        "quote": "in advance",
+        "explanationVi": "Người đăng ký sớm nhận tài liệu trước sự kiện."
+      },
+      {
+        "prompt": "What is recommended because parking is limited?",
+        "answer": "Travelling by tram",
+        "quote": "use the tram",
+        "explanationVi": "Khuyến nghị dùng xe điện do ít chỗ đỗ."
+      }
+    ],
+    "conversation": [
+      "The lecture has sold out, but people are still asking for tickets.",
+      "Could we move it to the main hall?",
+      "That hall is being used for a trade fair. We could stream the lecture to the seminar room instead.",
+      "Good idea. Let's check whether the speaker agrees before we advertise extra places."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What problem are the speakers addressing?",
+        "answer": "Demand exceeds the available seats",
+        "quote": "still asking for tickets",
+        "explanationVi": "Số người muốn vé vượt số chỗ hiện có."
+      },
+      {
+        "prompt": "Why can the main hall not be used?",
+        "answer": "A trade fair is taking place there",
+        "quote": "used for a trade fair",
+        "explanationVi": "Hội trường đã có hội chợ."
+      },
+      {
+        "prompt": "What will be checked before extra places are advertised?",
+        "answer": "The speaker's approval",
+        "quote": "whether the speaker agrees",
+        "explanationVi": "Cần diễn giả đồng ý với phương án phát trực tiếp."
+      }
+    ],
+    "talk": [
+      "Oakfield Events",
+      "conference delegates",
+      "The keynote session is fully booked",
+      "An additional viewing room will show a live stream",
+      "request a viewing-room place through the event app",
+      "by 6 p.m. on the day before the event"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "maintenance-solutions",
+    "stageId": "developing",
+    "title": "Bảo trì và xử lý vấn đề",
+    "topic": "operations",
+    "grammarLessonIds": [
+      "prohibition-no-obligation",
+      "passive-review",
+      "because-so"
+    ],
+    "reading": "Maintenance report\nThe loading-bay door was inspected yesterday after several drivers reported that it closed unexpectedly. A worn sensor was identified as the cause. The door may be used manually until the replacement sensor arrives on Thursday. Only trained warehouse staff should operate it. Drivers should wait at the marked line and ask a staff member for assistance rather than attempting to open the door themselves.",
+    "readingFacts": [
+      {
+        "prompt": "What caused the problem?",
+        "answer": "A worn sensor",
+        "quote": "A worn sensor",
+        "explanationVi": "Bộ cảm biến bị mòn gây lỗi cửa."
+      },
+      {
+        "prompt": "How can the door be used temporarily?",
+        "answer": "It can be operated manually",
+        "quote": "used manually",
+        "explanationVi": "Có thể vận hành bằng tay trong thời gian chờ linh kiện."
+      },
+      {
+        "prompt": "What should drivers do?",
+        "answer": "Ask trained staff for assistance",
+        "quote": "ask a staff member for assistance",
+        "explanationVi": "Tài xế không được tự vận hành cửa."
+      }
+    ],
+    "conversation": [
+      "The air conditioning is working again, but the technician noticed a blocked filter.",
+      "Will we have to close the office to replace it?",
+      "No. It takes about twenty minutes, and she can do it before staff arrive tomorrow.",
+      "Then please arrange that. Also add filter checks to our monthly maintenance list."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What additional issue was discovered?",
+        "answer": "A blocked filter",
+        "quote": "a blocked filter",
+        "explanationVi": "Ngoài lỗi đã sửa, còn bộ lọc bị tắc."
+      },
+      {
+        "prompt": "When can the filter be replaced?",
+        "answer": "Before staff arrive tomorrow",
+        "quote": "before staff arrive tomorrow",
+        "explanationVi": "Thời gian đề xuất tránh ảnh hưởng làm việc."
+      },
+      {
+        "prompt": "What change is requested for the future?",
+        "answer": "Monthly filter checks",
+        "quote": "monthly maintenance list",
+        "explanationVi": "Kiểm tra lọc sẽ được thêm vào danh sách hằng tháng."
+      }
+    ],
+    "talk": [
+      "Redwood Distribution",
+      "delivery drivers",
+      "The automatic gate sensor is being replaced",
+      "Use the staffed side entrance",
+      "wait for a warehouse employee to guide you",
+      "during the repair period this afternoon"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "linked-documents",
+    "stageId": "developing",
+    "title": "Kết nối nhiều tài liệu",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "relative-which",
+      "quantity-review",
+      "perfect-past-contrast"
+    ],
+    "reading": "Email: Delivery reference LQ81\nOur order confirmation lists twenty office chairs, but the delivery note records only eighteen. The two missing chairs are required for the new training room, which opens next Monday. Please confirm whether they will arrive before then. We have retained the packaging from the first delivery in case the product codes need to be checked. A copy of both documents is attached.",
+    "readingFacts": [
+      {
+        "prompt": "What discrepancy has been found?",
+        "answer": "The delivered quantity is smaller than the ordered quantity",
+        "quote": "twenty office chairs, but the delivery note records only eighteen",
+        "explanationVi": "Đơn đặt 20, phiếu giao ghi 18, thiếu 2 ghế."
+      },
+      {
+        "prompt": "Why are the remaining chairs urgent?",
+        "answer": "A training room opens next Monday",
+        "quote": "opens next Monday",
+        "explanationVi": "Ghế cần cho phòng sắp khai trương."
+      },
+      {
+        "prompt": "What has the customer kept?",
+        "answer": "The original packaging",
+        "quote": "retained the packaging",
+        "explanationVi": "Khách giữ bao bì để đối chiếu mã sản phẩm."
+      }
+    ],
+    "conversation": [
+      "The booking email says the workshop begins at nine, but the website still shows nine thirty.",
+      "The email is correct. We moved the start forward so the practical session would finish before lunch.",
+      "I will update the website now.",
+      "Thanks. Please also change the downloadable timetable; several participants have already printed it."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Which start time is correct?",
+        "answer": "Nine o'clock",
+        "quote": "email is correct",
+        "explanationVi": "Email nêu 9 giờ, còn trang web chưa cập nhật."
+      },
+      {
+        "prompt": "Why was the start moved earlier?",
+        "answer": "To finish the practical session before lunch",
+        "quote": "finish before lunch",
+        "explanationVi": "Mục đích là hoàn thành thực hành trước trưa."
+      },
+      {
+        "prompt": "What else needs updating?",
+        "answer": "The downloadable timetable",
+        "quote": "downloadable timetable",
+        "explanationVi": "Ngoài trang web còn phải sửa lịch tải xuống."
+      }
+    ],
+    "talk": [
+      "Clearwater Bookings",
+      "registered workshop attendees",
+      "An old timetable is still circulating",
+      "The confirmation email contains the correct times",
+      "replace any previously downloaded timetable",
+      "before travelling to the workshop"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "developing-application",
+    "stageId": "developing",
+    "title": "Vận dụng 500–650",
+    "topic": "office",
+    "grammarLessonIds": [
+      "conditionals-review",
+      "active-passive",
+      "relative-review"
+    ],
+    "reading": "Pilot project invitation\nWe are inviting three departments to test the new room-booking tool for one month. The pilot will run alongside the existing system, which must still be used for official reservations. Please log any difficulties in the feedback form, even if you find a workaround. We are especially interested in problems that occur on mobile devices. A decision about wider adoption will be made after the feedback has been reviewed.",
+    "readingFacts": [
+      {
+        "prompt": "How should official reservations be made during the pilot?",
+        "answer": "Through the existing system",
+        "quote": "must still be used for official reservations",
+        "explanationVi": "Công cụ mới đang thử, hệ thống cũ vẫn dùng chính thức."
+      },
+      {
+        "prompt": "What should participants report?",
+        "answer": "Problems, including ones they can work around",
+        "quote": "even if you find a workaround",
+        "explanationVi": "Khắc phục tạm được vẫn phải báo lỗi."
+      },
+      {
+        "prompt": "When will wider adoption be considered?",
+        "answer": "After feedback is reviewed",
+        "quote": "after the feedback has been reviewed",
+        "explanationVi": "Quyết định triển khai rộng phụ thuộc đánh giá phản hồi."
+      }
+    ],
+    "conversation": [
+      "The trial delivery route saved fuel, but the afternoon customers received their parcels later.",
+      "Could we keep the first half of the route and change the order of the final stops?",
+      "That might solve both problems. We should test it for another week before deciding.",
+      "Agreed. I will send drivers a revised schedule and ask them to record actual arrival times."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What disadvantage did the trial have?",
+        "answer": "Some deliveries arrived later",
+        "quote": "received their parcels later",
+        "explanationVi": "Tiết kiệm nhiên liệu nhưng ảnh hưởng giờ giao chiều."
+      },
+      {
+        "prompt": "What is proposed?",
+        "answer": "Change the sequence of the final stops",
+        "quote": "change the order of the final stops",
+        "explanationVi": "Không bỏ cả tuyến, chỉ điều chỉnh đoạn cuối."
+      },
+      {
+        "prompt": "What data will drivers record?",
+        "answer": "Actual arrival times",
+        "quote": "actual arrival times",
+        "explanationVi": "Dữ liệu này giúp đánh giá phương án tiếp theo."
+      }
+    ],
+    "talk": [
+      "Westbrook Logistics",
+      "drivers on the trial route",
+      "The order of afternoon stops has changed",
+      "Follow the revised schedule rather than last week's route",
+      "record your actual arrival at each stop",
+      "throughout the next five working days"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "speaker-intention",
+    "stageId": "confident",
+    "title": "Hàm ý và ý định người nói",
+    "topic": "office",
+    "grammarLessonIds": [
+      "although",
+      "relative-joining",
+      "should-advice"
+    ],
+    "reading": "Email: Revised proposal\nThank you for the revised proposal. The additional support hours address our earlier concern, and the implementation schedule now looks realistic. Before I can recommend approval, however, I need a breakdown of the annual maintenance charges. Our finance team must distinguish the initial investment from recurring costs. Please send that breakdown rather than another complete proposal; the other sections do not need further revision at this stage.",
+    "readingFacts": [
+      {
+        "prompt": "What is preventing a recommendation for approval?",
+        "answer": "Missing details about ongoing charges",
+        "quote": "a breakdown of the annual maintenance charges",
+        "explanationVi": "Người viết đã hài lòng phần khác; thiếu phân tách phí định kỳ."
+      },
+      {
+        "prompt": "What does the writer imply about the implementation schedule?",
+        "answer": "It has improved sufficiently",
+        "quote": "now looks realistic",
+        "explanationVi": "Now cho thấy lịch đã được sửa theo hướng chấp nhận được."
+      },
+      {
+        "prompt": "What should the recipient avoid doing?",
+        "answer": "Rewriting the entire proposal",
+        "quote": "rather than another complete proposal",
+        "explanationVi": "Chỉ cần bổ sung bảng phí, không cần làm lại toàn bộ."
+      }
+    ],
+    "conversation": [
+      "The client says our samples look excellent, but they keep asking about the delivery guarantee.",
+      "That probably matters more to them than another design variation. Have we confirmed capacity with production?",
+      "Not yet. I was going to send another colour option first.",
+      "Let's get a firm production date before we do that. They need confidence that we can deliver on time."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What is the client's main concern?",
+        "answer": "Whether delivery will be reliable",
+        "quote": "delivery guarantee",
+        "explanationVi": "Khách cần cam kết giao, không cần thêm biến thể thiết kế."
+      },
+      {
+        "prompt": "What does the second speaker suggest prioritising?",
+        "answer": "Confirming a production date",
+        "quote": "a firm production date",
+        "explanationVi": "Ưu tiên bằng chứng năng lực giao đúng hạn."
+      },
+      {
+        "prompt": "What is implied about sending another colour option?",
+        "answer": "It would not address the immediate concern",
+        "quote": "They need confidence that we can deliver on time",
+        "explanationVi": "Thêm màu không giải quyết lo ngại giao hàng."
+      }
+    ],
+    "talk": [
+      "Alder Procurement",
+      "project suppliers",
+      "The review panel needs clearer recurring-cost information",
+      "The technical proposal does not need rewriting",
+      "submit a separate maintenance-cost schedule",
+      "by noon on Thursday"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "evidence-inference",
+    "stageId": "confident",
+    "title": "Suy luận có bằng chứng",
+    "topic": "recruitment",
+    "grammarLessonIds": [
+      "relative-review",
+      "although",
+      "perfect-past-contrast"
+    ],
+    "reading": "Internal recruitment memo\nThe advertised role remains full-time, but applications from candidates seeking a four-day schedule will now be considered. The change follows feedback from several qualified applicants who could not commit to five days. The closing date has not been extended. Hiring managers should evaluate the same core responsibilities for every candidate and discuss how coverage would be maintained before recommending a flexible arrangement.",
+    "readingFacts": [
+      {
+        "prompt": "What can be inferred about the earlier recruitment approach?",
+        "answer": "It discouraged some qualified candidates",
+        "quote": "qualified applicants who could not commit to five days",
+        "explanationVi": "Phản hồi cho thấy lịch 5 ngày là trở ngại với một số người phù hợp."
+      },
+      {
+        "prompt": "What has not changed?",
+        "answer": "The application deadline",
+        "quote": "closing date has not been extended",
+        "explanationVi": "Chỉ thay độ linh hoạt, không thay hạn nộp."
+      },
+      {
+        "prompt": "What must be considered before approving flexibility?",
+        "answer": "How work coverage will be maintained",
+        "quote": "how coverage would be maintained",
+        "explanationVi": "Cần bảo đảm công việc vẫn được bao phủ."
+      }
+    ],
+    "conversation": [
+      "The first two training sessions filled up in a day. The third still has several vacancies.",
+      "Is the third one at the same time?",
+      "No, it starts at seven in the evening, whereas the others are during working hours.",
+      "Before we assume there is less interest in the topic, let's ask whether the time is the problem."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What differs about the third session?",
+        "answer": "It is held outside normal working hours",
+        "quote": "seven in the evening",
+        "explanationVi": "Hai buổi trước trong giờ làm; buổi ba buổi tối."
+      },
+      {
+        "prompt": "What explanation does the second speaker consider?",
+        "answer": "The timing may discourage attendance",
+        "quote": "whether the time is the problem",
+        "explanationVi": "Đây là giả thuyết về lịch, không kết luận chủ đề kém hấp dẫn."
+      },
+      {
+        "prompt": "What is proposed before drawing a conclusion?",
+        "answer": "Ask potential attendees about the time",
+        "quote": "let's ask",
+        "explanationVi": "Cần thu thập ý kiến trước khi suy đoán."
+      }
+    ],
+    "talk": [
+      "Kingsway Training",
+      "course coordinators",
+      "Evening attendance is lower than daytime attendance",
+      "The topic will remain unchanged during the review",
+      "ask registered participants which times are practical",
+      "before opening next month's registration"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "audio-charts",
+    "stageId": "confident",
+    "title": "Kết hợp audio và bảng thông tin",
+    "topic": "operations",
+    "grammarLessonIds": [
+      "how-much-many",
+      "comparisons-review",
+      "prepositions-review"
+    ],
+    "reading": "Capacity planning note\nThe initial plan assigned twenty-four delegates to Room Cedar, which has twenty seats. Room Birch can seat thirty but is unavailable before noon. Room Maple has twenty-five seats and is free all morning. Please make the smallest change that accommodates everyone without delaying the 10 a.m. start. Additional seating cannot be added because the fire-safety limit applies to each room.",
+    "readingFacts": [
+      {
+        "prompt": "Which room meets the requirements?",
+        "answer": "Room Maple",
+        "quote": "twenty-five seats and is free all morning",
+        "explanationVi": "Maple đủ 24 người và không phải chờ đến trưa."
+      },
+      {
+        "prompt": "Why can extra chairs not solve the problem?",
+        "answer": "There is a room safety limit",
+        "quote": "fire-safety limit",
+        "explanationVi": "Giới hạn an toàn áp dụng cả khi có thêm ghế."
+      },
+      {
+        "prompt": "What is the writer trying to preserve?",
+        "answer": "The original start time",
+        "quote": "without delaying the 10 a.m. start",
+        "explanationVi": "Ưu tiên giữ lịch 10 giờ."
+      }
+    ],
+    "conversation": [
+      "The client has increased attendance to twenty-four. Can we keep the ten o'clock start?",
+      "We need a room that can hold everyone and is already available at ten. Look at the capacity chart.",
+      "I would prefer the smallest suitable room so we do not pay for unused space.",
+      "Agreed. Please reserve that room and send the updated location to the trainer."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "How many people need seats?",
+        "answer": "Twenty-four",
+        "quote": "twenty-four",
+        "explanationVi": "Số người được nêu trong audio là hai mươi bốn."
+      },
+      {
+        "prompt": "Why is Room Birch unsuitable?",
+        "answer": "It is not available by the required start time",
+        "quote": "available at ten",
+        "explanationVi": "Audio yêu cầu phòng dùng được lúc 10 giờ; bảng cho biết Birch chỉ trống từ trưa."
+      },
+      {
+        "prompt": "Which room should be reserved?",
+        "answer": "Maple",
+        "quote": "smallest suitable room",
+        "explanationVi": "Audio yêu cầu phòng nhỏ nhất đủ 24 người và trống lúc 10 giờ. Bảng cho biết Maple có 25 chỗ và trống từ 9 giờ; Cedar chỉ có 20 chỗ, Birch trống quá muộn."
+      }
+    ],
+    "talk": [
+      "Fieldstone Conference Centre",
+      "event organisers",
+      "The first room allocation exceeds the published capacity",
+      "Choose a room with enough seats and an unchanged start time",
+      "consult the capacity chart at reception",
+      "before confirming the booking"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "multiple-texts",
+    "stageId": "confident",
+    "title": "Đối chiếu nhiều tài liệu",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "passive-review",
+      "perfect-past-contrast",
+      "first-conditional"
+    ],
+    "reading": "Supplier correspondence\nOur quotation covers installation and the first twelve months of support. The renewal notice you received refers only to support after that period; it does not mean that installation will be charged again. Please compare the start date on the original agreement with the renewal date before approving payment. If they overlap, send us both documents so that we can correct the renewal period.",
+    "readingFacts": [
+      {
+        "prompt": "What does the renewal notice concern?",
+        "answer": "Support after the initial period",
+        "quote": "support after that period",
+        "explanationVi": "Không phải phí lắp đặt lần hai."
+      },
+      {
+        "prompt": "What should be checked before payment?",
+        "answer": "Whether the support periods overlap",
+        "quote": "If they overlap",
+        "explanationVi": "Cần đối chiếu ngày bắt đầu và kỳ gia hạn."
+      },
+      {
+        "prompt": "When should both documents be sent?",
+        "answer": "If the coverage dates overlap",
+        "quote": "send us both documents",
+        "explanationVi": "Gửi hai tài liệu khi có khoảng thời gian chồng lấn."
+      }
+    ],
+    "conversation": [
+      "The invoice includes an express-delivery fee, but our confirmation email says standard delivery.",
+      "Check the dispatch message. We asked for a faster service after the original order.",
+      "You are right. The warehouse manager approved that request on Tuesday.",
+      "Then the charge is expected. Please attach the approval email when you forward the invoice to accounts."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Why does the invoice differ from the original confirmation?",
+        "answer": "A later request changed the delivery service",
+        "quote": "asked for a faster service",
+        "explanationVi": "Yêu cầu phát sinh sau đơn ban đầu tạo phí mới."
+      },
+      {
+        "prompt": "Who approved the change?",
+        "answer": "The warehouse manager",
+        "quote": "warehouse manager approved",
+        "explanationVi": "Người duyệt là quản lý kho."
+      },
+      {
+        "prompt": "What should accompany the invoice?",
+        "answer": "The approval email",
+        "quote": "attach the approval email",
+        "explanationVi": "Email duyệt là bằng chứng cho khoản phí."
+      }
+    ],
+    "talk": [
+      "Meridian Accounts",
+      "staff approving invoices",
+      "Some invoices refer to later order amendments",
+      "Check the amendment record as well as the original order",
+      "attach written approval for any additional charge",
+      "before forwarding the invoice for payment"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "advanced-paraphrase",
+    "stageId": "confident",
+    "title": "Paraphrase trong công việc",
+    "topic": "service",
+    "grammarLessonIds": [
+      "verb-patterns-review",
+      "relative-review",
+      "although"
+    ],
+    "reading": "Service update\nTo minimise disruption, the booking system upgrade will be carried out overnight. Reservations already confirmed will remain valid, and customers will not be required to submit them again. During the upgrade, staff may view existing bookings but cannot amend them. Any urgent change requests should be recorded on the temporary form and entered into the system once normal service resumes.",
+    "readingFacts": [
+      {
+        "prompt": "What is intended by carrying out the upgrade overnight?",
+        "answer": "Reducing inconvenience",
+        "quote": "minimise disruption",
+        "explanationVi": "Minimise disruption tương đương giảm ảnh hưởng đến người dùng."
+      },
+      {
+        "prompt": "What must customers do about confirmed reservations?",
+        "answer": "Nothing; the reservations remain valid",
+        "quote": "will not be required to submit them again",
+        "explanationVi": "Không phải đặt lại các chỗ đã xác nhận."
+      },
+      {
+        "prompt": "How should urgent amendments be handled?",
+        "answer": "Record them temporarily and enter them later",
+        "quote": "once normal service resumes",
+        "explanationVi": "Tạm ghi bằng mẫu rồi cập nhật khi hệ thống hoạt động lại."
+      }
+    ],
+    "conversation": [
+      "The venue has waived the room-hire charge because we booked catering for fifty people.",
+      "So the total is lower, but we still need to pay for equipment, correct?",
+      "Exactly. The projector and microphones are itemised separately.",
+      "I will make that distinction clear in the budget note so nobody assumes the whole event is free."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What charge has been removed?",
+        "answer": "The room-hire charge",
+        "quote": "waived the room-hire charge",
+        "explanationVi": "Waived nghĩa là miễn khoản phí đó."
+      },
+      {
+        "prompt": "What remains payable?",
+        "answer": "Equipment charges",
+        "quote": "itemised separately",
+        "explanationVi": "Thiết bị vẫn tính phí riêng."
+      },
+      {
+        "prompt": "Why will a budget note be added?",
+        "answer": "To clarify that only one type of fee was waived",
+        "quote": "nobody assumes the whole event is free",
+        "explanationVi": "Cần tránh hiểu nhầm toàn sự kiện miễn phí."
+      }
+    ],
+    "talk": [
+      "Hawthorn Venue",
+      "event budget holders",
+      "A room-hire discount does not cover equipment",
+      "Equipment charges remain payable separately",
+      "check each item on the final quotation",
+      "before authorising the deposit"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "pace-strategy",
+    "stageId": "confident",
+    "title": "Quản lý thời gian và độ chính xác",
+    "topic": "office",
+    "grammarLessonIds": [
+      "questions-review",
+      "relative-review",
+      "comparisons-review"
+    ],
+    "reading": "Review procedure\nPlease review the executive summary first. It identifies the three decisions that require approval this week; the supporting tables may be consulted as needed. Comments on formatting can wait until the final proof, but any concern about the assumptions behind the forecast should be raised now. Send one consolidated response from each department rather than separate messages from individual reviewers.",
+    "readingFacts": [
+      {
+        "prompt": "What should reviewers prioritise?",
+        "answer": "Decisions and forecast assumptions",
+        "quote": "three decisions that require approval",
+        "explanationVi": "Ưu tiên nội dung cần quyết định, không phải định dạng."
+      },
+      {
+        "prompt": "What can be postponed?",
+        "answer": "Formatting comments",
+        "quote": "formatting can wait",
+        "explanationVi": "Nhận xét trình bày để giai đoạn bản in thử cuối."
+      },
+      {
+        "prompt": "How should feedback be submitted?",
+        "answer": "As one response per department",
+        "quote": "one consolidated response",
+        "explanationVi": "Cần tổng hợp theo phòng ban để tránh nhiều email rời."
+      }
+    ],
+    "conversation": [
+      "We have fifteen minutes left before the client arrives. Have you checked the figures?",
+      "Yes. The totals match the spreadsheet. I am still adjusting the slide colours.",
+      "Leave those as they are. Please check that the three recommendations are consistent with the final totals.",
+      "Understood. I will do that now."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What has already been checked?",
+        "answer": "The numerical totals",
+        "quote": "totals match the spreadsheet",
+        "explanationVi": "Tổng số đã đối chiếu bảng tính."
+      },
+      {
+        "prompt": "What should the second speaker stop doing?",
+        "answer": "Adjusting slide colours",
+        "quote": "Leave those as they are",
+        "explanationVi": "Người nói muốn dừng sửa màu."
+      },
+      {
+        "prompt": "What is the immediate priority?",
+        "answer": "Checking the recommendations against the totals",
+        "quote": "consistent with the final totals",
+        "explanationVi": "Cần kiểm tra kết luận có phù hợp số liệu."
+      }
+    ],
+    "talk": [
+      "Maple Consulting",
+      "department reviewers",
+      "The approval deadline is approaching",
+      "Substantive concerns should be sent before formatting suggestions",
+      "submit one combined departmental response",
+      "by 2 p.m. today"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "lexical-precision",
+    "stageId": "precision",
+    "title": "Sắc thái và lựa chọn từ",
+    "topic": "office",
+    "grammarLessonIds": [
+      "adjective-position",
+      "manner-adverbs",
+      "relative-review"
+    ],
+    "reading": "Contract clarification\nThe draft describes the supplier's response time as guaranteed, whereas the schedule attached to the quotation calls it a target. These terms are not interchangeable: one creates a firm commitment and the other describes an aim. Please resolve the inconsistency before signature. We are not requesting a shorter response time; we need both documents to state the same level of commitment so the service team can plan accurately.",
+    "readingFacts": [
+      {
+        "prompt": "What is the writer concerned about?",
+        "answer": "Inconsistent descriptions of the commitment",
+        "quote": "not interchangeable",
+        "explanationVi": "Vấn đề là mức cam kết khác nhau giữa hai tài liệu."
+      },
+      {
+        "prompt": "What is not being requested?",
+        "answer": "A faster response time",
+        "quote": "not requesting a shorter response time",
+        "explanationVi": "Người viết không đòi giảm thời gian phản hồi."
+      },
+      {
+        "prompt": "Why should the wording be aligned?",
+        "answer": "To allow accurate service planning",
+        "quote": "plan accurately",
+        "explanationVi": "Cần cùng mức cam kết để đội dịch vụ lập kế hoạch."
+      }
+    ],
+    "conversation": [
+      "The draft says the trial was unsuccessful, but the data show that it met the cost target.",
+      "It missed the delivery target, though. We should describe that more precisely.",
+      "Would you say it achieved cost savings but fell short on delivery reliability?",
+      "Yes. That reflects both findings without suggesting that every objective was missed."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Why is the original description questioned?",
+        "answer": "It overlooks one objective that was met",
+        "quote": "met the cost target",
+        "explanationVi": "Gọi toàn bộ thử nghiệm thất bại bỏ qua kết quả về chi phí."
+      },
+      {
+        "prompt": "Which objective was not achieved?",
+        "answer": "Delivery reliability",
+        "quote": "missed the delivery target",
+        "explanationVi": "Mục tiêu giao hàng chưa đạt."
+      },
+      {
+        "prompt": "What do the speakers want the wording to do?",
+        "answer": "Distinguish the successful and unsuccessful outcomes",
+        "quote": "reflects both findings",
+        "explanationVi": "Cần trình bày chính xác từng mặt, không khái quát quá mức."
+      }
+    ],
+    "talk": [
+      "Rowan Legal Services",
+      "contract reviewers",
+      "Two documents use different terms for the same service promise",
+      "The commitment must be stated consistently",
+      "flag the conflicting wording rather than changing the deadline",
+      "before the agreement is signed"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "indirect-responses",
+    "stageId": "precision",
+    "title": "Câu trả lời gián tiếp",
+    "topic": "service",
+    "grammarLessonIds": [
+      "questions-review",
+      "permission-requests",
+      "should-advice"
+    ],
+    "reading": "Email: Request for an earlier delivery\nWe understand why the earlier delivery would be helpful. At present, however, the inspection certificate will not be issued until Thursday, and the goods cannot leave our premises without it. If the certificate is issued ahead of schedule, we will notify you immediately. In the meantime, please keep the original unloading appointment rather than releasing that slot for another supplier.",
+    "readingFacts": [
+      {
+        "prompt": "How does the supplier respond to the request?",
+        "answer": "An earlier delivery cannot currently be promised",
+        "quote": "will not be issued until Thursday",
+        "explanationVi": "Người viết giải thích trở ngại thay vì nói thẳng yes/no."
+      },
+      {
+        "prompt": "What must happen before dispatch?",
+        "answer": "The inspection certificate must be issued",
+        "quote": "cannot leave our premises without it",
+        "explanationVi": "Giấy kiểm tra là điều kiện xuất hàng."
+      },
+      {
+        "prompt": "What should the customer retain?",
+        "answer": "The original unloading appointment",
+        "quote": "keep the original unloading appointment",
+        "explanationVi": "Chưa nên hủy khung giờ nhận hàng cũ."
+      }
+    ],
+    "conversation": [
+      "Can we approve the new software today?",
+      "The security review is still on my desk.",
+      "Do you expect to finish it this afternoon?",
+      "Only if the vendor answers the encryption questions we sent yesterday. I have not received a reply yet."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What does the second speaker imply about approval?",
+        "answer": "A required review is unfinished",
+        "quote": "security review is still on my desk",
+        "explanationVi": "Câu trả lời gián tiếp cho biết chưa đủ điều kiện duyệt."
+      },
+      {
+        "prompt": "What is holding up the review?",
+        "answer": "Information from the vendor",
+        "quote": "answers the encryption questions",
+        "explanationVi": "Cần câu trả lời về mã hóa từ nhà cung cấp."
+      },
+      {
+        "prompt": "What is uncertain?",
+        "answer": "Whether the review can be completed today",
+        "quote": "Only if the vendor answers",
+        "explanationVi": "Hoàn tất hôm nay còn phụ thuộc phản hồi chưa nhận được."
+      }
+    ],
+    "talk": [
+      "Orchard Technical Services",
+      "project managers",
+      "Supplier information needed for approval has not arrived",
+      "Do not promise a launch date until the review is complete",
+      "send outstanding technical answers to the review team",
+      "as soon as the supplier responds"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "distractor-control",
+    "stageId": "precision",
+    "title": "Thông tin gây nhiễu và thay đổi",
+    "topic": "commerce",
+    "grammarLessonIds": [
+      "perfect-past-contrast",
+      "although",
+      "quantity-review"
+    ],
+    "reading": "Amended order record\nThe initial request was for forty visitor chairs. After the floor plan was revised, we reduced the quantity to thirty-six and added four stackable stools. The confirmation received this morning reflects that amendment. Please do not compare the invoice solely with the initial request. The total seat count is unchanged, but the product mix and unit prices differ. The facilities manager approved the amendment yesterday.",
+    "readingFacts": [
+      {
+        "prompt": "How many visitor chairs are now ordered?",
+        "answer": "Thirty-six",
+        "quote": "reduced the quantity to thirty-six",
+        "explanationVi": "Bốn mươi là số ghế trong yêu cầu cũ."
+      },
+      {
+        "prompt": "What stayed the same?",
+        "answer": "The total number of seats",
+        "quote": "total seat count is unchanged",
+        "explanationVi": "36 ghế cộng 4 đôn vẫn là 40 chỗ."
+      },
+      {
+        "prompt": "Which record should be used to check the invoice?",
+        "answer": "The amended confirmation",
+        "quote": "reflects that amendment",
+        "explanationVi": "Cần bản xác nhận mới, không chỉ bản yêu cầu ban đầu."
+      }
+    ],
+    "conversation": [
+      "The notice says the inspection starts at eight, but the contractor has just called.",
+      "Has it been postponed again?",
+      "No. The start is still eight, but they will inspect the north wing first instead of the south wing.",
+      "Then the southern offices can stay open until ten. I will update the access notice without changing the start time."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What has changed?",
+        "answer": "The order in which areas will be inspected",
+        "quote": "north wing first instead of the south wing",
+        "explanationVi": "Đổi thứ tự khu vực, không đổi giờ bắt đầu."
+      },
+      {
+        "prompt": "When will the inspection start?",
+        "answer": "At eight",
+        "quote": "start is still eight",
+        "explanationVi": "Thông tin giờ 8 vẫn giữ nguyên."
+      },
+      {
+        "prompt": "What will the speaker update?",
+        "answer": "An access notice",
+        "quote": "update the access notice",
+        "explanationVi": "Thông báo ra vào cần phản ánh thứ tự kiểm tra mới."
+      }
+    ],
+    "talk": [
+      "Linden Facilities",
+      "office occupants",
+      "The inspection order has changed but the start time has not",
+      "The north wing will be inspected first",
+      "follow the revised access notice",
+      "when the inspection begins at 8 a.m."
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "complex-decisions",
+    "stageId": "precision",
+    "title": "Tình huống công việc phức tạp",
+    "topic": "operations",
+    "grammarLessonIds": [
+      "conditionals-review",
+      "relative-review",
+      "active-passive"
+    ],
+    "reading": "Contingency plan\nIf the replacement server arrives by Wednesday, installation will proceed on Friday evening as planned. Otherwise, the existing server will remain in use for another week, and the supplier must provide a temporary support extension at no extra charge. The training session on Thursday will go ahead in either case, as it covers procedures that do not depend on the new hardware. Please do not cancel travel arrangements for the trainer.",
+    "readingFacts": [
+      {
+        "prompt": "What determines whether installation proceeds on Friday?",
+        "answer": "The arrival of the replacement server by Wednesday",
+        "quote": "arrives by Wednesday",
+        "explanationVi": "Đây là điều kiện quyết định lịch lắp đặt."
+      },
+      {
+        "prompt": "What must the supplier provide if delivery is late?",
+        "answer": "A free temporary support extension",
+        "quote": "at no extra charge",
+        "explanationVi": "Chậm hàng dẫn tới yêu cầu gia hạn hỗ trợ miễn phí."
+      },
+      {
+        "prompt": "What will happen regardless of delivery?",
+        "answer": "Thursday's training session",
+        "quote": "go ahead in either case",
+        "explanationVi": "Đào tạo không phụ thuộc phần cứng mới."
+      }
+    ],
+    "conversation": [
+      "The cheaper venue has enough seats, but it cannot provide the secure network the client requires.",
+      "Could we hire a separate network service and still stay within budget?",
+      "Possibly, but we would need written permission to install it, and the venue has not agreed to that.",
+      "Then we should compare the combined cost only after permission is confirmed. Otherwise the cheaper option may not be usable at all."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What makes the cheaper venue problematic?",
+        "answer": "It lacks a required secure network",
+        "quote": "cannot provide the secure network",
+        "explanationVi": "Sức chứa đủ nhưng thiếu yêu cầu mạng."
+      },
+      {
+        "prompt": "What uncertainty must be resolved first?",
+        "answer": "Permission to install an external network",
+        "quote": "written permission to install it",
+        "explanationVi": "Chưa thể chỉ so giá khi chưa được phép lắp mạng."
+      },
+      {
+        "prompt": "What does the final speaker warn about?",
+        "answer": "The cheaper option may not be feasible",
+        "quote": "may not be usable at all",
+        "explanationVi": "Rẻ hơn không đồng nghĩa có thể sử dụng."
+      }
+    ],
+    "talk": [
+      "Ashford Systems",
+      "installation coordinators",
+      "A hardware delivery may miss the planned date",
+      "Training will proceed even if installation is delayed",
+      "keep the trainer's travel booking unchanged",
+      "until the revised installation decision is issued"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "accuracy-speed",
+    "stageId": "precision",
+    "title": "Giữ chính xác khi làm nhanh",
+    "topic": "office",
+    "grammarLessonIds": [
+      "questions-review",
+      "verb-patterns-review",
+      "relative-review"
+    ],
+    "reading": "Approval checklist\nBefore forwarding an expense claim, check the employee number, the purpose of the expense, and the relevant authorisation. A receipt alone does not establish that the purchase was approved. Claims for travel booked outside the company system need a manager's explanation, even when the fare was lower. Finance will return incomplete claims without processing them, which may delay reimbursement beyond the next payroll date.",
+    "readingFacts": [
+      {
+        "prompt": "What is insufficient on its own?",
+        "answer": "A receipt",
+        "quote": "A receipt alone does not establish",
+        "explanationVi": "Biên lai chứng minh mua hàng, không tự chứng minh được duyệt."
+      },
+      {
+        "prompt": "When is a manager's explanation required?",
+        "answer": "When travel was booked outside the company system",
+        "quote": "outside the company system",
+        "explanationVi": "Yêu cầu áp dụng cả khi giá vé rẻ hơn."
+      },
+      {
+        "prompt": "What may happen to an incomplete claim?",
+        "answer": "Reimbursement may be delayed",
+        "quote": "may delay reimbursement",
+        "explanationVi": "Hồ sơ bị trả lại có thể lỡ kỳ chi trả kế tiếp."
+      }
+    ],
+    "conversation": [
+      "I checked the amounts, and they add up. Can I send the claim to finance?",
+      "Not yet. The receipt is there, but the approval email is missing.",
+      "The fare was below the usual limit. Does it still need approval?",
+      "Yes. It was booked outside our system, so attach the manager's explanation as well."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "What has already been verified?",
+        "answer": "The arithmetic",
+        "quote": "they add up",
+        "explanationVi": "Các khoản cộng đúng; giấy tờ phê duyệt chưa đủ."
+      },
+      {
+        "prompt": "Why is the claim not ready?",
+        "answer": "Required authorisation is missing",
+        "quote": "approval email is missing",
+        "explanationVi": "Thiếu email duyệt."
+      },
+      {
+        "prompt": "What additional document is needed?",
+        "answer": "The manager's explanation",
+        "quote": "manager's explanation",
+        "explanationVi": "Đặt ngoài hệ thống cần giải trình dù giá thấp."
+      }
+    ],
+    "talk": [
+      "Elmwood Finance",
+      "employees submitting claims",
+      "Some low-cost travel claims lack approval records",
+      "Booking outside the system still requires a manager's explanation",
+      "attach authorisation as well as the receipt",
+      "before submitting a claim for reimbursement"
+    ],
+    "status": "ready",
+    "version": 1
+  },
+  {
+    "id": "precision-application",
+    "stageId": "precision",
+    "title": "Vận dụng nâng cao tổng hợp",
+    "topic": "recruitment",
+    "grammarLessonIds": [
+      "relative-review",
+      "conditionals-review",
+      "passive-review"
+    ],
+    "reading": "Decision record\nThe panel recommends extending the pilot, not adopting the service permanently. Although response times improved, the sample did not include peak-season demand. A further six-week trial should therefore include the two busiest branches. Procurement may negotiate provisional terms, but no long-term commitment should be signed until the additional data have been reviewed. The recommendation concerns the strength of the evidence rather than dissatisfaction with the supplier.",
+    "readingFacts": [
+      {
+        "prompt": "What does the panel recommend?",
+        "answer": "A longer trial before a permanent decision",
+        "quote": "extending the pilot",
+        "explanationVi": "Chưa đề xuất áp dụng lâu dài."
+      },
+      {
+        "prompt": "Why is more testing needed?",
+        "answer": "Peak-demand conditions were not represented",
+        "quote": "did not include peak-season demand",
+        "explanationVi": "Mẫu thử chưa bao gồm giai đoạn cao điểm."
+      },
+      {
+        "prompt": "What may procurement do now?",
+        "answer": "Negotiate provisional terms",
+        "quote": "negotiate provisional terms",
+        "explanationVi": "Được thương lượng tạm thời, chưa ký cam kết dài hạn."
+      }
+    ],
+    "conversation": [
+      "The trial results look strong. Shall we announce the rollout at Friday's briefing?",
+      "I would hold off. We tested only the smaller branches, and the regional director asked for data from a busy location.",
+      "So we can report the results without confirming a rollout date?",
+      "Exactly. Explain the next test and make clear that the current findings are encouraging, not conclusive."
+    ],
+    "conversationFacts": [
+      {
+        "prompt": "Why is an announcement of rollout premature?",
+        "answer": "The trial did not cover a busy location",
+        "quote": "only the smaller branches",
+        "explanationVi": "Dữ liệu còn thiếu loại chi nhánh quan trọng."
+      },
+      {
+        "prompt": "What can be shared at the briefing?",
+        "answer": "Results and plans for further testing",
+        "quote": "report the results without confirming a rollout date",
+        "explanationVi": "Có thể báo kết quả và bước tiếp theo, chưa chốt triển khai."
+      },
+      {
+        "prompt": "How should the findings be described?",
+        "answer": "Promising but not final",
+        "quote": "encouraging, not conclusive",
+        "explanationVi": "Cần phân biệt dấu hiệu tích cực với kết luận chắc chắn."
+      }
+    ],
+    "talk": [
+      "Acorn Research",
+      "pilot-project sponsors",
+      "The initial sample excluded the busiest branches",
+      "A further trial will include peak-demand locations",
+      "report the current findings without promising permanent adoption",
+      "at the next project briefing"
+    ],
+    "status": "ready",
+    "version": 1
+  }
+]

@@ -102,7 +102,8 @@
             "I opened every day.",
             "I opening it now."
           ],
-          "explanation": "Could you là lời nhờ hiện tại; có thể nhận lời bằng will + nguyên mẫu."
+          "explanation": "Could you là lời nhờ hiện tại; có thể nhận lời bằng will + nguyên mẫu.",
+          "rule": 0
         }
       ]
     },
@@ -157,7 +158,8 @@
             "You should to see a dentist.",
             "You should sees a dentist."
           ],
-          "explanation": "Sau should dùng nguyên mẫu see, không to và không thêm s."
+          "explanation": "Sau should dùng nguyên mẫu see, không to và không thêm s.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -166,7 +168,8 @@
           "translation": "Bạn nên nghỉ một chút.",
           "prompt": "Viết lời khuyên dùng should.",
           "explanation": "Should + nguyên mẫu take.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -263,7 +266,8 @@
             "You mustn’t print it.",
             "You doesn’t have to print it."
           ],
-          "explanation": "Không cần in, không phải cấm in; dùng don’t have to."
+          "explanation": "Không cần in, không phải cấm in; dùng don’t have to.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -272,7 +276,8 @@
           "translation": "Hôm nay chúng tôi không cần trả tiền.",
           "prompt": "Viết lại dùng do not have to.",
           "explanation": "Không bắt buộc dùng don’t have to, không dùng mustn’t.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },

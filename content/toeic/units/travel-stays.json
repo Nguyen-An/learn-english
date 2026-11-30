@@ -1,0 +1,1819 @@
+{
+  "unit": {
+    "id": "travel-stays",
+    "stageId": "building",
+    "status": "ready",
+    "title": "Du lịch và lưu trú",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: du lịch và lưu trú.",
+    "order": 13,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Du lịch và lưu trú.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "comparatives",
+      "permission-requests",
+      "prepositions-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "reservation",
+        "meaningVi": "đặt chỗ",
+        "example": "Your reservation has been confirmed."
+      },
+      {
+        "term": "departure",
+        "meaningVi": "sự khởi hành",
+        "example": "Check the departure time before travelling."
+      },
+      {
+        "term": "itinerary",
+        "meaningVi": "lịch trình chuyến đi",
+        "example": "The itinerary includes two site visits."
+      },
+      {
+        "term": "shuttle",
+        "meaningVi": "xe đưa đón",
+        "example": "The hotel shuttle leaves every hour."
+      },
+      {
+        "term": "fare",
+        "meaningVi": "giá vé phương tiện",
+        "example": "The return fare is six dollars."
+      },
+      {
+        "term": "accommodation",
+        "meaningVi": "chỗ ở",
+        "example": "Accommodation is included in the package."
+      },
+      {
+        "term": "extension",
+        "meaningVi": "sự gia hạn",
+        "example": "Ask reception for an extension of your stay."
+      },
+      {
+        "term": "complimentary",
+        "meaningVi": "miễn phí đi kèm",
+        "example": "Guests receive a complimentary breakfast."
+      },
+      {
+        "term": "venue",
+        "meaningVi": "địa điểm tổ chức",
+        "example": "The venue has limited parking."
+      },
+      {
+        "term": "transfer",
+        "meaningVi": "chuyển, nhượng lại",
+        "example": "You may transfer your ticket to a colleague."
+      },
+      {
+        "term": "passport",
+        "meaningVi": "hộ chiếu",
+        "example": "I need to show my passport at the border."
+      },
+      {
+        "term": "boarding pass",
+        "meaningVi": "thẻ lên máy bay",
+        "example": "I need to show my boarding pass at the gate."
+      },
+      {
+        "term": "gate",
+        "meaningVi": "cửa ra máy bay",
+        "example": "I need to find the departure gate."
+      },
+      {
+        "term": "luggage",
+        "meaningVi": "hành lý",
+        "example": "I need to collect my luggage after landing."
+      },
+      {
+        "term": "delayed",
+        "meaningVi": "bị hoãn",
+        "example": "I need to check whether the flight is delayed."
+      },
+      {
+        "term": "terminal",
+        "meaningVi": "nhà ga sân bay",
+        "example": "I need to find the international terminal."
+      },
+      {
+        "term": "security",
+        "meaningVi": "an ninh",
+        "example": "I need to go through security before boarding."
+      },
+      {
+        "term": "baggage claim",
+        "meaningVi": "khu nhận hành lý",
+        "example": "I need to follow signs to baggage claim."
+      },
+      {
+        "term": "carry-on",
+        "meaningVi": "hành lý xách tay",
+        "example": "I need to pack medicine in my carry-on."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "travel-stays-picture",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 1,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-picture",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 1",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/travel-stays-picture.mp3",
+        "transcript": "A. A person is riding a bicycle. B. Suitcases are being loaded into a car. C. A bus is crossing a bridge. D. A bicycle is parked beside a wall.",
+        "translationVi": "Đáp án mô tả đúng chi tiết có thể quan sát trong hình.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "A. A person is riding a bicycle. B. Suitcases are being loaded into a car. C. A bus is crossing a bridge. D. A bicycle is parked beside a wall."
+          }
+        ]
+      },
+      "image": {
+        "src": "/toeic/images/bicycle-wall.svg",
+        "alt": "Hình minh họa cho bài luyện mô tả",
+        "description": "A bicycle is parked beside a wall."
+      },
+      "questions": [
+        {
+          "id": "travel-stays-picture-q",
+          "prompt": "Choose the description that matches the illustration.",
+          "options": [
+            {
+              "id": "travel-stays-picture-o1",
+              "text": "A person is riding a bicycle."
+            },
+            {
+              "id": "travel-stays-picture-o2",
+              "text": "Suitcases are being loaded into a car."
+            },
+            {
+              "id": "travel-stays-picture-o3",
+              "text": "A bus is crossing a bridge."
+            },
+            {
+              "id": "travel-stays-picture-o0",
+              "text": "A bicycle is parked beside a wall."
+            }
+          ],
+          "correctOptionId": "travel-stays-picture-o0",
+          "skill": "visual-detail",
+          "explanationVi": "Đối chiếu người, đồ vật và vị trí nhìn thấy trong hình; không tự suy đoán hành động ngoài hình.",
+          "evidence": [
+            {
+              "sourceId": "image",
+              "quote": "A bicycle is parked beside a wall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-1",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The receptionist at Meadow Hotel answered the question _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-1-o0",
+              "text": "politely"
+            },
+            {
+              "id": "travel-stays-p5-1-o1",
+              "text": "polite"
+            },
+            {
+              "id": "travel-stays-p5-1-o2",
+              "text": "politeness"
+            },
+            {
+              "id": "travel-stays-p5-1-o3",
+              "text": "politer"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ bổ nghĩa cho answered.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-1-text",
+              "quote": "The receptionist at Meadow Hotel answered the question _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-2",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please send a booking _____ to Meadow Hotel.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-2-o0",
+              "text": "confirmation"
+            },
+            {
+              "id": "travel-stays-p5-2-o1",
+              "text": "confirm"
+            },
+            {
+              "id": "travel-stays-p5-2-o2",
+              "text": "confirmed"
+            },
+            {
+              "id": "travel-stays-p5-2-o3",
+              "text": "confidently"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a booking cần danh từ confirmation.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-2-text",
+              "quote": "Please send a booking _____ to Meadow Hotel."
+            }
+          ],
+          "grammarLessonId": "countable-nouns"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-3",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The equipment at Meadow Hotel _____ every week.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-3-o0",
+              "text": "is checked"
+            },
+            {
+              "id": "travel-stays-p5-3-o1",
+              "text": "checks"
+            },
+            {
+              "id": "travel-stays-p5-3-o2",
+              "text": "check"
+            },
+            {
+              "id": "travel-stays-p5-3-o3",
+              "text": "are checked"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Equipment không đếm được và nhận hành động: is checked.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-3-text",
+              "quote": "The equipment at Meadow Hotel _____ every week."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-4",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "We will call Meadow Hotel when the delivery _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-4-o0",
+              "text": "arrives"
+            },
+            {
+              "id": "travel-stays-p5-4-o1",
+              "text": "will arrive"
+            },
+            {
+              "id": "travel-stays-p5-4-o2",
+              "text": "arrive"
+            },
+            {
+              "id": "travel-stays-p5-4-o3",
+              "text": "arriving"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề thời gian tương lai dùng hiện tại đơn.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-4-text",
+              "quote": "We will call Meadow Hotel when the delivery _____."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-5",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The team at Meadow Hotel decided _____ the meeting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-5-o0",
+              "text": "to postpone"
+            },
+            {
+              "id": "travel-stays-p5-5-o1",
+              "text": "postponing"
+            },
+            {
+              "id": "travel-stays-p5-5-o2",
+              "text": "postponed"
+            },
+            {
+              "id": "travel-stays-p5-5-o3",
+              "text": "postpones"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Decide đi với to V trong nghĩa quyết định làm gì.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-5-text",
+              "quote": "The team at Meadow Hotel decided _____ the meeting."
+            }
+          ],
+          "grammarLessonId": "to-infinitive"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-6",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The assistant at Meadow Hotel finished _____ the labels.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-6-o0",
+              "text": "printing"
+            },
+            {
+              "id": "travel-stays-p5-6-o1",
+              "text": "to print"
+            },
+            {
+              "id": "travel-stays-p5-6-o2",
+              "text": "prints"
+            },
+            {
+              "id": "travel-stays-p5-6-o3",
+              "text": "print"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-6-o0",
+          "skill": "verb-form",
+          "explanationVi": "Finish đi với V-ing.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-6-text",
+              "quote": "The assistant at Meadow Hotel finished _____ the labels."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-7",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The new room at Meadow Hotel is _____ than the old one.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-7-o0",
+              "text": "larger"
+            },
+            {
+              "id": "travel-stays-p5-7-o1",
+              "text": "largest"
+            },
+            {
+              "id": "travel-stays-p5-7-o2",
+              "text": "large"
+            },
+            {
+              "id": "travel-stays-p5-7-o3",
+              "text": "more larger"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Than đánh dấu so sánh hơn; không thêm more trước larger.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-7-text",
+              "quote": "The new room at Meadow Hotel is _____ than the old one."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-8",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Visitors to Meadow Hotel do not _____ register; entry is unrestricted.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-8-o0",
+              "text": "have to"
+            },
+            {
+              "id": "travel-stays-p5-8-o1",
+              "text": "has to"
+            },
+            {
+              "id": "travel-stays-p5-8-o2",
+              "text": "had to"
+            },
+            {
+              "id": "travel-stays-p5-8-o3",
+              "text": "having to"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-8-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau do not dùng nguyên mẫu have; ngữ cảnh nói không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-8-text",
+              "quote": "Visitors to Meadow Hotel do not _____ register; entry is unrestricted."
+            }
+          ],
+          "grammarLessonId": "prohibition-no-obligation"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-9",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The invoice from Meadow Hotel has _____ been paid.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-9-o0",
+              "text": "already"
+            },
+            {
+              "id": "travel-stays-p5-9-o1",
+              "text": "yet since"
+            },
+            {
+              "id": "travel-stays-p5-9-o2",
+              "text": "ever since yesterday ago"
+            },
+            {
+              "id": "travel-stays-p5-9-o3",
+              "text": "ago"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-9-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Already phù hợp để nói khoản tiền đã được trả.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-9-text",
+              "quote": "The invoice from Meadow Hotel has _____ been paid."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-10",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "Meadow Hotel will close early _____ the water supply is being repaired.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-10-o0",
+              "text": "because"
+            },
+            {
+              "id": "travel-stays-p5-10-o1",
+              "text": "so"
+            },
+            {
+              "id": "travel-stays-p5-10-o2",
+              "text": "although of"
+            },
+            {
+              "id": "travel-stays-p5-10-o3",
+              "text": "despite of"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-10-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because dẫn mệnh đề nguyên nhân đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-10-text",
+              "quote": "Meadow Hotel will close early _____ the water supply is being repaired."
+            }
+          ],
+          "grammarLessonId": "because-so"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-11",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The technician at Meadow Hotel _____ repaired the printer.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-11-o0",
+              "text": "has"
+            },
+            {
+              "id": "travel-stays-p5-11-o1",
+              "text": "have"
+            },
+            {
+              "id": "travel-stays-p5-11-o2",
+              "text": "is"
+            },
+            {
+              "id": "travel-stays-p5-11-o3",
+              "text": "does"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Chủ ngữ số ít dùng has + V3.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-11-text",
+              "quote": "The technician at Meadow Hotel _____ repaired the printer."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p5-12",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "travel-stays-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please wait at Meadow Hotel _____ the technician returns.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "travel-stays-p5-12-o0",
+              "text": "until"
+            },
+            {
+              "id": "travel-stays-p5-12-o1",
+              "text": "during"
+            },
+            {
+              "id": "travel-stays-p5-12-o2",
+              "text": "since of"
+            },
+            {
+              "id": "travel-stays-p5-12-o3",
+              "text": "by of"
+            }
+          ],
+          "correctOptionId": "travel-stays-p5-12-o0",
+          "skill": "prepositions",
+          "explanationVi": "Until diễn tả chờ cho đến khi một sự việc xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p5-12-text",
+              "quote": "Please wait at Meadow Hotel _____ the technician returns."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-p6",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-staff-room",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "travel-stays-p6-text",
+          "title": "Staff room notice",
+          "body": "The staff room will be [[1]] tomorrow morning. Please remove all personal items [[2]] the tables before leaving today. The work should be completed [[3]]. [[4]] Staff may use the small kitchen upstairs until the room reopens.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "travel-stays-p6-q1-o0",
+              "text": "painted"
+            },
+            {
+              "id": "travel-stays-p6-q1-o1",
+              "text": "paint"
+            },
+            {
+              "id": "travel-stays-p6-q1-o2",
+              "text": "painting"
+            },
+            {
+              "id": "travel-stays-p6-q1-o3",
+              "text": "paints"
+            }
+          ],
+          "correctOptionId": "travel-stays-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Will be + V3 tạo tương lai bị động.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p6-text",
+              "quote": "will be [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "travel-stays-p6-q2-o0",
+              "text": "from"
+            },
+            {
+              "id": "travel-stays-p6-q2-o1",
+              "text": "to"
+            },
+            {
+              "id": "travel-stays-p6-q2-o2",
+              "text": "towards"
+            },
+            {
+              "id": "travel-stays-p6-q2-o3",
+              "text": "inside of the"
+            }
+          ],
+          "correctOptionId": "travel-stays-p6-q2-o0",
+          "skill": "prepositions",
+          "explanationVi": "Remove items from a place là lấy đồ khỏi nơi đó.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p6-text",
+              "quote": "remove all personal items [[2]] the tables"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "travel-stays-p6-q3-o0",
+              "text": "quickly"
+            },
+            {
+              "id": "travel-stays-p6-q3-o1",
+              "text": "quick"
+            },
+            {
+              "id": "travel-stays-p6-q3-o2",
+              "text": "quickness"
+            },
+            {
+              "id": "travel-stays-p6-q3-o3",
+              "text": "quicken"
+            }
+          ],
+          "correctOptionId": "travel-stays-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ quickly bổ nghĩa completed.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p6-text",
+              "quote": "completed [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "travel-stays-p6-q4-o0",
+              "text": "We expect the room to reopen in the afternoon."
+            },
+            {
+              "id": "travel-stays-p6-q4-o1",
+              "text": "The room will never be available again."
+            },
+            {
+              "id": "travel-stays-p6-q4-o2",
+              "text": "The building was demolished yesterday."
+            },
+            {
+              "id": "travel-stays-p6-q4-o3",
+              "text": "Staff must continue using the room during painting."
+            }
+          ],
+          "correctOptionId": "travel-stays-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng đưa mốc mở lại, nối hợp lý với until the room reopens.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-p6-text",
+              "quote": "until the room reopens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-reading",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "travel-stays-reading-text",
+          "title": "Hotel information",
+          "body": "Hotel information\nBreakfast is served from 6:30 to 9:30 in the garden restaurant. Guests leaving before 6:30 may request a breakfast box at reception the evening before. The airport shuttle departs every hour, but seats must be reserved at least one day ahead. There is no charge for the shuttle.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-reading-q1",
+          "prompt": "Where is breakfast served?",
+          "options": [
+            {
+              "id": "travel-stays-reading-q1-o0",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-reading-q1-o1",
+              "text": "Request a breakfast box the previous evening"
+            },
+            {
+              "id": "travel-stays-reading-q1-o2",
+              "text": "At least one day"
+            },
+            {
+              "id": "travel-stays-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Nhà hàng sân vườn phục vụ bữa sáng.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-reading-text",
+              "quote": "garden restaurant"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-reading-q2",
+          "prompt": "What should early-departing guests do?",
+          "options": [
+            {
+              "id": "travel-stays-reading-q2-o0",
+              "text": "Request a breakfast box the previous evening"
+            },
+            {
+              "id": "travel-stays-reading-q2-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-reading-q2-o2",
+              "text": "At least one day"
+            },
+            {
+              "id": "travel-stays-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-reading-q2-o0",
+          "skill": "next-action",
+          "explanationVi": "Cần đặt hộp ăn sáng từ tối hôm trước.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-reading-text",
+              "quote": "the evening before"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-reading-q3",
+          "prompt": "How far in advance must shuttle seats be booked?",
+          "options": [
+            {
+              "id": "travel-stays-reading-q3-o0",
+              "text": "At least one day"
+            },
+            {
+              "id": "travel-stays-reading-q3-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-reading-q3-o2",
+              "text": "Request a breakfast box the previous evening"
+            },
+            {
+              "id": "travel-stays-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Xe miễn phí nhưng phải đặt chỗ trước ít nhất một ngày.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-reading-text",
+              "quote": "at least one day ahead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-multi",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "travel-stays-multi-a",
+          "title": "Hotel information",
+          "body": "Hotel information\nBreakfast is served from 6:30 to 9:30 in the garden restaurant. Guests leaving before 6:30 may request a breakfast box at reception the evening before. The airport shuttle departs every hour, but seats must be reserved at least one day ahead. There is no charge for the shuttle.",
+          "kind": "email"
+        },
+        {
+          "id": "travel-stays-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-014. Please send written confirmation to coordination14@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-multi-q1",
+          "prompt": "Where is breakfast served?",
+          "options": [
+            {
+              "id": "travel-stays-multi-q1-o0",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-multi-q1-o1",
+              "text": "coordination14@example.com"
+            },
+            {
+              "id": "travel-stays-multi-q1-o2",
+              "text": "REF-014"
+            },
+            {
+              "id": "travel-stays-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "travel-stays-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Nhà hàng sân vườn phục vụ bữa sáng.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-multi-a",
+              "quote": "garden restaurant"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "travel-stays-multi-q2-o0",
+              "text": "coordination14@example.com"
+            },
+            {
+              "id": "travel-stays-multi-q2-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-multi-q2-o2",
+              "text": "REF-014"
+            },
+            {
+              "id": "travel-stays-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "travel-stays-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-multi-b",
+              "quote": "coordination14@example.com"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "travel-stays-multi-q3-o0",
+              "text": "REF-014"
+            },
+            {
+              "id": "travel-stays-multi-q3-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-multi-q3-o2",
+              "text": "coordination14@example.com"
+            },
+            {
+              "id": "travel-stays-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "travel-stays-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-multi-b",
+              "quote": "REF-014"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "travel-stays-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "travel-stays-multi-q4-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-multi-q4-o2",
+              "text": "coordination14@example.com"
+            },
+            {
+              "id": "travel-stays-multi-q4-o3",
+              "text": "REF-014"
+            }
+          ],
+          "correctOptionId": "travel-stays-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "travel-stays-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "travel-stays-multi-q5-o1",
+              "text": "In the garden restaurant"
+            },
+            {
+              "id": "travel-stays-multi-q5-o2",
+              "text": "coordination14@example.com"
+            },
+            {
+              "id": "travel-stays-multi-q5-o3",
+              "text": "REF-014"
+            }
+          ],
+          "correctOptionId": "travel-stays-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-dialogue",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/travel-stays-dialogue.mp3",
+        "transcript": "Speaker 1: I booked a room for two nights, but I need to stay one more night.\nSpeaker 2: Let me check. Your current room is available, so you will not need to move.\nSpeaker 1: Will the extra night be at the same rate?\nSpeaker 2: Yes. Please confirm the extension at reception before noon tomorrow.",
+        "translationVi": "Khách muốn ở thêm một đêm. Không cần chuyển phòng. Hạn xác nhận là trước trưa ngày mai.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I booked a room for two nights, but I need to stay one more night."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Let me check. Your current room is available, so you will not need to move."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Will the extra night be at the same rate?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes. Please confirm the extension at reception before noon tomorrow."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "travel-stays-dialogue-q1",
+          "prompt": "What does the guest want?",
+          "options": [
+            {
+              "id": "travel-stays-dialogue-q1-o0",
+              "text": "To extend a stay by one night"
+            },
+            {
+              "id": "travel-stays-dialogue-q1-o1",
+              "text": "No, the current room is available"
+            },
+            {
+              "id": "travel-stays-dialogue-q1-o2",
+              "text": "Before noon tomorrow"
+            },
+            {
+              "id": "travel-stays-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Khách muốn ở thêm một đêm.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "stay one more night"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-dialogue-q2",
+          "prompt": "Will the guest have to change rooms?",
+          "options": [
+            {
+              "id": "travel-stays-dialogue-q2-o0",
+              "text": "No, the current room is available"
+            },
+            {
+              "id": "travel-stays-dialogue-q2-o1",
+              "text": "To extend a stay by one night"
+            },
+            {
+              "id": "travel-stays-dialogue-q2-o2",
+              "text": "Before noon tomorrow"
+            },
+            {
+              "id": "travel-stays-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Không cần chuyển phòng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "current room is available"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-dialogue-q3",
+          "prompt": "When should the extension be confirmed?",
+          "options": [
+            {
+              "id": "travel-stays-dialogue-q3-o0",
+              "text": "Before noon tomorrow"
+            },
+            {
+              "id": "travel-stays-dialogue-q3-o1",
+              "text": "To extend a stay by one night"
+            },
+            {
+              "id": "travel-stays-dialogue-q3-o2",
+              "text": "No, the current room is available"
+            },
+            {
+              "id": "travel-stays-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Hạn xác nhận là trước trưa ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "before noon tomorrow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-response1",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/travel-stays-response1.mp3",
+        "transcript": "What does the guest want? A. The office is closed on public holidays. B. Yes, I have already sent it. C. To extend a stay by one night.",
+        "translationVi": "Khách muốn ở thêm một đêm.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What does the guest want? A. The office is closed on public holidays. B. Yes, I have already sent it. C. To extend a stay by one night."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "travel-stays-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "travel-stays-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "travel-stays-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "travel-stays-response1-o0",
+              "text": "To extend a stay by one night."
+            }
+          ],
+          "correctOptionId": "travel-stays-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Khách muốn ở thêm một đêm.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "To extend a stay by one night."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-response2",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Du lịch và lưu trú · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/travel-stays-response2.mp3",
+        "transcript": "Will the guest have to change rooms? A. I have not ordered lunch yet. B. No, the current room is available. C. Please leave your coat by the door.",
+        "translationVi": "Không cần chuyển phòng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Will the guest have to change rooms? A. I have not ordered lunch yet. B. No, the current room is available. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "travel-stays-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "travel-stays-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "travel-stays-response2-o0",
+              "text": "No, the current room is available."
+            },
+            {
+              "id": "travel-stays-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "travel-stays-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Không cần chuyển phòng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "No, the current room is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-talk",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Du lịch và lưu trú · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/travel-stays-talk.mp3",
+        "transcript": "Attention departing guests at Meadow Hotel. Roadworks are delaying the airport shuttle. Allow an extra thirty minutes for the journey. Please reserve a shuttle seat at reception. You should do this the evening before departure. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Allow an extra thirty minutes for the journey. Yêu cầu: reserve a shuttle seat at reception. Thời điểm: the evening before departure.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention departing guests at Meadow Hotel. Roadworks are delaying the airport shuttle. Allow an extra thirty minutes for the journey. Please reserve a shuttle seat at reception. You should do this the evening before departure. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "travel-stays-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "travel-stays-talk-q1-o0",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-talk-q1-o1",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-talk-q1-o2",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "departing guests"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "travel-stays-talk-q2-o0",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-talk-q2-o1",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-talk-q2-o2",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Allow an extra thirty minutes for the journey"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "travel-stays-talk-q3-o0",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-talk-q3-o1",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-talk-q3-o2",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “reserve a shuttle seat at reception”; mốc thực hiện: the evening before departure.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "reserve a shuttle seat at reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-stays-checkpoint-reading",
+      "unitId": "travel-stays",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "travel-stays-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Du lịch và lưu trú · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "travel-stays-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention departing guests at Meadow Hotel. Roadworks are delaying the airport shuttle. Allow an extra thirty minutes for the journey. Please reserve a shuttle seat at reception. You should do this the evening before departure. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "travel-stays-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "travel-stays-checkpoint-q1-o0",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-checkpoint-q1-o1",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-checkpoint-q1-o2",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-checkpoint-text",
+              "quote": "departing guests"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "travel-stays-checkpoint-q2-o0",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-checkpoint-q2-o1",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-checkpoint-q2-o2",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-checkpoint-text",
+              "quote": "Allow an extra thirty minutes for the journey"
+            }
+          ]
+        },
+        {
+          "id": "travel-stays-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "travel-stays-checkpoint-q3-o0",
+              "text": "reserve a shuttle seat at reception"
+            },
+            {
+              "id": "travel-stays-checkpoint-q3-o1",
+              "text": "departing guests"
+            },
+            {
+              "id": "travel-stays-checkpoint-q3-o2",
+              "text": "Allow an extra thirty minutes for the journey"
+            },
+            {
+              "id": "travel-stays-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "travel-stays-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “reserve a shuttle seat at reception”; mốc thực hiện: the evening before departure.",
+          "evidence": [
+            {
+              "sourceId": "travel-stays-checkpoint-text",
+              "quote": "reserve a shuttle seat at reception"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

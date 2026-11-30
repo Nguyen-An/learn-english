@@ -1,0 +1,1768 @@
+{
+  "unit": {
+    "id": "multiple-texts",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Đối chiếu nhiều tài liệu",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: đối chiếu nhiều tài liệu.",
+    "order": 27,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Đối chiếu nhiều tài liệu.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "passive-review",
+      "perfect-past-contrast",
+      "first-conditional"
+    ],
+    "vocabulary": [
+      {
+        "term": "quotation",
+        "meaningVi": "báo giá",
+        "example": "The quotation is valid for thirty days."
+      },
+      {
+        "term": "invoice",
+        "meaningVi": "hóa đơn yêu cầu thanh toán",
+        "example": "Please check the invoice before paying."
+      },
+      {
+        "term": "dispatch",
+        "meaningVi": "gửi hàng đi",
+        "example": "We will dispatch the order tomorrow."
+      },
+      {
+        "term": "quantity",
+        "meaningVi": "số lượng",
+        "example": "The quantity on the invoice is incorrect."
+      },
+      {
+        "term": "amendment",
+        "meaningVi": "sửa đổi, phần điều chỉnh",
+        "example": "The amendment changes the delivery method."
+      },
+      {
+        "term": "refund",
+        "meaningVi": "khoản hoàn tiền",
+        "example": "The customer requested a refund."
+      },
+      {
+        "term": "deposit",
+        "meaningVi": "tiền đặt cọc",
+        "example": "A deposit is required to reserve the room."
+      },
+      {
+        "term": "outstanding",
+        "meaningVi": "chưa thanh toán",
+        "example": "The outstanding balance is due on Monday."
+      },
+      {
+        "term": "reimbursement",
+        "meaningVi": "hoàn trả chi phí",
+        "example": "Submit your receipts for reimbursement."
+      },
+      {
+        "term": "discrepancy",
+        "meaningVi": "sự sai lệch",
+        "example": "There is a discrepancy between the two totals."
+      },
+      {
+        "term": "quality",
+        "meaningVi": "chất lượng",
+        "example": "I want to check the quality of the fabric."
+      },
+      {
+        "term": "brand",
+        "meaningVi": "thương hiệu",
+        "example": "I want to choose a familiar brand."
+      },
+      {
+        "term": "label",
+        "meaningVi": "nhãn",
+        "example": "I want to read the care label."
+      },
+      {
+        "term": "fitting room",
+        "meaningVi": "phòng thử đồ",
+        "example": "I want to ask where the fitting room is."
+      },
+      {
+        "term": "tight",
+        "meaningVi": "chật",
+        "example": "I want to avoid shoes that feel tight."
+      },
+      {
+        "term": "loose",
+        "meaningVi": "rộng",
+        "example": "I want to choose a loose shirt."
+      },
+      {
+        "term": "faulty",
+        "meaningVi": "bị lỗi",
+        "example": "I want to return a faulty charger."
+      },
+      {
+        "term": "exchange",
+        "meaningVi": "đổi hàng",
+        "example": "I want to exchange a shirt for a larger size."
+      },
+      {
+        "term": "warranty",
+        "meaningVi": "bảo hành",
+        "example": "I want to check the manufacturer's warranty before buying."
+      },
+      {
+        "term": "in stock",
+        "meaningVi": "còn hàng",
+        "example": "I want to ask whether the shoes are in stock."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "multiple-texts-p5-1",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Meridian Accounts is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "multiple-texts-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "multiple-texts-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "multiple-texts-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-1-text",
+              "quote": "Approval of the proposal from Meridian Accounts is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-2",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Meridian Accounts is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "multiple-texts-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "multiple-texts-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "multiple-texts-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-2-text",
+              "quote": "The quotation from Meridian Accounts is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-3",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Meridian Accounts will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "multiple-texts-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "multiple-texts-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "multiple-texts-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-3-text",
+              "quote": "Meridian Accounts will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-4",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Meridian Accounts.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "multiple-texts-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "multiple-texts-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "multiple-texts-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Meridian Accounts."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-5",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Meridian Accounts for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "multiple-texts-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "multiple-texts-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "multiple-texts-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-5-text",
+              "quote": "The board asked Meridian Accounts for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-6",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Meridian Accounts is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "multiple-texts-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "multiple-texts-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "multiple-texts-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-6-text",
+              "quote": "The maintenance charge from Meridian Accounts is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-7",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Meridian Accounts have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "multiple-texts-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "multiple-texts-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "multiple-texts-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-7-text",
+              "quote": "The terms negotiated with Meridian Accounts have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-8",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Meridian Accounts is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "multiple-texts-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "multiple-texts-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "multiple-texts-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-8-text",
+              "quote": "The evidence from Meridian Accounts is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-9",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Meridian Accounts cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "multiple-texts-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "multiple-texts-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "multiple-texts-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-9-text",
+              "quote": "The inspection at Meridian Accounts cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-10",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Meridian Accounts is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "multiple-texts-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "multiple-texts-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "multiple-texts-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-10-text",
+              "quote": "The replacement proposed by Meridian Accounts is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-11",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Meridian Accounts.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "multiple-texts-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "multiple-texts-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "multiple-texts-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Meridian Accounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p5-12",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "multiple-texts-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Meridian Accounts will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "multiple-texts-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "multiple-texts-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "multiple-texts-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "multiple-texts-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p5-12-text",
+              "quote": "The review at Meridian Accounts will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-p6",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-access-policy",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "multiple-texts-p6-text",
+          "title": "Access policy revision",
+          "body": "The revised access policy applies to all contractors, [[1]] of how long they have worked on site. Each supervisor is responsible for [[2]] that credentials remain valid. Temporary access may be granted [[3]] that a security officer accompanies the visitor. [[4]] Such exceptions must be recorded in the daily access log.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "multiple-texts-p6-q1-o0",
+              "text": "regardless"
+            },
+            {
+              "id": "multiple-texts-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "multiple-texts-p6-q1-o2",
+              "text": "although"
+            },
+            {
+              "id": "multiple-texts-p6-q1-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p6-q1-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Regardless of nghĩa là bất kể.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p6-text",
+              "quote": "[[1]] of how long"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "multiple-texts-p6-q2-o0",
+              "text": "ensuring"
+            },
+            {
+              "id": "multiple-texts-p6-q2-o1",
+              "text": "ensure"
+            },
+            {
+              "id": "multiple-texts-p6-q2-o2",
+              "text": "ensured"
+            },
+            {
+              "id": "multiple-texts-p6-q2-o3",
+              "text": "ensures"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau for dùng V-ing ensuring.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p6-text",
+              "quote": "responsible for [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "multiple-texts-p6-q3-o0",
+              "text": "provided"
+            },
+            {
+              "id": "multiple-texts-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "multiple-texts-p6-q3-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "multiple-texts-p6-q3-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "multiple-texts-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện phải có nhân viên an ninh đi cùng.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p6-text",
+              "quote": "[[3]] that a security officer accompanies"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "multiple-texts-p6-q4-o0",
+              "text": "This arrangement is an exception to the normal credential requirement."
+            },
+            {
+              "id": "multiple-texts-p6-q4-o1",
+              "text": "All visitors may enter without supervision."
+            },
+            {
+              "id": "multiple-texts-p6-q4-o2",
+              "text": "Supervisors are no longer responsible for credentials."
+            },
+            {
+              "id": "multiple-texts-p6-q4-o3",
+              "text": "Daily access records have been abolished."
+            }
+          ],
+          "correctOptionId": "multiple-texts-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Such exceptions tham chiếu trường hợp ngoại lệ vừa được giải thích.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-p6-text",
+              "quote": "Such exceptions must be recorded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-reading",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "multiple-texts-reading-text",
+          "title": "Supplier correspondence",
+          "body": "Supplier correspondence\nOur quotation covers installation and the first twelve months of support. The renewal notice you received refers only to support after that period; it does not mean that installation will be charged again. Please compare the start date on the original agreement with the renewal date before approving payment. If they overlap, send us both documents so that we can correct the renewal period.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-reading-q1",
+          "prompt": "What does the renewal notice concern?",
+          "options": [
+            {
+              "id": "multiple-texts-reading-q1-o0",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-reading-q1-o1",
+              "text": "Whether the support periods overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q1-o2",
+              "text": "If the coverage dates overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Không phải phí lắp đặt lần hai.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-reading-text",
+              "quote": "support after that period"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-reading-q2",
+          "prompt": "What should be checked before payment?",
+          "options": [
+            {
+              "id": "multiple-texts-reading-q2-o0",
+              "text": "Whether the support periods overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q2-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-reading-q2-o2",
+              "text": "If the coverage dates overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Cần đối chiếu ngày bắt đầu và kỳ gia hạn.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-reading-text",
+              "quote": "If they overlap"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-reading-q3",
+          "prompt": "When should both documents be sent?",
+          "options": [
+            {
+              "id": "multiple-texts-reading-q3-o0",
+              "text": "If the coverage dates overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q3-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-reading-q3-o2",
+              "text": "Whether the support periods overlap"
+            },
+            {
+              "id": "multiple-texts-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-reading-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Gửi hai tài liệu khi có khoảng thời gian chồng lấn.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-reading-text",
+              "quote": "send us both documents"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-multi",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "multiple-texts-multi-a",
+          "title": "Supplier correspondence",
+          "body": "Supplier correspondence\nOur quotation covers installation and the first twelve months of support. The renewal notice you received refers only to support after that period; it does not mean that installation will be charged again. Please compare the start date on the original agreement with the renewal date before approving payment. If they overlap, send us both documents so that we can correct the renewal period.",
+          "kind": "notice"
+        },
+        {
+          "id": "multiple-texts-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-028. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination28@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "multiple-texts-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-028\nThank you for your enquiry. We will send written confirmation to coordination28@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-028. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-multi-q1",
+          "prompt": "What does the renewal notice concern?",
+          "options": [
+            {
+              "id": "multiple-texts-multi-q1-o0",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-multi-q1-o1",
+              "text": "coordination28@example.com"
+            },
+            {
+              "id": "multiple-texts-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "multiple-texts-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "multiple-texts-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Không phải phí lắp đặt lần hai.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-multi-a",
+              "quote": "support after that period"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "multiple-texts-multi-q2-o0",
+              "text": "coordination28@example.com"
+            },
+            {
+              "id": "multiple-texts-multi-q2-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "multiple-texts-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "multiple-texts-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-multi-b",
+              "quote": "coordination28@example.com"
+            },
+            {
+              "sourceId": "multiple-texts-multi-c",
+              "quote": "coordination28@example.com"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "multiple-texts-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "multiple-texts-multi-q3-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-multi-q3-o2",
+              "text": "coordination28@example.com"
+            },
+            {
+              "id": "multiple-texts-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "multiple-texts-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "multiple-texts-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "multiple-texts-multi-q4-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-multi-q4-o2",
+              "text": "coordination28@example.com"
+            },
+            {
+              "id": "multiple-texts-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "multiple-texts-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "multiple-texts-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "multiple-texts-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "multiple-texts-multi-q5-o1",
+              "text": "Support after the initial period"
+            },
+            {
+              "id": "multiple-texts-multi-q5-o2",
+              "text": "coordination28@example.com"
+            },
+            {
+              "id": "multiple-texts-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "multiple-texts-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-dialogue",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/multiple-texts-dialogue.mp3",
+        "transcript": "Speaker 1: The invoice includes an express-delivery fee, but our confirmation email says standard delivery.\nSpeaker 2: Check the dispatch message. We asked for a faster service after the original order.\nSpeaker 1: You are right. The warehouse manager approved that request on Tuesday.\nSpeaker 2: Then the charge is expected. Please attach the approval email when you forward the invoice to accounts.",
+        "translationVi": "Yêu cầu phát sinh sau đơn ban đầu tạo phí mới. Người duyệt là quản lý kho. Email duyệt là bằng chứng cho khoản phí.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The invoice includes an express-delivery fee, but our confirmation email says standard delivery."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Check the dispatch message. We asked for a faster service after the original order."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "You are right. The warehouse manager approved that request on Tuesday."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Then the charge is expected. Please attach the approval email when you forward the invoice to accounts."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "multiple-texts-dialogue-q1",
+          "prompt": "Why does the invoice differ from the original confirmation?",
+          "options": [
+            {
+              "id": "multiple-texts-dialogue-q1-o0",
+              "text": "A later request changed the delivery service"
+            },
+            {
+              "id": "multiple-texts-dialogue-q1-o1",
+              "text": "The warehouse manager"
+            },
+            {
+              "id": "multiple-texts-dialogue-q1-o2",
+              "text": "The approval email"
+            },
+            {
+              "id": "multiple-texts-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-dialogue-q1-o0",
+          "skill": "purpose",
+          "explanationVi": "Yêu cầu phát sinh sau đơn ban đầu tạo phí mới.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "asked for a faster service"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-dialogue-q2",
+          "prompt": "Who approved the change?",
+          "options": [
+            {
+              "id": "multiple-texts-dialogue-q2-o0",
+              "text": "The warehouse manager"
+            },
+            {
+              "id": "multiple-texts-dialogue-q2-o1",
+              "text": "A later request changed the delivery service"
+            },
+            {
+              "id": "multiple-texts-dialogue-q2-o2",
+              "text": "The approval email"
+            },
+            {
+              "id": "multiple-texts-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Người duyệt là quản lý kho.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "warehouse manager approved"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-dialogue-q3",
+          "prompt": "What should accompany the invoice?",
+          "options": [
+            {
+              "id": "multiple-texts-dialogue-q3-o0",
+              "text": "The approval email"
+            },
+            {
+              "id": "multiple-texts-dialogue-q3-o1",
+              "text": "A later request changed the delivery service"
+            },
+            {
+              "id": "multiple-texts-dialogue-q3-o2",
+              "text": "The warehouse manager"
+            },
+            {
+              "id": "multiple-texts-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Email duyệt là bằng chứng cho khoản phí.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "attach the approval email"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-response1",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/multiple-texts-response1.mp3",
+        "transcript": "Why is there an express-delivery charge on this invoice? A. We requested a faster service after placing the order. B. The delivery van is parked outside. C. Yes, that price is printed clearly.",
+        "translationVi": "Yêu cầu phát sinh sau đơn ban đầu tạo phí mới.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why is there an express-delivery charge on this invoice? A. We requested a faster service after placing the order. B. The delivery van is parked outside. C. Yes, that price is printed clearly."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "multiple-texts-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "multiple-texts-response1-o0",
+              "text": "We requested a faster service after placing the order."
+            },
+            {
+              "id": "multiple-texts-response1-o1",
+              "text": "The delivery van is parked outside."
+            },
+            {
+              "id": "multiple-texts-response1-o2",
+              "text": "Yes, that price is printed clearly."
+            }
+          ],
+          "correctOptionId": "multiple-texts-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Câu đáp giải thích thay đổi phát sinh sau đơn ban đầu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "We requested a faster service after placing the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-response2",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Đối chiếu nhiều tài liệu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/multiple-texts-response2.mp3",
+        "transcript": "Should I send the invoice to accounts now? A. The account number has eight digits. B. I sent my application last year. C. Please attach the manager's approval first.",
+        "translationVi": "Người duyệt là quản lý kho.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should I send the invoice to accounts now? A. The account number has eight digits. B. I sent my application last year. C. Please attach the manager's approval first."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "multiple-texts-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "multiple-texts-response2-o1",
+              "text": "The account number has eight digits."
+            },
+            {
+              "id": "multiple-texts-response2-o2",
+              "text": "I sent my application last year."
+            },
+            {
+              "id": "multiple-texts-response2-o0",
+              "text": "Please attach the manager's approval first."
+            }
+          ],
+          "correctOptionId": "multiple-texts-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Yêu cầu bổ sung tài liệu trước khi chuyển hóa đơn là câu trả lời gián tiếp phù hợp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Please attach the manager's approval first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-talk",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Đối chiếu nhiều tài liệu · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/multiple-texts-talk.mp3",
+        "transcript": "Attention staff approving invoices at Meridian Accounts. Some invoices refer to later order amendments. Check the amendment record as well as the original order. Please attach written approval for any additional charge. You should do this before forwarding the invoice for payment. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Check the amendment record as well as the original order. Yêu cầu: attach written approval for any additional charge. Thời điểm: before forwarding the invoice for payment.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention staff approving invoices at Meridian Accounts. Some invoices refer to later order amendments. Check the amendment record as well as the original order. Please attach written approval for any additional charge. You should do this before forwarding the invoice for payment. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "multiple-texts-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "multiple-texts-talk-q1-o0",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-talk-q1-o1",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-talk-q1-o2",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "staff approving invoices"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "multiple-texts-talk-q2-o0",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-talk-q2-o1",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-talk-q2-o2",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Check the amendment record as well as the original order"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "multiple-texts-talk-q3-o0",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-talk-q3-o1",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-talk-q3-o2",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “attach written approval for any additional charge”; mốc thực hiện: before forwarding the invoice for payment.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "attach written approval for any additional charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple-texts-checkpoint-reading",
+      "unitId": "multiple-texts",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "multiple-texts-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Đối chiếu nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "multiple-texts-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention staff approving invoices at Meridian Accounts. Some invoices refer to later order amendments. Check the amendment record as well as the original order. Please attach written approval for any additional charge. You should do this before forwarding the invoice for payment. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "multiple-texts-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "multiple-texts-checkpoint-q1-o0",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q1-o1",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q1-o2",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-checkpoint-text",
+              "quote": "staff approving invoices"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "multiple-texts-checkpoint-q2-o0",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q2-o1",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q2-o2",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-checkpoint-text",
+              "quote": "Check the amendment record as well as the original order"
+            }
+          ]
+        },
+        {
+          "id": "multiple-texts-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "multiple-texts-checkpoint-q3-o0",
+              "text": "attach written approval for any additional charge"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q3-o1",
+              "text": "staff approving invoices"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q3-o2",
+              "text": "Check the amendment record as well as the original order"
+            },
+            {
+              "id": "multiple-texts-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "multiple-texts-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “attach written approval for any additional charge”; mốc thực hiện: before forwarding the invoice for payment.",
+          "evidence": [
+            {
+              "sourceId": "multiple-texts-checkpoint-text",
+              "quote": "attach written approval for any additional charge"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

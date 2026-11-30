@@ -1,0 +1,1758 @@
+{
+  "unit": {
+    "id": "orders-payments",
+    "stageId": "building",
+    "status": "ready",
+    "title": "Mua hàng và thanh toán",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: mua hàng và thanh toán.",
+    "order": 11,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Mua hàng và thanh toán.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "countable-nouns",
+      "much-many",
+      "passive-present"
+    ],
+    "vocabulary": [
+      {
+        "term": "quotation",
+        "meaningVi": "báo giá",
+        "example": "The quotation is valid for thirty days."
+      },
+      {
+        "term": "invoice",
+        "meaningVi": "hóa đơn yêu cầu thanh toán",
+        "example": "Please check the invoice before paying."
+      },
+      {
+        "term": "dispatch",
+        "meaningVi": "gửi hàng đi",
+        "example": "We will dispatch the order tomorrow."
+      },
+      {
+        "term": "quantity",
+        "meaningVi": "số lượng",
+        "example": "The quantity on the invoice is incorrect."
+      },
+      {
+        "term": "amendment",
+        "meaningVi": "sửa đổi, phần điều chỉnh",
+        "example": "The amendment changes the delivery method."
+      },
+      {
+        "term": "refund",
+        "meaningVi": "khoản hoàn tiền",
+        "example": "The customer requested a refund."
+      },
+      {
+        "term": "deposit",
+        "meaningVi": "tiền đặt cọc",
+        "example": "A deposit is required to reserve the room."
+      },
+      {
+        "term": "outstanding",
+        "meaningVi": "chưa thanh toán",
+        "example": "The outstanding balance is due on Monday."
+      },
+      {
+        "term": "reimbursement",
+        "meaningVi": "hoàn trả chi phí",
+        "example": "Submit your receipts for reimbursement."
+      },
+      {
+        "term": "discrepancy",
+        "meaningVi": "sự sai lệch",
+        "example": "There is a discrepancy between the two totals."
+      },
+      {
+        "term": "quality",
+        "meaningVi": "chất lượng",
+        "example": "I want to check the quality of the fabric."
+      },
+      {
+        "term": "brand",
+        "meaningVi": "thương hiệu",
+        "example": "I want to choose a familiar brand."
+      },
+      {
+        "term": "label",
+        "meaningVi": "nhãn",
+        "example": "I want to read the care label."
+      },
+      {
+        "term": "fitting room",
+        "meaningVi": "phòng thử đồ",
+        "example": "I want to ask where the fitting room is."
+      },
+      {
+        "term": "tight",
+        "meaningVi": "chật",
+        "example": "I want to avoid shoes that feel tight."
+      },
+      {
+        "term": "loose",
+        "meaningVi": "rộng",
+        "example": "I want to choose a loose shirt."
+      },
+      {
+        "term": "faulty",
+        "meaningVi": "bị lỗi",
+        "example": "I want to return a faulty charger."
+      },
+      {
+        "term": "exchange",
+        "meaningVi": "đổi hàng",
+        "example": "I want to exchange a shirt for a larger size."
+      },
+      {
+        "term": "warranty",
+        "meaningVi": "bảo hành",
+        "example": "I want to check the manufacturer's warranty before buying."
+      },
+      {
+        "term": "in stock",
+        "meaningVi": "còn hàng",
+        "example": "I want to ask whether the shoes are in stock."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "orders-payments-p5-1",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The receptionist at Market House answered the question _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-1-o0",
+              "text": "politely"
+            },
+            {
+              "id": "orders-payments-p5-1-o1",
+              "text": "polite"
+            },
+            {
+              "id": "orders-payments-p5-1-o2",
+              "text": "politeness"
+            },
+            {
+              "id": "orders-payments-p5-1-o3",
+              "text": "politer"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ bổ nghĩa cho answered.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-1-text",
+              "quote": "The receptionist at Market House answered the question _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-2",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please send a booking _____ to Market House.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-2-o0",
+              "text": "confirmation"
+            },
+            {
+              "id": "orders-payments-p5-2-o1",
+              "text": "confirm"
+            },
+            {
+              "id": "orders-payments-p5-2-o2",
+              "text": "confirmed"
+            },
+            {
+              "id": "orders-payments-p5-2-o3",
+              "text": "confidently"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a booking cần danh từ confirmation.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-2-text",
+              "quote": "Please send a booking _____ to Market House."
+            }
+          ],
+          "grammarLessonId": "countable-nouns"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-3",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The equipment at Market House _____ every week.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-3-o0",
+              "text": "is checked"
+            },
+            {
+              "id": "orders-payments-p5-3-o1",
+              "text": "checks"
+            },
+            {
+              "id": "orders-payments-p5-3-o2",
+              "text": "check"
+            },
+            {
+              "id": "orders-payments-p5-3-o3",
+              "text": "are checked"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Equipment không đếm được và nhận hành động: is checked.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-3-text",
+              "quote": "The equipment at Market House _____ every week."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-4",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "We will call Market House when the delivery _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-4-o0",
+              "text": "arrives"
+            },
+            {
+              "id": "orders-payments-p5-4-o1",
+              "text": "will arrive"
+            },
+            {
+              "id": "orders-payments-p5-4-o2",
+              "text": "arrive"
+            },
+            {
+              "id": "orders-payments-p5-4-o3",
+              "text": "arriving"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề thời gian tương lai dùng hiện tại đơn.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-4-text",
+              "quote": "We will call Market House when the delivery _____."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-5",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The team at Market House decided _____ the meeting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-5-o0",
+              "text": "to postpone"
+            },
+            {
+              "id": "orders-payments-p5-5-o1",
+              "text": "postponing"
+            },
+            {
+              "id": "orders-payments-p5-5-o2",
+              "text": "postponed"
+            },
+            {
+              "id": "orders-payments-p5-5-o3",
+              "text": "postpones"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Decide đi với to V trong nghĩa quyết định làm gì.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-5-text",
+              "quote": "The team at Market House decided _____ the meeting."
+            }
+          ],
+          "grammarLessonId": "to-infinitive"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-6",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The assistant at Market House finished _____ the labels.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-6-o0",
+              "text": "printing"
+            },
+            {
+              "id": "orders-payments-p5-6-o1",
+              "text": "to print"
+            },
+            {
+              "id": "orders-payments-p5-6-o2",
+              "text": "prints"
+            },
+            {
+              "id": "orders-payments-p5-6-o3",
+              "text": "print"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-6-o0",
+          "skill": "verb-form",
+          "explanationVi": "Finish đi với V-ing.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-6-text",
+              "quote": "The assistant at Market House finished _____ the labels."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-7",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The new room at Market House is _____ than the old one.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-7-o0",
+              "text": "larger"
+            },
+            {
+              "id": "orders-payments-p5-7-o1",
+              "text": "largest"
+            },
+            {
+              "id": "orders-payments-p5-7-o2",
+              "text": "large"
+            },
+            {
+              "id": "orders-payments-p5-7-o3",
+              "text": "more larger"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Than đánh dấu so sánh hơn; không thêm more trước larger.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-7-text",
+              "quote": "The new room at Market House is _____ than the old one."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-8",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Visitors to Market House do not _____ register; entry is unrestricted.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-8-o0",
+              "text": "have to"
+            },
+            {
+              "id": "orders-payments-p5-8-o1",
+              "text": "has to"
+            },
+            {
+              "id": "orders-payments-p5-8-o2",
+              "text": "had to"
+            },
+            {
+              "id": "orders-payments-p5-8-o3",
+              "text": "having to"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-8-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau do not dùng nguyên mẫu have; ngữ cảnh nói không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-8-text",
+              "quote": "Visitors to Market House do not _____ register; entry is unrestricted."
+            }
+          ],
+          "grammarLessonId": "prohibition-no-obligation"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-9",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The invoice from Market House has _____ been paid.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-9-o0",
+              "text": "already"
+            },
+            {
+              "id": "orders-payments-p5-9-o1",
+              "text": "yet since"
+            },
+            {
+              "id": "orders-payments-p5-9-o2",
+              "text": "ever since yesterday ago"
+            },
+            {
+              "id": "orders-payments-p5-9-o3",
+              "text": "ago"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-9-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Already phù hợp để nói khoản tiền đã được trả.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-9-text",
+              "quote": "The invoice from Market House has _____ been paid."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-10",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "Market House will close early _____ the water supply is being repaired.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-10-o0",
+              "text": "because"
+            },
+            {
+              "id": "orders-payments-p5-10-o1",
+              "text": "so"
+            },
+            {
+              "id": "orders-payments-p5-10-o2",
+              "text": "although of"
+            },
+            {
+              "id": "orders-payments-p5-10-o3",
+              "text": "despite of"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-10-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because dẫn mệnh đề nguyên nhân đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-10-text",
+              "quote": "Market House will close early _____ the water supply is being repaired."
+            }
+          ],
+          "grammarLessonId": "because-so"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-11",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The technician at Market House _____ repaired the printer.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-11-o0",
+              "text": "has"
+            },
+            {
+              "id": "orders-payments-p5-11-o1",
+              "text": "have"
+            },
+            {
+              "id": "orders-payments-p5-11-o2",
+              "text": "is"
+            },
+            {
+              "id": "orders-payments-p5-11-o3",
+              "text": "does"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Chủ ngữ số ít dùng has + V3.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-11-text",
+              "quote": "The technician at Market House _____ repaired the printer."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p5-12",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "orders-payments-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please wait at Market House _____ the technician returns.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "orders-payments-p5-12-o0",
+              "text": "until"
+            },
+            {
+              "id": "orders-payments-p5-12-o1",
+              "text": "during"
+            },
+            {
+              "id": "orders-payments-p5-12-o2",
+              "text": "since of"
+            },
+            {
+              "id": "orders-payments-p5-12-o3",
+              "text": "by of"
+            }
+          ],
+          "correctOptionId": "orders-payments-p5-12-o0",
+          "skill": "prepositions",
+          "explanationVi": "Until diễn tả chờ cho đến khi một sự việc xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p5-12-text",
+              "quote": "Please wait at Market House _____ the technician returns."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-p6",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-staff-room",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "orders-payments-p6-text",
+          "title": "Staff room notice",
+          "body": "The staff room will be [[1]] tomorrow morning. Please remove all personal items [[2]] the tables before leaving today. The work should be completed [[3]]. [[4]] Staff may use the small kitchen upstairs until the room reopens.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "orders-payments-p6-q1-o0",
+              "text": "painted"
+            },
+            {
+              "id": "orders-payments-p6-q1-o1",
+              "text": "paint"
+            },
+            {
+              "id": "orders-payments-p6-q1-o2",
+              "text": "painting"
+            },
+            {
+              "id": "orders-payments-p6-q1-o3",
+              "text": "paints"
+            }
+          ],
+          "correctOptionId": "orders-payments-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Will be + V3 tạo tương lai bị động.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p6-text",
+              "quote": "will be [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "orders-payments-p6-q2-o0",
+              "text": "from"
+            },
+            {
+              "id": "orders-payments-p6-q2-o1",
+              "text": "to"
+            },
+            {
+              "id": "orders-payments-p6-q2-o2",
+              "text": "towards"
+            },
+            {
+              "id": "orders-payments-p6-q2-o3",
+              "text": "inside of the"
+            }
+          ],
+          "correctOptionId": "orders-payments-p6-q2-o0",
+          "skill": "prepositions",
+          "explanationVi": "Remove items from a place là lấy đồ khỏi nơi đó.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p6-text",
+              "quote": "remove all personal items [[2]] the tables"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "orders-payments-p6-q3-o0",
+              "text": "quickly"
+            },
+            {
+              "id": "orders-payments-p6-q3-o1",
+              "text": "quick"
+            },
+            {
+              "id": "orders-payments-p6-q3-o2",
+              "text": "quickness"
+            },
+            {
+              "id": "orders-payments-p6-q3-o3",
+              "text": "quicken"
+            }
+          ],
+          "correctOptionId": "orders-payments-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ quickly bổ nghĩa completed.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p6-text",
+              "quote": "completed [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "orders-payments-p6-q4-o0",
+              "text": "We expect the room to reopen in the afternoon."
+            },
+            {
+              "id": "orders-payments-p6-q4-o1",
+              "text": "The room will never be available again."
+            },
+            {
+              "id": "orders-payments-p6-q4-o2",
+              "text": "The building was demolished yesterday."
+            },
+            {
+              "id": "orders-payments-p6-q4-o3",
+              "text": "Staff must continue using the room during painting."
+            }
+          ],
+          "correctOptionId": "orders-payments-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng đưa mốc mở lại, nối hợp lý với until the room reopens.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-p6-text",
+              "quote": "until the room reopens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-reading",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "orders-payments-reading-text",
+          "title": "Order confirmation",
+          "body": "Order confirmation\nThank you for ordering twelve desk lamps from Bright Supply. Your total is $240, including delivery. We will dispatch the lamps within two working days after payment is received. Please include order number BS214 with your bank transfer so that we can match it to your purchase.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-reading-q1",
+          "prompt": "What has been ordered?",
+          "options": [
+            {
+              "id": "orders-payments-reading-q1-o0",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-reading-q1-o1",
+              "text": "Delivery"
+            },
+            {
+              "id": "orders-payments-reading-q1-o2",
+              "text": "To identify the payment"
+            },
+            {
+              "id": "orders-payments-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đơn hàng gồm 12 đèn bàn.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-reading-text",
+              "quote": "twelve desk lamps"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-reading-q2",
+          "prompt": "What is included in the total price?",
+          "options": [
+            {
+              "id": "orders-payments-reading-q2-o0",
+              "text": "Delivery"
+            },
+            {
+              "id": "orders-payments-reading-q2-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-reading-q2-o2",
+              "text": "To identify the payment"
+            },
+            {
+              "id": "orders-payments-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Phí giao hàng đã nằm trong tổng tiền.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-reading-text",
+              "quote": "including delivery"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-reading-q3",
+          "prompt": "Why should the order number be included?",
+          "options": [
+            {
+              "id": "orders-payments-reading-q3-o0",
+              "text": "To identify the payment"
+            },
+            {
+              "id": "orders-payments-reading-q3-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-reading-q3-o2",
+              "text": "Delivery"
+            },
+            {
+              "id": "orders-payments-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-reading-q3-o0",
+          "skill": "purpose",
+          "explanationVi": "Mã đơn giúp đối chiếu khoản chuyển tiền.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-reading-text",
+              "quote": "match it to your purchase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-multi",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "orders-payments-multi-a",
+          "title": "Order confirmation",
+          "body": "Order confirmation\nThank you for ordering twelve desk lamps from Bright Supply. Your total is $240, including delivery. We will dispatch the lamps within two working days after payment is received. Please include order number BS214 with your bank transfer so that we can match it to your purchase.",
+          "kind": "email"
+        },
+        {
+          "id": "orders-payments-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-012. Please send written confirmation to coordination12@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-multi-q1",
+          "prompt": "What has been ordered?",
+          "options": [
+            {
+              "id": "orders-payments-multi-q1-o0",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-multi-q1-o1",
+              "text": "coordination12@example.com"
+            },
+            {
+              "id": "orders-payments-multi-q1-o2",
+              "text": "REF-012"
+            },
+            {
+              "id": "orders-payments-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "orders-payments-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đơn hàng gồm 12 đèn bàn.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-multi-a",
+              "quote": "twelve desk lamps"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "orders-payments-multi-q2-o0",
+              "text": "coordination12@example.com"
+            },
+            {
+              "id": "orders-payments-multi-q2-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-multi-q2-o2",
+              "text": "REF-012"
+            },
+            {
+              "id": "orders-payments-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "orders-payments-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-multi-b",
+              "quote": "coordination12@example.com"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "orders-payments-multi-q3-o0",
+              "text": "REF-012"
+            },
+            {
+              "id": "orders-payments-multi-q3-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-multi-q3-o2",
+              "text": "coordination12@example.com"
+            },
+            {
+              "id": "orders-payments-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "orders-payments-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-multi-b",
+              "quote": "REF-012"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "orders-payments-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "orders-payments-multi-q4-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-multi-q4-o2",
+              "text": "coordination12@example.com"
+            },
+            {
+              "id": "orders-payments-multi-q4-o3",
+              "text": "REF-012"
+            }
+          ],
+          "correctOptionId": "orders-payments-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "orders-payments-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "orders-payments-multi-q5-o1",
+              "text": "Twelve desk lamps"
+            },
+            {
+              "id": "orders-payments-multi-q5-o2",
+              "text": "coordination12@example.com"
+            },
+            {
+              "id": "orders-payments-multi-q5-o3",
+              "text": "REF-012"
+            }
+          ],
+          "correctOptionId": "orders-payments-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-dialogue",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/orders-payments-dialogue.mp3",
+        "transcript": "Speaker 1: I ordered ten notebooks, but the invoice shows twelve.\nSpeaker 2: I am sorry. I will correct the invoice now. Have you paid it yet?\nSpeaker 1: Not yet. I noticed the mistake before making the transfer.\nSpeaker 2: Good. Please wait for the revised invoice before paying.",
+        "translationVi": "Đã đặt 10 nhưng hóa đơn ghi 12. Khách chưa chuyển tiền. Cần đợi hóa đơn sửa trước khi thanh toán.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I ordered ten notebooks, but the invoice shows twelve."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "I am sorry. I will correct the invoice now. Have you paid it yet?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Not yet. I noticed the mistake before making the transfer."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Good. Please wait for the revised invoice before paying."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "orders-payments-dialogue-q1",
+          "prompt": "What is wrong with the invoice?",
+          "options": [
+            {
+              "id": "orders-payments-dialogue-q1-o0",
+              "text": "The quantity is incorrect"
+            },
+            {
+              "id": "orders-payments-dialogue-q1-o1",
+              "text": "No, payment has not been made"
+            },
+            {
+              "id": "orders-payments-dialogue-q1-o2",
+              "text": "Wait for the revised invoice"
+            },
+            {
+              "id": "orders-payments-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đã đặt 10 nhưng hóa đơn ghi 12.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "invoice shows twelve"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-dialogue-q2",
+          "prompt": "Has the customer paid?",
+          "options": [
+            {
+              "id": "orders-payments-dialogue-q2-o0",
+              "text": "No, payment has not been made"
+            },
+            {
+              "id": "orders-payments-dialogue-q2-o1",
+              "text": "The quantity is incorrect"
+            },
+            {
+              "id": "orders-payments-dialogue-q2-o2",
+              "text": "Wait for the revised invoice"
+            },
+            {
+              "id": "orders-payments-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Khách chưa chuyển tiền.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Not yet"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-dialogue-q3",
+          "prompt": "What should the customer do next?",
+          "options": [
+            {
+              "id": "orders-payments-dialogue-q3-o0",
+              "text": "Wait for the revised invoice"
+            },
+            {
+              "id": "orders-payments-dialogue-q3-o1",
+              "text": "The quantity is incorrect"
+            },
+            {
+              "id": "orders-payments-dialogue-q3-o2",
+              "text": "No, payment has not been made"
+            },
+            {
+              "id": "orders-payments-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-dialogue-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Cần đợi hóa đơn sửa trước khi thanh toán.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "wait for the revised invoice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-response1",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/orders-payments-response1.mp3",
+        "transcript": "What is wrong with the invoice? A. Yes, I have already sent it. B. The quantity is incorrect. C. The office is closed on public holidays.",
+        "translationVi": "Đã đặt 10 nhưng hóa đơn ghi 12.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What is wrong with the invoice? A. Yes, I have already sent it. B. The quantity is incorrect. C. The office is closed on public holidays."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "orders-payments-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "orders-payments-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "orders-payments-response1-o0",
+              "text": "The quantity is incorrect."
+            },
+            {
+              "id": "orders-payments-response1-o1",
+              "text": "The office is closed on public holidays."
+            }
+          ],
+          "correctOptionId": "orders-payments-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Đã đặt 10 nhưng hóa đơn ghi 12.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The quantity is incorrect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-response2",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Mua hàng và thanh toán · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/orders-payments-response2.mp3",
+        "transcript": "Has the customer paid? A. No, payment has not been made. B. Please leave your coat by the door. C. I have not ordered lunch yet.",
+        "translationVi": "Khách chưa chuyển tiền.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Has the customer paid? A. No, payment has not been made. B. Please leave your coat by the door. C. I have not ordered lunch yet."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "orders-payments-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "orders-payments-response2-o0",
+              "text": "No, payment has not been made."
+            },
+            {
+              "id": "orders-payments-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "orders-payments-response2-o2",
+              "text": "I have not ordered lunch yet."
+            }
+          ],
+          "correctOptionId": "orders-payments-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Khách chưa chuyển tiền.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "No, payment has not been made."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-talk",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Mua hàng và thanh toán · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/orders-payments-talk.mp3",
+        "transcript": "Attention online customers at Market House. A payment confirmation system is being updated. Receipts may arrive the following morning. Please keep the reference shown on the payment screen. You should do this until the receipt arrives. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Receipts may arrive the following morning. Yêu cầu: keep the reference shown on the payment screen. Thời điểm: until the receipt arrives.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention online customers at Market House. A payment confirmation system is being updated. Receipts may arrive the following morning. Please keep the reference shown on the payment screen. You should do this until the receipt arrives. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "orders-payments-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "orders-payments-talk-q1-o0",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-talk-q1-o1",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-talk-q1-o2",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "online customers"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "orders-payments-talk-q2-o0",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-talk-q2-o1",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-talk-q2-o2",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Receipts may arrive the following morning"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "orders-payments-talk-q3-o0",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-talk-q3-o1",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-talk-q3-o2",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep the reference shown on the payment screen”; mốc thực hiện: until the receipt arrives.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "keep the reference shown on the payment screen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders-payments-checkpoint-reading",
+      "unitId": "orders-payments",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "orders-payments-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Mua hàng và thanh toán · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "orders-payments-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention online customers at Market House. A payment confirmation system is being updated. Receipts may arrive the following morning. Please keep the reference shown on the payment screen. You should do this until the receipt arrives. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "orders-payments-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "orders-payments-checkpoint-q1-o0",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-checkpoint-q1-o1",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-checkpoint-q1-o2",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-checkpoint-text",
+              "quote": "online customers"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "orders-payments-checkpoint-q2-o0",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-checkpoint-q2-o1",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-checkpoint-q2-o2",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-checkpoint-text",
+              "quote": "Receipts may arrive the following morning"
+            }
+          ]
+        },
+        {
+          "id": "orders-payments-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "orders-payments-checkpoint-q3-o0",
+              "text": "keep the reference shown on the payment screen"
+            },
+            {
+              "id": "orders-payments-checkpoint-q3-o1",
+              "text": "online customers"
+            },
+            {
+              "id": "orders-payments-checkpoint-q3-o2",
+              "text": "Receipts may arrive the following morning"
+            },
+            {
+              "id": "orders-payments-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "orders-payments-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep the reference shown on the payment screen”; mốc thực hiện: until the receipt arrives.",
+          "evidence": [
+            {
+              "sourceId": "orders-payments-checkpoint-text",
+              "quote": "keep the reference shown on the payment screen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

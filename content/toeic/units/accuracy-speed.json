@@ -1,0 +1,1755 @@
+{
+  "unit": {
+    "id": "accuracy-speed",
+    "stageId": "precision",
+    "status": "ready",
+    "title": "Giữ chính xác khi làm nhanh",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: giữ chính xác khi làm nhanh.",
+    "order": 34,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Giữ chính xác khi làm nhanh.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "questions-review",
+      "verb-patterns-review",
+      "relative-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "accuracy-speed-p5-1",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The commitment made by Elmwood Finance must be stated _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-1-o0",
+              "text": "unambiguously"
+            },
+            {
+              "id": "accuracy-speed-p5-1-o1",
+              "text": "unambiguous"
+            },
+            {
+              "id": "accuracy-speed-p5-1-o2",
+              "text": "ambiguity"
+            },
+            {
+              "id": "accuracy-speed-p5-1-o3",
+              "text": "ambiguousness"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ: nêu một cách không mơ hồ.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-1-text",
+              "quote": "The commitment made by Elmwood Finance must be stated _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-2",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The figures from Elmwood Finance should be interpreted with _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-2-o0",
+              "text": "caution"
+            },
+            {
+              "id": "accuracy-speed-p5-2-o1",
+              "text": "cautious"
+            },
+            {
+              "id": "accuracy-speed-p5-2-o2",
+              "text": "cautiously"
+            },
+            {
+              "id": "accuracy-speed-p5-2-o3",
+              "text": "cautioned"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "With caution là cụm danh từ, nghĩa là thận trọng.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-2-text",
+              "quote": "The figures from Elmwood Finance should be interpreted with _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-3",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Elmwood Finance takes _____ over the earlier quotation.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-3-o0",
+              "text": "precedence"
+            },
+            {
+              "id": "accuracy-speed-p5-3-o1",
+              "text": "precede"
+            },
+            {
+              "id": "accuracy-speed-p5-3-o2",
+              "text": "preceding"
+            },
+            {
+              "id": "accuracy-speed-p5-3-o3",
+              "text": "precedently"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-3-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Take precedence over nghĩa là được ưu tiên áp dụng hơn.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-3-text",
+              "quote": "The agreement with Elmwood Finance takes _____ over the earlier quotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-4",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Elmwood Finance accepts the amendment _____ that the total cost remains unchanged.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-4-o0",
+              "text": "provided"
+            },
+            {
+              "id": "accuracy-speed-p5-4-o1",
+              "text": "despite"
+            },
+            {
+              "id": "accuracy-speed-p5-4-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "accuracy-speed-p5-4-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện cho việc chấp nhận.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-4-text",
+              "quote": "Elmwood Finance accepts the amendment _____ that the total cost remains unchanged."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-5",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The discrepancy identified by Elmwood Finance warrants further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-5-o0",
+              "text": "investigation"
+            },
+            {
+              "id": "accuracy-speed-p5-5-o1",
+              "text": "investigate"
+            },
+            {
+              "id": "accuracy-speed-p5-5-o2",
+              "text": "investigative"
+            },
+            {
+              "id": "accuracy-speed-p5-5-o3",
+              "text": "investigated"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau warrants further cần danh từ investigation.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-5-text",
+              "quote": "The discrepancy identified by Elmwood Finance warrants further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-6",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The interpretation proposed by Elmwood Finance is not _____ supported by the data.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-6-o0",
+              "text": "necessarily"
+            },
+            {
+              "id": "accuracy-speed-p5-6-o1",
+              "text": "necessary"
+            },
+            {
+              "id": "accuracy-speed-p5-6-o2",
+              "text": "necessity"
+            },
+            {
+              "id": "accuracy-speed-p5-6-o3",
+              "text": "necessitate"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Not necessarily nghĩa là không nhất thiết; cần trạng từ.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-6-text",
+              "quote": "The interpretation proposed by Elmwood Finance is not _____ supported by the data."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-7",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The two clauses in the contract from Elmwood Finance are mutually _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-7-o0",
+              "text": "inconsistent"
+            },
+            {
+              "id": "accuracy-speed-p5-7-o1",
+              "text": "inconsistency"
+            },
+            {
+              "id": "accuracy-speed-p5-7-o2",
+              "text": "inconsistently"
+            },
+            {
+              "id": "accuracy-speed-p5-7-o3",
+              "text": "consist"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau are cần tính từ; mutually inconsistent là mâu thuẫn nhau.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-7-text",
+              "quote": "The two clauses in the contract from Elmwood Finance are mutually _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-8",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Payment to Elmwood Finance is _____ upon receipt of the certificate.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-8-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "accuracy-speed-p5-8-o1",
+              "text": "condition"
+            },
+            {
+              "id": "accuracy-speed-p5-8-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "accuracy-speed-p5-8-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon diễn tả phụ thuộc việc nhận chứng nhận.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-8-text",
+              "quote": "Payment to Elmwood Finance is _____ upon receipt of the certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-9",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The assessment by Elmwood Finance distinguishes initial expenditure _____ recurring costs.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-9-o0",
+              "text": "from"
+            },
+            {
+              "id": "accuracy-speed-p5-9-o1",
+              "text": "with"
+            },
+            {
+              "id": "accuracy-speed-p5-9-o2",
+              "text": "to"
+            },
+            {
+              "id": "accuracy-speed-p5-9-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-9-o0",
+          "skill": "prepositions",
+          "explanationVi": "Distinguish A from B nghĩa là phân biệt hai khoản.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-9-text",
+              "quote": "The assessment by Elmwood Finance distinguishes initial expenditure _____ recurring costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-10",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The panel advised Elmwood Finance to refrain _____ making a permanent commitment.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-10-o0",
+              "text": "from"
+            },
+            {
+              "id": "accuracy-speed-p5-10-o1",
+              "text": "to"
+            },
+            {
+              "id": "accuracy-speed-p5-10-o2",
+              "text": "at"
+            },
+            {
+              "id": "accuracy-speed-p5-10-o3",
+              "text": "with"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-10-o0",
+          "skill": "prepositions",
+          "explanationVi": "Refrain from + V-ing nghĩa là tránh thực hiện hành động.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-10-text",
+              "quote": "The panel advised Elmwood Finance to refrain _____ making a permanent commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-11",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The schedule issued by Elmwood Finance remains unchanged, _____ the revised inspection order.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-11-o0",
+              "text": "notwithstanding"
+            },
+            {
+              "id": "accuracy-speed-p5-11-o1",
+              "text": "although"
+            },
+            {
+              "id": "accuracy-speed-p5-11-o2",
+              "text": "because"
+            },
+            {
+              "id": "accuracy-speed-p5-11-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-11-o0",
+          "skill": "cohesion",
+          "explanationVi": "Notwithstanding nhận cụm danh từ, nghĩa là mặc dù.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-11-text",
+              "quote": "The schedule issued by Elmwood Finance remains unchanged, _____ the revised inspection order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p5-12",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "accuracy-speed-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The report from Elmwood Finance describes the findings as promising rather than _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "accuracy-speed-p5-12-o0",
+              "text": "definitive"
+            },
+            {
+              "id": "accuracy-speed-p5-12-o1",
+              "text": "definitively"
+            },
+            {
+              "id": "accuracy-speed-p5-12-o2",
+              "text": "definition"
+            },
+            {
+              "id": "accuracy-speed-p5-12-o3",
+              "text": "define"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Promising và definitive là hai tính từ song song; kết quả tích cực chưa phải kết luận cuối.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p5-12-text",
+              "quote": "The report from Elmwood Finance describes the findings as promising rather than _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-p6",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-evidence-limitations",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "accuracy-speed-p6-text",
+          "title": "Interpreting pilot results",
+          "body": "The report from Elmwood Finance should not be interpreted as a recommendation for immediate adoption. Its findings are promising, but the sample was not sufficiently [[1]] of peak demand. A supplementary trial is therefore [[2]] before a permanent commitment can be justified. [[3]] the cost target was met, delivery reliability remained below the agreed threshold. [[4]] Both outcomes must be reflected in the final assessment.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "accuracy-speed-p6-q1-o0",
+              "text": "representative"
+            },
+            {
+              "id": "accuracy-speed-p6-q1-o1",
+              "text": "representation"
+            },
+            {
+              "id": "accuracy-speed-p6-q1-o2",
+              "text": "represent"
+            },
+            {
+              "id": "accuracy-speed-p6-q1-o3",
+              "text": "representatively"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Representative of chỉ tính đại diện của mẫu.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p6-text",
+              "quote": "[[1]] of peak demand"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "accuracy-speed-p6-q2-o0",
+              "text": "warranted"
+            },
+            {
+              "id": "accuracy-speed-p6-q2-o1",
+              "text": "warrant"
+            },
+            {
+              "id": "accuracy-speed-p6-q2-o2",
+              "text": "warranting"
+            },
+            {
+              "id": "accuracy-speed-p6-q2-o3",
+              "text": "warrants"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Is warranted nghĩa là có cơ sở để thực hiện, phù hợp ngữ cảnh cần thử thêm.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p6-text",
+              "quote": "trial is therefore [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "accuracy-speed-p6-q3-o0",
+              "text": "Although"
+            },
+            {
+              "id": "accuracy-speed-p6-q3-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "accuracy-speed-p6-q3-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "accuracy-speed-p6-q3-o3",
+              "text": "Notwithstanding of"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ và thể hiện tương phản.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p6-text",
+              "quote": "[[3]] the cost target was met"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "accuracy-speed-p6-q4-o0",
+              "text": "The results should therefore be described as mixed rather than wholly unsuccessful."
+            },
+            {
+              "id": "accuracy-speed-p6-q4-o1",
+              "text": "Every objective was achieved without exception."
+            },
+            {
+              "id": "accuracy-speed-p6-q4-o2",
+              "text": "No meaningful information can be taken from the trial."
+            },
+            {
+              "id": "accuracy-speed-p6-q4-o3",
+              "text": "The delivery threshold was removed before the trial began."
+            }
+          ],
+          "correctOptionId": "accuracy-speed-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Có mặt đạt và chưa đạt nên mixed phù hợp; cả hai cần được phản ánh.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-p6-text",
+              "quote": "Both outcomes must be reflected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-reading",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "accuracy-speed-reading-text",
+          "title": "Approval checklist",
+          "body": "Approval checklist\nBefore forwarding an expense claim, check the employee number, the purpose of the expense, and the relevant authorisation. A receipt alone does not establish that the purchase was approved. Claims for travel booked outside the company system need a manager's explanation, even when the fare was lower. Finance will return incomplete claims without processing them, which may delay reimbursement beyond the next payroll date.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-reading-q1",
+          "prompt": "What is insufficient on its own?",
+          "options": [
+            {
+              "id": "accuracy-speed-reading-q1-o0",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-reading-q1-o1",
+              "text": "When travel was booked outside the company system"
+            },
+            {
+              "id": "accuracy-speed-reading-q1-o2",
+              "text": "Reimbursement may be delayed"
+            },
+            {
+              "id": "accuracy-speed-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Biên lai chứng minh mua hàng, không tự chứng minh được duyệt.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-reading-text",
+              "quote": "A receipt alone does not establish"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-reading-q2",
+          "prompt": "When is a manager's explanation required?",
+          "options": [
+            {
+              "id": "accuracy-speed-reading-q2-o0",
+              "text": "When travel was booked outside the company system"
+            },
+            {
+              "id": "accuracy-speed-reading-q2-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-reading-q2-o2",
+              "text": "Reimbursement may be delayed"
+            },
+            {
+              "id": "accuracy-speed-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Yêu cầu áp dụng cả khi giá vé rẻ hơn.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-reading-text",
+              "quote": "outside the company system"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-reading-q3",
+          "prompt": "What may happen to an incomplete claim?",
+          "options": [
+            {
+              "id": "accuracy-speed-reading-q3-o0",
+              "text": "Reimbursement may be delayed"
+            },
+            {
+              "id": "accuracy-speed-reading-q3-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-reading-q3-o2",
+              "text": "When travel was booked outside the company system"
+            },
+            {
+              "id": "accuracy-speed-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Hồ sơ bị trả lại có thể lỡ kỳ chi trả kế tiếp.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-reading-text",
+              "quote": "may delay reimbursement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-multi",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "accuracy-speed-multi-a",
+          "title": "Approval checklist",
+          "body": "Approval checklist\nBefore forwarding an expense claim, check the employee number, the purpose of the expense, and the relevant authorisation. A receipt alone does not establish that the purchase was approved. Claims for travel booked outside the company system need a manager's explanation, even when the fare was lower. Finance will return incomplete claims without processing them, which may delay reimbursement beyond the next payroll date.",
+          "kind": "email"
+        },
+        {
+          "id": "accuracy-speed-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-035. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination35@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "accuracy-speed-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-035\nThank you for your enquiry. We will send written confirmation to coordination35@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-035. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-multi-q1",
+          "prompt": "What is insufficient on its own?",
+          "options": [
+            {
+              "id": "accuracy-speed-multi-q1-o0",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-multi-q1-o1",
+              "text": "coordination35@example.com"
+            },
+            {
+              "id": "accuracy-speed-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "accuracy-speed-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Biên lai chứng minh mua hàng, không tự chứng minh được duyệt.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-multi-a",
+              "quote": "A receipt alone does not establish"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "accuracy-speed-multi-q2-o0",
+              "text": "coordination35@example.com"
+            },
+            {
+              "id": "accuracy-speed-multi-q2-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "accuracy-speed-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-multi-b",
+              "quote": "coordination35@example.com"
+            },
+            {
+              "sourceId": "accuracy-speed-multi-c",
+              "quote": "coordination35@example.com"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "accuracy-speed-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "accuracy-speed-multi-q3-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-multi-q3-o2",
+              "text": "coordination35@example.com"
+            },
+            {
+              "id": "accuracy-speed-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "accuracy-speed-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "accuracy-speed-multi-q4-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-multi-q4-o2",
+              "text": "coordination35@example.com"
+            },
+            {
+              "id": "accuracy-speed-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "accuracy-speed-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "accuracy-speed-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "accuracy-speed-multi-q5-o1",
+              "text": "A receipt"
+            },
+            {
+              "id": "accuracy-speed-multi-q5-o2",
+              "text": "coordination35@example.com"
+            },
+            {
+              "id": "accuracy-speed-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-dialogue",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/accuracy-speed-dialogue.mp3",
+        "transcript": "Speaker 1: I checked the amounts, and they add up. Can I send the claim to finance?\nSpeaker 2: Not yet. The receipt is there, but the approval email is missing.\nSpeaker 1: The fare was below the usual limit. Does it still need approval?\nSpeaker 2: Yes. It was booked outside our system, so attach the manager's explanation as well.",
+        "translationVi": "Các khoản cộng đúng; giấy tờ phê duyệt chưa đủ. Thiếu email duyệt. Đặt ngoài hệ thống cần giải trình dù giá thấp.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I checked the amounts, and they add up. Can I send the claim to finance?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Not yet. The receipt is there, but the approval email is missing."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The fare was below the usual limit. Does it still need approval?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes. It was booked outside our system, so attach the manager's explanation as well."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "accuracy-speed-dialogue-q1",
+          "prompt": "What has already been verified?",
+          "options": [
+            {
+              "id": "accuracy-speed-dialogue-q1-o0",
+              "text": "The arithmetic"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q1-o1",
+              "text": "Required authorisation is missing"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q1-o2",
+              "text": "The manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Các khoản cộng đúng; giấy tờ phê duyệt chưa đủ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "they add up"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-dialogue-q2",
+          "prompt": "Why is the claim not ready?",
+          "options": [
+            {
+              "id": "accuracy-speed-dialogue-q2-o0",
+              "text": "Required authorisation is missing"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q2-o1",
+              "text": "The arithmetic"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q2-o2",
+              "text": "The manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-dialogue-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Thiếu email duyệt.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "approval email is missing"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-dialogue-q3",
+          "prompt": "What additional document is needed?",
+          "options": [
+            {
+              "id": "accuracy-speed-dialogue-q3-o0",
+              "text": "The manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q3-o1",
+              "text": "The arithmetic"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q3-o2",
+              "text": "Required authorisation is missing"
+            },
+            {
+              "id": "accuracy-speed-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Đặt ngoài hệ thống cần giải trình dù giá thấp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "manager's explanation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-response1",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/accuracy-speed-response1.mp3",
+        "transcript": "May I forward the travel claim to finance? A. The office is a short walk from here. B. Yes, travelling by train is comfortable. C. The manager's approval email is missing.",
+        "translationVi": "Các khoản cộng đúng; giấy tờ phê duyệt chưa đủ.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "May I forward the travel claim to finance? A. The office is a short walk from here. B. Yes, travelling by train is comfortable. C. The manager's approval email is missing."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "accuracy-speed-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "accuracy-speed-response1-o1",
+              "text": "The office is a short walk from here."
+            },
+            {
+              "id": "accuracy-speed-response1-o2",
+              "text": "Yes, travelling by train is comfortable."
+            },
+            {
+              "id": "accuracy-speed-response1-o0",
+              "text": "The manager's approval email is missing."
+            }
+          ],
+          "correctOptionId": "accuracy-speed-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Thiếu email duyệt khiến hồ sơ chưa đủ để chuyển; phương án kia chỉ bám từ travel.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The manager's approval email is missing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-response2",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Giữ chính xác khi làm nhanh · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/accuracy-speed-response2.mp3",
+        "transcript": "Does a lower fare remove the approval requirement? A. The airport has a lower floor. B. Outside-system bookings still need a manager's explanation. C. The fare was twenty dollars.",
+        "translationVi": "Thiếu email duyệt.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Does a lower fare remove the approval requirement? A. The airport has a lower floor. B. Outside-system bookings still need a manager's explanation. C. The fare was twenty dollars."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "accuracy-speed-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "accuracy-speed-response2-o2",
+              "text": "The airport has a lower floor."
+            },
+            {
+              "id": "accuracy-speed-response2-o0",
+              "text": "Outside-system bookings still need a manager's explanation."
+            },
+            {
+              "id": "accuracy-speed-response2-o1",
+              "text": "The fare was twenty dollars."
+            }
+          ],
+          "correctOptionId": "accuracy-speed-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Still giữ nguyên yêu cầu duyệt dù giá vé thấp hơn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Outside-system bookings still need a manager's explanation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-talk",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Giữ chính xác khi làm nhanh · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/accuracy-speed-talk.mp3",
+        "transcript": "Attention employees submitting claims at Elmwood Finance. Some low-cost travel claims lack approval records. Booking outside the system still requires a manager's explanation. Please attach authorisation as well as the receipt. You should do this before submitting a claim for reimbursement. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Booking outside the system still requires a manager's explanation. Yêu cầu: attach authorisation as well as the receipt. Thời điểm: before submitting a claim for reimbursement.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention employees submitting claims at Elmwood Finance. Some low-cost travel claims lack approval records. Booking outside the system still requires a manager's explanation. Please attach authorisation as well as the receipt. You should do this before submitting a claim for reimbursement. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "accuracy-speed-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "accuracy-speed-talk-q1-o0",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-talk-q1-o1",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-talk-q1-o2",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "employees submitting claims"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "accuracy-speed-talk-q2-o0",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-talk-q2-o1",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-talk-q2-o2",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Booking outside the system still requires a manager's explanation"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "accuracy-speed-talk-q3-o0",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-talk-q3-o1",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-talk-q3-o2",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “attach authorisation as well as the receipt”; mốc thực hiện: before submitting a claim for reimbursement.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "attach authorisation as well as the receipt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accuracy-speed-checkpoint-reading",
+      "unitId": "accuracy-speed",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "accuracy-speed-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Giữ chính xác khi làm nhanh · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "accuracy-speed-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention employees submitting claims at Elmwood Finance. Some low-cost travel claims lack approval records. Booking outside the system still requires a manager's explanation. Please attach authorisation as well as the receipt. You should do this before submitting a claim for reimbursement. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "accuracy-speed-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "accuracy-speed-checkpoint-q1-o0",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q1-o1",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q1-o2",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-checkpoint-text",
+              "quote": "employees submitting claims"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "accuracy-speed-checkpoint-q2-o0",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q2-o1",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q2-o2",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-checkpoint-text",
+              "quote": "Booking outside the system still requires a manager's explanation"
+            }
+          ]
+        },
+        {
+          "id": "accuracy-speed-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "accuracy-speed-checkpoint-q3-o0",
+              "text": "attach authorisation as well as the receipt"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q3-o1",
+              "text": "employees submitting claims"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q3-o2",
+              "text": "Booking outside the system still requires a manager's explanation"
+            },
+            {
+              "id": "accuracy-speed-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "accuracy-speed-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “attach authorisation as well as the receipt”; mốc thực hiện: before submitting a claim for reimbursement.",
+          "evidence": [
+            {
+              "sourceId": "accuracy-speed-checkpoint-text",
+              "quote": "attach authorisation as well as the receipt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

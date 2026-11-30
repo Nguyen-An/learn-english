@@ -102,7 +102,8 @@
             "So the lights went out.",
             "Because of the lights went out."
           ],
-          "explanation": "Because đi với mệnh đề đầy đủ nêu nguyên nhân."
+          "explanation": "Because đi với mệnh đề đầy đủ nêu nguyên nhân.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -111,7 +112,8 @@
           "translation": "Tôi ở nhà vì bị ốm.",
           "prompt": "Viết lại bằng because, bắt đầu bằng I stayed home.",
           "explanation": "Because đứng trước nguyên nhân.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         },
         {
           "type": "pair-match",
@@ -134,7 +136,8 @@
             ]
           ],
           "prompt": "Ghép các vế thành câu có quan hệ nguyên nhân–kết quả hợp lý.",
-          "explanation": "Because đứng trước nguyên nhân; so đứng trước kết quả. Xét cả ý nghĩa sự việc."
+          "explanation": "Because đứng trước nguyên nhân; so đứng trước kết quả. Xét cả ý nghĩa sự việc.",
+          "rule": 0
         }
       ]
     },
@@ -187,7 +190,8 @@
           "translation": "Mặc dù trời mưa, chúng tôi tiếp tục chơi.",
           "prompt": "Viết lại bắt đầu bằng Although.",
           "explanation": "Dùng although thì bỏ but ở mệnh đề chính.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -254,7 +258,8 @@
             ]
           ],
           "prompt": "Ghép các vế theo trình tự hợp lý của từng tình huống.",
-          "explanation": "Before chỉ trước, after chỉ sau, when chỉ thời điểm sự việc xảy ra."
+          "explanation": "Before chỉ trước, after chỉ sau, when chỉ thời điểm sự việc xảy ra.",
+          "rule": 0
         }
       ]
     }

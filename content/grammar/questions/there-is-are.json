@@ -6,7 +6,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-7065221ddf143275",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ a café near the station.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-7065221ddf143275",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có quán cà phê gần ga.",
     "options": [
@@ -60,7 +60,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-7065221ddf143275",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có quán cà phê gần ga.",
@@ -75,14 +75,24 @@
       },
       {
         "id": "there-is-are-r1-q1-t2",
-        "text": "a café near the station"
+        "text": "a"
+      },
+      {
+        "id": "there-is-are-r1-q1-t3",
+        "text": "café"
+      },
+      {
+        "id": "there-is-are-r1-q1-t4",
+        "text": "near the station"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q1-t0",
         "there-is-are-r1-q1-t1",
-        "there-is-are-r1-q1-t2"
+        "there-is-are-r1-q1-t2",
+        "there-is-are-r1-q1-t3",
+        "there-is-are-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-7065221ddf143275",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a café near the station.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-aee186dded44707b",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ two windows in this room.",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-aee186dded44707b",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có hai cửa sổ trong phòng.",
     "options": [
@@ -189,8 +199,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-aee186dded44707b",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có hai cửa sổ trong phòng.",
@@ -205,14 +215,24 @@
       },
       {
         "id": "there-is-are-r1-q2-t2",
-        "text": "two windows in this room"
+        "text": "two"
+      },
+      {
+        "id": "there-is-are-r1-q2-t3",
+        "text": "windows"
+      },
+      {
+        "id": "there-is-are-r1-q2-t4",
+        "text": "in this room"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q2-t0",
         "there-is-are-r1-q2-t1",
-        "there-is-are-r1-q2-t2"
+        "there-is-are-r1-q2-t2",
+        "there-is-are-r1-q2-t3",
+        "there-is-are-r1-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -223,8 +243,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-aee186dded44707b",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is two windows in this room.",
     "segments": [
@@ -265,8 +285,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-b2e96d7f433bcfd6",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ some milk in the fridge.",
     "options": [
@@ -292,8 +312,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-b2e96d7f433bcfd6",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ít sữa trong tủ lạnh.",
     "options": [
@@ -319,8 +339,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-b2e96d7f433bcfd6",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có ít sữa trong tủ lạnh.",
@@ -335,14 +355,24 @@
       },
       {
         "id": "there-is-are-r1-q3-t2",
-        "text": "some milk in the fridge"
+        "text": "some"
+      },
+      {
+        "id": "there-is-are-r1-q3-t3",
+        "text": "milk"
+      },
+      {
+        "id": "there-is-are-r1-q3-t4",
+        "text": "in the fridge"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q3-t0",
         "there-is-are-r1-q3-t1",
-        "there-is-are-r1-q3-t2"
+        "there-is-are-r1-q3-t2",
+        "there-is-are-r1-q3-t3",
+        "there-is-are-r1-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -353,8 +383,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-b2e96d7f433bcfd6",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are some milk in the fridge.",
     "segments": [
@@ -396,7 +426,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-c9168e999e3cddf4",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ three messages for you.",
     "options": [
@@ -423,7 +453,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-c9168e999e3cddf4",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ba tin nhắn cho bạn.",
     "options": [
@@ -450,7 +480,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-c9168e999e3cddf4",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có ba tin nhắn cho bạn.",
@@ -465,14 +495,29 @@
       },
       {
         "id": "there-is-are-r1-q4-t2",
-        "text": "three messages for you"
+        "text": "three"
+      },
+      {
+        "id": "there-is-are-r1-q4-t3",
+        "text": "messages"
+      },
+      {
+        "id": "there-is-are-r1-q4-t4",
+        "text": "for"
+      },
+      {
+        "id": "there-is-are-r1-q4-t5",
+        "text": "you"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q4-t0",
         "there-is-are-r1-q4-t1",
-        "there-is-are-r1-q4-t2"
+        "there-is-are-r1-q4-t2",
+        "there-is-are-r1-q4-t3",
+        "there-is-are-r1-q4-t4",
+        "there-is-are-r1-q4-t5"
       ]
     ],
     "punctuation": "."
@@ -484,7 +529,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-c9168e999e3cddf4",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is three messages for you.",
     "segments": [
@@ -525,8 +570,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-f1743e1e9cc2c405",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ a problem with the printer.",
     "options": [
@@ -552,8 +597,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-f1743e1e9cc2c405",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có vấn đề với máy in.",
     "options": [
@@ -579,8 +624,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-f1743e1e9cc2c405",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có vấn đề với máy in.",
@@ -595,14 +640,34 @@
       },
       {
         "id": "there-is-are-r1-q5-t2",
-        "text": "a problem with the printer"
+        "text": "a"
+      },
+      {
+        "id": "there-is-are-r1-q5-t3",
+        "text": "problem"
+      },
+      {
+        "id": "there-is-are-r1-q5-t4",
+        "text": "with"
+      },
+      {
+        "id": "there-is-are-r1-q5-t5",
+        "text": "the"
+      },
+      {
+        "id": "there-is-are-r1-q5-t6",
+        "text": "printer"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q5-t0",
         "there-is-are-r1-q5-t1",
-        "there-is-are-r1-q5-t2"
+        "there-is-are-r1-q5-t2",
+        "there-is-are-r1-q5-t3",
+        "there-is-are-r1-q5-t4",
+        "there-is-are-r1-q5-t5",
+        "there-is-are-r1-q5-t6"
       ]
     ],
     "punctuation": "."
@@ -613,8 +678,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-f1743e1e9cc2c405",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a problem with the printer.",
     "segments": [
@@ -655,8 +720,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-5c133c875d96fb57",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ several parks nearby.",
     "options": [
@@ -682,8 +747,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-5c133c875d96fb57",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có vài công viên gần đây.",
     "options": [
@@ -709,8 +774,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-5c133c875d96fb57",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có vài công viên gần đây.",
@@ -725,14 +790,24 @@
       },
       {
         "id": "there-is-are-r1-q6-t2",
-        "text": "several parks nearby"
+        "text": "several"
+      },
+      {
+        "id": "there-is-are-r1-q6-t3",
+        "text": "parks"
+      },
+      {
+        "id": "there-is-are-r1-q6-t4",
+        "text": "nearby"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q6-t0",
         "there-is-are-r1-q6-t1",
-        "there-is-are-r1-q6-t2"
+        "there-is-are-r1-q6-t2",
+        "there-is-are-r1-q6-t3",
+        "there-is-are-r1-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -743,8 +818,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-5c133c875d96fb57",
-    "difficulty": 3,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is several parks nearby.",
     "segments": [
@@ -786,7 +861,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-813d5043e0bf63ee",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ a letter for you.",
     "options": [
@@ -813,7 +888,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-813d5043e0bf63ee",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có thư cho bạn.",
     "options": [
@@ -840,7 +915,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-813d5043e0bf63ee",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có thư cho bạn.",
@@ -855,14 +930,29 @@
       },
       {
         "id": "there-is-are-r1-q7-t2",
-        "text": "a letter for you"
+        "text": "a"
+      },
+      {
+        "id": "there-is-are-r1-q7-t3",
+        "text": "letter"
+      },
+      {
+        "id": "there-is-are-r1-q7-t4",
+        "text": "for"
+      },
+      {
+        "id": "there-is-are-r1-q7-t5",
+        "text": "you"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q7-t0",
         "there-is-are-r1-q7-t1",
-        "there-is-are-r1-q7-t2"
+        "there-is-are-r1-q7-t2",
+        "there-is-are-r1-q7-t3",
+        "there-is-are-r1-q7-t4",
+        "there-is-are-r1-q7-t5"
       ]
     ],
     "punctuation": "."
@@ -874,7 +964,7 @@
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-813d5043e0bf63ee",
     "difficulty": 1,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “is”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a letter for you.",
     "segments": [
@@ -915,8 +1005,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-91db7c06a4fdf4b1",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ twelve months in a year.",
     "options": [
@@ -942,8 +1032,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-91db7c06a4fdf4b1",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có mười hai tháng trong năm.",
     "options": [
@@ -969,8 +1059,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-91db7c06a4fdf4b1",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có mười hai tháng trong năm.",
@@ -985,14 +1075,24 @@
       },
       {
         "id": "there-is-are-r1-q8-t2",
-        "text": "twelve months in a year"
+        "text": "twelve"
+      },
+      {
+        "id": "there-is-are-r1-q8-t3",
+        "text": "months"
+      },
+      {
+        "id": "there-is-are-r1-q8-t4",
+        "text": "in a year"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r1-q8-t0",
         "there-is-are-r1-q8-t1",
-        "there-is-are-r1-q8-t2"
+        "there-is-are-r1-q8-t2",
+        "there-is-are-r1-q8-t3",
+        "there-is-are-r1-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -1003,8 +1103,8 @@
     "skillId": "there-is-are-r1",
     "ruleId": "there-is-are-r1",
     "variantGroupId": "context-91db7c06a4fdf4b1",
-    "difficulty": 2,
-    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Trong câu này dùng “are”. Trong bài cơ bản dùng there are với danh từ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "There is đi với số ít hoặc không đếm được; there are đi với số nhiều. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is twelve months in a year.",
     "segments": [
@@ -1045,8 +1145,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-21dabc79c5d1b7b7",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "multiple-choice",
     "prompt": "_____ there a bank on this street?",
     "options": [
@@ -1072,8 +1172,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-21dabc79c5d1b7b7",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ngân hàng trên phố này không?",
     "options": [
@@ -1099,8 +1199,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-21dabc79c5d1b7b7",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có ngân hàng trên phố này không?",
@@ -1111,13 +1211,28 @@
       },
       {
         "id": "there-is-are-r2-q1-t1",
-        "text": "there a bank on this street"
+        "text": "there"
+      },
+      {
+        "id": "there-is-are-r2-q1-t2",
+        "text": "a"
+      },
+      {
+        "id": "there-is-are-r2-q1-t3",
+        "text": "bank"
+      },
+      {
+        "id": "there-is-are-r2-q1-t4",
+        "text": "on this street"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q1-t0",
-        "there-is-are-r2-q1-t1"
+        "there-is-are-r2-q1-t1",
+        "there-is-are-r2-q1-t2",
+        "there-is-are-r2-q1-t3",
+        "there-is-are-r2-q1-t4"
       ]
     ],
     "punctuation": "?"
@@ -1128,8 +1243,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-21dabc79c5d1b7b7",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are there a bank on this street?",
     "segments": [
@@ -1167,7 +1282,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e4d642db87daafad",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "multiple-choice",
     "prompt": "_____ there any towels in the bathroom?",
     "options": [
@@ -1194,7 +1309,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e4d642db87daafad",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có khăn nào trong phòng tắm không?",
     "options": [
@@ -1221,7 +1336,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e4d642db87daafad",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có khăn nào trong phòng tắm không?",
@@ -1232,13 +1347,28 @@
       },
       {
         "id": "there-is-are-r2-q2-t1",
-        "text": "there any towels in the bathroom"
+        "text": "there"
+      },
+      {
+        "id": "there-is-are-r2-q2-t2",
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q2-t3",
+        "text": "towels"
+      },
+      {
+        "id": "there-is-are-r2-q2-t4",
+        "text": "in the bathroom"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q2-t0",
-        "there-is-are-r2-q2-t1"
+        "there-is-are-r2-q2-t1",
+        "there-is-are-r2-q2-t2",
+        "there-is-are-r2-q2-t3",
+        "there-is-are-r2-q2-t4"
       ]
     ],
     "punctuation": "?"
@@ -1250,7 +1380,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e4d642db87daafad",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Is there any towels in the bathroom?",
     "segments": [
@@ -1287,8 +1417,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-96e6eb0afce29c9b",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "multiple-choice",
     "prompt": "There _____ any coffee left.",
     "options": [
@@ -1314,8 +1444,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-96e6eb0afce29c9b",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Không còn cà phê.",
     "options": [
@@ -1341,8 +1471,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-96e6eb0afce29c9b",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Không còn cà phê.",
@@ -1357,14 +1487,24 @@
       },
       {
         "id": "there-is-are-r2-q3-t2",
-        "text": "any coffee left"
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q3-t3",
+        "text": "coffee"
+      },
+      {
+        "id": "there-is-are-r2-q3-t4",
+        "text": "left"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q3-t0",
         "there-is-are-r2-q3-t1",
-        "there-is-are-r2-q3-t2"
+        "there-is-are-r2-q3-t2",
+        "there-is-are-r2-q3-t3",
+        "there-is-are-r2-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -1375,8 +1515,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-96e6eb0afce29c9b",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There aren't any coffee left.",
     "segments": [
@@ -1417,8 +1557,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-13f7806aded66cca",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "multiple-choice",
     "prompt": "There _____ any chairs outside.",
     "options": [
@@ -1444,8 +1584,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-13f7806aded66cca",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Không có ghế bên ngoài.",
     "options": [
@@ -1471,8 +1611,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-13f7806aded66cca",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Không có ghế bên ngoài.",
@@ -1487,14 +1627,24 @@
       },
       {
         "id": "there-is-are-r2-q4-t2",
-        "text": "any chairs outside"
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q4-t3",
+        "text": "chairs"
+      },
+      {
+        "id": "there-is-are-r2-q4-t4",
+        "text": "outside"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q4-t0",
         "there-is-are-r2-q4-t1",
-        "there-is-are-r2-q4-t2"
+        "there-is-are-r2-q4-t2",
+        "there-is-are-r2-q4-t3",
+        "there-is-are-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1505,8 +1655,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-13f7806aded66cca",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There isn't any chairs outside.",
     "segments": [
@@ -1548,7 +1698,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-c681346c0a5a9adb",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "multiple-choice",
     "prompt": "_____ there enough time?",
     "options": [
@@ -1575,7 +1725,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-c681346c0a5a9adb",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có đủ thời gian không?",
     "options": [
@@ -1596,42 +1746,13 @@
     "completedSentence": "Is there enough time?"
   },
   {
-    "id": "there-is-are-r2-q5-order",
-    "lessonId": "there-is-are",
-    "skillId": "there-is-are-r2",
-    "ruleId": "there-is-are-r2",
-    "variantGroupId": "context-c681346c0a5a9adb",
-    "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có đủ thời gian không?",
-    "tokens": [
-      {
-        "id": "there-is-are-r2-q5-t0",
-        "text": "Is"
-      },
-      {
-        "id": "there-is-are-r2-q5-t1",
-        "text": "there enough time"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "there-is-are-r2-q5-t0",
-        "there-is-are-r2-q5-t1"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
     "id": "there-is-are-r2-q5-error",
     "lessonId": "there-is-are",
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-c681346c0a5a9adb",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are there enough time?",
     "segments": [
@@ -1668,8 +1789,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e74b53b8d6789864",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "multiple-choice",
     "prompt": "_____ there many guests tonight?",
     "options": [
@@ -1695,8 +1816,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e74b53b8d6789864",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tối nay có nhiều khách không?",
     "options": [
@@ -1722,8 +1843,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e74b53b8d6789864",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tối nay có nhiều khách không?",
@@ -1734,13 +1855,28 @@
       },
       {
         "id": "there-is-are-r2-q6-t1",
-        "text": "there many guests tonight"
+        "text": "there"
+      },
+      {
+        "id": "there-is-are-r2-q6-t2",
+        "text": "many"
+      },
+      {
+        "id": "there-is-are-r2-q6-t3",
+        "text": "guests"
+      },
+      {
+        "id": "there-is-are-r2-q6-t4",
+        "text": "tonight"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q6-t0",
-        "there-is-are-r2-q6-t1"
+        "there-is-are-r2-q6-t1",
+        "there-is-are-r2-q6-t2",
+        "there-is-are-r2-q6-t3",
+        "there-is-are-r2-q6-t4"
       ]
     ],
     "punctuation": "?"
@@ -1751,8 +1887,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-e74b53b8d6789864",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Is there many guests tonight?",
     "segments": [
@@ -1789,8 +1925,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-aa46600720bf7e33",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "multiple-choice",
     "prompt": "_____ there a lift in this building?",
     "options": [
@@ -1816,8 +1952,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-aa46600720bf7e33",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tòa này có thang máy không?",
     "options": [
@@ -1843,8 +1979,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-aa46600720bf7e33",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tòa này có thang máy không?",
@@ -1855,13 +1991,28 @@
       },
       {
         "id": "there-is-are-r2-q7-t1",
-        "text": "there a lift in this building"
+        "text": "there"
+      },
+      {
+        "id": "there-is-are-r2-q7-t2",
+        "text": "a"
+      },
+      {
+        "id": "there-is-are-r2-q7-t3",
+        "text": "lift"
+      },
+      {
+        "id": "there-is-are-r2-q7-t4",
+        "text": "in this building"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q7-t0",
-        "there-is-are-r2-q7-t1"
+        "there-is-are-r2-q7-t1",
+        "there-is-are-r2-q7-t2",
+        "there-is-are-r2-q7-t3",
+        "there-is-are-r2-q7-t4"
       ]
     ],
     "punctuation": "?"
@@ -1872,8 +2023,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-aa46600720bf7e33",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Is”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are there a lift in this building?",
     "segments": [
@@ -1911,7 +2062,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-6c848915e7d2431b",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "multiple-choice",
     "prompt": "There _____ any soap in the bathroom.",
     "options": [
@@ -1938,7 +2089,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-6c848915e7d2431b",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Không có xà phòng trong phòng tắm.",
     "options": [
@@ -1965,7 +2116,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-6c848915e7d2431b",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Không có xà phòng trong phòng tắm.",
@@ -1980,14 +2131,24 @@
       },
       {
         "id": "there-is-are-r2-q8-t2",
-        "text": "any soap in the bathroom"
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q8-t3",
+        "text": "soap"
+      },
+      {
+        "id": "there-is-are-r2-q8-t4",
+        "text": "in the bathroom"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q8-t0",
         "there-is-are-r2-q8-t1",
-        "there-is-are-r2-q8-t2"
+        "there-is-are-r2-q8-t2",
+        "there-is-are-r2-q8-t3",
+        "there-is-are-r2-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -1999,7 +2160,7 @@
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-6c848915e7d2431b",
     "difficulty": 2,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “isn't”. There không phải chủ ngữ chỉ người như he/she.",
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “isn't”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There aren't any soap in the bathroom.",
     "segments": [
@@ -2040,8 +2201,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-2bb8803102630e84",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "multiple-choice",
     "prompt": "_____ there any mushrooms in the soup?",
     "options": [
@@ -2067,8 +2228,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-2bb8803102630e84",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trong súp có nấm không?",
     "options": [
@@ -2094,8 +2255,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-2bb8803102630e84",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Trong súp có nấm không?",
@@ -2106,13 +2267,28 @@
       },
       {
         "id": "there-is-are-r2-q9-t1",
-        "text": "there any mushrooms in the soup"
+        "text": "there"
+      },
+      {
+        "id": "there-is-are-r2-q9-t2",
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q9-t3",
+        "text": "mushrooms"
+      },
+      {
+        "id": "there-is-are-r2-q9-t4",
+        "text": "in the soup"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q9-t0",
-        "there-is-are-r2-q9-t1"
+        "there-is-are-r2-q9-t1",
+        "there-is-are-r2-q9-t2",
+        "there-is-are-r2-q9-t3",
+        "there-is-are-r2-q9-t4"
       ]
     ],
     "punctuation": "?"
@@ -2123,8 +2299,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-2bb8803102630e84",
-    "difficulty": 3,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “Are”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “Are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Is there any mushrooms in the soup?",
     "segments": [
@@ -2161,8 +2337,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-bdef391d9aced54b",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "multiple-choice",
     "prompt": "There _____ any buses after midnight.",
     "options": [
@@ -2188,8 +2364,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-bdef391d9aced54b",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Không có xe buýt sau nửa đêm.",
     "options": [
@@ -2215,8 +2391,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-bdef391d9aced54b",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Không có xe buýt sau nửa đêm.",
@@ -2231,14 +2407,24 @@
       },
       {
         "id": "there-is-are-r2-q10-t2",
-        "text": "any buses after midnight"
+        "text": "any"
+      },
+      {
+        "id": "there-is-are-r2-q10-t3",
+        "text": "buses"
+      },
+      {
+        "id": "there-is-are-r2-q10-t4",
+        "text": "after midnight"
       }
     ],
     "acceptedOrders": [
       [
         "there-is-are-r2-q10-t0",
         "there-is-are-r2-q10-t1",
-        "there-is-are-r2-q10-t2"
+        "there-is-are-r2-q10-t2",
+        "there-is-are-r2-q10-t3",
+        "there-is-are-r2-q10-t4"
       ]
     ],
     "punctuation": "."
@@ -2249,8 +2435,8 @@
     "skillId": "there-is-are-r2",
     "ruleId": "there-is-are-r2",
     "variantGroupId": "context-bdef391d9aced54b",
-    "difficulty": 1,
-    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Trong câu này dùng “aren't”. There không phải chủ ngữ chỉ người như he/she.",
+    "difficulty": 2,
+    "explanationVi": "Đảo is/are lên trước there để hỏi; thêm not để phủ định. Cụm cần dùng là “aren't”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There isn't any buses after midnight.",
     "segments": [
@@ -2288,8 +2474,8 @@
   {
     "id": "there-is-are-extra1",
     "lessonId": "there-is-are",
-    "skillId": "there-is-are-r1",
-    "ruleId": "there-is-are-r1",
+    "skillId": "there-is-are-r2",
+    "ruleId": "there-is-are-r2",
     "variantGroupId": "there-is-are-extra1",
     "difficulty": 2,
     "explanationVi": "Câu hỏi Is there được trả lời bằng there is với một địa điểm.",
@@ -2316,8 +2502,8 @@
   {
     "id": "there-is-are-extra2",
     "lessonId": "there-is-are",
-    "skillId": "there-is-are-r1",
-    "ruleId": "there-is-are-r1",
+    "skillId": "there-is-are-r2",
+    "ruleId": "there-is-are-r2",
     "variantGroupId": "there-is-are-extra2",
     "difficulty": 2,
     "explanationVi": "Đảo are lên đầu; some chuyển thành any trong câu hỏi trung lập.",

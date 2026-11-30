@@ -1,0 +1,1758 @@
+{
+  "unit": {
+    "id": "pace-strategy",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Quản lý thời gian và độ chính xác",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: quản lý thời gian và độ chính xác.",
+    "order": 29,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Quản lý thời gian và độ chính xác.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "questions-review",
+      "relative-review",
+      "comparisons-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "pace-strategy-p5-1",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Maple Consulting is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "pace-strategy-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "pace-strategy-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "pace-strategy-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-1-text",
+              "quote": "Approval of the proposal from Maple Consulting is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-2",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Maple Consulting is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "pace-strategy-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "pace-strategy-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "pace-strategy-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-2-text",
+              "quote": "The quotation from Maple Consulting is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-3",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Maple Consulting will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "pace-strategy-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "pace-strategy-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "pace-strategy-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-3-text",
+              "quote": "Maple Consulting will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-4",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Maple Consulting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "pace-strategy-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "pace-strategy-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "pace-strategy-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Maple Consulting."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-5",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Maple Consulting for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "pace-strategy-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "pace-strategy-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "pace-strategy-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-5-text",
+              "quote": "The board asked Maple Consulting for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-6",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Maple Consulting is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "pace-strategy-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "pace-strategy-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "pace-strategy-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-6-text",
+              "quote": "The maintenance charge from Maple Consulting is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-7",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Maple Consulting have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "pace-strategy-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "pace-strategy-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "pace-strategy-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-7-text",
+              "quote": "The terms negotiated with Maple Consulting have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-8",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Maple Consulting is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "pace-strategy-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "pace-strategy-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "pace-strategy-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-8-text",
+              "quote": "The evidence from Maple Consulting is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-9",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Maple Consulting cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "pace-strategy-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "pace-strategy-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "pace-strategy-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-9-text",
+              "quote": "The inspection at Maple Consulting cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-10",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Maple Consulting is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "pace-strategy-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "pace-strategy-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "pace-strategy-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-10-text",
+              "quote": "The replacement proposed by Maple Consulting is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-11",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Maple Consulting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "pace-strategy-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "pace-strategy-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "pace-strategy-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Maple Consulting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p5-12",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "pace-strategy-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Maple Consulting will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "pace-strategy-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "pace-strategy-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "pace-strategy-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "pace-strategy-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p5-12-text",
+              "quote": "The review at Maple Consulting will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-p6",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-access-policy",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "pace-strategy-p6-text",
+          "title": "Access policy revision",
+          "body": "The revised access policy applies to all contractors, [[1]] of how long they have worked on site. Each supervisor is responsible for [[2]] that credentials remain valid. Temporary access may be granted [[3]] that a security officer accompanies the visitor. [[4]] Such exceptions must be recorded in the daily access log.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "pace-strategy-p6-q1-o0",
+              "text": "regardless"
+            },
+            {
+              "id": "pace-strategy-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "pace-strategy-p6-q1-o2",
+              "text": "although"
+            },
+            {
+              "id": "pace-strategy-p6-q1-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p6-q1-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Regardless of nghĩa là bất kể.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p6-text",
+              "quote": "[[1]] of how long"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "pace-strategy-p6-q2-o0",
+              "text": "ensuring"
+            },
+            {
+              "id": "pace-strategy-p6-q2-o1",
+              "text": "ensure"
+            },
+            {
+              "id": "pace-strategy-p6-q2-o2",
+              "text": "ensured"
+            },
+            {
+              "id": "pace-strategy-p6-q2-o3",
+              "text": "ensures"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau for dùng V-ing ensuring.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p6-text",
+              "quote": "responsible for [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "pace-strategy-p6-q3-o0",
+              "text": "provided"
+            },
+            {
+              "id": "pace-strategy-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "pace-strategy-p6-q3-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "pace-strategy-p6-q3-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "pace-strategy-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện phải có nhân viên an ninh đi cùng.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p6-text",
+              "quote": "[[3]] that a security officer accompanies"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "pace-strategy-p6-q4-o0",
+              "text": "This arrangement is an exception to the normal credential requirement."
+            },
+            {
+              "id": "pace-strategy-p6-q4-o1",
+              "text": "All visitors may enter without supervision."
+            },
+            {
+              "id": "pace-strategy-p6-q4-o2",
+              "text": "Supervisors are no longer responsible for credentials."
+            },
+            {
+              "id": "pace-strategy-p6-q4-o3",
+              "text": "Daily access records have been abolished."
+            }
+          ],
+          "correctOptionId": "pace-strategy-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Such exceptions tham chiếu trường hợp ngoại lệ vừa được giải thích.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-p6-text",
+              "quote": "Such exceptions must be recorded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-reading",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "pace-strategy-reading-text",
+          "title": "Review procedure",
+          "body": "Review procedure\nPlease review the executive summary first. It identifies the three decisions that require approval this week; the supporting tables may be consulted as needed. Comments on formatting can wait until the final proof, but any concern about the assumptions behind the forecast should be raised now. Send one consolidated response from each department rather than separate messages from individual reviewers.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-reading-q1",
+          "prompt": "What should reviewers prioritise?",
+          "options": [
+            {
+              "id": "pace-strategy-reading-q1-o0",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-reading-q1-o1",
+              "text": "Formatting comments"
+            },
+            {
+              "id": "pace-strategy-reading-q1-o2",
+              "text": "As one response per department"
+            },
+            {
+              "id": "pace-strategy-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Ưu tiên nội dung cần quyết định, không phải định dạng.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-reading-text",
+              "quote": "three decisions that require approval"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-reading-q2",
+          "prompt": "What can be postponed?",
+          "options": [
+            {
+              "id": "pace-strategy-reading-q2-o0",
+              "text": "Formatting comments"
+            },
+            {
+              "id": "pace-strategy-reading-q2-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-reading-q2-o2",
+              "text": "As one response per department"
+            },
+            {
+              "id": "pace-strategy-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Nhận xét trình bày để giai đoạn bản in thử cuối.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-reading-text",
+              "quote": "formatting can wait"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-reading-q3",
+          "prompt": "How should feedback be submitted?",
+          "options": [
+            {
+              "id": "pace-strategy-reading-q3-o0",
+              "text": "As one response per department"
+            },
+            {
+              "id": "pace-strategy-reading-q3-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-reading-q3-o2",
+              "text": "Formatting comments"
+            },
+            {
+              "id": "pace-strategy-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Cần tổng hợp theo phòng ban để tránh nhiều email rời.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-reading-text",
+              "quote": "one consolidated response"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-multi",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "pace-strategy-multi-a",
+          "title": "Review procedure",
+          "body": "Review procedure\nPlease review the executive summary first. It identifies the three decisions that require approval this week; the supporting tables may be consulted as needed. Comments on formatting can wait until the final proof, but any concern about the assumptions behind the forecast should be raised now. Send one consolidated response from each department rather than separate messages from individual reviewers.",
+          "kind": "email"
+        },
+        {
+          "id": "pace-strategy-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-030. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination30@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "pace-strategy-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-030\nThank you for your enquiry. We will send written confirmation to coordination30@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-030. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-multi-q1",
+          "prompt": "What should reviewers prioritise?",
+          "options": [
+            {
+              "id": "pace-strategy-multi-q1-o0",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-multi-q1-o1",
+              "text": "coordination30@example.com"
+            },
+            {
+              "id": "pace-strategy-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "pace-strategy-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "pace-strategy-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Ưu tiên nội dung cần quyết định, không phải định dạng.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-multi-a",
+              "quote": "three decisions that require approval"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "pace-strategy-multi-q2-o0",
+              "text": "coordination30@example.com"
+            },
+            {
+              "id": "pace-strategy-multi-q2-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "pace-strategy-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "pace-strategy-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-multi-b",
+              "quote": "coordination30@example.com"
+            },
+            {
+              "sourceId": "pace-strategy-multi-c",
+              "quote": "coordination30@example.com"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "pace-strategy-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "pace-strategy-multi-q3-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-multi-q3-o2",
+              "text": "coordination30@example.com"
+            },
+            {
+              "id": "pace-strategy-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "pace-strategy-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "pace-strategy-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "pace-strategy-multi-q4-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-multi-q4-o2",
+              "text": "coordination30@example.com"
+            },
+            {
+              "id": "pace-strategy-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "pace-strategy-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "pace-strategy-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "pace-strategy-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "pace-strategy-multi-q5-o1",
+              "text": "Decisions and forecast assumptions"
+            },
+            {
+              "id": "pace-strategy-multi-q5-o2",
+              "text": "coordination30@example.com"
+            },
+            {
+              "id": "pace-strategy-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "pace-strategy-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-dialogue",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/pace-strategy-dialogue.mp3",
+        "transcript": "Speaker 1: We have fifteen minutes left before the client arrives. Have you checked the figures?\nSpeaker 2: Yes. The totals match the spreadsheet. I am still adjusting the slide colours.\nSpeaker 1: Leave those as they are. Please check that the three recommendations are consistent with the final totals.\nSpeaker 2: Understood. I will do that now.",
+        "translationVi": "Tổng số đã đối chiếu bảng tính. Người nói muốn dừng sửa màu. Cần kiểm tra kết luận có phù hợp số liệu.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "We have fifteen minutes left before the client arrives. Have you checked the figures?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes. The totals match the spreadsheet. I am still adjusting the slide colours."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Leave those as they are. Please check that the three recommendations are consistent with the final totals."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Understood. I will do that now."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "pace-strategy-dialogue-q1",
+          "prompt": "What has already been checked?",
+          "options": [
+            {
+              "id": "pace-strategy-dialogue-q1-o0",
+              "text": "The numerical totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q1-o1",
+              "text": "Adjusting slide colours"
+            },
+            {
+              "id": "pace-strategy-dialogue-q1-o2",
+              "text": "Checking the recommendations against the totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tổng số đã đối chiếu bảng tính.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "totals match the spreadsheet"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-dialogue-q2",
+          "prompt": "What should the second speaker stop doing?",
+          "options": [
+            {
+              "id": "pace-strategy-dialogue-q2-o0",
+              "text": "Adjusting slide colours"
+            },
+            {
+              "id": "pace-strategy-dialogue-q2-o1",
+              "text": "The numerical totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q2-o2",
+              "text": "Checking the recommendations against the totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-dialogue-q2-o0",
+          "skill": "next-action",
+          "explanationVi": "Người nói muốn dừng sửa màu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Leave those as they are"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-dialogue-q3",
+          "prompt": "What is the immediate priority?",
+          "options": [
+            {
+              "id": "pace-strategy-dialogue-q3-o0",
+              "text": "Checking the recommendations against the totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q3-o1",
+              "text": "The numerical totals"
+            },
+            {
+              "id": "pace-strategy-dialogue-q3-o2",
+              "text": "Adjusting slide colours"
+            },
+            {
+              "id": "pace-strategy-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Cần kiểm tra kết luận có phù hợp số liệu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "consistent with the final totals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-response1",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/pace-strategy-response1.mp3",
+        "transcript": "Should I keep adjusting the slide colours? A. We adjusted the chairs yesterday. B. The recommendations need checking before the client arrives. C. The client's jacket is blue.",
+        "translationVi": "Tổng số đã đối chiếu bảng tính.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should I keep adjusting the slide colours? A. We adjusted the chairs yesterday. B. The recommendations need checking before the client arrives. C. The client's jacket is blue."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "pace-strategy-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "pace-strategy-response1-o2",
+              "text": "We adjusted the chairs yesterday."
+            },
+            {
+              "id": "pace-strategy-response1-o0",
+              "text": "The recommendations need checking before the client arrives."
+            },
+            {
+              "id": "pace-strategy-response1-o1",
+              "text": "The client's jacket is blue."
+            }
+          ],
+          "correctOptionId": "pace-strategy-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Câu đáp chuyển ưu tiên sang kiểm tra nội dung thay vì sửa màu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The recommendations need checking before the client arrives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-response2",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Quản lý thời gian và độ chính xác · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/pace-strategy-response2.mp3",
+        "transcript": "Can formatting comments wait until tomorrow? A. Only the forecast assumptions need attention today. B. The format has three columns. C. I waited for the bus for an hour.",
+        "translationVi": "Người nói muốn dừng sửa màu.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can formatting comments wait until tomorrow? A. Only the forecast assumptions need attention today. B. The format has three columns. C. I waited for the bus for an hour."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "pace-strategy-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "pace-strategy-response2-o0",
+              "text": "Only the forecast assumptions need attention today."
+            },
+            {
+              "id": "pace-strategy-response2-o1",
+              "text": "The format has three columns."
+            },
+            {
+              "id": "pace-strategy-response2-o2",
+              "text": "I waited for the bus for an hour."
+            }
+          ],
+          "correctOptionId": "pace-strategy-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Only chỉ phần cần xử lý ngay; nhận xét định dạng có thể chờ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Only the forecast assumptions need attention today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-talk",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Quản lý thời gian và độ chính xác · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/pace-strategy-talk.mp3",
+        "transcript": "Attention department reviewers at Maple Consulting. The approval deadline is approaching. Substantive concerns should be sent before formatting suggestions. Please submit one combined departmental response. You should do this by 2 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Substantive concerns should be sent before formatting suggestions. Yêu cầu: submit one combined departmental response. Thời điểm: by 2 p.m. today.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention department reviewers at Maple Consulting. The approval deadline is approaching. Substantive concerns should be sent before formatting suggestions. Please submit one combined departmental response. You should do this by 2 p.m. today. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "pace-strategy-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "pace-strategy-talk-q1-o0",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-talk-q1-o1",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-talk-q1-o2",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "department reviewers"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "pace-strategy-talk-q2-o0",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-talk-q2-o1",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-talk-q2-o2",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Substantive concerns should be sent before formatting suggestions"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "pace-strategy-talk-q3-o0",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-talk-q3-o1",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-talk-q3-o2",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “submit one combined departmental response”; mốc thực hiện: by 2 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "submit one combined departmental response"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace-strategy-checkpoint-reading",
+      "unitId": "pace-strategy",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "pace-strategy-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Quản lý thời gian và độ chính xác · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "pace-strategy-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention department reviewers at Maple Consulting. The approval deadline is approaching. Substantive concerns should be sent before formatting suggestions. Please submit one combined departmental response. You should do this by 2 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pace-strategy-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "pace-strategy-checkpoint-q1-o0",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q1-o1",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q1-o2",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-checkpoint-text",
+              "quote": "department reviewers"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "pace-strategy-checkpoint-q2-o0",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q2-o1",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q2-o2",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-checkpoint-text",
+              "quote": "Substantive concerns should be sent before formatting suggestions"
+            }
+          ]
+        },
+        {
+          "id": "pace-strategy-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "pace-strategy-checkpoint-q3-o0",
+              "text": "submit one combined departmental response"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q3-o1",
+              "text": "department reviewers"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q3-o2",
+              "text": "Substantive concerns should be sent before formatting suggestions"
+            },
+            {
+              "id": "pace-strategy-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "pace-strategy-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “submit one combined departmental response”; mốc thực hiện: by 2 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "pace-strategy-checkpoint-text",
+              "quote": "submit one combined departmental response"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

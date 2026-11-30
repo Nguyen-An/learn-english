@@ -1,2349 +1,2025 @@
 [
   {
-    "id": "some-any-r1-q1-mc",
+    "id": "some-any-review-1-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-b470232f626ca257",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-175d261678781308",
+    "contextVi": "Khẳng định có một lượng bánh mì, không phải lựa chọn tùy ý.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "We have _____ bread for breakfast.",
+    "prompt": "We have _____ bread left.",
     "options": [
       {
-        "id": "some-any-r1-q1-o0",
+        "id": "some-any-review-1-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r1-q1-o1",
-        "text": "a"
+        "id": "some-any-review-1-o1",
+        "text": "any"
       },
       {
-        "id": "some-any-r1-q1-o2",
-        "text": "an"
+        "id": "some-any-review-1-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q1-o0",
-    "completedSentence": "We have some bread for breakfast."
+    "correctOptionId": "some-any-review-1-o0",
+    "completedSentence": "We have some bread left."
   },
   {
-    "id": "some-any-r1-q1-choice",
+    "id": "some-any-review-1-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-b470232f626ca257",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi có ít bánh mì ăn sáng.",
-    "options": [
-      {
-        "id": "some-any-r1-q1-s0",
-        "text": "We have some bread for breakfast."
-      },
-      {
-        "id": "some-any-r1-q1-s1",
-        "text": "We have a bread for breakfast."
-      },
-      {
-        "id": "some-any-r1-q1-s2",
-        "text": "We have an bread for breakfast."
-      }
-    ],
-    "correctOptionId": "some-any-r1-q1-s0",
-    "completedSentence": "We have some bread for breakfast."
-  },
-  {
-    "id": "some-any-r1-q1-order",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-b470232f626ca257",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi có ít bánh mì ăn sáng.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q1-t0",
-        "text": "We have"
-      },
-      {
-        "id": "some-any-r1-q1-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q1-t2",
-        "text": "bread for breakfast"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q1-t0",
-        "some-any-r1-q1-t1",
-        "some-any-r1-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q1-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-b470232f626ca257",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We have a bread for breakfast.",
-    "segments": [
-      {
-        "id": "some-any-r1-q1-before",
-        "text": "We have "
-      },
-      {
-        "id": "some-any-r1-q1-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q1-after",
-        "text": " bread for breakfast."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q1-error",
-    "options": [
-      {
-        "id": "some-any-r1-q1-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q1-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q1-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q1-o0",
-    "completedSentence": "We have some bread for breakfast."
-  },
-  {
-    "id": "some-any-r1-q2-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-b0ab096585c161ef",
+    "variantGroupId": "context-175d261678781308",
+    "contextVi": "Khẳng định có một lượng bánh mì, không phải lựa chọn tùy ý.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi còn một ít bánh mì.",
+    "options": [
+      {
+        "id": "some-any-review-1-s0",
+        "text": "We have some bread left."
+      },
+      {
+        "id": "some-any-review-1-s1",
+        "text": "We have any bread left."
+      },
+      {
+        "id": "some-any-review-1-s2",
+        "text": "We have no bread left."
+      }
+    ],
+    "correctOptionId": "some-any-review-1-s0",
+    "completedSentence": "We have some bread left."
+  },
+  {
+    "id": "some-any-review-2-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-5c6719322c41338d",
+    "contextVi": "Phủ định hoàn toàn lượng nước ép.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "There isn't _____ milk left.",
+    "prompt": "There isn't _____ juice in the bottle.",
     "options": [
       {
-        "id": "some-any-r1-q2-o0",
+        "id": "some-any-review-2-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q2-o1",
-        "text": "a"
+        "id": "some-any-review-2-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r1-q2-o2",
-        "text": "an"
+        "id": "some-any-review-2-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q2-o0",
-    "completedSentence": "There isn't any milk left."
+    "correctOptionId": "some-any-review-2-o0",
+    "completedSentence": "There isn't any juice in the bottle."
   },
   {
-    "id": "some-any-r1-q2-choice",
+    "id": "some-any-review-2-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-b0ab096585c161ef",
+    "variantGroupId": "context-5c6719322c41338d",
+    "contextVi": "Phủ định hoàn toàn lượng nước ép.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Không còn chút sữa nào.",
+    "prompt": "Chọn câu đúng để diễn đạt: Không còn chút nước ép nào trong chai.",
     "options": [
       {
-        "id": "some-any-r1-q2-s0",
-        "text": "There isn't any milk left."
+        "id": "some-any-review-2-s0",
+        "text": "There isn't any juice in the bottle."
       },
       {
-        "id": "some-any-r1-q2-s1",
-        "text": "There isn't a milk left."
+        "id": "some-any-review-2-s1",
+        "text": "There isn't some juice in the bottle."
       },
       {
-        "id": "some-any-r1-q2-s2",
-        "text": "There isn't an milk left."
+        "id": "some-any-review-2-s2",
+        "text": "There isn't no juice in the bottle."
       }
     ],
-    "correctOptionId": "some-any-r1-q2-s0",
-    "completedSentence": "There isn't any milk left."
+    "correctOptionId": "some-any-review-2-s0",
+    "completedSentence": "There isn't any juice in the bottle."
   },
   {
-    "id": "some-any-r1-q2-order",
+    "id": "some-any-review-6-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-b0ab096585c161ef",
+    "variantGroupId": "context-10165261fa0d1134",
+    "contextVi": "Người nói xác nhận không tìm thấy dù chỉ một chỗ.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Không còn chút sữa nào.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q2-t0",
-        "text": "There isn't"
-      },
-      {
-        "id": "some-any-r1-q2-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q2-t2",
-        "text": "milk left"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q2-t0",
-        "some-any-r1-q2-t1",
-        "some-any-r1-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q2-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-b0ab096585c161ef",
-    "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There isn't a milk left.",
-    "segments": [
-      {
-        "id": "some-any-r1-q2-before",
-        "text": "There isn't "
-      },
-      {
-        "id": "some-any-r1-q2-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q2-after",
-        "text": " milk left."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q2-error",
-    "options": [
-      {
-        "id": "some-any-r1-q2-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q2-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q2-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q2-o0",
-    "completedSentence": "There isn't any milk left."
-  },
-  {
-    "id": "some-any-r1-q3-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-8b739bfc3001a023",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "She bought _____ oranges.",
+    "prompt": "We didn't find _____ empty seats.",
     "options": [
       {
-        "id": "some-any-r1-q3-o0",
+        "id": "some-any-review-6-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-6-o1",
         "text": "some"
       },
       {
-        "id": "some-any-r1-q3-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q3-o2",
-        "text": "an"
+        "id": "some-any-review-6-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q3-o0",
-    "completedSentence": "She bought some oranges."
+    "correctOptionId": "some-any-review-6-o0",
+    "completedSentence": "We didn't find any empty seats."
   },
   {
-    "id": "some-any-r1-q3-choice",
+    "id": "some-any-review-6-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-8b739bfc3001a023",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-10165261fa0d1134",
+    "contextVi": "Người nói xác nhận không tìm thấy dù chỉ một chỗ.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy mua vài quả cam.",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi không tìm được chỗ trống nào.",
     "options": [
       {
-        "id": "some-any-r1-q3-s0",
-        "text": "She bought some oranges."
+        "id": "some-any-review-6-s0",
+        "text": "We didn't find any empty seats."
       },
       {
-        "id": "some-any-r1-q3-s1",
-        "text": "She bought a oranges."
+        "id": "some-any-review-6-s1",
+        "text": "We didn't find some empty seats."
       },
       {
-        "id": "some-any-r1-q3-s2",
-        "text": "She bought an oranges."
+        "id": "some-any-review-6-s2",
+        "text": "We didn't find no empty seats."
       }
     ],
-    "correctOptionId": "some-any-r1-q3-s0",
-    "completedSentence": "She bought some oranges."
+    "correctOptionId": "some-any-review-6-s0",
+    "completedSentence": "We didn't find any empty seats."
   },
   {
-    "id": "some-any-r1-q3-order",
+    "id": "some-any-review-7-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-8b739bfc3001a023",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy mua vài quả cam.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q3-t0",
-        "text": "She bought"
-      },
-      {
-        "id": "some-any-r1-q3-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q3-t2",
-        "text": "oranges"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q3-t0",
-        "some-any-r1-q3-t1",
-        "some-any-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q3-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-8b739bfc3001a023",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She bought a oranges.",
-    "segments": [
-      {
-        "id": "some-any-r1-q3-before",
-        "text": "She bought "
-      },
-      {
-        "id": "some-any-r1-q3-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q3-after",
-        "text": " oranges."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q3-error",
-    "options": [
-      {
-        "id": "some-any-r1-q3-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q3-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q3-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q3-o0",
-    "completedSentence": "She bought some oranges."
-  },
-  {
-    "id": "some-any-r1-q4-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-d067bd5fd9cdd5b2",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-288f4eca78d8cda2",
+    "contextVi": "Khẳng định tồn tại một số gợi ý cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "I don't have _____ questions.",
+    "prompt": "She has _____ useful suggestions.",
     "options": [
       {
-        "id": "some-any-r1-q4-o0",
+        "id": "some-any-review-7-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-7-o1",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q4-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q4-o2",
-        "text": "an"
+        "id": "some-any-review-7-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q4-o0",
-    "completedSentence": "I don't have any questions."
+    "correctOptionId": "some-any-review-7-o0",
+    "completedSentence": "She has some useful suggestions."
   },
   {
-    "id": "some-any-r1-q4-choice",
+    "id": "some-any-review-7-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-d067bd5fd9cdd5b2",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Tôi không có câu hỏi nào.",
-    "options": [
-      {
-        "id": "some-any-r1-q4-s0",
-        "text": "I don't have any questions."
-      },
-      {
-        "id": "some-any-r1-q4-s1",
-        "text": "I don't have a questions."
-      },
-      {
-        "id": "some-any-r1-q4-s2",
-        "text": "I don't have an questions."
-      }
-    ],
-    "correctOptionId": "some-any-r1-q4-s0",
-    "completedSentence": "I don't have any questions."
-  },
-  {
-    "id": "some-any-r1-q4-order",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-d067bd5fd9cdd5b2",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi không có câu hỏi nào.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q4-t0",
-        "text": "I don't have"
-      },
-      {
-        "id": "some-any-r1-q4-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q4-t2",
-        "text": "questions"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q4-t0",
-        "some-any-r1-q4-t1",
-        "some-any-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q4-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-d067bd5fd9cdd5b2",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: I don't have a questions.",
-    "segments": [
-      {
-        "id": "some-any-r1-q4-before",
-        "text": "I don't have "
-      },
-      {
-        "id": "some-any-r1-q4-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q4-after",
-        "text": " questions."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q4-error",
-    "options": [
-      {
-        "id": "some-any-r1-q4-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q4-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q4-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q4-o0",
-    "completedSentence": "I don't have any questions."
-  },
-  {
-    "id": "some-any-r1-q5-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-14606b3f3b34ce4f",
+    "variantGroupId": "context-288f4eca78d8cda2",
+    "contextVi": "Khẳng định tồn tại một số gợi ý cụ thể.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có vài gợi ý hữu ích.",
+    "options": [
+      {
+        "id": "some-any-review-7-s0",
+        "text": "She has some useful suggestions."
+      },
+      {
+        "id": "some-any-review-7-s1",
+        "text": "She has any useful suggestions."
+      },
+      {
+        "id": "some-any-review-7-s2",
+        "text": "She has no useful suggestions."
+      }
+    ],
+    "correctOptionId": "some-any-review-7-s0",
+    "completedSentence": "She has some useful suggestions."
+  },
+  {
+    "id": "some-any-review-8-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-24a81724cceeb0c5",
+    "contextVi": "Thông báo không còn khăn sạch.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "There are _____ towels in the cupboard.",
+    "prompt": "There aren't _____ clean towels left.",
     "options": [
       {
-        "id": "some-any-r1-q5-o0",
+        "id": "some-any-review-8-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-8-o1",
         "text": "some"
       },
       {
-        "id": "some-any-r1-q5-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q5-o2",
-        "text": "an"
+        "id": "some-any-review-8-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q5-o0",
-    "completedSentence": "There are some towels in the cupboard."
+    "correctOptionId": "some-any-review-8-o0",
+    "completedSentence": "There aren't any clean towels left."
   },
   {
-    "id": "some-any-r1-q5-choice",
+    "id": "some-any-review-8-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-14606b3f3b34ce4f",
+    "variantGroupId": "context-24a81724cceeb0c5",
+    "contextVi": "Thông báo không còn khăn sạch.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Có vài khăn trong tủ.",
+    "prompt": "Chọn câu đúng để diễn đạt: Không còn khăn sạch nào.",
     "options": [
       {
-        "id": "some-any-r1-q5-s0",
-        "text": "There are some towels in the cupboard."
+        "id": "some-any-review-8-s0",
+        "text": "There aren't any clean towels left."
       },
       {
-        "id": "some-any-r1-q5-s1",
-        "text": "There are a towels in the cupboard."
+        "id": "some-any-review-8-s1",
+        "text": "There aren't some clean towels left."
       },
       {
-        "id": "some-any-r1-q5-s2",
-        "text": "There are an towels in the cupboard."
+        "id": "some-any-review-8-s2",
+        "text": "There aren't no clean towels left."
       }
     ],
-    "correctOptionId": "some-any-r1-q5-s0",
-    "completedSentence": "There are some towels in the cupboard."
+    "correctOptionId": "some-any-review-8-s0",
+    "completedSentence": "There aren't any clean towels left."
   },
   {
-    "id": "some-any-r1-q5-order",
+    "id": "some-any-review-12-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-14606b3f3b34ce4f",
+    "variantGroupId": "context-cdef58b97dde4bc9",
+    "contextVi": "Phủ định việc đặt mua bất kỳ món nội thất mới nào.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có vài khăn trong tủ.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q5-t0",
-        "text": "There are"
-      },
-      {
-        "id": "some-any-r1-q5-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q5-t2",
-        "text": "towels in the cupboard"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q5-t0",
-        "some-any-r1-q5-t1",
-        "some-any-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q5-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-14606b3f3b34ce4f",
-    "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There are a towels in the cupboard.",
-    "segments": [
-      {
-        "id": "some-any-r1-q5-before",
-        "text": "There are "
-      },
-      {
-        "id": "some-any-r1-q5-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q5-after",
-        "text": " towels in the cupboard."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q5-error",
-    "options": [
-      {
-        "id": "some-any-r1-q5-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q5-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q5-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q5-o0",
-    "completedSentence": "There are some towels in the cupboard."
-  },
-  {
-    "id": "some-any-r1-q6-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-3b7da8bba3308958",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "He didn't make _____ mistakes.",
+    "prompt": "We haven't ordered _____ new furniture.",
     "options": [
       {
-        "id": "some-any-r1-q6-o0",
+        "id": "some-any-review-12-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q6-o1",
-        "text": "a"
+        "id": "some-any-review-12-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r1-q6-o2",
-        "text": "an"
+        "id": "some-any-review-12-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q6-o0",
-    "completedSentence": "He didn't make any mistakes."
+    "correctOptionId": "some-any-review-12-o0",
+    "completedSentence": "We haven't ordered any new furniture."
   },
   {
-    "id": "some-any-r1-q6-choice",
+    "id": "some-any-review-12-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-3b7da8bba3308958",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-cdef58b97dde4bc9",
+    "contextVi": "Phủ định việc đặt mua bất kỳ món nội thất mới nào.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Anh ấy không mắc lỗi nào.",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi chưa đặt nội thất mới nào.",
     "options": [
       {
-        "id": "some-any-r1-q6-s0",
-        "text": "He didn't make any mistakes."
+        "id": "some-any-review-12-s0",
+        "text": "We haven't ordered any new furniture."
       },
       {
-        "id": "some-any-r1-q6-s1",
-        "text": "He didn't make a mistakes."
+        "id": "some-any-review-12-s1",
+        "text": "We haven't ordered some new furniture."
       },
       {
-        "id": "some-any-r1-q6-s2",
-        "text": "He didn't make an mistakes."
+        "id": "some-any-review-12-s2",
+        "text": "We haven't ordered no new furniture."
       }
     ],
-    "correctOptionId": "some-any-r1-q6-s0",
-    "completedSentence": "He didn't make any mistakes."
+    "correctOptionId": "some-any-review-12-s0",
+    "completedSentence": "We haven't ordered any new furniture."
   },
   {
-    "id": "some-any-r1-q6-order",
+    "id": "some-any-review-13-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-3b7da8bba3308958",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy không mắc lỗi nào.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q6-t0",
-        "text": "He didn't make"
-      },
-      {
-        "id": "some-any-r1-q6-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q6-t2",
-        "text": "mistakes"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q6-t0",
-        "some-any-r1-q6-t1",
-        "some-any-r1-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q6-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-3b7da8bba3308958",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: He didn't make a mistakes.",
-    "segments": [
-      {
-        "id": "some-any-r1-q6-before",
-        "text": "He didn't make "
-      },
-      {
-        "id": "some-any-r1-q6-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q6-after",
-        "text": " mistakes."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q6-error",
-    "options": [
-      {
-        "id": "some-any-r1-q6-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q6-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q6-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q6-o0",
-    "completedSentence": "He didn't make any mistakes."
-  },
-  {
-    "id": "some-any-r1-q7-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-7eaa6221ff95687a",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-d05a9bd0b923dd65",
+    "contextVi": "Khẳng định một lượng pin đã được mua.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "There aren't _____ clean cups left.",
+    "prompt": "They bought _____ batteries for the microphones.",
     "options": [
       {
-        "id": "some-any-r1-q7-o0",
+        "id": "some-any-review-13-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-13-o1",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q7-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q7-o2",
-        "text": "an"
+        "id": "some-any-review-13-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q7-o0",
-    "completedSentence": "There aren't any clean cups left."
+    "correctOptionId": "some-any-review-13-o0",
+    "completedSentence": "They bought some batteries for the microphones."
   },
   {
-    "id": "some-any-r1-q7-choice",
+    "id": "some-any-review-13-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-7eaa6221ff95687a",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Không còn cốc sạch nào.",
-    "options": [
-      {
-        "id": "some-any-r1-q7-s0",
-        "text": "There aren't any clean cups left."
-      },
-      {
-        "id": "some-any-r1-q7-s1",
-        "text": "There aren't a clean cups left."
-      },
-      {
-        "id": "some-any-r1-q7-s2",
-        "text": "There aren't an clean cups left."
-      }
-    ],
-    "correctOptionId": "some-any-r1-q7-s0",
-    "completedSentence": "There aren't any clean cups left."
-  },
-  {
-    "id": "some-any-r1-q7-order",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-7eaa6221ff95687a",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Không còn cốc sạch nào.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q7-t0",
-        "text": "There aren't"
-      },
-      {
-        "id": "some-any-r1-q7-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q7-t2",
-        "text": "clean cups left"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q7-t0",
-        "some-any-r1-q7-t1",
-        "some-any-r1-q7-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q7-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-7eaa6221ff95687a",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There aren't a clean cups left.",
-    "segments": [
-      {
-        "id": "some-any-r1-q7-before",
-        "text": "There aren't "
-      },
-      {
-        "id": "some-any-r1-q7-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q7-after",
-        "text": " clean cups left."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q7-error",
-    "options": [
-      {
-        "id": "some-any-r1-q7-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q7-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q7-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q7-o0",
-    "completedSentence": "There aren't any clean cups left."
-  },
-  {
-    "id": "some-any-r1-q8-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-9926fa103f769989",
+    "variantGroupId": "context-d05a9bd0b923dd65",
+    "contextVi": "Khẳng định một lượng pin đã được mua.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Họ mua vài pin cho micro.",
+    "options": [
+      {
+        "id": "some-any-review-13-s0",
+        "text": "They bought some batteries for the microphones."
+      },
+      {
+        "id": "some-any-review-13-s1",
+        "text": "They bought any batteries for the microphones."
+      },
+      {
+        "id": "some-any-review-13-s2",
+        "text": "They bought no batteries for the microphones."
+      }
+    ],
+    "correctOptionId": "some-any-review-13-s0",
+    "completedSentence": "They bought some batteries for the microphones."
+  },
+  {
+    "id": "some-any-review-14-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-046fe1d89d380670",
+    "contextVi": "Người nói phủ định hoàn toàn nhu cầu trợ giúp.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "We need _____ fresh vegetables.",
+    "prompt": "I don't need _____ help with this task.",
     "options": [
       {
-        "id": "some-any-r1-q8-o0",
+        "id": "some-any-review-14-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-14-o1",
         "text": "some"
       },
       {
-        "id": "some-any-r1-q8-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q8-o2",
-        "text": "an"
+        "id": "some-any-review-14-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q8-o0",
-    "completedSentence": "We need some fresh vegetables."
+    "correctOptionId": "some-any-review-14-o0",
+    "completedSentence": "I don't need any help with this task."
   },
   {
-    "id": "some-any-r1-q8-choice",
+    "id": "some-any-review-14-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-9926fa103f769989",
+    "variantGroupId": "context-046fe1d89d380670",
+    "contextVi": "Người nói phủ định hoàn toàn nhu cầu trợ giúp.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần ít rau tươi.",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi không cần chút trợ giúp nào cho việc này.",
     "options": [
       {
-        "id": "some-any-r1-q8-s0",
-        "text": "We need some fresh vegetables."
+        "id": "some-any-review-14-s0",
+        "text": "I don't need any help with this task."
       },
       {
-        "id": "some-any-r1-q8-s1",
-        "text": "We need a fresh vegetables."
+        "id": "some-any-review-14-s1",
+        "text": "I don't need some help with this task."
       },
       {
-        "id": "some-any-r1-q8-s2",
-        "text": "We need an fresh vegetables."
+        "id": "some-any-review-14-s2",
+        "text": "I don't need no help with this task."
       }
     ],
-    "correctOptionId": "some-any-r1-q8-s0",
-    "completedSentence": "We need some fresh vegetables."
+    "correctOptionId": "some-any-review-14-s0",
+    "completedSentence": "I don't need any help with this task."
   },
   {
-    "id": "some-any-r1-q8-order",
+    "id": "some-any-review-18-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-9926fa103f769989",
+    "variantGroupId": "context-7711d58568238fb1",
+    "contextVi": "Phủ định hoàn toàn thiệt hại.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi cần ít rau tươi.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q8-t0",
-        "text": "We need"
-      },
-      {
-        "id": "some-any-r1-q8-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q8-t2",
-        "text": "fresh vegetables"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q8-t0",
-        "some-any-r1-q8-t1",
-        "some-any-r1-q8-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q8-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-9926fa103f769989",
-    "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We need a fresh vegetables.",
-    "segments": [
-      {
-        "id": "some-any-r1-q8-before",
-        "text": "We need "
-      },
-      {
-        "id": "some-any-r1-q8-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q8-after",
-        "text": " fresh vegetables."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q8-error",
-    "options": [
-      {
-        "id": "some-any-r1-q8-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q8-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q8-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q8-o0",
-    "completedSentence": "We need some fresh vegetables."
-  },
-  {
-    "id": "some-any-r1-q9-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-16d520da69671953",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "I didn't receive _____ messages.",
+    "prompt": "There wasn't _____ damage after the storm.",
     "options": [
       {
-        "id": "some-any-r1-q9-o0",
+        "id": "some-any-review-18-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q9-o1",
-        "text": "a"
+        "id": "some-any-review-18-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r1-q9-o2",
-        "text": "an"
+        "id": "some-any-review-18-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q9-o0",
-    "completedSentence": "I didn't receive any messages."
+    "correctOptionId": "some-any-review-18-o0",
+    "completedSentence": "There wasn't any damage after the storm."
   },
   {
-    "id": "some-any-r1-q9-choice",
+    "id": "some-any-review-18-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-16d520da69671953",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-7711d58568238fb1",
+    "contextVi": "Phủ định hoàn toàn thiệt hại.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Tôi không nhận tin nhắn nào.",
+    "prompt": "Chọn câu đúng để diễn đạt: Không có thiệt hại nào sau bão.",
     "options": [
       {
-        "id": "some-any-r1-q9-s0",
-        "text": "I didn't receive any messages."
+        "id": "some-any-review-18-s0",
+        "text": "There wasn't any damage after the storm."
       },
       {
-        "id": "some-any-r1-q9-s1",
-        "text": "I didn't receive a messages."
+        "id": "some-any-review-18-s1",
+        "text": "There wasn't some damage after the storm."
       },
       {
-        "id": "some-any-r1-q9-s2",
-        "text": "I didn't receive an messages."
+        "id": "some-any-review-18-s2",
+        "text": "There wasn't no damage after the storm."
       }
     ],
-    "correctOptionId": "some-any-r1-q9-s0",
-    "completedSentence": "I didn't receive any messages."
+    "correctOptionId": "some-any-review-18-s0",
+    "completedSentence": "There wasn't any damage after the storm."
   },
   {
-    "id": "some-any-r1-q9-order",
+    "id": "some-any-review-19-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-16d520da69671953",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi không nhận tin nhắn nào.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q9-t0",
-        "text": "I didn't receive"
-      },
-      {
-        "id": "some-any-r1-q9-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q9-t2",
-        "text": "messages"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q9-t0",
-        "some-any-r1-q9-t1",
-        "some-any-r1-q9-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q9-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-16d520da69671953",
-    "difficulty": 3,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: I didn't receive a messages.",
-    "segments": [
-      {
-        "id": "some-any-r1-q9-before",
-        "text": "I didn't receive "
-      },
-      {
-        "id": "some-any-r1-q9-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q9-after",
-        "text": " messages."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q9-error",
-    "options": [
-      {
-        "id": "some-any-r1-q9-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r1-q9-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q9-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q9-o0",
-    "completedSentence": "I didn't receive any messages."
-  },
-  {
-    "id": "some-any-r1-q10-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-25d1d6ded0e2268c",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "variantGroupId": "context-b802a4698ad0e24d",
+    "contextVi": "Xác nhận tồn tại ghế dự phòng để sử dụng.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "There is _____ cheese in the fridge.",
+    "prompt": "We have _____ spare chairs in storage.",
     "options": [
       {
-        "id": "some-any-r1-q10-o0",
+        "id": "some-any-review-19-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r1-q10-o1",
-        "text": "a"
+        "id": "some-any-review-19-o1",
+        "text": "any"
       },
       {
-        "id": "some-any-r1-q10-o2",
-        "text": "an"
+        "id": "some-any-review-19-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q10-o0",
-    "completedSentence": "There is some cheese in the fridge."
+    "correctOptionId": "some-any-review-19-o0",
+    "completedSentence": "We have some spare chairs in storage."
   },
   {
-    "id": "some-any-r1-q10-choice",
+    "id": "some-any-review-19-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-25d1d6ded0e2268c",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Có ít phô mai trong tủ lạnh.",
-    "options": [
-      {
-        "id": "some-any-r1-q10-s0",
-        "text": "There is some cheese in the fridge."
-      },
-      {
-        "id": "some-any-r1-q10-s1",
-        "text": "There is a cheese in the fridge."
-      },
-      {
-        "id": "some-any-r1-q10-s2",
-        "text": "There is an cheese in the fridge."
-      }
-    ],
-    "correctOptionId": "some-any-r1-q10-s0",
-    "completedSentence": "There is some cheese in the fridge."
-  },
-  {
-    "id": "some-any-r1-q10-order",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-25d1d6ded0e2268c",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có ít phô mai trong tủ lạnh.",
-    "tokens": [
-      {
-        "id": "some-any-r1-q10-t0",
-        "text": "There is"
-      },
-      {
-        "id": "some-any-r1-q10-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q10-t2",
-        "text": "cheese in the fridge"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q10-t0",
-        "some-any-r1-q10-t1",
-        "some-any-r1-q10-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "some-any-r1-q10-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-25d1d6ded0e2268c",
-    "difficulty": 1,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “some”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There is a cheese in the fridge.",
-    "segments": [
-      {
-        "id": "some-any-r1-q10-before",
-        "text": "There is "
-      },
-      {
-        "id": "some-any-r1-q10-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q10-after",
-        "text": " cheese in the fridge."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q10-error",
-    "options": [
-      {
-        "id": "some-any-r1-q10-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r1-q10-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q10-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r1-q10-o0",
-    "completedSentence": "There is some cheese in the fridge."
-  },
-  {
-    "id": "some-any-r1-q11-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
-    "variantGroupId": "context-1cc5436c7786c861",
+    "variantGroupId": "context-b802a4698ad0e24d",
+    "contextVi": "Xác nhận tồn tại ghế dự phòng để sử dụng.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi có vài ghế dự phòng trong kho.",
+    "options": [
+      {
+        "id": "some-any-review-19-s0",
+        "text": "We have some spare chairs in storage."
+      },
+      {
+        "id": "some-any-review-19-s1",
+        "text": "We have any spare chairs in storage."
+      },
+      {
+        "id": "some-any-review-19-s2",
+        "text": "We have no spare chairs in storage."
+      }
+    ],
+    "correctOptionId": "some-any-review-19-s0",
+    "completedSentence": "We have some spare chairs in storage."
+  },
+  {
+    "id": "some-any-review-20-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-d117d592879eb92d",
+    "contextVi": "Chưa có dù một bản in.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "They haven't got _____ spare batteries.",
+    "prompt": "The printer hasn't produced _____ copies yet.",
     "options": [
       {
-        "id": "some-any-r1-q11-o0",
+        "id": "some-any-review-20-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q11-o1",
-        "text": "a"
+        "id": "some-any-review-20-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r1-q11-o2",
-        "text": "an"
+        "id": "some-any-review-20-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q11-o0",
-    "completedSentence": "They haven't got any spare batteries."
+    "correctOptionId": "some-any-review-20-o0",
+    "completedSentence": "The printer hasn't produced any copies yet."
   },
   {
-    "id": "some-any-r1-q11-choice",
+    "id": "some-any-review-20-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-1cc5436c7786c861",
+    "variantGroupId": "context-d117d592879eb92d",
+    "contextVi": "Chưa có dù một bản in.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Họ không có pin dự phòng nào.",
+    "prompt": "Chọn câu đúng để diễn đạt: Máy in chưa in ra bản nào.",
     "options": [
       {
-        "id": "some-any-r1-q11-s0",
-        "text": "They haven't got any spare batteries."
+        "id": "some-any-review-20-s0",
+        "text": "The printer hasn't produced any copies yet."
       },
       {
-        "id": "some-any-r1-q11-s1",
-        "text": "They haven't got a spare batteries."
+        "id": "some-any-review-20-s1",
+        "text": "The printer hasn't produced some copies yet."
       },
       {
-        "id": "some-any-r1-q11-s2",
-        "text": "They haven't got an spare batteries."
+        "id": "some-any-review-20-s2",
+        "text": "The printer hasn't produced no copies yet."
       }
     ],
-    "correctOptionId": "some-any-r1-q11-s0",
-    "completedSentence": "They haven't got any spare batteries."
+    "correctOptionId": "some-any-review-20-s0",
+    "completedSentence": "The printer hasn't produced any copies yet."
   },
   {
-    "id": "some-any-r1-q11-order",
+    "id": "some-any-review-24-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-1cc5436c7786c861",
+    "variantGroupId": "context-b872eac164b57ce3",
+    "contextVi": "Phủ định khả năng nghe được dù một thông báo.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Họ không có pin dự phòng nào.",
-    "tokens": [
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "We couldn't hear _____ announcements from outside.",
+    "options": [
       {
-        "id": "some-any-r1-q11-t0",
-        "text": "They haven't got"
-      },
-      {
-        "id": "some-any-r1-q11-t1",
+        "id": "some-any-review-24-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q11-t2",
-        "text": "spare batteries"
+        "id": "some-any-review-24-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-24-o2",
+        "text": "no"
       }
     ],
-    "acceptedOrders": [
-      [
-        "some-any-r1-q11-t0",
-        "some-any-r1-q11-t1",
-        "some-any-r1-q11-t2"
-      ]
-    ],
-    "punctuation": "."
+    "correctOptionId": "some-any-review-24-o0",
+    "completedSentence": "We couldn't hear any announcements from outside."
   },
   {
-    "id": "some-any-r1-q11-error",
+    "id": "some-any-review-24-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r1",
     "ruleId": "some-any-r1",
-    "variantGroupId": "context-1cc5436c7786c861",
+    "variantGroupId": "context-b872eac164b57ce3",
+    "contextVi": "Phủ định khả năng nghe được dù một thông báo.",
     "difficulty": 2,
-    "explanationVi": "Some thường dùng trong khẳng định; any thường dùng trong phủ định. Trong câu này dùng “any”. Sau some/any có thể là danh từ số nhiều hoặc không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: They haven't got a spare batteries.",
-    "segments": [
-      {
-        "id": "some-any-r1-q11-before",
-        "text": "They haven't got "
-      },
-      {
-        "id": "some-any-r1-q11-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q11-after",
-        "text": " spare batteries."
-      }
-    ],
-    "errorSegmentId": "some-any-r1-q11-error",
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi không nghe được thông báo nào từ bên ngoài.",
     "options": [
       {
-        "id": "some-any-r1-q11-o0",
+        "id": "some-any-review-24-s0",
+        "text": "We couldn't hear any announcements from outside."
+      },
+      {
+        "id": "some-any-review-24-s1",
+        "text": "We couldn't hear some announcements from outside."
+      },
+      {
+        "id": "some-any-review-24-s2",
+        "text": "We couldn't hear no announcements from outside."
+      }
+    ],
+    "correctOptionId": "some-any-review-24-s0",
+    "completedSentence": "We couldn't hear any announcements from outside."
+  },
+  {
+    "id": "some-any-review-25-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-63b013249e1b4219",
+    "contextVi": "Khẳng định một số ghi chú đã được để lại.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "She left _____ notes beside the phone.",
+    "options": [
+      {
+        "id": "some-any-review-25-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-25-o1",
         "text": "any"
       },
       {
-        "id": "some-any-r1-q11-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r1-q11-o2",
-        "text": "an"
+        "id": "some-any-review-25-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r1-q11-o0",
-    "completedSentence": "They haven't got any spare batteries."
+    "correctOptionId": "some-any-review-25-o0",
+    "completedSentence": "She left some notes beside the phone."
   },
   {
-    "id": "some-any-r2-q1-mc",
+    "id": "some-any-review-25-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-63b013249e1b4219",
+    "contextVi": "Khẳng định một số ghi chú đã được để lại.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy để lại vài ghi chú cạnh điện thoại.",
+    "options": [
+      {
+        "id": "some-any-review-25-s0",
+        "text": "She left some notes beside the phone."
+      },
+      {
+        "id": "some-any-review-25-s1",
+        "text": "She left any notes beside the phone."
+      },
+      {
+        "id": "some-any-review-25-s2",
+        "text": "She left no notes beside the phone."
+      }
+    ],
+    "correctOptionId": "some-any-review-25-s0",
+    "completedSentence": "She left some notes beside the phone."
+  },
+  {
+    "id": "some-any-review-26-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-e406ed1284ac4cd3",
+    "contextVi": "Room ở đây là không gian và bị phủ định hoàn toàn.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "There isn't _____ room for another desk.",
+    "options": [
+      {
+        "id": "some-any-review-26-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-26-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-26-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-26-o0",
+    "completedSentence": "There isn't any room for another desk."
+  },
+  {
+    "id": "some-any-review-26-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-e406ed1284ac4cd3",
+    "contextVi": "Room ở đây là không gian và bị phủ định hoàn toàn.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Không còn chút chỗ nào cho bàn nữa.",
+    "options": [
+      {
+        "id": "some-any-review-26-s0",
+        "text": "There isn't any room for another desk."
+      },
+      {
+        "id": "some-any-review-26-s1",
+        "text": "There isn't some room for another desk."
+      },
+      {
+        "id": "some-any-review-26-s2",
+        "text": "There isn't no room for another desk."
+      }
+    ],
+    "correctOptionId": "some-any-review-26-s0",
+    "completedSentence": "There isn't any room for another desk."
+  },
+  {
+    "id": "some-any-review-30-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-ec7a3f54440b734f",
+    "contextVi": "Không có dù một chỉ dẫn được để lại.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "They didn't leave _____ instructions for us.",
+    "options": [
+      {
+        "id": "some-any-review-30-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-30-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-30-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-30-o0",
+    "completedSentence": "They didn't leave any instructions for us."
+  },
+  {
+    "id": "some-any-review-30-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-ec7a3f54440b734f",
+    "contextVi": "Không có dù một chỉ dẫn được để lại.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Họ không để lại chỉ dẫn nào cho chúng tôi.",
+    "options": [
+      {
+        "id": "some-any-review-30-s0",
+        "text": "They didn't leave any instructions for us."
+      },
+      {
+        "id": "some-any-review-30-s1",
+        "text": "They didn't leave some instructions for us."
+      },
+      {
+        "id": "some-any-review-30-s2",
+        "text": "They didn't leave no instructions for us."
+      }
+    ],
+    "correctOptionId": "some-any-review-30-s0",
+    "completedSentence": "They didn't leave any instructions for us."
+  },
+  {
+    "id": "some-any-review-31-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-cbe2afda3de07b0d",
+    "contextVi": "Khẳng định đã nhận được phản hồi tích cực.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "We received _____ positive feedback.",
+    "options": [
+      {
+        "id": "some-any-review-31-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-31-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-31-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-31-o0",
+    "completedSentence": "We received some positive feedback."
+  },
+  {
+    "id": "some-any-review-31-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-cbe2afda3de07b0d",
+    "contextVi": "Khẳng định đã nhận được phản hồi tích cực.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi nhận được một ít phản hồi tích cực.",
+    "options": [
+      {
+        "id": "some-any-review-31-s0",
+        "text": "We received some positive feedback."
+      },
+      {
+        "id": "some-any-review-31-s1",
+        "text": "We received any positive feedback."
+      },
+      {
+        "id": "some-any-review-31-s2",
+        "text": "We received no positive feedback."
+      }
+    ],
+    "correctOptionId": "some-any-review-31-s0",
+    "completedSentence": "We received some positive feedback."
+  },
+  {
+    "id": "some-any-review-32-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-ce5d9ce063dbc89f",
+    "contextVi": "Phủ định mọi sắp xếp đến hiện tại.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "I haven't made _____ travel arrangements yet.",
+    "options": [
+      {
+        "id": "some-any-review-32-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-32-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-32-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-32-o0",
+    "completedSentence": "I haven't made any travel arrangements yet."
+  },
+  {
+    "id": "some-any-review-32-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-ce5d9ce063dbc89f",
+    "contextVi": "Phủ định mọi sắp xếp đến hiện tại.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi chưa sắp xếp chuyến đi nào.",
+    "options": [
+      {
+        "id": "some-any-review-32-s0",
+        "text": "I haven't made any travel arrangements yet."
+      },
+      {
+        "id": "some-any-review-32-s1",
+        "text": "I haven't made some travel arrangements yet."
+      },
+      {
+        "id": "some-any-review-32-s2",
+        "text": "I haven't made no travel arrangements yet."
+      }
+    ],
+    "correctOptionId": "some-any-review-32-s0",
+    "completedSentence": "I haven't made any travel arrangements yet."
+  },
+  {
+    "id": "some-any-review-36-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-c2bde9fc7eb99060",
+    "contextVi": "Phủ định hoàn toàn chi phí giao hàng.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "We didn't spend _____ money on delivery.",
+    "options": [
+      {
+        "id": "some-any-review-36-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-36-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-36-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-36-o0",
+    "completedSentence": "We didn't spend any money on delivery."
+  },
+  {
+    "id": "some-any-review-36-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r1",
+    "ruleId": "some-any-r1",
+    "variantGroupId": "context-c2bde9fc7eb99060",
+    "contextVi": "Phủ định hoàn toàn chi phí giao hàng.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi không tốn chút tiền giao hàng nào.",
+    "options": [
+      {
+        "id": "some-any-review-36-s0",
+        "text": "We didn't spend any money on delivery."
+      },
+      {
+        "id": "some-any-review-36-s1",
+        "text": "We didn't spend some money on delivery."
+      },
+      {
+        "id": "some-any-review-36-s2",
+        "text": "We didn't spend no money on delivery."
+      }
+    ],
+    "correctOptionId": "some-any-review-36-s0",
+    "completedSentence": "We didn't spend any money on delivery."
+  },
+  {
+    "id": "some-any-review-3-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-db33e41898bdc635",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-4c7005cfe8c8b12b",
+    "contextVi": "Câu hỏi trung lập, người hỏi chưa biết có tin nhắn hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "Do you have _____ questions at all?",
+    "prompt": "Did you receive _____ messages at all?",
     "options": [
       {
-        "id": "some-any-r2-q1-o0",
+        "id": "some-any-review-3-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r2-q1-o1",
-        "text": "a"
+        "id": "some-any-review-3-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r2-q1-o2",
-        "text": "an"
+        "id": "some-any-review-3-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q1-o0",
-    "completedSentence": "Do you have any questions at all?"
+    "correctOptionId": "some-any-review-3-o0",
+    "completedSentence": "Did you receive any messages at all?"
   },
   {
-    "id": "some-any-r2-q1-choice",
+    "id": "some-any-review-3-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-db33e41898bdc635",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-4c7005cfe8c8b12b",
+    "contextVi": "Câu hỏi trung lập, người hỏi chưa biết có tin nhắn hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Bạn có bất kỳ câu hỏi nào không?",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn có nhận được bất kỳ tin nhắn nào không?",
     "options": [
       {
-        "id": "some-any-r2-q1-s0",
-        "text": "Do you have any questions at all?"
+        "id": "some-any-review-3-s0",
+        "text": "Did you receive any messages at all?"
       },
       {
-        "id": "some-any-r2-q1-s1",
-        "text": "Do you have a questions at all?"
+        "id": "some-any-review-3-s1",
+        "text": "Did you receive some messages at all?"
       },
       {
-        "id": "some-any-r2-q1-s2",
-        "text": "Do you have an questions at all?"
+        "id": "some-any-review-3-s2",
+        "text": "Did you receive no messages at all?"
       }
     ],
-    "correctOptionId": "some-any-r2-q1-s0",
-    "completedSentence": "Do you have any questions at all?"
+    "correctOptionId": "some-any-review-3-s0",
+    "completedSentence": "Did you receive any messages at all?"
   },
   {
-    "id": "some-any-r2-q1-order",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-db33e41898bdc635",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn có bất kỳ câu hỏi nào không?",
-    "tokens": [
-      {
-        "id": "some-any-r2-q1-t0",
-        "text": "Do you have"
-      },
-      {
-        "id": "some-any-r2-q1-t1",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r2-q1-t2",
-        "text": "questions at all"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q1-t0",
-        "some-any-r2-q1-t1",
-        "some-any-r2-q1-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "some-any-r2-q1-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-db33e41898bdc635",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Do you have a questions at all?",
-    "segments": [
-      {
-        "id": "some-any-r2-q1-before",
-        "text": "Do you have "
-      },
-      {
-        "id": "some-any-r2-q1-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q1-after",
-        "text": " questions at all?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q1-error",
-    "options": [
-      {
-        "id": "some-any-r2-q1-o0",
-        "text": "any"
-      },
-      {
-        "id": "some-any-r2-q1-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q1-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q1-o0",
-    "completedSentence": "Do you have any questions at all?"
-  },
-  {
-    "id": "some-any-r2-q2-mc",
+    "id": "some-any-review-4-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
     "variantGroupId": "context-761ac1e50a07f8b2",
+    "contextVi": "Chọn cách dùng thông thường khi chủ nhà chủ động mời trà và mong khách nhận lời.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
     "prompt": "Would you like _____ tea?",
     "options": [
       {
-        "id": "some-any-r2-q2-o0",
+        "id": "some-any-review-4-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q2-o1",
-        "text": "a"
+        "id": "some-any-review-4-o1",
+        "text": "any"
       },
       {
-        "id": "some-any-r2-q2-o2",
-        "text": "an"
+        "id": "some-any-review-4-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q2-o0",
+    "correctOptionId": "some-any-review-4-o0",
     "completedSentence": "Would you like some tea?"
   },
   {
-    "id": "some-any-r2-q2-choice",
+    "id": "some-any-review-4-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
     "variantGroupId": "context-761ac1e50a07f8b2",
+    "contextVi": "Chọn cách dùng thông thường khi chủ nhà chủ động mời trà và mong khách nhận lời.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Bạn uống chút trà nhé?",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng chút trà nhé?",
     "options": [
       {
-        "id": "some-any-r2-q2-s0",
+        "id": "some-any-review-4-s0",
         "text": "Would you like some tea?"
       },
       {
-        "id": "some-any-r2-q2-s1",
-        "text": "Would you like a tea?"
+        "id": "some-any-review-4-s1",
+        "text": "Would you like any tea?"
       },
       {
-        "id": "some-any-r2-q2-s2",
-        "text": "Would you like an tea?"
+        "id": "some-any-review-4-s2",
+        "text": "Would you like no tea?"
       }
     ],
-    "correctOptionId": "some-any-r2-q2-s0",
+    "correctOptionId": "some-any-review-4-s0",
     "completedSentence": "Would you like some tea?"
   },
   {
-    "id": "some-any-r2-q2-order",
+    "id": "some-any-review-5-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-761ac1e50a07f8b2",
+    "variantGroupId": "context-dd641f92dda16e65",
+    "contextVi": "Chọn cách nói thông thường khi xin một phần súp mà người nói mong được phục vụ.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn uống chút trà nhé?",
-    "tokens": [
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Could I have _____ soup, please?",
+    "options": [
       {
-        "id": "some-any-r2-q2-t0",
-        "text": "Would you like"
-      },
-      {
-        "id": "some-any-r2-q2-t1",
+        "id": "some-any-review-5-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q2-t2",
-        "text": "tea"
+        "id": "some-any-review-5-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-5-o2",
+        "text": "no"
       }
     ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q2-t0",
-        "some-any-r2-q2-t1",
-        "some-any-r2-q2-t2"
-      ]
-    ],
-    "punctuation": "?"
+    "correctOptionId": "some-any-review-5-o0",
+    "completedSentence": "Could I have some soup, please?"
   },
   {
-    "id": "some-any-r2-q2-error",
+    "id": "some-any-review-5-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-761ac1e50a07f8b2",
+    "variantGroupId": "context-dd641f92dda16e65",
+    "contextVi": "Chọn cách nói thông thường khi xin một phần súp mà người nói mong được phục vụ.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Would you like a tea?",
-    "segments": [
-      {
-        "id": "some-any-r2-q2-before",
-        "text": "Would you like "
-      },
-      {
-        "id": "some-any-r2-q2-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q2-after",
-        "text": " tea?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q2-error",
-    "options": [
-      {
-        "id": "some-any-r2-q2-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q2-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q2-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q2-o0",
-    "completedSentence": "Would you like some tea?"
-  },
-  {
-    "id": "some-any-r2-q3-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-6e6af78a12a62b53",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "multiple-choice",
-    "prompt": "Could I have _____ water, please?",
-    "options": [
-      {
-        "id": "some-any-r2-q3-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q3-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q3-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q3-o0",
-    "completedSentence": "Could I have some water, please?"
-  },
-  {
-    "id": "some-any-r2-q3-choice",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-6e6af78a12a62b53",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin chút nước được không?",
+    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin chút súp nhé?",
     "options": [
       {
-        "id": "some-any-r2-q3-s0",
-        "text": "Could I have some water, please?"
+        "id": "some-any-review-5-s0",
+        "text": "Could I have some soup, please?"
       },
       {
-        "id": "some-any-r2-q3-s1",
-        "text": "Could I have a water, please?"
+        "id": "some-any-review-5-s1",
+        "text": "Could I have any soup, please?"
       },
       {
-        "id": "some-any-r2-q3-s2",
-        "text": "Could I have an water, please?"
+        "id": "some-any-review-5-s2",
+        "text": "Could I have no soup, please?"
       }
     ],
-    "correctOptionId": "some-any-r2-q3-s0",
-    "completedSentence": "Could I have some water, please?"
+    "correctOptionId": "some-any-review-5-s0",
+    "completedSentence": "Could I have some soup, please?"
   },
   {
-    "id": "some-any-r2-q3-order",
+    "id": "some-any-review-9-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-6e6af78a12a62b53",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cho tôi xin chút nước được không?",
-    "tokens": [
-      {
-        "id": "some-any-r2-q3-t0",
-        "text": "Could I have"
-      },
-      {
-        "id": "some-any-r2-q3-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q3-t2",
-        "text": "water, please"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q3-t0",
-        "some-any-r2-q3-t1",
-        "some-any-r2-q3-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "some-any-r2-q3-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-6e6af78a12a62b53",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Could I have a water, please?",
-    "segments": [
-      {
-        "id": "some-any-r2-q3-before",
-        "text": "Could I have "
-      },
-      {
-        "id": "some-any-r2-q3-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q3-after",
-        "text": " water, please?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q3-error",
-    "options": [
-      {
-        "id": "some-any-r2-q3-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q3-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q3-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q3-o0",
-    "completedSentence": "Could I have some water, please?"
-  },
-  {
-    "id": "some-any-r2-q4-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-7e7480a3450e80db",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-d1399f921dd0e0d0",
+    "contextVi": "Hỏi trung lập về sự tồn tại của vé, chưa biết kết quả.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "Are there _____ shops open at all?",
+    "prompt": "Are there _____ tickets available at all?",
     "options": [
       {
-        "id": "some-any-r2-q4-o0",
+        "id": "some-any-review-9-o0",
         "text": "any"
       },
       {
-        "id": "some-any-r2-q4-o1",
-        "text": "a"
+        "id": "some-any-review-9-o1",
+        "text": "some"
       },
       {
-        "id": "some-any-r2-q4-o2",
-        "text": "an"
+        "id": "some-any-review-9-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q4-o0",
-    "completedSentence": "Are there any shops open at all?"
+    "correctOptionId": "some-any-review-9-o0",
+    "completedSentence": "Are there any tickets available at all?"
   },
   {
-    "id": "some-any-r2-q4-choice",
+    "id": "some-any-review-9-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-7e7480a3450e80db",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-d1399f921dd0e0d0",
+    "contextVi": "Hỏi trung lập về sự tồn tại của vé, chưa biết kết quả.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Có bất kỳ cửa hàng nào còn mở không?",
+    "prompt": "Chọn câu đúng để diễn đạt: Còn bất kỳ vé nào không?",
     "options": [
       {
-        "id": "some-any-r2-q4-s0",
-        "text": "Are there any shops open at all?"
+        "id": "some-any-review-9-s0",
+        "text": "Are there any tickets available at all?"
       },
       {
-        "id": "some-any-r2-q4-s1",
-        "text": "Are there a shops open at all?"
+        "id": "some-any-review-9-s1",
+        "text": "Are there some tickets available at all?"
       },
       {
-        "id": "some-any-r2-q4-s2",
-        "text": "Are there an shops open at all?"
+        "id": "some-any-review-9-s2",
+        "text": "Are there no tickets available at all?"
       }
     ],
-    "correctOptionId": "some-any-r2-q4-s0",
-    "completedSentence": "Are there any shops open at all?"
+    "correctOptionId": "some-any-review-9-s0",
+    "completedSentence": "Are there any tickets available at all?"
   },
   {
-    "id": "some-any-r2-q4-order",
+    "id": "some-any-review-10-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-7e7480a3450e80db",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có bất kỳ cửa hàng nào còn mở không?",
-    "tokens": [
+    "variantGroupId": "context-ca6c16e6f397b4f6",
+    "contextVi": "Người phục vụ đang mời thêm cơm; chọn mẫu lời mời thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Would you like _____ more rice?",
+    "options": [
       {
-        "id": "some-any-r2-q4-t0",
-        "text": "Are there"
+        "id": "some-any-review-10-o0",
+        "text": "some"
       },
       {
-        "id": "some-any-r2-q4-t1",
+        "id": "some-any-review-10-o1",
         "text": "any"
       },
       {
-        "id": "some-any-r2-q4-t2",
-        "text": "shops open at all"
+        "id": "some-any-review-10-o2",
+        "text": "no"
       }
     ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q4-t0",
-        "some-any-r2-q4-t1",
-        "some-any-r2-q4-t2"
-      ]
-    ],
-    "punctuation": "?"
+    "correctOptionId": "some-any-review-10-o0",
+    "completedSentence": "Would you like some more rice?"
   },
   {
-    "id": "some-any-r2-q4-error",
+    "id": "some-any-review-10-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-7e7480a3450e80db",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “any”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Are there a shops open at all?",
-    "segments": [
-      {
-        "id": "some-any-r2-q4-before",
-        "text": "Are there "
-      },
-      {
-        "id": "some-any-r2-q4-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q4-after",
-        "text": " shops open at all?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q4-error",
+    "variantGroupId": "context-ca6c16e6f397b4f6",
+    "contextVi": "Người phục vụ đang mời thêm cơm; chọn mẫu lời mời thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng thêm chút cơm nhé?",
     "options": [
       {
-        "id": "some-any-r2-q4-o0",
+        "id": "some-any-review-10-s0",
+        "text": "Would you like some more rice?"
+      },
+      {
+        "id": "some-any-review-10-s1",
+        "text": "Would you like any more rice?"
+      },
+      {
+        "id": "some-any-review-10-s2",
+        "text": "Would you like no more rice?"
+      }
+    ],
+    "correctOptionId": "some-any-review-10-s0",
+    "completedSentence": "Would you like some more rice?"
+  },
+  {
+    "id": "some-any-review-11-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-f80137e296f156ec",
+    "contextVi": "Người nói đề nghị được cho một lượng giấy, không hỏi chọn bất kỳ loại nào.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Can I borrow _____ paper, please?",
+    "options": [
+      {
+        "id": "some-any-review-11-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-11-o1",
         "text": "any"
       },
       {
-        "id": "some-any-r2-q4-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q4-o2",
-        "text": "an"
+        "id": "some-any-review-11-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q4-o0",
-    "completedSentence": "Are there any shops open at all?"
+    "correctOptionId": "some-any-review-11-o0",
+    "completedSentence": "Can I borrow some paper, please?"
   },
   {
-    "id": "some-any-r2-q5-mc",
+    "id": "some-any-review-11-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-f80137e296f156ec",
+    "contextVi": "Người nói đề nghị được cho một lượng giấy, không hỏi chọn bất kỳ loại nào.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin ít giấy nhé?",
+    "options": [
+      {
+        "id": "some-any-review-11-s0",
+        "text": "Can I borrow some paper, please?"
+      },
+      {
+        "id": "some-any-review-11-s1",
+        "text": "Can I borrow any paper, please?"
+      },
+      {
+        "id": "some-any-review-11-s2",
+        "text": "Can I borrow no paper, please?"
+      }
+    ],
+    "correctOptionId": "some-any-review-11-s0",
+    "completedSentence": "Can I borrow some paper, please?"
+  },
+  {
+    "id": "some-any-review-15-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-db33e41898bdc635",
+    "contextVi": "Hỏi trung lập xem có câu hỏi hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Do you have _____ questions at all?",
+    "options": [
+      {
+        "id": "some-any-review-15-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-15-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-15-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-15-o0",
+    "completedSentence": "Do you have any questions at all?"
+  },
+  {
+    "id": "some-any-review-15-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-db33e41898bdc635",
+    "contextVi": "Hỏi trung lập xem có câu hỏi hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn có bất kỳ câu hỏi nào không?",
+    "options": [
+      {
+        "id": "some-any-review-15-s0",
+        "text": "Do you have any questions at all?"
+      },
+      {
+        "id": "some-any-review-15-s1",
+        "text": "Do you have some questions at all?"
+      },
+      {
+        "id": "some-any-review-15-s2",
+        "text": "Do you have no questions at all?"
+      }
+    ],
+    "correctOptionId": "some-any-review-15-s0",
+    "completedSentence": "Do you have any questions at all?"
+  },
+  {
+    "id": "some-any-review-16-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
     "variantGroupId": "context-f5c655bd36d8ae23",
+    "contextVi": "Lời mời thông thường từ chủ nhà, không phải hỏi về khả năng có bánh.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
     "prompt": "Would you like _____ biscuits with your coffee?",
     "options": [
       {
-        "id": "some-any-r2-q5-o0",
+        "id": "some-any-review-16-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q5-o1",
-        "text": "a"
+        "id": "some-any-review-16-o1",
+        "text": "any"
       },
       {
-        "id": "some-any-r2-q5-o2",
-        "text": "an"
+        "id": "some-any-review-16-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q5-o0",
+    "correctOptionId": "some-any-review-16-o0",
     "completedSentence": "Would you like some biscuits with your coffee?"
   },
   {
-    "id": "some-any-r2-q5-choice",
+    "id": "some-any-review-16-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
     "variantGroupId": "context-f5c655bd36d8ae23",
+    "contextVi": "Lời mời thông thường từ chủ nhà, không phải hỏi về khả năng có bánh.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng ít bánh quy với cà phê nhé?",
     "options": [
       {
-        "id": "some-any-r2-q5-s0",
+        "id": "some-any-review-16-s0",
         "text": "Would you like some biscuits with your coffee?"
       },
       {
-        "id": "some-any-r2-q5-s1",
-        "text": "Would you like a biscuits with your coffee?"
+        "id": "some-any-review-16-s1",
+        "text": "Would you like any biscuits with your coffee?"
       },
       {
-        "id": "some-any-r2-q5-s2",
-        "text": "Would you like an biscuits with your coffee?"
+        "id": "some-any-review-16-s2",
+        "text": "Would you like no biscuits with your coffee?"
       }
     ],
-    "correctOptionId": "some-any-r2-q5-s0",
+    "correctOptionId": "some-any-review-16-s0",
     "completedSentence": "Would you like some biscuits with your coffee?"
   },
   {
-    "id": "some-any-r2-q5-order",
+    "id": "some-any-review-17-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-f5c655bd36d8ae23",
+    "variantGroupId": "context-ba3dd23ef6248558",
+    "contextVi": "Lời nhờ người nghe cung cấp một lượng tiền lẻ.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn dùng ít bánh quy với cà phê nhé?",
-    "tokens": [
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Could you lend me _____ change for the machine?",
+    "options": [
       {
-        "id": "some-any-r2-q5-t0",
-        "text": "Would you like"
-      },
-      {
-        "id": "some-any-r2-q5-t1",
+        "id": "some-any-review-17-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q5-t2",
-        "text": "biscuits with your coffee"
+        "id": "some-any-review-17-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-17-o2",
+        "text": "no"
       }
     ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q5-t0",
-        "some-any-r2-q5-t1",
-        "some-any-r2-q5-t2"
-      ]
-    ],
-    "punctuation": "?"
+    "correctOptionId": "some-any-review-17-o0",
+    "completedSentence": "Could you lend me some change for the machine?"
   },
   {
-    "id": "some-any-r2-q5-error",
+    "id": "some-any-review-17-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-f5c655bd36d8ae23",
+    "variantGroupId": "context-ba3dd23ef6248558",
+    "contextVi": "Lời nhờ người nghe cung cấp một lượng tiền lẻ.",
     "difficulty": 2,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Would you like a biscuits with your coffee?",
-    "segments": [
-      {
-        "id": "some-any-r2-q5-before",
-        "text": "Would you like "
-      },
-      {
-        "id": "some-any-r2-q5-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q5-after",
-        "text": " biscuits with your coffee?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q5-error",
-    "options": [
-      {
-        "id": "some-any-r2-q5-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q5-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q5-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q5-o0",
-    "completedSentence": "Would you like some biscuits with your coffee?"
-  },
-  {
-    "id": "some-any-r2-q6-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-2843dce0032895a0",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "multiple-choice",
-    "prompt": "Can I have _____ more rice, please?",
-    "options": [
-      {
-        "id": "some-any-r2-q6-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q6-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q6-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q6-o0",
-    "completedSentence": "Can I have some more rice, please?"
-  },
-  {
-    "id": "some-any-r2-q6-choice",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-2843dce0032895a0",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin thêm ít cơm nhé?",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn cho tôi mượn ít tiền lẻ dùng máy nhé?",
     "options": [
       {
-        "id": "some-any-r2-q6-s0",
-        "text": "Can I have some more rice, please?"
+        "id": "some-any-review-17-s0",
+        "text": "Could you lend me some change for the machine?"
       },
       {
-        "id": "some-any-r2-q6-s1",
-        "text": "Can I have a more rice, please?"
+        "id": "some-any-review-17-s1",
+        "text": "Could you lend me any change for the machine?"
       },
       {
-        "id": "some-any-r2-q6-s2",
-        "text": "Can I have an more rice, please?"
+        "id": "some-any-review-17-s2",
+        "text": "Could you lend me no change for the machine?"
       }
     ],
-    "correctOptionId": "some-any-r2-q6-s0",
-    "completedSentence": "Can I have some more rice, please?"
+    "correctOptionId": "some-any-review-17-s0",
+    "completedSentence": "Could you lend me some change for the machine?"
   },
   {
-    "id": "some-any-r2-q6-order",
+    "id": "some-any-review-21-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-2843dce0032895a0",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cho tôi xin thêm ít cơm nhé?",
-    "tokens": [
-      {
-        "id": "some-any-r2-q6-t0",
-        "text": "Can I have"
-      },
-      {
-        "id": "some-any-r2-q6-t1",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q6-t2",
-        "text": "more rice, please"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q6-t0",
-        "some-any-r2-q6-t1",
-        "some-any-r2-q6-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "some-any-r2-q6-error",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-2843dce0032895a0",
-    "difficulty": 3,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Can I have a more rice, please?",
-    "segments": [
-      {
-        "id": "some-any-r2-q6-before",
-        "text": "Can I have "
-      },
-      {
-        "id": "some-any-r2-q6-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q6-after",
-        "text": " more rice, please?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q6-error",
-    "options": [
-      {
-        "id": "some-any-r2-q6-o0",
-        "text": "some"
-      },
-      {
-        "id": "some-any-r2-q6-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q6-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "some-any-r2-q6-o0",
-    "completedSentence": "Can I have some more rice, please?"
-  },
-  {
-    "id": "some-any-r2-q7-mc",
-    "lessonId": "some-any",
-    "skillId": "some-any-r2",
-    "ruleId": "some-any-r2",
-    "variantGroupId": "context-c22719be7c95e4bb",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-d4fe14d32b84502e",
+    "contextVi": "Người hỏi chưa biết có tủ còn trống.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "multiple-choice",
-    "prompt": "Can I have _____ orange juice, please?",
+    "prompt": "Are there _____ lockers available at all?",
     "options": [
       {
-        "id": "some-any-r2-q7-o0",
+        "id": "some-any-review-21-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-21-o1",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q7-o1",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q7-o2",
-        "text": "an"
+        "id": "some-any-review-21-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q7-o0",
-    "completedSentence": "Can I have some orange juice, please?"
+    "correctOptionId": "some-any-review-21-o0",
+    "completedSentence": "Are there any lockers available at all?"
   },
   {
-    "id": "some-any-r2-q7-choice",
+    "id": "some-any-review-21-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-c22719be7c95e4bb",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
+    "variantGroupId": "context-d4fe14d32b84502e",
+    "contextVi": "Người hỏi chưa biết có tủ còn trống.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
     "type": "sentence-choice",
-    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin ít nước cam nhé?",
+    "prompt": "Chọn câu đúng để diễn đạt: Còn bất kỳ tủ đồ nào không?",
     "options": [
       {
-        "id": "some-any-r2-q7-s0",
-        "text": "Can I have some orange juice, please?"
+        "id": "some-any-review-21-s0",
+        "text": "Are there any lockers available at all?"
       },
       {
-        "id": "some-any-r2-q7-s1",
-        "text": "Can I have a orange juice, please?"
+        "id": "some-any-review-21-s1",
+        "text": "Are there some lockers available at all?"
       },
       {
-        "id": "some-any-r2-q7-s2",
-        "text": "Can I have an orange juice, please?"
+        "id": "some-any-review-21-s2",
+        "text": "Are there no lockers available at all?"
       }
     ],
-    "correctOptionId": "some-any-r2-q7-s0",
-    "completedSentence": "Can I have some orange juice, please?"
+    "correctOptionId": "some-any-review-21-s0",
+    "completedSentence": "Are there any lockers available at all?"
   },
   {
-    "id": "some-any-r2-q7-order",
+    "id": "some-any-review-22-mc",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-c22719be7c95e4bb",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cho tôi xin ít nước cam nhé?",
-    "tokens": [
+    "variantGroupId": "context-1c5b805ffac16c54",
+    "contextVi": "Chọn mẫu lời mời thân thiện thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Would you like _____ fruit after lunch?",
+    "options": [
       {
-        "id": "some-any-r2-q7-t0",
-        "text": "Can I have"
-      },
-      {
-        "id": "some-any-r2-q7-t1",
+        "id": "some-any-review-22-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q7-t2",
-        "text": "orange juice, please"
+        "id": "some-any-review-22-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-22-o2",
+        "text": "no"
       }
     ],
-    "acceptedOrders": [
-      [
-        "some-any-r2-q7-t0",
-        "some-any-r2-q7-t1",
-        "some-any-r2-q7-t2"
-      ]
-    ],
-    "punctuation": "?"
+    "correctOptionId": "some-any-review-22-o0",
+    "completedSentence": "Would you like some fruit after lunch?"
   },
   {
-    "id": "some-any-r2-q7-error",
+    "id": "some-any-review-22-choice",
     "lessonId": "some-any",
     "skillId": "some-any-r2",
     "ruleId": "some-any-r2",
-    "variantGroupId": "context-c22719be7c95e4bb",
-    "difficulty": 1,
-    "explanationVi": "Any thường dùng trong câu hỏi trung lập. Some thường dùng khi mời hoặc xin một thứ và mong đợi được đáp ứng. Trong câu này dùng “some”. Some không bị cấm trong mọi câu hỏi.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Can I have a orange juice, please?",
-    "segments": [
-      {
-        "id": "some-any-r2-q7-before",
-        "text": "Can I have "
-      },
-      {
-        "id": "some-any-r2-q7-error",
-        "text": "a"
-      },
-      {
-        "id": "some-any-r2-q7-after",
-        "text": " orange juice, please?"
-      }
-    ],
-    "errorSegmentId": "some-any-r2-q7-error",
+    "variantGroupId": "context-1c5b805ffac16c54",
+    "contextVi": "Chọn mẫu lời mời thân thiện thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng ít trái cây sau bữa trưa nhé?",
     "options": [
       {
-        "id": "some-any-r2-q7-o0",
+        "id": "some-any-review-22-s0",
+        "text": "Would you like some fruit after lunch?"
+      },
+      {
+        "id": "some-any-review-22-s1",
+        "text": "Would you like any fruit after lunch?"
+      },
+      {
+        "id": "some-any-review-22-s2",
+        "text": "Would you like no fruit after lunch?"
+      }
+    ],
+    "correctOptionId": "some-any-review-22-s0",
+    "completedSentence": "Would you like some fruit after lunch?"
+  },
+  {
+    "id": "some-any-review-23-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-96a9e9b35036b610",
+    "contextVi": "Đề nghị cung cấp thông tin, với mong đợi được đáp ứng.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "May I have _____ information about the course?",
+    "options": [
+      {
+        "id": "some-any-review-23-o0",
         "text": "some"
       },
       {
-        "id": "some-any-r2-q7-o1",
-        "text": "a"
+        "id": "some-any-review-23-o1",
+        "text": "any"
       },
       {
-        "id": "some-any-r2-q7-o2",
-        "text": "an"
+        "id": "some-any-review-23-o2",
+        "text": "no"
       }
     ],
-    "correctOptionId": "some-any-r2-q7-o0",
-    "completedSentence": "Can I have some orange juice, please?"
+    "correctOptionId": "some-any-review-23-o0",
+    "completedSentence": "May I have some information about the course?"
+  },
+  {
+    "id": "some-any-review-23-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-96a9e9b35036b610",
+    "contextVi": "Đề nghị cung cấp thông tin, với mong đợi được đáp ứng.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin ít thông tin khóa học nhé?",
+    "options": [
+      {
+        "id": "some-any-review-23-s0",
+        "text": "May I have some information about the course?"
+      },
+      {
+        "id": "some-any-review-23-s1",
+        "text": "May I have any information about the course?"
+      },
+      {
+        "id": "some-any-review-23-s2",
+        "text": "May I have no information about the course?"
+      }
+    ],
+    "correctOptionId": "some-any-review-23-s0",
+    "completedSentence": "May I have some information about the course?"
+  },
+  {
+    "id": "some-any-review-27-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-bfcbe6134d68b60d",
+    "contextVi": "Câu hỏi trung lập, chưa biết đã có cập nhật.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Has the supplier sent _____ updates at all?",
+    "options": [
+      {
+        "id": "some-any-review-27-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-27-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-27-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-27-o0",
+    "completedSentence": "Has the supplier sent any updates at all?"
+  },
+  {
+    "id": "some-any-review-27-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-bfcbe6134d68b60d",
+    "contextVi": "Câu hỏi trung lập, chưa biết đã có cập nhật.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Nhà cung cấp có gửi cập nhật nào không?",
+    "options": [
+      {
+        "id": "some-any-review-27-s0",
+        "text": "Has the supplier sent any updates at all?"
+      },
+      {
+        "id": "some-any-review-27-s1",
+        "text": "Has the supplier sent some updates at all?"
+      },
+      {
+        "id": "some-any-review-27-s2",
+        "text": "Has the supplier sent no updates at all?"
+      }
+    ],
+    "correctOptionId": "some-any-review-27-s0",
+    "completedSentence": "Has the supplier sent any updates at all?"
+  },
+  {
+    "id": "some-any-review-28-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-ee76f005de7431bc",
+    "contextVi": "Người nói chủ động đề nghị giúp; chọn cách nói thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Would you like _____ help with those boxes?",
+    "options": [
+      {
+        "id": "some-any-review-28-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-28-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-28-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-28-o0",
+    "completedSentence": "Would you like some help with those boxes?"
+  },
+  {
+    "id": "some-any-review-28-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-ee76f005de7431bc",
+    "contextVi": "Người nói chủ động đề nghị giúp; chọn cách nói thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn có muốn tôi giúp mang mấy hộp đó không?",
+    "options": [
+      {
+        "id": "some-any-review-28-s0",
+        "text": "Would you like some help with those boxes?"
+      },
+      {
+        "id": "some-any-review-28-s1",
+        "text": "Would you like any help with those boxes?"
+      },
+      {
+        "id": "some-any-review-28-s2",
+        "text": "Would you like no help with those boxes?"
+      }
+    ],
+    "correctOptionId": "some-any-review-28-s0",
+    "completedSentence": "Would you like some help with those boxes?"
+  },
+  {
+    "id": "some-any-review-29-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-6ef9c2bc056abe63",
+    "contextVi": "Đề nghị được cấp thêm một lượng thời gian.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Could I have _____ extra time to finish?",
+    "options": [
+      {
+        "id": "some-any-review-29-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-29-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-29-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-29-o0",
+    "completedSentence": "Could I have some extra time to finish?"
+  },
+  {
+    "id": "some-any-review-29-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-6ef9c2bc056abe63",
+    "contextVi": "Đề nghị được cấp thêm một lượng thời gian.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin thêm ít thời gian để hoàn thành nhé?",
+    "options": [
+      {
+        "id": "some-any-review-29-s0",
+        "text": "Could I have some extra time to finish?"
+      },
+      {
+        "id": "some-any-review-29-s1",
+        "text": "Could I have any extra time to finish?"
+      },
+      {
+        "id": "some-any-review-29-s2",
+        "text": "Could I have no extra time to finish?"
+      }
+    ],
+    "correctOptionId": "some-any-review-29-s0",
+    "completedSentence": "Could I have some extra time to finish?"
+  },
+  {
+    "id": "some-any-review-33-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-e8b21998c11e1e0f",
+    "contextVi": "Người hỏi chưa biết nơi đó có chỗ đỗ hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Is there _____ parking nearby at all?",
+    "options": [
+      {
+        "id": "some-any-review-33-o0",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-33-o1",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-33-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-33-o0",
+    "completedSentence": "Is there any parking nearby at all?"
+  },
+  {
+    "id": "some-any-review-33-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-e8b21998c11e1e0f",
+    "contextVi": "Người hỏi chưa biết nơi đó có chỗ đỗ hay không.",
+    "difficulty": 2,
+    "explanationVi": "Any dùng trong phủ định hoặc câu hỏi trung lập về sự tồn tại trong ngữ cảnh này. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Có bất kỳ chỗ đỗ xe nào gần đây không?",
+    "options": [
+      {
+        "id": "some-any-review-33-s0",
+        "text": "Is there any parking nearby at all?"
+      },
+      {
+        "id": "some-any-review-33-s1",
+        "text": "Is there some parking nearby at all?"
+      },
+      {
+        "id": "some-any-review-33-s2",
+        "text": "Is there no parking nearby at all?"
+      }
+    ],
+    "correctOptionId": "some-any-review-33-s0",
+    "completedSentence": "Is there any parking nearby at all?"
+  },
+  {
+    "id": "some-any-review-34-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-dfb2a066e0a66fa0",
+    "contextVi": "Chọn lời mời đồ uống thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Would you like _____ coffee while you wait?",
+    "options": [
+      {
+        "id": "some-any-review-34-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-34-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-34-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-34-o0",
+    "completedSentence": "Would you like some coffee while you wait?"
+  },
+  {
+    "id": "some-any-review-34-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-dfb2a066e0a66fa0",
+    "contextVi": "Chọn lời mời đồ uống thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng chút cà phê trong lúc đợi nhé?",
+    "options": [
+      {
+        "id": "some-any-review-34-s0",
+        "text": "Would you like some coffee while you wait?"
+      },
+      {
+        "id": "some-any-review-34-s1",
+        "text": "Would you like any coffee while you wait?"
+      },
+      {
+        "id": "some-any-review-34-s2",
+        "text": "Would you like no coffee while you wait?"
+      }
+    ],
+    "correctOptionId": "some-any-review-34-s0",
+    "completedSentence": "Would you like some coffee while you wait?"
+  },
+  {
+    "id": "some-any-review-35-mc",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-2217bc5b257c0147",
+    "contextVi": "Lời yêu cầu được cung cấp khăn với mong đợi người nghe đáp ứng.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "multiple-choice",
+    "prompt": "Can I have _____ fresh towels, please?",
+    "options": [
+      {
+        "id": "some-any-review-35-o0",
+        "text": "some"
+      },
+      {
+        "id": "some-any-review-35-o1",
+        "text": "any"
+      },
+      {
+        "id": "some-any-review-35-o2",
+        "text": "no"
+      }
+    ],
+    "correctOptionId": "some-any-review-35-o0",
+    "completedSentence": "Can I have some fresh towels, please?"
+  },
+  {
+    "id": "some-any-review-35-choice",
+    "lessonId": "some-any",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
+    "variantGroupId": "context-2217bc5b257c0147",
+    "contextVi": "Lời yêu cầu được cung cấp khăn với mong đợi người nghe đáp ứng.",
+    "difficulty": 2,
+    "explanationVi": "Some thường dùng trong khẳng định, lời mời hoặc lời xin mong được đáp ứng. Các cách diễn đạt khác không bị cấm trong mọi tình huống; hãy đọc ý định được nêu.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin vài khăn sạch nhé?",
+    "options": [
+      {
+        "id": "some-any-review-35-s0",
+        "text": "Can I have some fresh towels, please?"
+      },
+      {
+        "id": "some-any-review-35-s1",
+        "text": "Can I have any fresh towels, please?"
+      },
+      {
+        "id": "some-any-review-35-s2",
+        "text": "Can I have no fresh towels, please?"
+      }
+    ],
+    "correctOptionId": "some-any-review-35-s0",
+    "completedSentence": "Can I have some fresh towels, please?"
   },
   {
     "id": "some-any-extra1",
     "lessonId": "some-any",
-    "skillId": "some-any-r1",
-    "ruleId": "some-any-r1",
+    "skillId": "some-any-r2",
+    "ruleId": "some-any-r2",
     "variantGroupId": "some-any-extra1",
     "difficulty": 2,
     "explanationVi": "Bread không đếm được trong nghĩa này; dùng some bread.",

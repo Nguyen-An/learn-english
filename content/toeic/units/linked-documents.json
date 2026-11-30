@@ -1,0 +1,1770 @@
+{
+  "unit": {
+    "id": "linked-documents",
+    "stageId": "developing",
+    "status": "ready",
+    "title": "Kết nối nhiều tài liệu",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: kết nối nhiều tài liệu.",
+    "order": 22,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Kết nối nhiều tài liệu.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "relative-which",
+      "quantity-review",
+      "perfect-past-contrast"
+    ],
+    "vocabulary": [
+      {
+        "term": "quotation",
+        "meaningVi": "báo giá",
+        "example": "The quotation is valid for thirty days."
+      },
+      {
+        "term": "invoice",
+        "meaningVi": "hóa đơn yêu cầu thanh toán",
+        "example": "Please check the invoice before paying."
+      },
+      {
+        "term": "dispatch",
+        "meaningVi": "gửi hàng đi",
+        "example": "We will dispatch the order tomorrow."
+      },
+      {
+        "term": "quantity",
+        "meaningVi": "số lượng",
+        "example": "The quantity on the invoice is incorrect."
+      },
+      {
+        "term": "amendment",
+        "meaningVi": "sửa đổi, phần điều chỉnh",
+        "example": "The amendment changes the delivery method."
+      },
+      {
+        "term": "refund",
+        "meaningVi": "khoản hoàn tiền",
+        "example": "The customer requested a refund."
+      },
+      {
+        "term": "deposit",
+        "meaningVi": "tiền đặt cọc",
+        "example": "A deposit is required to reserve the room."
+      },
+      {
+        "term": "outstanding",
+        "meaningVi": "chưa thanh toán",
+        "example": "The outstanding balance is due on Monday."
+      },
+      {
+        "term": "reimbursement",
+        "meaningVi": "hoàn trả chi phí",
+        "example": "Submit your receipts for reimbursement."
+      },
+      {
+        "term": "discrepancy",
+        "meaningVi": "sự sai lệch",
+        "example": "There is a discrepancy between the two totals."
+      },
+      {
+        "term": "quality",
+        "meaningVi": "chất lượng",
+        "example": "I want to check the quality of the fabric."
+      },
+      {
+        "term": "brand",
+        "meaningVi": "thương hiệu",
+        "example": "I want to choose a familiar brand."
+      },
+      {
+        "term": "label",
+        "meaningVi": "nhãn",
+        "example": "I want to read the care label."
+      },
+      {
+        "term": "fitting room",
+        "meaningVi": "phòng thử đồ",
+        "example": "I want to ask where the fitting room is."
+      },
+      {
+        "term": "tight",
+        "meaningVi": "chật",
+        "example": "I want to avoid shoes that feel tight."
+      },
+      {
+        "term": "loose",
+        "meaningVi": "rộng",
+        "example": "I want to choose a loose shirt."
+      },
+      {
+        "term": "faulty",
+        "meaningVi": "bị lỗi",
+        "example": "I want to return a faulty charger."
+      },
+      {
+        "term": "exchange",
+        "meaningVi": "đổi hàng",
+        "example": "I want to exchange a shirt for a larger size."
+      },
+      {
+        "term": "warranty",
+        "meaningVi": "bảo hành",
+        "example": "I want to check the manufacturer's warranty before buying."
+      },
+      {
+        "term": "in stock",
+        "meaningVi": "còn hàng",
+        "example": "I want to ask whether the shoes are in stock."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "linked-documents-p5-1",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The proposal from Clearwater Bookings requires further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-1-o0",
+              "text": "consideration"
+            },
+            {
+              "id": "linked-documents-p5-1-o1",
+              "text": "consider"
+            },
+            {
+              "id": "linked-documents-p5-1-o2",
+              "text": "considerate"
+            },
+            {
+              "id": "linked-documents-p5-1-o3",
+              "text": "considerably"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau requires further cần danh từ consideration.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-1-text",
+              "quote": "The proposal from Clearwater Bookings requires further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-2",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The visitors _____ registered at Clearwater Bookings will receive an email.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-2-o0",
+              "text": "who"
+            },
+            {
+              "id": "linked-documents-p5-2-o1",
+              "text": "which"
+            },
+            {
+              "id": "linked-documents-p5-2-o2",
+              "text": "where"
+            },
+            {
+              "id": "linked-documents-p5-2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who chỉ người và làm chủ ngữ của mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-2-text",
+              "quote": "The visitors _____ registered at Clearwater Bookings will receive an email."
+            }
+          ],
+          "grammarLessonId": "relative-who"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-3",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The order from Clearwater Bookings _____ yesterday.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-3-o0",
+              "text": "was dispatched"
+            },
+            {
+              "id": "linked-documents-p5-3-o1",
+              "text": "dispatches"
+            },
+            {
+              "id": "linked-documents-p5-3-o2",
+              "text": "is dispatch"
+            },
+            {
+              "id": "linked-documents-p5-3-o3",
+              "text": "were dispatched"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Order số ít, thời gian yesterday: was dispatched.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-3-text",
+              "quote": "The order from Clearwater Bookings _____ yesterday."
+            }
+          ],
+          "grammarLessonId": "passive-past"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-4",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Clearwater Bookings will confirm the booking if payment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-4-o0",
+              "text": "is received"
+            },
+            {
+              "id": "linked-documents-p5-4-o1",
+              "text": "will receive"
+            },
+            {
+              "id": "linked-documents-p5-4-o2",
+              "text": "receive"
+            },
+            {
+              "id": "linked-documents-p5-4-o3",
+              "text": "receiving"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề if dùng hiện tại; payment nhận hành động nên dùng bị động.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-4-text",
+              "quote": "Clearwater Bookings will confirm the booking if payment _____."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-5",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The coordinator at Clearwater Bookings apologised for _____ the wrong file.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-5-o0",
+              "text": "sending"
+            },
+            {
+              "id": "linked-documents-p5-5-o1",
+              "text": "to send"
+            },
+            {
+              "id": "linked-documents-p5-5-o2",
+              "text": "sent"
+            },
+            {
+              "id": "linked-documents-p5-5-o3",
+              "text": "sends"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau giới từ for dùng V-ing.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-5-text",
+              "quote": "The coordinator at Clearwater Bookings apologised for _____ the wrong file."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-6",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The room at Clearwater Bookings is not large _____ for fifty people.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-6-o0",
+              "text": "enough"
+            },
+            {
+              "id": "linked-documents-p5-6-o1",
+              "text": "too"
+            },
+            {
+              "id": "linked-documents-p5-6-o2",
+              "text": "many"
+            },
+            {
+              "id": "linked-documents-p5-6-o3",
+              "text": "very of"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Enough đứng sau tính từ large.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-6-text",
+              "quote": "The room at Clearwater Bookings is not large _____ for fifty people."
+            }
+          ],
+          "grammarLessonId": "too-enough"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-7",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "_____ the fee at Clearwater Bookings is higher, the service includes delivery.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-7-o0",
+              "text": "Although"
+            },
+            {
+              "id": "linked-documents-p5-7-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "linked-documents-p5-7-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "linked-documents-p5-7-o3",
+              "text": "In spite"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-7-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ; despite nhận cụm danh từ.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-7-text",
+              "quote": "_____ the fee at Clearwater Bookings is higher, the service includes delivery."
+            }
+          ],
+          "grammarLessonId": "although"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-8",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The delivery to Clearwater Bookings arrived _____ than expected.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-8-o0",
+              "text": "earlier"
+            },
+            {
+              "id": "linked-documents-p5-8-o1",
+              "text": "earliest"
+            },
+            {
+              "id": "linked-documents-p5-8-o2",
+              "text": "early than"
+            },
+            {
+              "id": "linked-documents-p5-8-o3",
+              "text": "more earlier"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần dạng so sánh hơn earlier trước than.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-8-text",
+              "quote": "The delivery to Clearwater Bookings arrived _____ than expected."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-9",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The reports for Clearwater Bookings must _____ before publication.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-9-o0",
+              "text": "be reviewed"
+            },
+            {
+              "id": "linked-documents-p5-9-o1",
+              "text": "reviewed"
+            },
+            {
+              "id": "linked-documents-p5-9-o2",
+              "text": "reviewing"
+            },
+            {
+              "id": "linked-documents-p5-9-o3",
+              "text": "be review"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Modal + be + V3 tạo bị động.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-9-text",
+              "quote": "The reports for Clearwater Bookings must _____ before publication."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-10",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The supplier _____ invoice was sent to Clearwater Bookings has called.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-10-o0",
+              "text": "whose"
+            },
+            {
+              "id": "linked-documents-p5-10-o1",
+              "text": "who"
+            },
+            {
+              "id": "linked-documents-p5-10-o2",
+              "text": "which"
+            },
+            {
+              "id": "linked-documents-p5-10-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-10-o0",
+          "skill": "verb-form",
+          "explanationVi": "Whose bổ nghĩa danh từ invoice, chỉ hóa đơn của nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-10-text",
+              "quote": "The supplier _____ invoice was sent to Clearwater Bookings has called."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-11",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Clearwater Bookings remains _____ until December.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-11-o0",
+              "text": "valid"
+            },
+            {
+              "id": "linked-documents-p5-11-o1",
+              "text": "validly"
+            },
+            {
+              "id": "linked-documents-p5-11-o2",
+              "text": "validity"
+            },
+            {
+              "id": "linked-documents-p5-11-o3",
+              "text": "validate"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Remain là động từ nối; sau đó dùng tính từ valid.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-11-text",
+              "quote": "The agreement with Clearwater Bookings remains _____ until December."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p5-12",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "linked-documents-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The technician had already left when the manager of Clearwater Bookings _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "linked-documents-p5-12-o0",
+              "text": "called"
+            },
+            {
+              "id": "linked-documents-p5-12-o1",
+              "text": "calls"
+            },
+            {
+              "id": "linked-documents-p5-12-o2",
+              "text": "call"
+            },
+            {
+              "id": "linked-documents-p5-12-o3",
+              "text": "calling"
+            }
+          ],
+          "correctOptionId": "linked-documents-p5-12-o0",
+          "skill": "verb-form",
+          "explanationVi": "Called là sự kiện quá khứ xảy ra sau hành động had left.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p5-12-text",
+              "quote": "The technician had already left when the manager of Clearwater Bookings _____."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-p6",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-application-review",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "linked-documents-p6-text",
+          "title": "Application review",
+          "body": "Thank you for your application to Clearwater Bookings. The panel will assess each candidate's [[1]] against the published requirements. Applicants [[2]] are shortlisted will be contacted next week. [[3]] you have not heard from us by Friday, please check your spam folder before contacting the office. [[4]] Unrequested documents may delay the review.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "linked-documents-p6-q1-o0",
+              "text": "qualifications"
+            },
+            {
+              "id": "linked-documents-p6-q1-o1",
+              "text": "qualify"
+            },
+            {
+              "id": "linked-documents-p6-q1-o2",
+              "text": "qualified"
+            },
+            {
+              "id": "linked-documents-p6-q1-o3",
+              "text": "qualifyingly"
+            }
+          ],
+          "correctOptionId": "linked-documents-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sở hữu candidate’s cần danh từ qualifications.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p6-text",
+              "quote": "candidate's [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "linked-documents-p6-q2-o0",
+              "text": "who"
+            },
+            {
+              "id": "linked-documents-p6-q2-o1",
+              "text": "which"
+            },
+            {
+              "id": "linked-documents-p6-q2-o2",
+              "text": "where"
+            },
+            {
+              "id": "linked-documents-p6-q2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "linked-documents-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who thay cho applicants làm chủ ngữ mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p6-text",
+              "quote": "Applicants [[2]] are shortlisted"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "linked-documents-p6-q3-o0",
+              "text": "If"
+            },
+            {
+              "id": "linked-documents-p6-q3-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "linked-documents-p6-q3-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "linked-documents-p6-q3-o3",
+              "text": "During"
+            }
+          ],
+          "correctOptionId": "linked-documents-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "If giới thiệu điều kiện đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p6-text",
+              "quote": "[[3]] you have not heard"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "linked-documents-p6-q4-o0",
+              "text": "Please send additional documents only if we ask for them."
+            },
+            {
+              "id": "linked-documents-p6-q4-o1",
+              "text": "All applicants must resend every document daily."
+            },
+            {
+              "id": "linked-documents-p6-q4-o2",
+              "text": "Our panel does not read any applications."
+            },
+            {
+              "id": "linked-documents-p6-q4-o3",
+              "text": "The requirements were withdrawn permanently."
+            }
+          ],
+          "correctOptionId": "linked-documents-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng giải thích vì sao không nên gửi tài liệu chưa được yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-p6-text",
+              "quote": "Unrequested documents may delay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-reading",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "linked-documents-reading-text",
+          "title": "Email: Delivery reference LQ81",
+          "body": "Email: Delivery reference LQ81\nOur order confirmation lists twenty office chairs, but the delivery note records only eighteen. The two missing chairs are required for the new training room, which opens next Monday. Please confirm whether they will arrive before then. We have retained the packaging from the first delivery in case the product codes need to be checked. A copy of both documents is attached.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-reading-q1",
+          "prompt": "What discrepancy has been found?",
+          "options": [
+            {
+              "id": "linked-documents-reading-q1-o0",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-reading-q1-o1",
+              "text": "A training room opens next Monday"
+            },
+            {
+              "id": "linked-documents-reading-q1-o2",
+              "text": "The original packaging"
+            },
+            {
+              "id": "linked-documents-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đơn đặt 20, phiếu giao ghi 18, thiếu 2 ghế.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-reading-text",
+              "quote": "twenty office chairs, but the delivery note records only eighteen"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-reading-q2",
+          "prompt": "Why are the remaining chairs urgent?",
+          "options": [
+            {
+              "id": "linked-documents-reading-q2-o0",
+              "text": "A training room opens next Monday"
+            },
+            {
+              "id": "linked-documents-reading-q2-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-reading-q2-o2",
+              "text": "The original packaging"
+            },
+            {
+              "id": "linked-documents-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-reading-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Ghế cần cho phòng sắp khai trương.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-reading-text",
+              "quote": "opens next Monday"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-reading-q3",
+          "prompt": "What has the customer kept?",
+          "options": [
+            {
+              "id": "linked-documents-reading-q3-o0",
+              "text": "The original packaging"
+            },
+            {
+              "id": "linked-documents-reading-q3-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-reading-q3-o2",
+              "text": "A training room opens next Monday"
+            },
+            {
+              "id": "linked-documents-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Khách giữ bao bì để đối chiếu mã sản phẩm.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-reading-text",
+              "quote": "retained the packaging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-multi",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "linked-documents-multi-a",
+          "title": "Email: Delivery reference LQ81",
+          "body": "Email: Delivery reference LQ81\nOur order confirmation lists twenty office chairs, but the delivery note records only eighteen. The two missing chairs are required for the new training room, which opens next Monday. Please confirm whether they will arrive before then. We have retained the packaging from the first delivery in case the product codes need to be checked. A copy of both documents is attached.",
+          "kind": "email"
+        },
+        {
+          "id": "linked-documents-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-023. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination23@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "linked-documents-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-023\nThank you for your enquiry. We will send written confirmation to coordination23@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-023. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-multi-q1",
+          "prompt": "What discrepancy has been found?",
+          "options": [
+            {
+              "id": "linked-documents-multi-q1-o0",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-multi-q1-o1",
+              "text": "coordination23@example.com"
+            },
+            {
+              "id": "linked-documents-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "linked-documents-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "linked-documents-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đơn đặt 20, phiếu giao ghi 18, thiếu 2 ghế.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-multi-a",
+              "quote": "twenty office chairs, but the delivery note records only eighteen"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "linked-documents-multi-q2-o0",
+              "text": "coordination23@example.com"
+            },
+            {
+              "id": "linked-documents-multi-q2-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "linked-documents-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "linked-documents-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-multi-b",
+              "quote": "coordination23@example.com"
+            },
+            {
+              "sourceId": "linked-documents-multi-c",
+              "quote": "coordination23@example.com"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "linked-documents-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "linked-documents-multi-q3-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-multi-q3-o2",
+              "text": "coordination23@example.com"
+            },
+            {
+              "id": "linked-documents-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "linked-documents-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "linked-documents-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "linked-documents-multi-q4-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-multi-q4-o2",
+              "text": "coordination23@example.com"
+            },
+            {
+              "id": "linked-documents-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "linked-documents-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "linked-documents-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "linked-documents-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "linked-documents-multi-q5-o1",
+              "text": "The delivered quantity is smaller than the ordered quantity"
+            },
+            {
+              "id": "linked-documents-multi-q5-o2",
+              "text": "coordination23@example.com"
+            },
+            {
+              "id": "linked-documents-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "linked-documents-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-dialogue",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/linked-documents-dialogue.mp3",
+        "transcript": "Speaker 1: The booking email says the workshop begins at nine, but the website still shows nine thirty.\nSpeaker 2: The email is correct. We moved the start forward so the practical session would finish before lunch.\nSpeaker 1: I will update the website now.\nSpeaker 2: Thanks. Please also change the downloadable timetable; several participants have already printed it.",
+        "translationVi": "Email nêu 9 giờ, còn trang web chưa cập nhật. Mục đích là hoàn thành thực hành trước trưa. Ngoài trang web còn phải sửa lịch tải xuống.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The booking email says the workshop begins at nine, but the website still shows nine thirty."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "The email is correct. We moved the start forward so the practical session would finish before lunch."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I will update the website now."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Thanks. Please also change the downloadable timetable; several participants have already printed it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "linked-documents-dialogue-q1",
+          "prompt": "Which start time is correct?",
+          "options": [
+            {
+              "id": "linked-documents-dialogue-q1-o0",
+              "text": "Nine o'clock"
+            },
+            {
+              "id": "linked-documents-dialogue-q1-o1",
+              "text": "To finish the practical session before lunch"
+            },
+            {
+              "id": "linked-documents-dialogue-q1-o2",
+              "text": "The downloadable timetable"
+            },
+            {
+              "id": "linked-documents-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Email nêu 9 giờ, còn trang web chưa cập nhật.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "email is correct"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-dialogue-q2",
+          "prompt": "Why was the start moved earlier?",
+          "options": [
+            {
+              "id": "linked-documents-dialogue-q2-o0",
+              "text": "To finish the practical session before lunch"
+            },
+            {
+              "id": "linked-documents-dialogue-q2-o1",
+              "text": "Nine o'clock"
+            },
+            {
+              "id": "linked-documents-dialogue-q2-o2",
+              "text": "The downloadable timetable"
+            },
+            {
+              "id": "linked-documents-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-dialogue-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Mục đích là hoàn thành thực hành trước trưa.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "finish before lunch"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-dialogue-q3",
+          "prompt": "What else needs updating?",
+          "options": [
+            {
+              "id": "linked-documents-dialogue-q3-o0",
+              "text": "The downloadable timetable"
+            },
+            {
+              "id": "linked-documents-dialogue-q3-o1",
+              "text": "Nine o'clock"
+            },
+            {
+              "id": "linked-documents-dialogue-q3-o2",
+              "text": "To finish the practical session before lunch"
+            },
+            {
+              "id": "linked-documents-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Ngoài trang web còn phải sửa lịch tải xuống.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "downloadable timetable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-response1",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/linked-documents-response1.mp3",
+        "transcript": "Which start time is correct? A. The office is closed on public holidays. B. Yes, I have already sent it. C. Nine o'clock.",
+        "translationVi": "Email nêu 9 giờ, còn trang web chưa cập nhật.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Which start time is correct? A. The office is closed on public holidays. B. Yes, I have already sent it. C. Nine o'clock."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "linked-documents-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "linked-documents-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "linked-documents-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "linked-documents-response1-o0",
+              "text": "Nine o'clock."
+            }
+          ],
+          "correctOptionId": "linked-documents-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Email nêu 9 giờ, còn trang web chưa cập nhật.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Nine o'clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-response2",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Kết nối nhiều tài liệu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/linked-documents-response2.mp3",
+        "transcript": "Why was the start moved earlier? A. I have not ordered lunch yet. B. To finish the practical session before lunch. C. Please leave your coat by the door.",
+        "translationVi": "Mục đích là hoàn thành thực hành trước trưa.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why was the start moved earlier? A. I have not ordered lunch yet. B. To finish the practical session before lunch. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "linked-documents-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "linked-documents-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "linked-documents-response2-o0",
+              "text": "To finish the practical session before lunch."
+            },
+            {
+              "id": "linked-documents-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "linked-documents-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Mục đích là hoàn thành thực hành trước trưa.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "To finish the practical session before lunch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-talk",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Kết nối nhiều tài liệu · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/linked-documents-talk.mp3",
+        "transcript": "Attention registered workshop attendees at Clearwater Bookings. An old timetable is still circulating. The confirmation email contains the correct times. Please replace any previously downloaded timetable. You should do this before travelling to the workshop. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The confirmation email contains the correct times. Yêu cầu: replace any previously downloaded timetable. Thời điểm: before travelling to the workshop.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention registered workshop attendees at Clearwater Bookings. An old timetable is still circulating. The confirmation email contains the correct times. Please replace any previously downloaded timetable. You should do this before travelling to the workshop. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "linked-documents-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "linked-documents-talk-q1-o0",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-talk-q1-o1",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-talk-q1-o2",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "registered workshop attendees"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "linked-documents-talk-q2-o0",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-talk-q2-o1",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-talk-q2-o2",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The confirmation email contains the correct times"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "linked-documents-talk-q3-o0",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-talk-q3-o1",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-talk-q3-o2",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “replace any previously downloaded timetable”; mốc thực hiện: before travelling to the workshop.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "replace any previously downloaded timetable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked-documents-checkpoint-reading",
+      "unitId": "linked-documents",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "linked-documents-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Kết nối nhiều tài liệu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "linked-documents-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention registered workshop attendees at Clearwater Bookings. An old timetable is still circulating. The confirmation email contains the correct times. Please replace any previously downloaded timetable. You should do this before travelling to the workshop. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "linked-documents-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "linked-documents-checkpoint-q1-o0",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-checkpoint-q1-o1",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-checkpoint-q1-o2",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-checkpoint-text",
+              "quote": "registered workshop attendees"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "linked-documents-checkpoint-q2-o0",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-checkpoint-q2-o1",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-checkpoint-q2-o2",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-checkpoint-text",
+              "quote": "The confirmation email contains the correct times"
+            }
+          ]
+        },
+        {
+          "id": "linked-documents-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "linked-documents-checkpoint-q3-o0",
+              "text": "replace any previously downloaded timetable"
+            },
+            {
+              "id": "linked-documents-checkpoint-q3-o1",
+              "text": "registered workshop attendees"
+            },
+            {
+              "id": "linked-documents-checkpoint-q3-o2",
+              "text": "The confirmation email contains the correct times"
+            },
+            {
+              "id": "linked-documents-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "linked-documents-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “replace any previously downloaded timetable”; mốc thực hiện: before travelling to the workshop.",
+          "evidence": [
+            {
+              "sourceId": "linked-documents-checkpoint-text",
+              "quote": "replace any previously downloaded timetable"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

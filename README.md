@@ -125,7 +125,7 @@ Khi dùng quy trình generate, biên tập các trường này tại `content/so
 
 ## Ngữ pháp và luyện tổng hợp
 
-Hiện có **15 nhóm, 77 bài và 5.112 bài tập**, gồm 15 bài ban đầu và 62 bài mở rộng. Các nhóm mới: danh từ/mạo từ, đại từ/sở hữu, từ chỉ định/số lượng, cấu trúc câu, câu hỏi, modal verbs, tính từ/trạng từ, liên từ, dạng động từ, điều kiện, bị động và mệnh đề quan hệ. Nhóm thì có thêm going to, will, quá khứ tiếp diễn, hiện tại hoàn thành và bài phân biệt.
+Hiện có **15 nhóm, 77 bài và 5.042 bài tập**, gồm 15 bài ban đầu và 62 bài mở rộng. Các nhóm mới: danh từ/mạo từ, đại từ/sở hữu, từ chỉ định/số lượng, cấu trúc câu, câu hỏi, modal verbs, tính từ/trạng từ, liên từ, dạng động từ, điều kiện, bị động và mệnh đề quan hệ. Nhóm thì có thêm going to, will, quá khứ tiếp diễn, hiện tại hoàn thành và bài phân biệt.
 
 Nội dung được tổ chức theo Nền tảng, Giao tiếp, Mở rộng, có bộ lọc A1/A2/B1 và tìm kiếm không dấu. Trình độ là định hướng biên soạn, không phải chứng nhận CEFR. Bài có liên kết kiến thức nên biết trước nhưng không khóa người học. Có 27 bộ luyện tổng hợp, gồm theo nhóm và theo tình huống như gia đình, mua sắm, kể chuyện, quy định và kế hoạch cuối tuần.
 
@@ -154,7 +154,7 @@ Không bắt buộc kéo thả, gõ bàn phím hoặc hover. Người học đư
 
 Có lựa chọn 5/10/15/20 câu khi ngân hàng đủ ngữ cảnh, đồng thời hiện lựa chọn tối đa thực tế nếu ít hơn 20. Lượt mặc định 10 câu. Chỉ những dạng có nội dung trong phạm vi đã chọn mới xuất hiện.
 
-**Số bài tập khác với số ngữ cảnh độc lập.** Mỗi bài mới có khoảng 72–75 bài tập, từ 18 ngữ cảnh trở lên; một ngữ cảnh có thể được luyện bằng điền từ, chọn câu, xếp câu và sửa lỗi. Chúng dùng cùng `variantGroupId`, không xuất hiện chung trong một đề. Không coi 4 dạng của cùng câu là 4 ngữ cảnh mới. Các bài cũ vẫn có 40 câu/bài. Dạng hội thoại, ghép vế và biến đổi câu được thêm có chọn lọc ở các bài phù hợp, không có ở mọi bài.
+**Số bài tập khác với số ngữ cảnh độc lập.** Số bài tập tùy dạng phù hợp, không ép mọi câu nguồn thành bốn bài tập. Năm bài ưu tiên (`some-any`, `demonstratives`, `few-little`, `articles-the-zero`, `word-order`) có 36–37 nhóm ngữ cảnh/bài; các bài mở rộng khác giữ từ 18 ngữ cảnh trở lên; một ngữ cảnh có thể được luyện bằng điền từ, chọn câu, xếp câu và sửa lỗi. Chúng dùng cùng `variantGroupId`, không xuất hiện chung trong một đề. Không coi 4 dạng của cùng câu là 4 ngữ cảnh mới. Các bài cũ vẫn có 40 câu/bài. Dạng hội thoại, ghép vế và biến đổi câu được thêm có chọn lọc ở các bài phù hợp, không có ở mọi bài.
 
 Bộ chọn đề phân bổ theo bài, điểm kiến thức, dạng bài và độ khó; ưu tiên câu/ngữ cảnh chưa chọn trong tab. Đề kết hợp giữ khoảng 30% bài xếp/biến đổi câu khi đủ dữ liệu. Luyện lại ưu tiên ngữ cảnh khác thuộc điểm kiến thức làm sai; nếu không còn ngữ cảnh mới thì đánh dấu lặp. Không bảo đảm tránh lặp giữa những lần đóng/mở website.
 
@@ -191,7 +191,7 @@ Nguồn mở rộng có `topic`, `level`, `lessons`. Mỗi bài có ID, tiêu đ
 She enjoys [reading] novels.|Cô ấy thích đọc tiểu thuyết.|to read|reads
 ```
 
-Dấu ngoặc vuông đánh dấu đáp án; hai trường cuối là đáp án nhiễu. Generator tạo bốn dạng cùng ngữ cảnh: điền từ, chọn câu đúng, xếp cụm và tìm/sửa lỗi. Hai item đầu của quy tắc làm ví dụ song ngữ. Chỉ sử dụng dấu ngoặc vuông cho đúng một đáp án; dấu `|` là phân cách, không dùng trong nội dung câu. Câu tiếng Anh kết thúc bằng `.`, `?` hoặc `!`.
+Dấu ngoặc vuông đánh dấu đáp án; các trường cuối là đáp án nhiễu. Định dạng chuỗi được giữ cho dữ liệu cũ. Các bài nền tảng dùng item dạng object với `id`, `marked`, `translation`, `distractors`, `contextVi`, `explanation`, `difficulty`, `formats`; có thể thêm `contextGroupId`, `tokens`, `acceptedTokenOrders`. Chỉ tạo các dạng được khai báo trong `formats`, đặc biệt không biến một câu khác nghĩa nhưng đúng ngữ pháp thành bài tìm lỗi. Hai item đầu của quy tắc làm ví dụ song ngữ. Chỉ sử dụng dấu ngoặc vuông cho đúng một đáp án; dấu `|` là phân cách, không dùng trong nội dung câu. Câu tiếng Anh kết thúc bằng `.`, `?` hoặc `!`.
 
 `extras` được viết riêng cho hội thoại, ghép vế và biến đổi câu. Biến đổi dùng `target` với các cụm ngăn bởi ` / `; có câu nguồn, bản dịch, yêu cầu và giải thích. Khi có nhiều cách xếp hợp lệ, khai báo đầy đủ `acceptedOrders` hoặc giữ các thành phần dễ di chuyển trong cùng một cụm. ID mảnh riêng biệt bảo đảm xử lý được từ lặp; bộ chấm chấp nhận việc đổi chỗ hai mảnh có nội dung giống nhau.
 
@@ -206,3 +206,85 @@ Validator kiểm tra schema, ID, tham chiếu quy tắc, kiến thức tiên quy
 Khi biên tập phải kiểm tra câu tự nhiên, bản dịch, quy tắc, đáp án nhiễu và khả năng có nhiều đáp án hợp lệ. Không đưa hai đáp án đều đúng cạnh nhau, như `who/that` trong nhiều mệnh đề xác định hoặc `to V/V-ing` sau like. Các kiểm tra tự động không thay thế thẩm định của giáo viên; bộ nội dung này chưa được giáo viên độc lập thẩm định.
 
 `npm run build` chạy kiểm tra nội dung, toàn bộ tests, TypeScript và Vite. Cloudflare dùng lệnh này sẽ chặn build lỗi. Workflow `.github/workflows/ci.yml` kiểm tra push vào main và pull request bằng Node.js 24. Thay đổi local chỉ lên website sau khi push vào nhánh production và Cloudflare deploy thành công.
+
+
+## Lộ trình TOEIC Listening & Reading
+
+Mở `/toeic`. Có **36 cụm học, 1.257 bài tập, 150 file nghe MP3 tĩnh (khoảng 41 phút), 6 hình minh họa**. Nội dung tự biên soạn, audio tổng hợp; không phải đề ETS hoặc nội dung đã được hiệu chuẩn điểm. Cần tiếp tục thẩm định biên tập độc lập trước khi xem là một khóa luyện thi được kiểm chứng.
+
+| Chặng | Số cụm |
+| --- | --- |
+| Nền tảng → 350 | 8 |
+| 350 → 500 | 8 |
+| 500 → 650 | 8 |
+| 650 → 800 | 6 |
+| 800+ | 6 |
+
+Trang chủ hiển thị bốn chặng chính; chặng 650+ có hai nhánh. Các mốc là mục tiêu tổ chức nội dung, không phải kết luận điểm hiện tại. Không khóa bài, không tài khoản, không backend. Từ vựng mỗi cụm kết hợp từ chuyên dùng tự biên soạn với các mục từ hiện có, có ví dụ. Các liên kết ngữ pháp đưa về bài nền tảng thay vì sao chép lý thuyết.
+
+### Màn hình và cách sử dụng
+
+- `/toeic`: chọn chặng hoặc cách luyện.
+- `/toeic/stages/:stageId`: mục tiêu và danh sách cụm.
+- `/toeic/units/:unitId`: từ vựng, chiến lược, kiến thức nền liên quan, bài luyện và vận dụng.
+- `/toeic/parts/:partId`: luyện theo Part 1–7.
+- `/toeic/practice`: lọc chặng, Part, kỹ năng, nguồn bài và số câu mong muốn.
+- `/toeic/practice?diagnostic=1`: mỗi nhánh lấy một nhóm nghe và một nhóm đọc khác ngữ cảnh, khoảng 30 câu toàn lộ trình. Có thể giới hạn một chặng.
+- `/toeic/review`: kết quả gần nhất trong bộ nhớ; tải lại trang sẽ mất.
+
+**Học và hiểu:** nghe lại, thay đáp án trước khi chấm; giải thích và transcript mở sau khi kiểm tra cả nhóm. **Kiểm tra có thời gian:** audio phát một lần mỗi nhóm, giữ đáp án nhưng chưa hiện lời giải; kết thúc hoặc hết giờ mới xem kết quả. Bộ luyện dài hiện hỗ trợ tới 60 câu theo nhóm nguồn và thời gian gợi ý; chưa cung cấp mô phỏng chuẩn 200 câu với lịch phát Listening và hai phần 45/75 phút.
+
+Bộ gợi ý nơi bắt đầu dùng ngưỡng luyện tập nội bộ 70% trên từng kỹ năng nghe/đọc ở mỗi chặng. Không gợi ý nếu chưa đủ tối thiểu ba câu đã trả lời cho mỗi kỹ năng cần xét; không quy đổi tỷ lệ đúng thành điểm TOEIC. Kết quả tách câu chưa trả lời, tổng hợp theo Part/kỹ năng, dẫn chứng và liên kết ôn thêm. Khi luyện lại một kỹ năng từ kết quả chỉ có một chặng, bộ lọc giữ chặng đó.
+
+Part 1 dùng **hình minh họa dạng vector**, không phải ảnh chụp đề thi. Part 2 và Part 1 giữ nguyên thứ tự A/B/C(/D) của audio, không xáo độc lập như bài đọc; chữ của phương án chỉ mở sau khi chấm. Bài kết hợp audio và bảng sức chứa yêu cầu đối chiếu cả hai nguồn. Audio có các giọng tổng hợp Anh–Mỹ và Anh–Anh, không gọi dịch vụ TTS khi người dùng mở website.
+
+### Chọn bài và tính đa dạng
+
+Mỗi nhóm giữ nguyên đoạn đọc/audio cùng các câu hỏi. Ngân sách 5/10/20/30/60 câu được điều chỉnh để không cắt nhóm. Nhóm ít nhất có thể lớn hơn ngân sách nếu toàn bộ ngân hàng chỉ có nhóm dài hơn. Không lấy nhiều nhóm cùng `contextFamilyId` hoặc `patternFamilies` trong một lượt. Lịch sử ưu tiên nhóm mới chỉ ở bộ nhớ tab.
+
+Số bài tập không đồng nghĩa số tình huống độc lập: các mẫu Part 5 được tái sử dụng giữa các cụm như luyện xoắn ốc; Part 6 có 10 mẫu văn bản theo chặng; một tình huống có thể có bản nghe và bản đọc hoặc nhiều tài liệu. Các mẫu gần nhau chia sẻ họ để không xuất hiện cùng một đề. Trường hợp ngân hàng lọc quá hẹp, lượt luyện có thể ít câu hơn yêu cầu.
+
+### Dữ liệu và công cụ biên soạn
+
+```text
+content/toeic/
+  stages.json
+  manifest.json
+  groups.json
+  units/*.json
+  audio-manifest.json
+  audio-assets.json
+  source/curriculum.json
+  source/sentence-patterns.json
+  source/text-completion.json
+  source/indirect-responses.json
+  source/word-bank.json
+  source/illustrations.json
+public/toeic/audio/*.mp3
+public/toeic/images/*.svg
+src/toeic/                 Schema, lazy loader, chọn nhóm, màn hình và chấm bài
+scripts/generate-toeic.mjs
+scripts/generate-toeic-audio.py
+scripts/validate-toeic.mjs
+```
+
+```sh
+npm run toeic:generate
+npm run toeic:check
+npm run build
+```
+
+Nguồn cụm học có `status` (`draft`, `reviewed`, `ready`) và `version`. Thiếu trạng thái thì mặc định bản nháp; chỉ cụm/nhóm `ready` xuất hiện trong app. `ready` là lựa chọn xuất bản của người biên tập, không phải chứng nhận ngôn ngữ do script tạo. Nguồn có văn bản, các lượt hội thoại, câu hỏi, đáp án, trích dẫn và giải thích; file JSON xuất bản được generator ghi đè. Không chỉnh trực tiếp output rồi chạy generate.
+
+Mỗi câu hỏi có kỹ năng và bằng chứng là trích đoạn có thật trong tài liệu hoặc transcript. Part 6 có đủ bốn câu gắn cùng đoạn; Part 3/4 có ba câu mỗi audio. Giải thích của câu điền cần nêu cấu trúc, còn câu đọc/nghe cần chỉ rõ chi tiết hoặc phép suy luận. Khi sửa nguồn phải xem lại đáp án nhiễu và trường hợp có hơn một cách hiểu.
+
+Tạo lại audio là bước biên soạn riêng, không chạy trong CI/build:
+
+```sh
+python3 -m pip install edge-tts==7.4.1 imageio-ffmpeg==0.8.2
+python3 scripts/generate-toeic-audio.py
+```
+
+Công cụ này cần mạng và thư viện Python, ghi MP3 24 kHz mono cùng checksum và kịch bản tương ứng. App và CI chỉ đọc asset tĩnh, không cần Python hoặc kết nối dịch vụ giọng nói. Chỉ tái tạo clip đổi kịch bản/giọng/tốc độ. Sau khi đổi audio phải commit cả file và metadata; không coi checksum là thay thế việc nghe kiểm tra phát âm.
+
+Validator chặn thiếu asset, audio không khớp kịch bản hoặc checksum, thứ tự lựa chọn nghe sai, dẫn chứng không có trong nguồn, ID trùng, liên kết hỏng và manifest cũ. Tests kiểm tra trạng thái xuất bản, nguyên nhóm, chống trùng họ, diagnostic, timer, lỗi media và luồng màn hình. `npm run build` bao gồm toàn bộ các kiểm tra này.

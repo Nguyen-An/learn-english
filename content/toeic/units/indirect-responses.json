@@ -1,0 +1,1765 @@
+{
+  "unit": {
+    "id": "indirect-responses",
+    "stageId": "precision",
+    "status": "ready",
+    "title": "Câu trả lời gián tiếp",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: câu trả lời gián tiếp.",
+    "order": 31,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Câu trả lời gián tiếp.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "questions-review",
+      "permission-requests",
+      "should-advice"
+    ],
+    "vocabulary": [
+      {
+        "term": "appointment",
+        "meaningVi": "cuộc hẹn",
+        "example": "Your appointment is at ten."
+      },
+      {
+        "term": "reschedule",
+        "meaningVi": "đổi lịch",
+        "example": "Can we reschedule the visit?"
+      },
+      {
+        "term": "enquiry",
+        "meaningVi": "câu hỏi, yêu cầu thông tin",
+        "example": "Send your enquiry to reception."
+      },
+      {
+        "term": "complaint",
+        "meaningVi": "khiếu nại",
+        "example": "We received a complaint about the delay."
+      },
+      {
+        "term": "replacement",
+        "meaningVi": "sản phẩm thay thế",
+        "example": "A replacement will arrive tomorrow."
+      },
+      {
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Keep the receipt for your records."
+      },
+      {
+        "term": "assistance",
+        "meaningVi": "sự trợ giúp",
+        "example": "Ask the desk for assistance."
+      },
+      {
+        "term": "available",
+        "meaningVi": "còn chỗ, sẵn có",
+        "example": "A technician is available on Tuesday."
+      },
+      {
+        "term": "waive",
+        "meaningVi": "miễn một khoản phí",
+        "example": "The company agreed to waive the fee."
+      },
+      {
+        "term": "resolve",
+        "meaningVi": "giải quyết",
+        "example": "The team resolved the booking problem."
+      },
+      {
+        "term": "vegetarian",
+        "meaningVi": "chay, không ăn thịt",
+        "example": "I would like to order a vegetarian meal."
+      },
+      {
+        "term": "vegan",
+        "meaningVi": "thuần chay",
+        "example": "I would like to choose a vegan dessert."
+      },
+      {
+        "term": "allergy",
+        "meaningVi": "dị ứng",
+        "example": "I would like to mention my nut allergy."
+      },
+      {
+        "term": "portion",
+        "meaningVi": "khẩu phần",
+        "example": "I would like to order a smaller portion."
+      },
+      {
+        "term": "takeaway",
+        "meaningVi": "đồ ăn mang đi",
+        "example": "I would like to order a takeaway after work."
+      },
+      {
+        "term": "refill",
+        "meaningVi": "lần rót thêm",
+        "example": "I would like to ask for a free refill."
+      },
+      {
+        "term": "napkin",
+        "meaningVi": "khăn ăn",
+        "example": "I would like to ask for an extra napkin."
+      },
+      {
+        "term": "fork",
+        "meaningVi": "nĩa",
+        "example": "I would like to ask for a clean fork."
+      },
+      {
+        "term": "spoon",
+        "meaningVi": "thìa",
+        "example": "I would like to stir soup with a spoon."
+      },
+      {
+        "term": "chopsticks",
+        "meaningVi": "đũa",
+        "example": "I would like to eat noodles with chopsticks."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "indirect-responses-p5-1",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The commitment made by Orchard Technical Services must be stated _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-1-o0",
+              "text": "unambiguously"
+            },
+            {
+              "id": "indirect-responses-p5-1-o1",
+              "text": "unambiguous"
+            },
+            {
+              "id": "indirect-responses-p5-1-o2",
+              "text": "ambiguity"
+            },
+            {
+              "id": "indirect-responses-p5-1-o3",
+              "text": "ambiguousness"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ: nêu một cách không mơ hồ.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-1-text",
+              "quote": "The commitment made by Orchard Technical Services must be stated _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-2",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The figures from Orchard Technical Services should be interpreted with _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-2-o0",
+              "text": "caution"
+            },
+            {
+              "id": "indirect-responses-p5-2-o1",
+              "text": "cautious"
+            },
+            {
+              "id": "indirect-responses-p5-2-o2",
+              "text": "cautiously"
+            },
+            {
+              "id": "indirect-responses-p5-2-o3",
+              "text": "cautioned"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "With caution là cụm danh từ, nghĩa là thận trọng.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-2-text",
+              "quote": "The figures from Orchard Technical Services should be interpreted with _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-3",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Orchard Technical Services takes _____ over the earlier quotation.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-3-o0",
+              "text": "precedence"
+            },
+            {
+              "id": "indirect-responses-p5-3-o1",
+              "text": "precede"
+            },
+            {
+              "id": "indirect-responses-p5-3-o2",
+              "text": "preceding"
+            },
+            {
+              "id": "indirect-responses-p5-3-o3",
+              "text": "precedently"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-3-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Take precedence over nghĩa là được ưu tiên áp dụng hơn.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-3-text",
+              "quote": "The agreement with Orchard Technical Services takes _____ over the earlier quotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-4",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Orchard Technical Services accepts the amendment _____ that the total cost remains unchanged.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-4-o0",
+              "text": "provided"
+            },
+            {
+              "id": "indirect-responses-p5-4-o1",
+              "text": "despite"
+            },
+            {
+              "id": "indirect-responses-p5-4-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "indirect-responses-p5-4-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện cho việc chấp nhận.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-4-text",
+              "quote": "Orchard Technical Services accepts the amendment _____ that the total cost remains unchanged."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-5",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The discrepancy identified by Orchard Technical Services warrants further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-5-o0",
+              "text": "investigation"
+            },
+            {
+              "id": "indirect-responses-p5-5-o1",
+              "text": "investigate"
+            },
+            {
+              "id": "indirect-responses-p5-5-o2",
+              "text": "investigative"
+            },
+            {
+              "id": "indirect-responses-p5-5-o3",
+              "text": "investigated"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau warrants further cần danh từ investigation.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-5-text",
+              "quote": "The discrepancy identified by Orchard Technical Services warrants further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-6",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The interpretation proposed by Orchard Technical Services is not _____ supported by the data.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-6-o0",
+              "text": "necessarily"
+            },
+            {
+              "id": "indirect-responses-p5-6-o1",
+              "text": "necessary"
+            },
+            {
+              "id": "indirect-responses-p5-6-o2",
+              "text": "necessity"
+            },
+            {
+              "id": "indirect-responses-p5-6-o3",
+              "text": "necessitate"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Not necessarily nghĩa là không nhất thiết; cần trạng từ.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-6-text",
+              "quote": "The interpretation proposed by Orchard Technical Services is not _____ supported by the data."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-7",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The two clauses in the contract from Orchard Technical Services are mutually _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-7-o0",
+              "text": "inconsistent"
+            },
+            {
+              "id": "indirect-responses-p5-7-o1",
+              "text": "inconsistency"
+            },
+            {
+              "id": "indirect-responses-p5-7-o2",
+              "text": "inconsistently"
+            },
+            {
+              "id": "indirect-responses-p5-7-o3",
+              "text": "consist"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau are cần tính từ; mutually inconsistent là mâu thuẫn nhau.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-7-text",
+              "quote": "The two clauses in the contract from Orchard Technical Services are mutually _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-8",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Payment to Orchard Technical Services is _____ upon receipt of the certificate.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-8-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "indirect-responses-p5-8-o1",
+              "text": "condition"
+            },
+            {
+              "id": "indirect-responses-p5-8-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "indirect-responses-p5-8-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon diễn tả phụ thuộc việc nhận chứng nhận.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-8-text",
+              "quote": "Payment to Orchard Technical Services is _____ upon receipt of the certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-9",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The assessment by Orchard Technical Services distinguishes initial expenditure _____ recurring costs.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-9-o0",
+              "text": "from"
+            },
+            {
+              "id": "indirect-responses-p5-9-o1",
+              "text": "with"
+            },
+            {
+              "id": "indirect-responses-p5-9-o2",
+              "text": "to"
+            },
+            {
+              "id": "indirect-responses-p5-9-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-9-o0",
+          "skill": "prepositions",
+          "explanationVi": "Distinguish A from B nghĩa là phân biệt hai khoản.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-9-text",
+              "quote": "The assessment by Orchard Technical Services distinguishes initial expenditure _____ recurring costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-10",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The panel advised Orchard Technical Services to refrain _____ making a permanent commitment.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-10-o0",
+              "text": "from"
+            },
+            {
+              "id": "indirect-responses-p5-10-o1",
+              "text": "to"
+            },
+            {
+              "id": "indirect-responses-p5-10-o2",
+              "text": "at"
+            },
+            {
+              "id": "indirect-responses-p5-10-o3",
+              "text": "with"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-10-o0",
+          "skill": "prepositions",
+          "explanationVi": "Refrain from + V-ing nghĩa là tránh thực hiện hành động.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-10-text",
+              "quote": "The panel advised Orchard Technical Services to refrain _____ making a permanent commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-11",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The schedule issued by Orchard Technical Services remains unchanged, _____ the revised inspection order.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-11-o0",
+              "text": "notwithstanding"
+            },
+            {
+              "id": "indirect-responses-p5-11-o1",
+              "text": "although"
+            },
+            {
+              "id": "indirect-responses-p5-11-o2",
+              "text": "because"
+            },
+            {
+              "id": "indirect-responses-p5-11-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-11-o0",
+          "skill": "cohesion",
+          "explanationVi": "Notwithstanding nhận cụm danh từ, nghĩa là mặc dù.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-11-text",
+              "quote": "The schedule issued by Orchard Technical Services remains unchanged, _____ the revised inspection order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p5-12",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "indirect-responses-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The report from Orchard Technical Services describes the findings as promising rather than _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "indirect-responses-p5-12-o0",
+              "text": "definitive"
+            },
+            {
+              "id": "indirect-responses-p5-12-o1",
+              "text": "definitively"
+            },
+            {
+              "id": "indirect-responses-p5-12-o2",
+              "text": "definition"
+            },
+            {
+              "id": "indirect-responses-p5-12-o3",
+              "text": "define"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Promising và definitive là hai tính từ song song; kết quả tích cực chưa phải kết luận cuối.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p5-12-text",
+              "quote": "The report from Orchard Technical Services describes the findings as promising rather than _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-p6",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-contract-wording",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "indirect-responses-p6-text",
+          "title": "Contract wording review",
+          "body": "The service schedule describes the response time as a target, [[1]] the main agreement calls it a guarantee. That discrepancy must be resolved before signature. The two descriptions imply different levels of [[2]] and are not interchangeable. Reviewers should request [[3]] rather than assume that the more favourable term automatically prevails. [[4]] This will allow both teams to plan on the same basis.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "indirect-responses-p6-q1-o0",
+              "text": "whereas"
+            },
+            {
+              "id": "indirect-responses-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "indirect-responses-p6-q1-o2",
+              "text": "because of"
+            },
+            {
+              "id": "indirect-responses-p6-q1-o3",
+              "text": "regardless"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p6-q1-o0",
+          "skill": "cohesion",
+          "explanationVi": "Whereas nối hai mệnh đề tương phản về cách mô tả cam kết.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p6-text",
+              "quote": "main agreement calls it a guarantee"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "indirect-responses-p6-q2-o0",
+              "text": "commitment"
+            },
+            {
+              "id": "indirect-responses-p6-q2-o1",
+              "text": "commit"
+            },
+            {
+              "id": "indirect-responses-p6-q2-o2",
+              "text": "committed"
+            },
+            {
+              "id": "indirect-responses-p6-q2-o3",
+              "text": "committingly"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau levels of cần danh từ commitment.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p6-text",
+              "quote": "levels of [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "indirect-responses-p6-q3-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "indirect-responses-p6-q3-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "indirect-responses-p6-q3-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "indirect-responses-p6-q3-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "indirect-responses-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Request nhận danh từ clarification trong nghĩa yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p6-text",
+              "quote": "request [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "indirect-responses-p6-q4-o0",
+              "text": "The final documents should use one consistent description of the obligation."
+            },
+            {
+              "id": "indirect-responses-p6-q4-o1",
+              "text": "Each team should rely on a different interpretation."
+            },
+            {
+              "id": "indirect-responses-p6-q4-o2",
+              "text": "The supplier has already refused to provide any service."
+            },
+            {
+              "id": "indirect-responses-p6-q4-o3",
+              "text": "The target should be removed from every internal record immediately."
+            }
+          ],
+          "correctOptionId": "indirect-responses-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Cách mô tả thống nhất giúp hai đội có chung cơ sở lập kế hoạch.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-p6-text",
+              "quote": "on the same basis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-reading",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "indirect-responses-reading-text",
+          "title": "Email: Request for an earlier delivery",
+          "body": "Email: Request for an earlier delivery\nWe understand why the earlier delivery would be helpful. At present, however, the inspection certificate will not be issued until Thursday, and the goods cannot leave our premises without it. If the certificate is issued ahead of schedule, we will notify you immediately. In the meantime, please keep the original unloading appointment rather than releasing that slot for another supplier.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-reading-q1",
+          "prompt": "How does the supplier respond to the request?",
+          "options": [
+            {
+              "id": "indirect-responses-reading-q1-o0",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-reading-q1-o1",
+              "text": "The inspection certificate must be issued"
+            },
+            {
+              "id": "indirect-responses-reading-q1-o2",
+              "text": "The original unloading appointment"
+            },
+            {
+              "id": "indirect-responses-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Người viết giải thích trở ngại thay vì nói thẳng yes/no.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-reading-text",
+              "quote": "will not be issued until Thursday"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-reading-q2",
+          "prompt": "What must happen before dispatch?",
+          "options": [
+            {
+              "id": "indirect-responses-reading-q2-o0",
+              "text": "The inspection certificate must be issued"
+            },
+            {
+              "id": "indirect-responses-reading-q2-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-reading-q2-o2",
+              "text": "The original unloading appointment"
+            },
+            {
+              "id": "indirect-responses-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Giấy kiểm tra là điều kiện xuất hàng.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-reading-text",
+              "quote": "cannot leave our premises without it"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-reading-q3",
+          "prompt": "What should the customer retain?",
+          "options": [
+            {
+              "id": "indirect-responses-reading-q3-o0",
+              "text": "The original unloading appointment"
+            },
+            {
+              "id": "indirect-responses-reading-q3-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-reading-q3-o2",
+              "text": "The inspection certificate must be issued"
+            },
+            {
+              "id": "indirect-responses-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Chưa nên hủy khung giờ nhận hàng cũ.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-reading-text",
+              "quote": "keep the original unloading appointment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-multi",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "indirect-responses-multi-a",
+          "title": "Email: Request for an earlier delivery",
+          "body": "Email: Request for an earlier delivery\nWe understand why the earlier delivery would be helpful. At present, however, the inspection certificate will not be issued until Thursday, and the goods cannot leave our premises without it. If the certificate is issued ahead of schedule, we will notify you immediately. In the meantime, please keep the original unloading appointment rather than releasing that slot for another supplier.",
+          "kind": "email"
+        },
+        {
+          "id": "indirect-responses-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-032. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination32@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "indirect-responses-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-032\nThank you for your enquiry. We will send written confirmation to coordination32@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-032. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-multi-q1",
+          "prompt": "How does the supplier respond to the request?",
+          "options": [
+            {
+              "id": "indirect-responses-multi-q1-o0",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-multi-q1-o1",
+              "text": "coordination32@example.com"
+            },
+            {
+              "id": "indirect-responses-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "indirect-responses-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "indirect-responses-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Người viết giải thích trở ngại thay vì nói thẳng yes/no.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-multi-a",
+              "quote": "will not be issued until Thursday"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "indirect-responses-multi-q2-o0",
+              "text": "coordination32@example.com"
+            },
+            {
+              "id": "indirect-responses-multi-q2-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "indirect-responses-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "indirect-responses-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-multi-b",
+              "quote": "coordination32@example.com"
+            },
+            {
+              "sourceId": "indirect-responses-multi-c",
+              "quote": "coordination32@example.com"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "indirect-responses-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "indirect-responses-multi-q3-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-multi-q3-o2",
+              "text": "coordination32@example.com"
+            },
+            {
+              "id": "indirect-responses-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "indirect-responses-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "indirect-responses-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "indirect-responses-multi-q4-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-multi-q4-o2",
+              "text": "coordination32@example.com"
+            },
+            {
+              "id": "indirect-responses-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "indirect-responses-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "indirect-responses-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "indirect-responses-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "indirect-responses-multi-q5-o1",
+              "text": "An earlier delivery cannot currently be promised"
+            },
+            {
+              "id": "indirect-responses-multi-q5-o2",
+              "text": "coordination32@example.com"
+            },
+            {
+              "id": "indirect-responses-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "indirect-responses-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-dialogue",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/indirect-responses-dialogue.mp3",
+        "transcript": "Speaker 1: Can we approve the new software today?\nSpeaker 2: The security review is still on my desk.\nSpeaker 1: Do you expect to finish it this afternoon?\nSpeaker 2: Only if the vendor answers the encryption questions we sent yesterday. I have not received a reply yet.",
+        "translationVi": "Câu trả lời gián tiếp cho biết chưa đủ điều kiện duyệt. Cần câu trả lời về mã hóa từ nhà cung cấp. Hoàn tất hôm nay còn phụ thuộc phản hồi chưa nhận được.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can we approve the new software today?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "The security review is still on my desk."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Do you expect to finish it this afternoon?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Only if the vendor answers the encryption questions we sent yesterday. I have not received a reply yet."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "indirect-responses-dialogue-q1",
+          "prompt": "What does the second speaker imply about approval?",
+          "options": [
+            {
+              "id": "indirect-responses-dialogue-q1-o0",
+              "text": "A required review is unfinished"
+            },
+            {
+              "id": "indirect-responses-dialogue-q1-o1",
+              "text": "Information from the vendor"
+            },
+            {
+              "id": "indirect-responses-dialogue-q1-o2",
+              "text": "Whether the review can be completed today"
+            },
+            {
+              "id": "indirect-responses-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-dialogue-q1-o0",
+          "skill": "inference",
+          "explanationVi": "Câu trả lời gián tiếp cho biết chưa đủ điều kiện duyệt.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "security review is still on my desk"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-dialogue-q2",
+          "prompt": "What is holding up the review?",
+          "options": [
+            {
+              "id": "indirect-responses-dialogue-q2-o0",
+              "text": "Information from the vendor"
+            },
+            {
+              "id": "indirect-responses-dialogue-q2-o1",
+              "text": "A required review is unfinished"
+            },
+            {
+              "id": "indirect-responses-dialogue-q2-o2",
+              "text": "Whether the review can be completed today"
+            },
+            {
+              "id": "indirect-responses-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Cần câu trả lời về mã hóa từ nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "answers the encryption questions"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-dialogue-q3",
+          "prompt": "What is uncertain?",
+          "options": [
+            {
+              "id": "indirect-responses-dialogue-q3-o0",
+              "text": "Whether the review can be completed today"
+            },
+            {
+              "id": "indirect-responses-dialogue-q3-o1",
+              "text": "A required review is unfinished"
+            },
+            {
+              "id": "indirect-responses-dialogue-q3-o2",
+              "text": "Information from the vendor"
+            },
+            {
+              "id": "indirect-responses-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Hoàn tất hôm nay còn phụ thuộc phản hồi chưa nhận được.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Only if the vendor answers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-response1",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/indirect-responses-response1.mp3",
+        "transcript": "Can we approve the software today? A. I use software every day. B. The software training was interesting. C. The vendor hasn't answered the security questions yet.",
+        "translationVi": "Câu trả lời gián tiếp cho biết chưa đủ điều kiện duyệt.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can we approve the software today? A. I use software every day. B. The software training was interesting. C. The vendor hasn't answered the security questions yet."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "indirect-responses-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "indirect-responses-response1-o1",
+              "text": "I use software every day."
+            },
+            {
+              "id": "indirect-responses-response1-o2",
+              "text": "The software training was interesting."
+            },
+            {
+              "id": "indirect-responses-response1-o0",
+              "text": "The vendor hasn't answered the security questions yet."
+            }
+          ],
+          "correctOptionId": "indirect-responses-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Chưa có thông tin bảo mật nên chưa thể hoàn tất duyệt; câu không chỉ trả lời yes/no.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The vendor hasn't answered the security questions yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-response2",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Câu trả lời gián tiếp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/indirect-responses-response2.mp3",
+        "transcript": "Will the goods leave before Thursday? A. The goods were displayed neatly. B. They cannot be dispatched without the inspection certificate. C. Thursday's meeting is in Room Four.",
+        "translationVi": "Cần câu trả lời về mã hóa từ nhà cung cấp.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Will the goods leave before Thursday? A. The goods were displayed neatly. B. They cannot be dispatched without the inspection certificate. C. Thursday's meeting is in Room Four."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "indirect-responses-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "indirect-responses-response2-o2",
+              "text": "The goods were displayed neatly."
+            },
+            {
+              "id": "indirect-responses-response2-o0",
+              "text": "They cannot be dispatched without the inspection certificate."
+            },
+            {
+              "id": "indirect-responses-response2-o1",
+              "text": "Thursday's meeting is in Room Four."
+            }
+          ],
+          "correctOptionId": "indirect-responses-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Điều kiện xuất hàng là chứng nhận; đây là thông tin phù hợp để trả lời về khả năng giao sớm.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "They cannot be dispatched without the inspection certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-talk",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Câu trả lời gián tiếp · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/indirect-responses-talk.mp3",
+        "transcript": "Attention project managers at Orchard Technical Services. Supplier information needed for approval has not arrived. Do not promise a launch date until the review is complete. Please send outstanding technical answers to the review team. You should do this as soon as the supplier responds. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Do not promise a launch date until the review is complete. Yêu cầu: send outstanding technical answers to the review team. Thời điểm: as soon as the supplier responds.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention project managers at Orchard Technical Services. Supplier information needed for approval has not arrived. Do not promise a launch date until the review is complete. Please send outstanding technical answers to the review team. You should do this as soon as the supplier responds. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "indirect-responses-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "indirect-responses-talk-q1-o0",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-talk-q1-o1",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-talk-q1-o2",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "project managers"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "indirect-responses-talk-q2-o0",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-talk-q2-o1",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-talk-q2-o2",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Do not promise a launch date until the review is complete"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "indirect-responses-talk-q3-o0",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-talk-q3-o1",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-talk-q3-o2",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “send outstanding technical answers to the review team”; mốc thực hiện: as soon as the supplier responds.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "send outstanding technical answers to the review team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect-responses-checkpoint-reading",
+      "unitId": "indirect-responses",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "indirect-responses-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Câu trả lời gián tiếp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "indirect-responses-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention project managers at Orchard Technical Services. Supplier information needed for approval has not arrived. Do not promise a launch date until the review is complete. Please send outstanding technical answers to the review team. You should do this as soon as the supplier responds. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indirect-responses-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "indirect-responses-checkpoint-q1-o0",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q1-o1",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q1-o2",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-checkpoint-text",
+              "quote": "project managers"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "indirect-responses-checkpoint-q2-o0",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q2-o1",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q2-o2",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-checkpoint-text",
+              "quote": "Do not promise a launch date until the review is complete"
+            }
+          ]
+        },
+        {
+          "id": "indirect-responses-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "indirect-responses-checkpoint-q3-o0",
+              "text": "send outstanding technical answers to the review team"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q3-o1",
+              "text": "project managers"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q3-o2",
+              "text": "Do not promise a launch date until the review is complete"
+            },
+            {
+              "id": "indirect-responses-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "indirect-responses-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “send outstanding technical answers to the review team”; mốc thực hiện: as soon as the supplier responds.",
+          "evidence": [
+            {
+              "sourceId": "indirect-responses-checkpoint-text",
+              "quote": "send outstanding technical answers to the review team"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

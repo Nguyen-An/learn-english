@@ -21,15 +21,199 @@
           "pattern": "Is she ...? Does she work ...?",
           "pitfall": "Sau does/did, động từ chính về nguyên mẫu.",
           "items": [
-            "[Are] you ready?|Bạn sẵn sàng chưa?|Do|Does",
-            "[Does] she work on Saturdays?|Cô ấy làm thứ Bảy không?|Is|Do",
-            "[Did] they arrive yesterday?|Hôm qua họ đến không?|Were|Does",
-            "[Is] he at home?|Anh ấy ở nhà không?|Does|Do",
-            "[Do] your parents live nearby?|Bố mẹ bạn sống gần đây không?|Does|Are",
-            "[Was] the train late last night?|Tàu tối qua bị muộn à?|Did|Does",
-            "[Did] he finish the race yesterday?|Hôm qua anh ấy chạy hết cuộc đua không?|Was|Does",
-            "[Is] your sister studying now?|Chị bạn đang học à?|Does|Do",
-            "[Does] this bus stop at the hospital?|Xe này dừng ở bệnh viện không?|Do|Is"
+            {
+              "id": "r1-q1",
+              "marked": "[Are] you ready?",
+              "translation": "Bạn sẵn sàng chưa?",
+              "distractors": [
+                "Do",
+                "Does"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[Does] she work on Saturdays?",
+              "translation": "Cô ấy làm thứ Bảy không?",
+              "distractors": [
+                "Is",
+                "Do"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "she",
+                "work",
+                "on Saturdays"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[Did] they arrive yesterday?",
+              "translation": "Hôm qua họ đến không?",
+              "distractors": [
+                "Were",
+                "Does"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Did”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[Is] he at home?",
+              "translation": "Anh ấy ở nhà không?",
+              "distractors": [
+                "Does",
+                "Do"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[Do] your parents live nearby?",
+              "translation": "Bố mẹ bạn sống gần đây không?",
+              "distractors": [
+                "Does",
+                "Are"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Do”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "your",
+                "parents",
+                "live",
+                "nearby"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[Was] the train late last night?",
+              "translation": "Tàu tối qua bị muộn à?",
+              "distractors": [
+                "Did",
+                "Does"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Was”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Was",
+                "the",
+                "train",
+                "late",
+                "last",
+                "night"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[Did] he finish the race yesterday?",
+              "translation": "Hôm qua anh ấy chạy hết cuộc đua không?",
+              "distractors": [
+                "Was",
+                "Does"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Did”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "he",
+                "finish",
+                "the",
+                "race",
+                "yesterday"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[Is] your sister studying now?",
+              "translation": "Chị bạn đang học à?",
+              "distractors": [
+                "Does",
+                "Do"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "your",
+                "sister",
+                "studying",
+                "now"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "[Does] this bus stop at the hospital?",
+              "translation": "Xe này dừng ở bệnh viện không?",
+              "distractors": [
+                "Do",
+                "Is"
+              ],
+              "difficulty": 1,
+              "explanation": "Đảo be khi câu có be; dùng do/does cho động từ thường hiện tại và did cho quá khứ. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "this",
+                "bus",
+                "stop",
+                "at the hospital"
+              ]
+            }
           ]
         },
         {
@@ -38,15 +222,150 @@
           "pattern": "Yes, she does; No, they aren’t",
           "pitfall": "Không trả lời bằng is cho câu hỏi bắt đầu Does.",
           "items": [
-            "Does she drive? Yes, she [does].|Cô ấy lái xe không? Có.|is|do",
-            "Are they busy? No, they [aren't].|Họ bận không? Không.|don't|isn't",
-            "Did you call? Yes, I [did].|Bạn gọi chưa? Rồi.|do|was",
-            "Is he a doctor? No, he [isn't].|Anh ấy là bác sĩ à? Không.|doesn't|aren't",
-            "Do you like tea? Yes, I [do].|Bạn thích trà không? Có.|am|does",
-            "Were they tired? Yes, they [were].|Họ mệt không? Có.|did|was",
-            "Do they work here? No, they [don't].|Họ làm ở đây không? Không.|aren't|doesn't",
-            "Was she there? Yes, she [was].|Cô ấy đã ở đó à? Đúng.|did|were",
-            "Are you hungry? Yes, I [am].|Bạn đói không? Có.|do|is"
+            {
+              "id": "r2-q1",
+              "marked": "Does she drive? Yes, she [does].",
+              "translation": "Cô ấy lái xe không? Có.",
+              "distractors": [
+                "is",
+                "do"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "Are they busy? No, they [aren't].",
+              "translation": "Họ bận không? Không.",
+              "distractors": [
+                "don't",
+                "isn't"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “aren't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "Did you call? Yes, I [did].",
+              "translation": "Bạn gọi chưa? Rồi.",
+              "distractors": [
+                "do",
+                "was"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “did”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Is he a doctor? No, he [isn't].",
+              "translation": "Anh ấy là bác sĩ à? Không.",
+              "distractors": [
+                "doesn't",
+                "aren't"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “isn't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "Do you like tea? Yes, I [do].",
+              "translation": "Bạn thích trà không? Có.",
+              "distractors": [
+                "am",
+                "does"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “do”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Were they tired? Yes, they [were].",
+              "translation": "Họ mệt không? Có.",
+              "distractors": [
+                "did",
+                "was"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “were”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "Do they work here? No, they [don't].",
+              "translation": "Họ làm ở đây không? Không.",
+              "distractors": [
+                "aren't",
+                "doesn't"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “don't”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Was she there? Yes, she [was].",
+              "translation": "Cô ấy đã ở đó à? Đúng.",
+              "distractors": [
+                "did",
+                "were"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “was”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "Are you hungry? Yes, I [am].",
+              "translation": "Bạn đói không? Có.",
+              "distractors": [
+                "do",
+                "is"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng lại be hoặc trợ động từ của câu hỏi, đổi chủ ngữ sang đại từ phù hợp. Cụm cần dùng là “am”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         }
       ],
@@ -65,7 +384,8 @@
             "Yes, I do.",
             "Yes, I was."
           ],
-          "explanation": "Dùng did trong trả lời ngắn cho câu hỏi quá khứ với did."
+          "explanation": "Dùng did trong trả lời ngắn cho câu hỏi quá khứ với did.",
+          "rule": 1
         },
         {
           "type": "sentence-transform",
@@ -74,7 +394,8 @@
           "translation": "Họ đã thăm sở thú à?",
           "prompt": "Đổi thành câu hỏi Yes/No.",
           "explanation": "Quá khứ đơn dùng did; visited trở về visit.",
-          "punctuation": "?"
+          "punctuation": "?",
+          "rule": 0
         }
       ]
     },
@@ -90,15 +411,150 @@
           "pattern": "Who ...? Where ...? When ...?",
           "pitfall": "Xem câu trả lời để xác định loại thông tin.",
           "items": [
-            "[Where] do you live? In Hanoi.|Bạn sống ở đâu? Ở Hà Nội.|When|Who",
-            "[Who] is your teacher? Ms Lan.|Ai là giáo viên của bạn? Cô Lan.|Where|When",
-            "[When] does the shop open? At nine.|Cửa hàng mở khi nào? Lúc chín giờ.|Who|Where",
-            "[Where] are my glasses? On the desk.|Kính của tôi ở đâu? Trên bàn.|Who|When",
-            "[Who] called you? My brother.|Ai gọi bạn? Anh tôi.|Where|When",
-            "[When] is your birthday? In June.|Sinh nhật bạn khi nào? Tháng Sáu.|Where|Who",
-            "[Where] did you buy this? At the market.|Bạn mua ở đâu? Ở chợ.|Who|When",
-            "[When] does the film start? At eight.|Phim bắt đầu khi nào? Tám giờ.|Where|Who",
-            "[Who] lives upstairs? My uncle.|Ai sống tầng trên? Chú tôi.|Where|When"
+            {
+              "id": "r1-q1",
+              "marked": "[Where] do you live? In Hanoi.",
+              "translation": "Bạn sống ở đâu? Ở Hà Nội.",
+              "distractors": [
+                "When",
+                "Who"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[Who] is your teacher? Ms Lan.",
+              "translation": "Ai là giáo viên của bạn? Cô Lan.",
+              "distractors": [
+                "Where",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[When] does the shop open? At nine.",
+              "translation": "Cửa hàng mở khi nào? Lúc chín giờ.",
+              "distractors": [
+                "Who",
+                "Where"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[Where] are my glasses? On the desk.",
+              "translation": "Kính của tôi ở đâu? Trên bàn.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[Who] called you? My brother.",
+              "translation": "Ai gọi bạn? Anh tôi.",
+              "distractors": [
+                "Where",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[When] is your birthday? In June.",
+              "translation": "Sinh nhật bạn khi nào? Tháng Sáu.",
+              "distractors": [
+                "Where",
+                "Who"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[Where] did you buy this? At the market.",
+              "translation": "Bạn mua ở đâu? Ở chợ.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[When] does the film start? At eight.",
+              "translation": "Phim bắt đầu khi nào? Tám giờ.",
+              "distractors": [
+                "Where",
+                "Who"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q9",
+              "marked": "[Who] lives upstairs? My uncle.",
+              "translation": "Ai sống tầng trên? Chú tôi.",
+              "distractors": [
+                "Where",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         },
         {
@@ -107,15 +563,150 @@
           "pattern": "Why ...? What ...? How ...?",
           "pitfall": "Why thường được trả lời bằng because.",
           "items": [
-            "[Why] are you late? Because the bus broke down.|Vì sao bạn muộn? Vì xe buýt hỏng.|Where|Who",
-            "[What] are you cooking? Soup.|Bạn nấu gì? Súp.|When|Who",
-            "[How] do you get to work? By bike.|Bạn đi làm bằng gì? Xe đạp.|Who|When",
-            "[What] is your favourite colour? Blue.|Màu yêu thích của bạn là gì? Xanh.|Who|Where",
-            "[Why] did she leave? Because she was tired.|Vì sao cô ấy đi? Vì cô ấy mệt.|Where|Who",
-            "[How] are you feeling? Much better.|Bạn thấy thế nào? Khá hơn nhiều.|Who|When",
-            "[Why] are you smiling? Because I passed.|Vì sao bạn cười? Vì tôi đỗ.|Who|Where",
-            "[How] do you spell your name? L-I-N-H.|Tên bạn đánh vần thế nào? L-I-N-H.|Who|When",
-            "[What] is in the box? Some old photos.|Trong hộp có gì? Vài ảnh cũ.|Who|When"
+            {
+              "id": "r2-q1",
+              "marked": "[Why] are you late? Because the bus broke down.",
+              "translation": "Vì sao bạn muộn? Vì xe buýt hỏng.",
+              "distractors": [
+                "Where",
+                "Who"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[What] are you cooking? Soup.",
+              "translation": "Bạn nấu gì? Súp.",
+              "distractors": [
+                "When",
+                "Who"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "[How] do you get to work? By bike.",
+              "translation": "Bạn đi làm bằng gì? Xe đạp.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "[What] is your favourite colour? Blue.",
+              "translation": "Màu yêu thích của bạn là gì? Xanh.",
+              "distractors": [
+                "Who",
+                "Where"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Why] did she leave? Because she was tired.",
+              "translation": "Vì sao cô ấy đi? Vì cô ấy mệt.",
+              "distractors": [
+                "Where",
+                "Who"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[How] are you feeling? Much better.",
+              "translation": "Bạn thấy thế nào? Khá hơn nhiều.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "[Why] are you smiling? Because I passed.",
+              "translation": "Vì sao bạn cười? Vì tôi đỗ.",
+              "distractors": [
+                "Who",
+                "Where"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "[How] do you spell your name? L-I-N-H.",
+              "translation": "Tên bạn đánh vần thế nào? L-I-N-H.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "[What] is in the box? Some old photos.",
+              "translation": "Trong hộp có gì? Vài ảnh cũ.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 2,
+              "explanation": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         }
       ],
@@ -129,7 +720,8 @@
             "At seven o’clock.",
             "At the bus station."
           ],
-          "explanation": "Why cần lý do; hai câu còn lại trả lời thời gian và nơi chốn."
+          "explanation": "Why cần lý do; hai câu còn lại trả lời thời gian và nơi chốn.",
+          "rule": 1
         }
       ]
     },
@@ -145,14 +737,205 @@
           "pattern": "How many + plural noun ...?",
           "pitfall": "Không giữ danh từ số ít sau how many trong cấu trúc này.",
           "items": [
-            "How [many] students are in your class?|Lớp bạn có bao nhiêu học sinh?|much|long",
-            "How many [days] will you stay?|Bạn sẽ ở bao nhiêu ngày?|day|a day",
-            "How [many] tickets do you need?|Bạn cần bao nhiêu vé?|much|old",
-            "How many [people] came to the party?|Có bao nhiêu người đến tiệc?|person|a person",
-            "How [many] languages do you speak?|Bạn nói bao nhiêu ngôn ngữ?|much|far",
-            "How many [bags] are you carrying?|Bạn đang mang bao nhiêu túi?|bag|a bag",
-            "How [many] nights are you staying?|Bạn ở bao nhiêu đêm?|much|old",
-            "How many [children] are in the group?|Nhóm có bao nhiêu trẻ?|child|childs"
+            {
+              "id": "r1-q1",
+              "marked": "How [many] students are in your class?",
+              "translation": "Lớp bạn có bao nhiêu học sinh?",
+              "distractors": [
+                "much",
+                "long"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "students",
+                "are",
+                "in your class"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "How many [days] will you stay?",
+              "translation": "Bạn sẽ ở bao nhiêu ngày?",
+              "distractors": [
+                "day",
+                "a day"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “days”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "days",
+                "will",
+                "you",
+                "stay"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "How [many] tickets do you need?",
+              "translation": "Bạn cần bao nhiêu vé?",
+              "distractors": [
+                "much",
+                "old"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "tickets",
+                "do",
+                "you",
+                "need"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "How many [people] came to the party?",
+              "translation": "Có bao nhiêu người đến tiệc?",
+              "distractors": [
+                "person",
+                "a person"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “people”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "people",
+                "came",
+                "to",
+                "the",
+                "party"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "How [many] languages do you speak?",
+              "translation": "Bạn nói bao nhiêu ngôn ngữ?",
+              "distractors": [
+                "much",
+                "far"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "languages",
+                "do",
+                "you",
+                "speak"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "How many [bags] are you carrying?",
+              "translation": "Bạn đang mang bao nhiêu túi?",
+              "distractors": [
+                "bag",
+                "a bag"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “bags”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "bags",
+                "are",
+                "you",
+                "carrying"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "How [many] nights are you staying?",
+              "translation": "Bạn ở bao nhiêu đêm?",
+              "distractors": [
+                "much",
+                "old"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "nights",
+                "are",
+                "you",
+                "staying"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "How many [children] are in the group?",
+              "translation": "Nhóm có bao nhiêu trẻ?",
+              "distractors": [
+                "child",
+                "childs"
+              ],
+              "difficulty": 1,
+              "explanation": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “children”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "children",
+                "are",
+                "in the group"
+              ]
+            }
           ]
         },
         {
@@ -161,16 +944,252 @@
           "pattern": "How much water ...? How much is ...?",
           "pitfall": "Much không đứng trước danh từ số nhiều đếm được như apples.",
           "items": [
-            "How [much] water do you drink?|Bạn uống bao nhiêu nước?|many|old",
-            "How much [is] this scarf?|Khăn này giá bao nhiêu?|are|do",
-            "How [much] time do we have?|Chúng ta có bao nhiêu thời gian?|many|old",
-            "How much [are] these shoes?|Đôi giày này giá bao nhiêu?|is|does",
-            "How [much] flour is in the recipe?|Công thức cần bao nhiêu bột?|many|far",
-            "How [much] does delivery cost?|Phí giao hàng bao nhiêu?|many|old",
-            "How [much] cheese should I buy?|Tôi nên mua bao nhiêu phô mai?|many|far",
-            "How much [does] this jacket cost?|Áo này giá bao nhiêu?|do|is",
-            "How [much] homework do you have?|Bạn có bao nhiêu bài tập về nhà?|many|old",
-            "How much [are] the return tickets?|Vé khứ hồi giá bao nhiêu?|is|does"
+            {
+              "id": "r2-q1",
+              "marked": "How [much] water do you drink?",
+              "translation": "Bạn uống bao nhiêu nước?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "water",
+                "do",
+                "you",
+                "drink"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "How much [is] this scarf?",
+              "translation": "Khăn này giá bao nhiêu?",
+              "distractors": [
+                "are",
+                "do"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "is",
+                "this",
+                "scarf"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "How [much] time do we have?",
+              "translation": "Chúng ta có bao nhiêu thời gian?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "time",
+                "do",
+                "we",
+                "have"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "How much [are] these shoes?",
+              "translation": "Đôi giày này giá bao nhiêu?",
+              "distractors": [
+                "is",
+                "does"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "are",
+                "these",
+                "shoes"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "How [much] flour is in the recipe?",
+              "translation": "Công thức cần bao nhiêu bột?",
+              "distractors": [
+                "many",
+                "far"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "flour",
+                "is",
+                "in the recipe"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "How [much] does delivery cost?",
+              "translation": "Phí giao hàng bao nhiêu?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "does",
+                "delivery",
+                "cost"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "How [much] cheese should I buy?",
+              "translation": "Tôi nên mua bao nhiêu phô mai?",
+              "distractors": [
+                "many",
+                "far"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "cheese",
+                "should",
+                "I",
+                "buy"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "How much [does] this jacket cost?",
+              "translation": "Áo này giá bao nhiêu?",
+              "distractors": [
+                "do",
+                "is"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "does",
+                "this",
+                "jacket",
+                "cost"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "How [much] homework do you have?",
+              "translation": "Bạn có bao nhiêu bài tập về nhà?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "homework",
+                "do",
+                "you",
+                "have"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "How much [are] the return tickets?",
+              "translation": "Vé khứ hồi giá bao nhiêu?",
+              "distractors": [
+                "is",
+                "does"
+              ],
+              "difficulty": 2,
+              "explanation": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "are",
+                "the",
+                "return",
+                "tickets"
+              ]
+            }
           ]
         }
       ],
@@ -187,7 +1206,8 @@
             "There are five postcards.",
             "They are from Italy."
           ],
-          "explanation": "How much are ... hỏi giá; câu trả lời cần số tiền."
+          "explanation": "How much are ... hỏi giá; câu trả lời cần số tiền.",
+          "rule": 1
         }
       ]
     },
@@ -203,14 +1223,208 @@
           "pattern": "tea or coffee?",
           "pitfall": "And nối hai thứ; or yêu cầu chọn giữa các phương án.",
           "items": [
-            "Would you like tea [or] coffee?|Bạn muốn trà hay cà phê?|because|so",
-            "Is your bag black [or] blue?|Túi bạn đen hay xanh?|because|so",
-            "Do you walk [or] cycle to school?|Bạn đi bộ hay đạp xe đến trường?|because|so",
-            "Shall we meet today [or] tomorrow?|Chúng ta gặp hôm nay hay mai?|because|so",
-            "Are they arriving by bus [or] by train?|Họ đến bằng xe buýt hay tàu?|because|so",
-            "Did you order rice [or] noodles?|Bạn gọi cơm hay mì?|because|so",
-            "Do you want to stay [or] leave?|Bạn muốn ở hay đi?|because|so",
-            "Are these gloves yours [or] mine?|Găng này của bạn hay tôi?|because|so"
+            {
+              "id": "r1-q1",
+              "marked": "Would you like tea [or] coffee?",
+              "translation": "Bạn muốn trà hay cà phê?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Would",
+                "you",
+                "like",
+                "tea",
+                "or",
+                "coffee"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "Is your bag black [or] blue?",
+              "translation": "Túi bạn đen hay xanh?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "your",
+                "bag",
+                "black",
+                "or",
+                "blue"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "Do you walk [or] cycle to school?",
+              "translation": "Bạn đi bộ hay đạp xe đến trường?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "you",
+                "walk",
+                "or",
+                "cycle",
+                "to",
+                "school"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "Shall we meet today [or] tomorrow?",
+              "translation": "Chúng ta gặp hôm nay hay mai?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Shall",
+                "we",
+                "meet",
+                "today or tomorrow"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "Are they arriving by bus [or] by train?",
+              "translation": "Họ đến bằng xe buýt hay tàu?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "they",
+                "arriving",
+                "by",
+                "bus",
+                "or",
+                "by",
+                "train"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "Did you order rice [or] noodles?",
+              "translation": "Bạn gọi cơm hay mì?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "you",
+                "order",
+                "rice",
+                "or",
+                "noodles"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "Do you want to stay [or] leave?",
+              "translation": "Bạn muốn ở hay đi?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "you",
+                "want",
+                "to",
+                "stay",
+                "or",
+                "leave"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "Are these gloves yours [or] mine?",
+              "translation": "Găng này của bạn hay tôi?",
+              "distractors": [
+                "because",
+                "so"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "these",
+                "gloves",
+                "yours",
+                "or",
+                "mine"
+              ]
+            }
           ]
         },
         {
@@ -219,16 +1433,259 @@
           "pattern": "Is it ... or ...? Do you ... or ...?",
           "pitfall": "Không dùng do/does trước tính từ khi cần be.",
           "items": [
-            "[Is] the room large or small?|Phòng lớn hay nhỏ?|Does|Do",
-            "[Do] you prefer summer or winter?|Bạn thích mùa hè hay đông?|Are|Does",
-            "[Does] he study French or Spanish?|Anh ấy học tiếng Pháp hay Tây Ban Nha?|Is|Do",
-            "[Are] the doors open or closed?|Các cửa mở hay đóng?|Do|Does",
-            "[Did] she buy a coat or a jacket yesterday?|Hôm qua cô ấy mua áo khoác dài hay ngắn?|Was|Does",
-            "[Was] the film funny or sad?|Phim đã xem hài hay buồn?|Did|Does",
-            "[Is] your birthday in May or June?|Sinh nhật bạn tháng Năm hay Sáu?|Does|Do",
-            "[Did] they fly or drive last weekend?|Cuối tuần trước họ bay hay lái xe?|Were|Does",
-            "[Does] she prefer cats or dogs?|Cô ấy thích mèo hay chó hơn?|Do|Is",
-            "[Are] you staying here or going home?|Bạn đang ở đây hay về nhà?|Do|Does"
+            {
+              "id": "r2-q1",
+              "marked": "[Is] the room large or small?",
+              "translation": "Phòng lớn hay nhỏ?",
+              "distractors": [
+                "Does",
+                "Do"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "the",
+                "room",
+                "large",
+                "or",
+                "small"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[Do] you prefer summer or winter?",
+              "translation": "Bạn thích mùa hè hay đông?",
+              "distractors": [
+                "Are",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Do”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Do",
+                "you",
+                "prefer",
+                "summer",
+                "or",
+                "winter"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "[Does] he study French or Spanish?",
+              "translation": "Anh ấy học tiếng Pháp hay Tây Ban Nha?",
+              "distractors": [
+                "Is",
+                "Do"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "he",
+                "study",
+                "French",
+                "or",
+                "Spanish"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "[Are] the doors open or closed?",
+              "translation": "Các cửa mở hay đóng?",
+              "distractors": [
+                "Do",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "the",
+                "doors",
+                "open",
+                "or",
+                "closed"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Did] she buy a coat or a jacket yesterday?",
+              "translation": "Hôm qua cô ấy mua áo khoác dài hay ngắn?",
+              "distractors": [
+                "Was",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "she",
+                "buy",
+                "a",
+                "coat",
+                "or",
+                "a",
+                "jacket",
+                "yesterday"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[Was] the film funny or sad?",
+              "translation": "Phim đã xem hài hay buồn?",
+              "distractors": [
+                "Did",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Was”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Was",
+                "the",
+                "film",
+                "funny",
+                "or",
+                "sad"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "[Is] your birthday in May or June?",
+              "translation": "Sinh nhật bạn tháng Năm hay Sáu?",
+              "distractors": [
+                "Does",
+                "Do"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Is",
+                "your",
+                "birthday",
+                "in May or June"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "[Did] they fly or drive last weekend?",
+              "translation": "Cuối tuần trước họ bay hay lái xe?",
+              "distractors": [
+                "Were",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "they",
+                "fly",
+                "or",
+                "drive",
+                "last",
+                "weekend"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "[Does] she prefer cats or dogs?",
+              "translation": "Cô ấy thích mèo hay chó hơn?",
+              "distractors": [
+                "Do",
+                "Is"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "she",
+                "prefer",
+                "cats",
+                "or",
+                "dogs"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "[Are] you staying here or going home?",
+              "translation": "Bạn đang ở đây hay về nhà?",
+              "distractors": [
+                "Do",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "you",
+                "staying",
+                "here",
+                "or",
+                "going",
+                "home"
+              ]
+            }
           ]
         }
       ]
@@ -245,14 +1702,134 @@
           "pattern": "Where? → a place",
           "pitfall": "Không chỉ nhìn thì của động từ để chọn từ hỏi.",
           "items": [
-            "[Where] did you leave the umbrella? In the taxi.|Bạn để ô ở đâu? Trong taxi.|Who|When",
-            "[Why] is the road closed? Because of flooding.|Vì sao đường đóng? Vì ngập.|Who|Where",
-            "[Who] is at the door? The delivery driver.|Ai ở cửa? Người giao hàng.|Where|When",
-            "[How] did you travel? By ferry.|Bạn đi bằng gì? Phà.|Who|When",
-            "[When] is the appointment? Next Monday.|Cuộc hẹn khi nào? Thứ Hai tới.|Who|Where",
-            "[What] did you order? A salad.|Bạn gọi món gì? Sa lát.|Who|When",
-            "[Who] sent the flowers? My parents.|Ai gửi hoa? Bố mẹ tôi.|Where|When",
-            "[Where] can I park? Behind the building.|Tôi đỗ ở đâu? Sau tòa nhà.|Who|When"
+            {
+              "id": "r1-q1",
+              "marked": "[Where] did you leave the umbrella? In the taxi.",
+              "translation": "Bạn để ô ở đâu? Trong taxi.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “Where”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "[Why] is the road closed? Because of flooding.",
+              "translation": "Vì sao đường đóng? Vì ngập.",
+              "distractors": [
+                "Who",
+                "Where"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “Why”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "[Who] is at the door? The delivery driver.",
+              "translation": "Ai ở cửa? Người giao hàng.",
+              "distractors": [
+                "Where",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “Who”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "[How] did you travel? By ferry.",
+              "translation": "Bạn đi bằng gì? Phà.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “How”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "[When] is the appointment? Next Monday.",
+              "translation": "Cuộc hẹn khi nào? Thứ Hai tới.",
+              "distractors": [
+                "Who",
+                "Where"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “When”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "[What] did you order? A salad.",
+              "translation": "Bạn gọi món gì? Sa lát.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “What”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "[Who] sent the flowers? My parents.",
+              "translation": "Ai gửi hoa? Bố mẹ tôi.",
+              "distractors": [
+                "Where",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “Who”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q8",
+              "marked": "[Where] can I park? Behind the building.",
+              "translation": "Tôi đỗ ở đâu? Sau tòa nhà.",
+              "distractors": [
+                "Who",
+                "When"
+              ],
+              "difficulty": 1,
+              "explanation": "Chọn where/when/who/why/how theo ý nghĩa của câu trả lời. Cụm cần dùng là “Where”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         },
         {
@@ -261,16 +1838,250 @@
           "pattern": "Did + S + V? How many + plural noun?",
           "pitfall": "Động từ sau did không dùng quá khứ lần nữa.",
           "items": [
-            "Did you [see] the message?|Bạn thấy tin nhắn chưa?|saw|seen",
-            "[Does] your brother play the piano?|Anh bạn chơi piano không?|Do|Is",
-            "How [many] guests are coming?|Có bao nhiêu khách sẽ đến?|much|old",
-            "How [much] luggage do you have?|Bạn có bao nhiêu hành lý?|many|old",
-            "[Are] the shops closed today?|Hôm nay cửa hàng đóng cửa à?|Do|Does",
-            "[Were] you at the concert last night?|Tối qua bạn ở buổi hòa nhạc à?|Did|Was",
-            "How [much] coffee is left?|Còn bao nhiêu cà phê?|many|old",
-            "Did she [bring] the documents?|Cô ấy mang tài liệu chưa?|brought|brings",
-            "[Does] he know the answer?|Anh ấy biết câu trả lời không?|Do|Is",
-            "How [many] emails arrived today?|Hôm nay có bao nhiêu email đến?|much|old"
+            {
+              "id": "r2-q1",
+              "marked": "Did you [see] the message?",
+              "translation": "Bạn thấy tin nhắn chưa?",
+              "distractors": [
+                "saw",
+                "seen"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “see”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "you",
+                "see",
+                "the",
+                "message"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[Does] your brother play the piano?",
+              "translation": "Anh bạn chơi piano không?",
+              "distractors": [
+                "Do",
+                "Is"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "your",
+                "brother",
+                "play",
+                "the",
+                "piano"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "How [many] guests are coming?",
+              "translation": "Có bao nhiêu khách sẽ đến?",
+              "distractors": [
+                "much",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "guests",
+                "are",
+                "coming"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "How [much] luggage do you have?",
+              "translation": "Bạn có bao nhiêu hành lý?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "luggage",
+                "do",
+                "you",
+                "have"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Are] the shops closed today?",
+              "translation": "Hôm nay cửa hàng đóng cửa à?",
+              "distractors": [
+                "Do",
+                "Does"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “Are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Are",
+                "the",
+                "shops",
+                "closed",
+                "today"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[Were] you at the concert last night?",
+              "translation": "Tối qua bạn ở buổi hòa nhạc à?",
+              "distractors": [
+                "Did",
+                "Was"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “Were”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Were",
+                "you",
+                "at",
+                "the",
+                "concert",
+                "last",
+                "night"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "How [much] coffee is left?",
+              "translation": "Còn bao nhiêu cà phê?",
+              "distractors": [
+                "many",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “much”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "much",
+                "coffee",
+                "is",
+                "left"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Did she [bring] the documents?",
+              "translation": "Cô ấy mang tài liệu chưa?",
+              "distractors": [
+                "brought",
+                "brings"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “bring”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Did",
+                "she",
+                "bring",
+                "the",
+                "documents"
+              ]
+            },
+            {
+              "id": "r2-q9",
+              "marked": "[Does] he know the answer?",
+              "translation": "Anh ấy biết câu trả lời không?",
+              "distractors": [
+                "Do",
+                "Is"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “Does”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Does",
+                "he",
+                "know",
+                "the",
+                "answer"
+              ]
+            },
+            {
+              "id": "r2-q10",
+              "marked": "How [many] emails arrived today?",
+              "translation": "Hôm nay có bao nhiêu email đến?",
+              "distractors": [
+                "much",
+                "old"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng be/do/does/did theo cấu trúc; many với số nhiều và much với không đếm được. Cụm cần dùng là “many”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "How",
+                "many",
+                "emails",
+                "arrived",
+                "today"
+              ]
+            }
           ]
         }
       ],

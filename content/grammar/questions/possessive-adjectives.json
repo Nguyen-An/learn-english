@@ -6,7 +6,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-d077ee10ee43b205",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "multiple-choice",
     "prompt": "I keep _____ keys here.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-d077ee10ee43b205",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi để chìa khóa của tôi ở đây.",
     "options": [
@@ -60,29 +60,39 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-d077ee10ee43b205",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi để chìa khóa của tôi ở đây.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q1-t0",
-        "text": "I keep"
+        "text": "I"
       },
       {
         "id": "possessive-adjectives-r1-q1-t1",
-        "text": "my"
+        "text": "keep"
       },
       {
         "id": "possessive-adjectives-r1-q1-t2",
-        "text": "keys here"
+        "text": "my"
+      },
+      {
+        "id": "possessive-adjectives-r1-q1-t3",
+        "text": "keys"
+      },
+      {
+        "id": "possessive-adjectives-r1-q1-t4",
+        "text": "here"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-adjectives-r1-q1-t0",
         "possessive-adjectives-r1-q1-t1",
-        "possessive-adjectives-r1-q1-t2"
+        "possessive-adjectives-r1-q1-t2",
+        "possessive-adjectives-r1-q1-t3",
+        "possessive-adjectives-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-d077ee10ee43b205",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I keep mine keys here.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-ed1e0ff316c47bed",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “your”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “your”.",
     "type": "multiple-choice",
     "prompt": "You can leave _____ bag here.",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-ed1e0ff316c47bed",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “your”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “your”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn có thể để túi của bạn ở đây.",
     "options": [
@@ -189,30 +199,45 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-ed1e0ff316c47bed",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “your”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “your”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn có thể để túi của bạn ở đây.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q2-t0",
-        "text": "You can leave"
+        "text": "You"
       },
       {
         "id": "possessive-adjectives-r1-q2-t1",
-        "text": "your"
+        "text": "can"
       },
       {
         "id": "possessive-adjectives-r1-q2-t2",
-        "text": "bag here"
+        "text": "leave"
+      },
+      {
+        "id": "possessive-adjectives-r1-q2-t3",
+        "text": "your"
+      },
+      {
+        "id": "possessive-adjectives-r1-q2-t4",
+        "text": "bag"
+      },
+      {
+        "id": "possessive-adjectives-r1-q2-t5",
+        "text": "here"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-adjectives-r1-q2-t0",
         "possessive-adjectives-r1-q2-t1",
-        "possessive-adjectives-r1-q2-t2"
+        "possessive-adjectives-r1-q2-t2",
+        "possessive-adjectives-r1-q2-t3",
+        "possessive-adjectives-r1-q2-t4",
+        "possessive-adjectives-r1-q2-t5"
       ]
     ],
     "punctuation": "."
@@ -223,8 +248,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-ed1e0ff316c47bed",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “your”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “your”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: You can leave yours bag here.",
     "segments": [
@@ -265,8 +290,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-3906e904c70f8fb2",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "multiple-choice",
     "prompt": "We love _____ hometown.",
     "options": [
@@ -292,8 +317,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-3906e904c70f8fb2",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi yêu quê hương của mình.",
     "options": [
@@ -314,47 +339,13 @@
     "completedSentence": "We love our hometown."
   },
   {
-    "id": "possessive-adjectives-r1-q3-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r1",
-    "ruleId": "possessive-adjectives-r1",
-    "variantGroupId": "context-3906e904c70f8fb2",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi yêu quê hương của mình.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r1-q3-t0",
-        "text": "We love"
-      },
-      {
-        "id": "possessive-adjectives-r1-q3-t1",
-        "text": "our"
-      },
-      {
-        "id": "possessive-adjectives-r1-q3-t2",
-        "text": "hometown"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r1-q3-t0",
-        "possessive-adjectives-r1-q3-t1",
-        "possessive-adjectives-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r1-q3-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-3906e904c70f8fb2",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We love ours hometown.",
     "segments": [
@@ -396,7 +387,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-47bef821e471cf6c",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "multiple-choice",
     "prompt": "They sold _____ car.",
     "options": [
@@ -423,7 +414,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-47bef821e471cf6c",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ bán xe của họ.",
     "options": [
@@ -444,47 +435,13 @@
     "completedSentence": "They sold their car."
   },
   {
-    "id": "possessive-adjectives-r1-q4-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r1",
-    "ruleId": "possessive-adjectives-r1",
-    "variantGroupId": "context-47bef821e471cf6c",
-    "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Họ bán xe của họ.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r1-q4-t0",
-        "text": "They sold"
-      },
-      {
-        "id": "possessive-adjectives-r1-q4-t1",
-        "text": "their"
-      },
-      {
-        "id": "possessive-adjectives-r1-q4-t2",
-        "text": "car"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r1-q4-t0",
-        "possessive-adjectives-r1-q4-t1",
-        "possessive-adjectives-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r1-q4-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-47bef821e471cf6c",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: They sold theirs car.",
     "segments": [
@@ -525,8 +482,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-79e8a8628a9a7b1c",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "multiple-choice",
     "prompt": "She forgot _____ umbrella.",
     "options": [
@@ -552,8 +509,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-79e8a8628a9a7b1c",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy quên ô của mình.",
     "options": [
@@ -574,47 +531,13 @@
     "completedSentence": "She forgot her umbrella."
   },
   {
-    "id": "possessive-adjectives-r1-q5-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r1",
-    "ruleId": "possessive-adjectives-r1",
-    "variantGroupId": "context-79e8a8628a9a7b1c",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy quên ô của mình.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r1-q5-t0",
-        "text": "She forgot"
-      },
-      {
-        "id": "possessive-adjectives-r1-q5-t1",
-        "text": "her"
-      },
-      {
-        "id": "possessive-adjectives-r1-q5-t2",
-        "text": "umbrella"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r1-q5-t0",
-        "possessive-adjectives-r1-q5-t1",
-        "possessive-adjectives-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r1-q5-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-79e8a8628a9a7b1c",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She forgot hers umbrella.",
     "segments": [
@@ -655,8 +578,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-13fe5fcfece95fb8",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "multiple-choice",
     "prompt": "He lost _____ ticket.",
     "options": [
@@ -682,8 +605,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-13fe5fcfece95fb8",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy mất vé của mình.",
     "options": [
@@ -704,47 +627,13 @@
     "completedSentence": "He lost his ticket."
   },
   {
-    "id": "possessive-adjectives-r1-q6-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r1",
-    "ruleId": "possessive-adjectives-r1",
-    "variantGroupId": "context-13fe5fcfece95fb8",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy mất vé của mình.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r1-q6-t0",
-        "text": "He lost"
-      },
-      {
-        "id": "possessive-adjectives-r1-q6-t1",
-        "text": "his"
-      },
-      {
-        "id": "possessive-adjectives-r1-q6-t2",
-        "text": "ticket"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r1-q6-t0",
-        "possessive-adjectives-r1-q6-t1",
-        "possessive-adjectives-r1-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r1-q6-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-13fe5fcfece95fb8",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He lost him ticket.",
     "segments": [
@@ -786,7 +675,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-6a2e5b9cacd88737",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "multiple-choice",
     "prompt": "He is proud of _____ daughter.",
     "options": [
@@ -813,7 +702,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-6a2e5b9cacd88737",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy tự hào về con gái mình.",
     "options": [
@@ -840,21 +729,33 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-6a2e5b9cacd88737",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy tự hào về con gái mình.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q7-t0",
-        "text": "He is proud of"
+        "text": "He"
       },
       {
         "id": "possessive-adjectives-r1-q7-t1",
-        "text": "his"
+        "text": "is"
       },
       {
         "id": "possessive-adjectives-r1-q7-t2",
+        "text": "proud"
+      },
+      {
+        "id": "possessive-adjectives-r1-q7-t3",
+        "text": "of"
+      },
+      {
+        "id": "possessive-adjectives-r1-q7-t4",
+        "text": "his"
+      },
+      {
+        "id": "possessive-adjectives-r1-q7-t5",
         "text": "daughter"
       }
     ],
@@ -862,7 +763,10 @@
       [
         "possessive-adjectives-r1-q7-t0",
         "possessive-adjectives-r1-q7-t1",
-        "possessive-adjectives-r1-q7-t2"
+        "possessive-adjectives-r1-q7-t2",
+        "possessive-adjectives-r1-q7-t3",
+        "possessive-adjectives-r1-q7-t4",
+        "possessive-adjectives-r1-q7-t5"
       ]
     ],
     "punctuation": "."
@@ -874,7 +778,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-6a2e5b9cacd88737",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “his”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “his”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He is proud of him daughter.",
     "segments": [
@@ -915,8 +819,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-22d6e4d82e86cc4a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "multiple-choice",
     "prompt": "We invited _____ cousins.",
     "options": [
@@ -942,8 +846,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-22d6e4d82e86cc4a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi mời anh em họ.",
     "options": [
@@ -964,47 +868,13 @@
     "completedSentence": "We invited our cousins."
   },
   {
-    "id": "possessive-adjectives-r1-q8-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r1",
-    "ruleId": "possessive-adjectives-r1",
-    "variantGroupId": "context-22d6e4d82e86cc4a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi mời anh em họ.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r1-q8-t0",
-        "text": "We invited"
-      },
-      {
-        "id": "possessive-adjectives-r1-q8-t1",
-        "text": "our"
-      },
-      {
-        "id": "possessive-adjectives-r1-q8-t2",
-        "text": "cousins"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r1-q8-t0",
-        "possessive-adjectives-r1-q8-t1",
-        "possessive-adjectives-r1-q8-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r1-q8-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-22d6e4d82e86cc4a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “our”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “our”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We invited ours cousins.",
     "segments": [
@@ -1045,8 +915,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-b90d82947660e07f",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "multiple-choice",
     "prompt": "I left _____ shoes by the door.",
     "options": [
@@ -1072,8 +942,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-b90d82947660e07f",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi để giày của mình cạnh cửa.",
     "options": [
@@ -1099,30 +969,50 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-b90d82947660e07f",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi để giày của mình cạnh cửa.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q9-t0",
-        "text": "I left"
+        "text": "I"
       },
       {
         "id": "possessive-adjectives-r1-q9-t1",
-        "text": "my"
+        "text": "left"
       },
       {
         "id": "possessive-adjectives-r1-q9-t2",
-        "text": "shoes by the door"
+        "text": "my"
+      },
+      {
+        "id": "possessive-adjectives-r1-q9-t3",
+        "text": "shoes"
+      },
+      {
+        "id": "possessive-adjectives-r1-q9-t4",
+        "text": "by"
+      },
+      {
+        "id": "possessive-adjectives-r1-q9-t5",
+        "text": "the"
+      },
+      {
+        "id": "possessive-adjectives-r1-q9-t6",
+        "text": "door"
       }
     ],
     "acceptedOrders": [
       [
         "possessive-adjectives-r1-q9-t0",
         "possessive-adjectives-r1-q9-t1",
-        "possessive-adjectives-r1-q9-t2"
+        "possessive-adjectives-r1-q9-t2",
+        "possessive-adjectives-r1-q9-t3",
+        "possessive-adjectives-r1-q9-t4",
+        "possessive-adjectives-r1-q9-t5",
+        "possessive-adjectives-r1-q9-t6"
       ]
     ],
     "punctuation": "."
@@ -1133,8 +1023,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-b90d82947660e07f",
-    "difficulty": 3,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “my”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “my”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I left mine shoes by the door.",
     "segments": [
@@ -1176,7 +1066,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-c1dc26286d926b80",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "multiple-choice",
     "prompt": "She is visiting _____ grandparents.",
     "options": [
@@ -1203,7 +1093,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-c1dc26286d926b80",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy đang thăm ông bà mình.",
     "options": [
@@ -1230,21 +1120,29 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-c1dc26286d926b80",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy đang thăm ông bà mình.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q10-t0",
-        "text": "She is visiting"
+        "text": "She"
       },
       {
         "id": "possessive-adjectives-r1-q10-t1",
-        "text": "her"
+        "text": "is"
       },
       {
         "id": "possessive-adjectives-r1-q10-t2",
+        "text": "visiting"
+      },
+      {
+        "id": "possessive-adjectives-r1-q10-t3",
+        "text": "her"
+      },
+      {
+        "id": "possessive-adjectives-r1-q10-t4",
         "text": "grandparents"
       }
     ],
@@ -1252,7 +1150,9 @@
       [
         "possessive-adjectives-r1-q10-t0",
         "possessive-adjectives-r1-q10-t1",
-        "possessive-adjectives-r1-q10-t2"
+        "possessive-adjectives-r1-q10-t2",
+        "possessive-adjectives-r1-q10-t3",
+        "possessive-adjectives-r1-q10-t4"
       ]
     ],
     "punctuation": "."
@@ -1264,7 +1164,7 @@
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-c1dc26286d926b80",
     "difficulty": 1,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “her”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “her”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She is visiting hers grandparents.",
     "segments": [
@@ -1305,8 +1205,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-8759cbdcfba16e1a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "multiple-choice",
     "prompt": "They are doing _____ best.",
     "options": [
@@ -1332,8 +1232,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-8759cbdcfba16e1a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ đang cố hết sức.",
     "options": [
@@ -1359,22 +1259,30 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-8759cbdcfba16e1a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ đang cố hết sức.",
     "tokens": [
       {
         "id": "possessive-adjectives-r1-q11-t0",
-        "text": "They are doing"
+        "text": "They"
       },
       {
         "id": "possessive-adjectives-r1-q11-t1",
-        "text": "their"
+        "text": "are"
       },
       {
         "id": "possessive-adjectives-r1-q11-t2",
+        "text": "doing"
+      },
+      {
+        "id": "possessive-adjectives-r1-q11-t3",
+        "text": "their"
+      },
+      {
+        "id": "possessive-adjectives-r1-q11-t4",
         "text": "best"
       }
     ],
@@ -1382,7 +1290,9 @@
       [
         "possessive-adjectives-r1-q11-t0",
         "possessive-adjectives-r1-q11-t1",
-        "possessive-adjectives-r1-q11-t2"
+        "possessive-adjectives-r1-q11-t2",
+        "possessive-adjectives-r1-q11-t3",
+        "possessive-adjectives-r1-q11-t4"
       ]
     ],
     "punctuation": "."
@@ -1393,8 +1303,8 @@
     "skillId": "possessive-adjectives-r1",
     "ruleId": "possessive-adjectives-r1",
     "variantGroupId": "context-8759cbdcfba16e1a",
-    "difficulty": 2,
-    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Trong câu này dùng “their”. Không dùng mine hoặc yours ngay trước danh từ.",
+    "difficulty": 1,
+    "explanationVi": "Tính từ sở hữu đứng trước danh từ để nói người hoặc vật có liên quan. Cụm cần dùng là “their”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: They are doing theirs best.",
     "segments": [
@@ -1435,8 +1345,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-1b279b9204b11884",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "multiple-choice",
     "prompt": "The dog is wagging _____ tail.",
     "options": [
@@ -1462,8 +1372,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-1b279b9204b11884",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Con chó đang vẫy đuôi.",
     "options": [
@@ -1489,22 +1399,34 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-1b279b9204b11884",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Con chó đang vẫy đuôi.",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q1-t0",
-        "text": "The dog is wagging"
+        "text": "The"
       },
       {
         "id": "possessive-adjectives-r2-q1-t1",
-        "text": "its"
+        "text": "dog"
       },
       {
         "id": "possessive-adjectives-r2-q1-t2",
+        "text": "is"
+      },
+      {
+        "id": "possessive-adjectives-r2-q1-t3",
+        "text": "wagging"
+      },
+      {
+        "id": "possessive-adjectives-r2-q1-t4",
+        "text": "its"
+      },
+      {
+        "id": "possessive-adjectives-r2-q1-t5",
         "text": "tail"
       }
     ],
@@ -1512,7 +1434,10 @@
       [
         "possessive-adjectives-r2-q1-t0",
         "possessive-adjectives-r2-q1-t1",
-        "possessive-adjectives-r2-q1-t2"
+        "possessive-adjectives-r2-q1-t2",
+        "possessive-adjectives-r2-q1-t3",
+        "possessive-adjectives-r2-q1-t4",
+        "possessive-adjectives-r2-q1-t5"
       ]
     ],
     "punctuation": "."
@@ -1523,8 +1448,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-1b279b9204b11884",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The dog is wagging it's tail.",
     "segments": [
@@ -1566,7 +1491,7 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-d6a2c5ae1f8053a6",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “her”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “her”.",
     "type": "multiple-choice",
     "prompt": "My sister is washing _____ car.",
     "options": [
@@ -1593,7 +1518,7 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-d6a2c5ae1f8053a6",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “her”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “her”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chị tôi đang rửa xe của chị.",
     "options": [
@@ -1620,21 +1545,33 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-d6a2c5ae1f8053a6",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “her”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “her”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chị tôi đang rửa xe của chị.",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q2-t0",
-        "text": "My sister is washing"
+        "text": "My"
       },
       {
         "id": "possessive-adjectives-r2-q2-t1",
-        "text": "her"
+        "text": "sister"
       },
       {
         "id": "possessive-adjectives-r2-q2-t2",
+        "text": "is"
+      },
+      {
+        "id": "possessive-adjectives-r2-q2-t3",
+        "text": "washing"
+      },
+      {
+        "id": "possessive-adjectives-r2-q2-t4",
+        "text": "her"
+      },
+      {
+        "id": "possessive-adjectives-r2-q2-t5",
         "text": "car"
       }
     ],
@@ -1642,7 +1579,10 @@
       [
         "possessive-adjectives-r2-q2-t0",
         "possessive-adjectives-r2-q2-t1",
-        "possessive-adjectives-r2-q2-t2"
+        "possessive-adjectives-r2-q2-t2",
+        "possessive-adjectives-r2-q2-t3",
+        "possessive-adjectives-r2-q2-t4",
+        "possessive-adjectives-r2-q2-t5"
       ]
     ],
     "punctuation": "."
@@ -1654,7 +1594,7 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-d6a2c5ae1f8053a6",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “her”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “her”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My sister is washing she car.",
     "segments": [
@@ -1695,8 +1635,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b016420146f74780",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “their”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “their”.",
     "type": "multiple-choice",
     "prompt": "My parents are painting _____ kitchen.",
     "options": [
@@ -1722,8 +1662,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b016420146f74780",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “their”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “their”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bố mẹ tôi đang sơn bếp của họ.",
     "options": [
@@ -1749,22 +1689,34 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b016420146f74780",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “their”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “their”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bố mẹ tôi đang sơn bếp của họ.",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q3-t0",
-        "text": "My parents are painting"
+        "text": "My"
       },
       {
         "id": "possessive-adjectives-r2-q3-t1",
-        "text": "their"
+        "text": "parents"
       },
       {
         "id": "possessive-adjectives-r2-q3-t2",
+        "text": "are"
+      },
+      {
+        "id": "possessive-adjectives-r2-q3-t3",
+        "text": "painting"
+      },
+      {
+        "id": "possessive-adjectives-r2-q3-t4",
+        "text": "their"
+      },
+      {
+        "id": "possessive-adjectives-r2-q3-t5",
         "text": "kitchen"
       }
     ],
@@ -1772,7 +1724,10 @@
       [
         "possessive-adjectives-r2-q3-t0",
         "possessive-adjectives-r2-q3-t1",
-        "possessive-adjectives-r2-q3-t2"
+        "possessive-adjectives-r2-q3-t2",
+        "possessive-adjectives-r2-q3-t3",
+        "possessive-adjectives-r2-q3-t4",
+        "possessive-adjectives-r2-q3-t5"
       ]
     ],
     "punctuation": "."
@@ -1783,8 +1738,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b016420146f74780",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “their”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “their”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My parents are painting them kitchen.",
     "segments": [
@@ -1825,8 +1780,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-81589cbadb8b9fca",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “his”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “his”.",
     "type": "multiple-choice",
     "prompt": "My brother called _____ friends.",
     "options": [
@@ -1852,8 +1807,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-81589cbadb8b9fca",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “his”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “his”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh tôi gọi cho bạn của anh ấy.",
     "options": [
@@ -1879,22 +1834,30 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-81589cbadb8b9fca",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “his”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “his”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh tôi gọi cho bạn của anh ấy.",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q4-t0",
-        "text": "My brother called"
+        "text": "My"
       },
       {
         "id": "possessive-adjectives-r2-q4-t1",
-        "text": "his"
+        "text": "brother"
       },
       {
         "id": "possessive-adjectives-r2-q4-t2",
+        "text": "called"
+      },
+      {
+        "id": "possessive-adjectives-r2-q4-t3",
+        "text": "his"
+      },
+      {
+        "id": "possessive-adjectives-r2-q4-t4",
         "text": "friends"
       }
     ],
@@ -1902,7 +1865,9 @@
       [
         "possessive-adjectives-r2-q4-t0",
         "possessive-adjectives-r2-q4-t1",
-        "possessive-adjectives-r2-q4-t2"
+        "possessive-adjectives-r2-q4-t2",
+        "possessive-adjectives-r2-q4-t3",
+        "possessive-adjectives-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1913,8 +1878,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-81589cbadb8b9fca",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “his”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “his”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My brother called he friends.",
     "segments": [
@@ -1956,7 +1921,7 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-cb11cbc210d9fe98",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “our”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “our”.",
     "type": "multiple-choice",
     "prompt": "We finished _____ homework.",
     "options": [
@@ -1983,7 +1948,7 @@
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-cb11cbc210d9fe98",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “our”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “our”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi hoàn thành bài tập của mình.",
     "options": [
@@ -2004,47 +1969,13 @@
     "completedSentence": "We finished our homework."
   },
   {
-    "id": "possessive-adjectives-r2-q5-order",
-    "lessonId": "possessive-adjectives",
-    "skillId": "possessive-adjectives-r2",
-    "ruleId": "possessive-adjectives-r2",
-    "variantGroupId": "context-cb11cbc210d9fe98",
-    "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “our”. Its chỉ sở hữu; it’s là it is hoặc it has.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi hoàn thành bài tập của mình.",
-    "tokens": [
-      {
-        "id": "possessive-adjectives-r2-q5-t0",
-        "text": "We finished"
-      },
-      {
-        "id": "possessive-adjectives-r2-q5-t1",
-        "text": "our"
-      },
-      {
-        "id": "possessive-adjectives-r2-q5-t2",
-        "text": "homework"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "possessive-adjectives-r2-q5-t0",
-        "possessive-adjectives-r2-q5-t1",
-        "possessive-adjectives-r2-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "possessive-adjectives-r2-q5-error",
     "lessonId": "possessive-adjectives",
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-cb11cbc210d9fe98",
     "difficulty": 2,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “our”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “our”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We finished us homework.",
     "segments": [
@@ -2085,8 +2016,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b66664d6b4d4bf78",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “your”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “your”.",
     "type": "multiple-choice",
     "prompt": "Did you bring _____ glasses?",
     "options": [
@@ -2112,8 +2043,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b66664d6b4d4bf78",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “your”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “your”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn có mang kính của bạn không?",
     "options": [
@@ -2139,22 +2070,30 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b66664d6b4d4bf78",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “your”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “your”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn có mang kính của bạn không?",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q6-t0",
-        "text": "Did you bring"
+        "text": "Did"
       },
       {
         "id": "possessive-adjectives-r2-q6-t1",
-        "text": "your"
+        "text": "you"
       },
       {
         "id": "possessive-adjectives-r2-q6-t2",
+        "text": "bring"
+      },
+      {
+        "id": "possessive-adjectives-r2-q6-t3",
+        "text": "your"
+      },
+      {
+        "id": "possessive-adjectives-r2-q6-t4",
         "text": "glasses"
       }
     ],
@@ -2162,7 +2101,9 @@
       [
         "possessive-adjectives-r2-q6-t0",
         "possessive-adjectives-r2-q6-t1",
-        "possessive-adjectives-r2-q6-t2"
+        "possessive-adjectives-r2-q6-t2",
+        "possessive-adjectives-r2-q6-t3",
+        "possessive-adjectives-r2-q6-t4"
       ]
     ],
     "punctuation": "?"
@@ -2173,8 +2114,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-b66664d6b4d4bf78",
-    "difficulty": 3,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “your”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “your”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Did you bring yours glasses?",
     "segments": [
@@ -2215,8 +2156,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-5ae7339ea5006e40",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "multiple-choice",
     "prompt": "The bird spread _____ wings.",
     "options": [
@@ -2242,8 +2183,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-5ae7339ea5006e40",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chim dang cánh.",
     "options": [
@@ -2269,22 +2210,30 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-5ae7339ea5006e40",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chim dang cánh.",
     "tokens": [
       {
         "id": "possessive-adjectives-r2-q7-t0",
-        "text": "The bird spread"
+        "text": "The"
       },
       {
         "id": "possessive-adjectives-r2-q7-t1",
-        "text": "its"
+        "text": "bird"
       },
       {
         "id": "possessive-adjectives-r2-q7-t2",
+        "text": "spread"
+      },
+      {
+        "id": "possessive-adjectives-r2-q7-t3",
+        "text": "its"
+      },
+      {
+        "id": "possessive-adjectives-r2-q7-t4",
         "text": "wings"
       }
     ],
@@ -2292,7 +2241,9 @@
       [
         "possessive-adjectives-r2-q7-t0",
         "possessive-adjectives-r2-q7-t1",
-        "possessive-adjectives-r2-q7-t2"
+        "possessive-adjectives-r2-q7-t2",
+        "possessive-adjectives-r2-q7-t3",
+        "possessive-adjectives-r2-q7-t4"
       ]
     ],
     "punctuation": "."
@@ -2303,8 +2254,8 @@
     "skillId": "possessive-adjectives-r2",
     "ruleId": "possessive-adjectives-r2",
     "variantGroupId": "context-5ae7339ea5006e40",
-    "difficulty": 1,
-    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Trong câu này dùng “its”. Its chỉ sở hữu; it’s là it is hoặc it has.",
+    "difficulty": 2,
+    "explanationVi": "Chọn sở hữu theo người có đồ vật, không theo giới tính hoặc số lượng của đồ vật. Cụm cần dùng là “its”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The bird spread it's wings.",
     "segments": [

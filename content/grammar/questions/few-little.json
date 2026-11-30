@@ -5,8 +5,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-893c882e02e05b23",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "We have _____ eggs left.",
     "options": [
@@ -16,11 +17,15 @@
       },
       {
         "id": "few-little-r1-q1-o1",
-        "text": "a little"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q1-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r1-q1-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r1-q1-o0",
@@ -32,8 +37,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-893c882e02e05b23",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi còn vài quả trứng.",
     "options": [
@@ -43,90 +49,18 @@
       },
       {
         "id": "few-little-r1-q1-s1",
-        "text": "We have a little eggs left."
+        "text": "We have few eggs left."
       },
       {
         "id": "few-little-r1-q1-s2",
-        "text": "We have much eggs left."
+        "text": "We have little eggs left."
+      },
+      {
+        "id": "few-little-r1-q1-s3",
+        "text": "We have a little eggs left."
       }
     ],
     "correctOptionId": "few-little-r1-q1-s0",
-    "completedSentence": "We have a few eggs left."
-  },
-  {
-    "id": "few-little-r1-q1-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-893c882e02e05b23",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi còn vài quả trứng.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q1-t0",
-        "text": "We have"
-      },
-      {
-        "id": "few-little-r1-q1-t1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q1-t2",
-        "text": "eggs left"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q1-t0",
-        "few-little-r1-q1-t1",
-        "few-little-r1-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q1-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-893c882e02e05b23",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We have a little eggs left.",
-    "segments": [
-      {
-        "id": "few-little-r1-q1-before",
-        "text": "We have "
-      },
-      {
-        "id": "few-little-r1-q1-error",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q1-after",
-        "text": " eggs left."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q1-error",
-    "options": [
-      {
-        "id": "few-little-r1-q1-o0",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q1-o1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q1-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q1-o0",
     "completedSentence": "We have a few eggs left."
   },
   {
@@ -135,8 +69,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-e9b83815ea5afc60",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "Add _____ salt.",
     "options": [
@@ -146,11 +81,15 @@
       },
       {
         "id": "few-little-r1-q2-o1",
-        "text": "a few"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q2-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r1-q2-o3",
+        "text": "little"
       }
     ],
     "correctOptionId": "few-little-r1-q2-o0",
@@ -162,8 +101,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-e9b83815ea5afc60",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thêm một ít muối.",
     "options": [
@@ -173,90 +113,18 @@
       },
       {
         "id": "few-little-r1-q2-s1",
-        "text": "Add a few salt."
+        "text": "Add few salt."
       },
       {
         "id": "few-little-r1-q2-s2",
-        "text": "Add many salt."
+        "text": "Add a few salt."
+      },
+      {
+        "id": "few-little-r1-q2-s3",
+        "text": "Add little salt."
       }
     ],
     "correctOptionId": "few-little-r1-q2-s0",
-    "completedSentence": "Add a little salt."
-  },
-  {
-    "id": "few-little-r1-q2-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-e9b83815ea5afc60",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Thêm một ít muối.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q2-t0",
-        "text": "Add"
-      },
-      {
-        "id": "few-little-r1-q2-t1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q2-t2",
-        "text": "salt"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q2-t0",
-        "few-little-r1-q2-t1",
-        "few-little-r1-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q2-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-e9b83815ea5afc60",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Add a few salt.",
-    "segments": [
-      {
-        "id": "few-little-r1-q2-before",
-        "text": "Add "
-      },
-      {
-        "id": "few-little-r1-q2-error",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q2-after",
-        "text": " salt."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q2-error",
-    "options": [
-      {
-        "id": "few-little-r1-q2-o0",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q2-o1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q2-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q2-o0",
     "completedSentence": "Add a little salt."
   },
   {
@@ -265,8 +133,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-32c1013d398d96c9",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "I have _____ ideas.",
     "options": [
@@ -276,11 +145,15 @@
       },
       {
         "id": "few-little-r1-q3-o1",
-        "text": "a little"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q3-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r1-q3-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r1-q3-o0",
@@ -292,8 +165,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-32c1013d398d96c9",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi có vài ý tưởng.",
     "options": [
@@ -303,90 +177,18 @@
       },
       {
         "id": "few-little-r1-q3-s1",
-        "text": "I have a little ideas."
+        "text": "I have few ideas."
       },
       {
         "id": "few-little-r1-q3-s2",
-        "text": "I have much ideas."
+        "text": "I have little ideas."
+      },
+      {
+        "id": "few-little-r1-q3-s3",
+        "text": "I have a little ideas."
       }
     ],
     "correctOptionId": "few-little-r1-q3-s0",
-    "completedSentence": "I have a few ideas."
-  },
-  {
-    "id": "few-little-r1-q3-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-32c1013d398d96c9",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi có vài ý tưởng.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q3-t0",
-        "text": "I have"
-      },
-      {
-        "id": "few-little-r1-q3-t1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q3-t2",
-        "text": "ideas"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q3-t0",
-        "few-little-r1-q3-t1",
-        "few-little-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q3-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-32c1013d398d96c9",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: I have a little ideas.",
-    "segments": [
-      {
-        "id": "few-little-r1-q3-before",
-        "text": "I have "
-      },
-      {
-        "id": "few-little-r1-q3-error",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q3-after",
-        "text": " ideas."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q3-error",
-    "options": [
-      {
-        "id": "few-little-r1-q3-o0",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q3-o1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q3-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q3-o0",
     "completedSentence": "I have a few ideas."
   },
   {
@@ -395,8 +197,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-b7f56edf475ec7ea",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "We need _____ help.",
     "options": [
@@ -406,11 +209,15 @@
       },
       {
         "id": "few-little-r1-q4-o1",
-        "text": "a few"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q4-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r1-q4-o3",
+        "text": "little"
       }
     ],
     "correctOptionId": "few-little-r1-q4-o0",
@@ -422,8 +229,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-b7f56edf475ec7ea",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần một ít trợ giúp.",
     "options": [
@@ -433,90 +241,18 @@
       },
       {
         "id": "few-little-r1-q4-s1",
-        "text": "We need a few help."
+        "text": "We need few help."
       },
       {
         "id": "few-little-r1-q4-s2",
-        "text": "We need many help."
+        "text": "We need a few help."
+      },
+      {
+        "id": "few-little-r1-q4-s3",
+        "text": "We need little help."
       }
     ],
     "correctOptionId": "few-little-r1-q4-s0",
-    "completedSentence": "We need a little help."
-  },
-  {
-    "id": "few-little-r1-q4-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-b7f56edf475ec7ea",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi cần một ít trợ giúp.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q4-t0",
-        "text": "We need"
-      },
-      {
-        "id": "few-little-r1-q4-t1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q4-t2",
-        "text": "help"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q4-t0",
-        "few-little-r1-q4-t1",
-        "few-little-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q4-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-b7f56edf475ec7ea",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We need a few help.",
-    "segments": [
-      {
-        "id": "few-little-r1-q4-before",
-        "text": "We need "
-      },
-      {
-        "id": "few-little-r1-q4-error",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q4-after",
-        "text": " help."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q4-error",
-    "options": [
-      {
-        "id": "few-little-r1-q4-o0",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q4-o1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q4-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q4-o0",
     "completedSentence": "We need a little help."
   },
   {
@@ -525,8 +261,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-dee1280635f07b62",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "She invited _____ neighbours.",
     "options": [
@@ -536,11 +273,15 @@
       },
       {
         "id": "few-little-r1-q5-o1",
-        "text": "a little"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q5-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r1-q5-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r1-q5-o0",
@@ -552,8 +293,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-dee1280635f07b62",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy mời vài hàng xóm.",
     "options": [
@@ -563,90 +305,18 @@
       },
       {
         "id": "few-little-r1-q5-s1",
-        "text": "She invited a little neighbours."
+        "text": "She invited few neighbours."
       },
       {
         "id": "few-little-r1-q5-s2",
-        "text": "She invited much neighbours."
+        "text": "She invited little neighbours."
+      },
+      {
+        "id": "few-little-r1-q5-s3",
+        "text": "She invited a little neighbours."
       }
     ],
     "correctOptionId": "few-little-r1-q5-s0",
-    "completedSentence": "She invited a few neighbours."
-  },
-  {
-    "id": "few-little-r1-q5-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-dee1280635f07b62",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy mời vài hàng xóm.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q5-t0",
-        "text": "She invited"
-      },
-      {
-        "id": "few-little-r1-q5-t1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q5-t2",
-        "text": "neighbours"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q5-t0",
-        "few-little-r1-q5-t1",
-        "few-little-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q5-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-dee1280635f07b62",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She invited a little neighbours.",
-    "segments": [
-      {
-        "id": "few-little-r1-q5-before",
-        "text": "She invited "
-      },
-      {
-        "id": "few-little-r1-q5-error",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q5-after",
-        "text": " neighbours."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q5-error",
-    "options": [
-      {
-        "id": "few-little-r1-q5-o0",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q5-o1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q5-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q5-o0",
     "completedSentence": "She invited a few neighbours."
   },
   {
@@ -655,8 +325,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-aaa863d45d52a4fa",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "Take _____ water with you.",
     "options": [
@@ -666,11 +337,15 @@
       },
       {
         "id": "few-little-r1-q6-o1",
-        "text": "a few"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q6-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r1-q6-o3",
+        "text": "little"
       }
     ],
     "correctOptionId": "few-little-r1-q6-o0",
@@ -682,8 +357,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-aaa863d45d52a4fa",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mang theo chút nước.",
     "options": [
@@ -693,90 +369,18 @@
       },
       {
         "id": "few-little-r1-q6-s1",
-        "text": "Take a few water with you."
+        "text": "Take few water with you."
       },
       {
         "id": "few-little-r1-q6-s2",
-        "text": "Take many water with you."
+        "text": "Take a few water with you."
+      },
+      {
+        "id": "few-little-r1-q6-s3",
+        "text": "Take little water with you."
       }
     ],
     "correctOptionId": "few-little-r1-q6-s0",
-    "completedSentence": "Take a little water with you."
-  },
-  {
-    "id": "few-little-r1-q6-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-aaa863d45d52a4fa",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Mang theo chút nước.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q6-t0",
-        "text": "Take"
-      },
-      {
-        "id": "few-little-r1-q6-t1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q6-t2",
-        "text": "water with you"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q6-t0",
-        "few-little-r1-q6-t1",
-        "few-little-r1-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q6-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-aaa863d45d52a4fa",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Take a few water with you.",
-    "segments": [
-      {
-        "id": "few-little-r1-q6-before",
-        "text": "Take "
-      },
-      {
-        "id": "few-little-r1-q6-error",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q6-after",
-        "text": " water with you."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q6-error",
-    "options": [
-      {
-        "id": "few-little-r1-q6-o0",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q6-o1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q6-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q6-o0",
     "completedSentence": "Take a little water with you."
   },
   {
@@ -785,8 +389,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-363d805115443441",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "We packed _____ snacks for the walk.",
     "options": [
@@ -796,11 +401,15 @@
       },
       {
         "id": "few-little-r1-q7-o1",
-        "text": "a little"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q7-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r1-q7-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r1-q7-o0",
@@ -812,8 +421,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-363d805115443441",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi mang vài món ăn nhẹ để đi bộ.",
     "options": [
@@ -823,90 +433,18 @@
       },
       {
         "id": "few-little-r1-q7-s1",
-        "text": "We packed a little snacks for the walk."
+        "text": "We packed few snacks for the walk."
       },
       {
         "id": "few-little-r1-q7-s2",
-        "text": "We packed much snacks for the walk."
+        "text": "We packed little snacks for the walk."
+      },
+      {
+        "id": "few-little-r1-q7-s3",
+        "text": "We packed a little snacks for the walk."
       }
     ],
     "correctOptionId": "few-little-r1-q7-s0",
-    "completedSentence": "We packed a few snacks for the walk."
-  },
-  {
-    "id": "few-little-r1-q7-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-363d805115443441",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi mang vài món ăn nhẹ để đi bộ.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q7-t0",
-        "text": "We packed"
-      },
-      {
-        "id": "few-little-r1-q7-t1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q7-t2",
-        "text": "snacks for the walk"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q7-t0",
-        "few-little-r1-q7-t1",
-        "few-little-r1-q7-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q7-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-363d805115443441",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We packed a little snacks for the walk.",
-    "segments": [
-      {
-        "id": "few-little-r1-q7-before",
-        "text": "We packed "
-      },
-      {
-        "id": "few-little-r1-q7-error",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q7-after",
-        "text": " snacks for the walk."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q7-error",
-    "options": [
-      {
-        "id": "few-little-r1-q7-o0",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q7-o1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q7-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q7-o0",
     "completedSentence": "We packed a few snacks for the walk."
   },
   {
@@ -915,8 +453,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-21b1986d5ac7a503",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "Could you lend me _____ money?",
     "options": [
@@ -926,11 +465,15 @@
       },
       {
         "id": "few-little-r1-q8-o1",
-        "text": "a few"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q8-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r1-q8-o3",
+        "text": "little"
       }
     ],
     "correctOptionId": "few-little-r1-q8-o0",
@@ -942,8 +485,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-21b1986d5ac7a503",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn cho tôi mượn ít tiền được không?",
     "options": [
@@ -953,90 +497,18 @@
       },
       {
         "id": "few-little-r1-q8-s1",
-        "text": "Could you lend me a few money?"
+        "text": "Could you lend me few money?"
       },
       {
         "id": "few-little-r1-q8-s2",
-        "text": "Could you lend me many money?"
+        "text": "Could you lend me a few money?"
+      },
+      {
+        "id": "few-little-r1-q8-s3",
+        "text": "Could you lend me little money?"
       }
     ],
     "correctOptionId": "few-little-r1-q8-s0",
-    "completedSentence": "Could you lend me a little money?"
-  },
-  {
-    "id": "few-little-r1-q8-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-21b1986d5ac7a503",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn cho tôi mượn ít tiền được không?",
-    "tokens": [
-      {
-        "id": "few-little-r1-q8-t0",
-        "text": "Could you lend me"
-      },
-      {
-        "id": "few-little-r1-q8-t1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q8-t2",
-        "text": "money"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q8-t0",
-        "few-little-r1-q8-t1",
-        "few-little-r1-q8-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "few-little-r1-q8-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-21b1986d5ac7a503",
-    "difficulty": 2,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Could you lend me a few money?",
-    "segments": [
-      {
-        "id": "few-little-r1-q8-before",
-        "text": "Could you lend me "
-      },
-      {
-        "id": "few-little-r1-q8-error",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q8-after",
-        "text": " money?"
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q8-error",
-    "options": [
-      {
-        "id": "few-little-r1-q8-o0",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q8-o1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q8-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q8-o0",
     "completedSentence": "Could you lend me a little money?"
   },
   {
@@ -1045,8 +517,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-632d09317aa2ed2b",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "Add _____ drops of lemon juice.",
     "options": [
@@ -1056,11 +529,15 @@
       },
       {
         "id": "few-little-r1-q9-o1",
-        "text": "a little"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q9-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r1-q9-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r1-q9-o0",
@@ -1072,8 +549,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-632d09317aa2ed2b",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
+    "difficulty": 1,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thêm vài giọt nước chanh.",
     "options": [
@@ -1083,90 +561,18 @@
       },
       {
         "id": "few-little-r1-q9-s1",
-        "text": "Add a little drops of lemon juice."
+        "text": "Add few drops of lemon juice."
       },
       {
         "id": "few-little-r1-q9-s2",
-        "text": "Add much drops of lemon juice."
+        "text": "Add little drops of lemon juice."
+      },
+      {
+        "id": "few-little-r1-q9-s3",
+        "text": "Add a little drops of lemon juice."
       }
     ],
     "correctOptionId": "few-little-r1-q9-s0",
-    "completedSentence": "Add a few drops of lemon juice."
-  },
-  {
-    "id": "few-little-r1-q9-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-632d09317aa2ed2b",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Thêm vài giọt nước chanh.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q9-t0",
-        "text": "Add"
-      },
-      {
-        "id": "few-little-r1-q9-t1",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q9-t2",
-        "text": "drops of lemon juice"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q9-t0",
-        "few-little-r1-q9-t1",
-        "few-little-r1-q9-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q9-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-632d09317aa2ed2b",
-    "difficulty": 3,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a few”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Add a little drops of lemon juice.",
-    "segments": [
-      {
-        "id": "few-little-r1-q9-before",
-        "text": "Add "
-      },
-      {
-        "id": "few-little-r1-q9-error",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q9-after",
-        "text": " drops of lemon juice."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q9-error",
-    "options": [
-      {
-        "id": "few-little-r1-q9-o0",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q9-o1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q9-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r1-q9-o0",
     "completedSentence": "Add a few drops of lemon juice."
   },
   {
@@ -1175,8 +581,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-60c5b8285effe8f0",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "There is _____ paint left in the tin.",
     "options": [
@@ -1186,11 +593,15 @@
       },
       {
         "id": "few-little-r1-q10-o1",
-        "text": "a few"
+        "text": "few"
       },
       {
         "id": "few-little-r1-q10-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r1-q10-o3",
+        "text": "little"
       }
     ],
     "correctOptionId": "few-little-r1-q10-o0",
@@ -1202,8 +613,9 @@
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
     "variantGroupId": "context-60c5b8285effe8f0",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh vẫn có một lượng nhỏ.",
     "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Còn ít sơn trong lon.",
     "options": [
@@ -1213,91 +625,659 @@
       },
       {
         "id": "few-little-r1-q10-s1",
-        "text": "There is a few paint left in the tin."
+        "text": "There is few paint left in the tin."
       },
       {
         "id": "few-little-r1-q10-s2",
-        "text": "There is many paint left in the tin."
+        "text": "There is a few paint left in the tin."
+      },
+      {
+        "id": "few-little-r1-q10-s3",
+        "text": "There is little paint left in the tin."
       }
     ],
     "correctOptionId": "few-little-r1-q10-s0",
     "completedSentence": "There is a little paint left in the tin."
   },
   {
-    "id": "few-little-r1-q10-order",
+    "id": "few-little-review-1-mc",
     "lessonId": "few-little",
     "skillId": "few-little-r1",
     "ruleId": "few-little-r1",
-    "variantGroupId": "context-60c5b8285effe8f0",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Còn ít sơn trong lon.",
-    "tokens": [
-      {
-        "id": "few-little-r1-q10-t0",
-        "text": "There is"
-      },
-      {
-        "id": "few-little-r1-q10-t1",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q10-t2",
-        "text": "paint left in the tin"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r1-q10-t0",
-        "few-little-r1-q10-t1",
-        "few-little-r1-q10-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r1-q10-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r1",
-    "ruleId": "few-little-r1",
-    "variantGroupId": "context-60c5b8285effe8f0",
-    "difficulty": 1,
-    "explanationVi": "A few đi với số nhiều đếm được; a little đi với danh từ không đếm được. Trong câu này dùng “a little”. A few không đi với danh từ chỉ chất như milk.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There is a few paint left in the tin.",
-    "segments": [
-      {
-        "id": "few-little-r1-q10-before",
-        "text": "There is "
-      },
-      {
-        "id": "few-little-r1-q10-error",
-        "text": "a few"
-      },
-      {
-        "id": "few-little-r1-q10-after",
-        "text": " paint left in the tin."
-      }
-    ],
-    "errorSegmentId": "few-little-r1-q10-error",
+    "variantGroupId": "context-20be24859afa9bcb",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There are _____ seats left, so we can still book together.",
     "options": [
       {
-        "id": "few-little-r1-q10-o0",
-        "text": "a little"
-      },
-      {
-        "id": "few-little-r1-q10-o1",
+        "id": "few-little-review-1-o0",
         "text": "a few"
       },
       {
-        "id": "few-little-r1-q10-o2",
-        "text": "many"
+        "id": "few-little-review-1-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-1-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-1-o3",
+        "text": "a little"
       }
     ],
-    "correctOptionId": "few-little-r1-q10-o0",
-    "completedSentence": "There is a little paint left in the tin."
+    "correctOptionId": "few-little-review-1-o0",
+    "completedSentence": "There are a few seats left, so we can still book together."
+  },
+  {
+    "id": "few-little-review-1-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-20be24859afa9bcb",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Còn vài chỗ nên chúng ta vẫn đặt cùng nhau được.",
+    "options": [
+      {
+        "id": "few-little-review-1-s0",
+        "text": "There are a few seats left, so we can still book together."
+      },
+      {
+        "id": "few-little-review-1-s1",
+        "text": "There are few seats left, so we can still book together."
+      },
+      {
+        "id": "few-little-review-1-s2",
+        "text": "There are little seats left, so we can still book together."
+      },
+      {
+        "id": "few-little-review-1-s3",
+        "text": "There are a little seats left, so we can still book together."
+      }
+    ],
+    "correctOptionId": "few-little-review-1-s0",
+    "completedSentence": "There are a few seats left, so we can still book together."
+  },
+  {
+    "id": "few-little-review-2-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-6f40c0fceeb36456",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "We have _____ time before the visitor arrives, so I can show you the office.",
+    "options": [
+      {
+        "id": "few-little-review-2-o0",
+        "text": "a little"
+      },
+      {
+        "id": "few-little-review-2-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-2-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-2-o3",
+        "text": "little"
+      }
+    ],
+    "correctOptionId": "few-little-review-2-o0",
+    "completedSentence": "We have a little time before the visitor arrives, so I can show you the office."
+  },
+  {
+    "id": "few-little-review-2-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-6f40c0fceeb36456",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Còn chút thời gian trước khi khách đến nên tôi có thể dẫn bạn xem văn phòng.",
+    "options": [
+      {
+        "id": "few-little-review-2-s0",
+        "text": "We have a little time before the visitor arrives, so I can show you the office."
+      },
+      {
+        "id": "few-little-review-2-s1",
+        "text": "We have few time before the visitor arrives, so I can show you the office."
+      },
+      {
+        "id": "few-little-review-2-s2",
+        "text": "We have a few time before the visitor arrives, so I can show you the office."
+      },
+      {
+        "id": "few-little-review-2-s3",
+        "text": "We have little time before the visitor arrives, so I can show you the office."
+      }
+    ],
+    "correctOptionId": "few-little-review-2-s0",
+    "completedSentence": "We have a little time before the visitor arrives, so I can show you the office."
+  },
+  {
+    "id": "few-little-review-5-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-99e8f4751c1802af",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There are _____ alternatives worth considering.",
+    "options": [
+      {
+        "id": "few-little-review-5-o0",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-5-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-5-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-5-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-5-o0",
+    "completedSentence": "There are a few alternatives worth considering."
+  },
+  {
+    "id": "few-little-review-5-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-99e8f4751c1802af",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Vẫn có vài phương án đáng xem xét.",
+    "options": [
+      {
+        "id": "few-little-review-5-s0",
+        "text": "There are a few alternatives worth considering."
+      },
+      {
+        "id": "few-little-review-5-s1",
+        "text": "There are few alternatives worth considering."
+      },
+      {
+        "id": "few-little-review-5-s2",
+        "text": "There are little alternatives worth considering."
+      },
+      {
+        "id": "few-little-review-5-s3",
+        "text": "There are a little alternatives worth considering."
+      }
+    ],
+    "correctOptionId": "few-little-review-5-s0",
+    "completedSentence": "There are a few alternatives worth considering."
+  },
+  {
+    "id": "few-little-review-6-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-85533ea08f166b29",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There is _____ space in the van for your bag.",
+    "options": [
+      {
+        "id": "few-little-review-6-o0",
+        "text": "a little"
+      },
+      {
+        "id": "few-little-review-6-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-6-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-6-o3",
+        "text": "little"
+      }
+    ],
+    "correctOptionId": "few-little-review-6-o0",
+    "completedSentence": "There is a little space in the van for your bag."
+  },
+  {
+    "id": "few-little-review-6-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-85533ea08f166b29",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Trong xe vẫn còn một ít chỗ cho túi bạn.",
+    "options": [
+      {
+        "id": "few-little-review-6-s0",
+        "text": "There is a little space in the van for your bag."
+      },
+      {
+        "id": "few-little-review-6-s1",
+        "text": "There is few space in the van for your bag."
+      },
+      {
+        "id": "few-little-review-6-s2",
+        "text": "There is a few space in the van for your bag."
+      },
+      {
+        "id": "few-little-review-6-s3",
+        "text": "There is little space in the van for your bag."
+      }
+    ],
+    "correctOptionId": "few-little-review-6-s0",
+    "completedSentence": "There is a little space in the van for your bag."
+  },
+  {
+    "id": "few-little-review-9-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-32abe4bab2a95821",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "I printed _____ copies for the visitors who forgot theirs.",
+    "options": [
+      {
+        "id": "few-little-review-9-o0",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-9-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-9-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-9-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-9-o0",
+    "completedSentence": "I printed a few copies for the visitors who forgot theirs."
+  },
+  {
+    "id": "few-little-review-9-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-32abe4bab2a95821",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi in vài bản cho khách quên mang tài liệu.",
+    "options": [
+      {
+        "id": "few-little-review-9-s0",
+        "text": "I printed a few copies for the visitors who forgot theirs."
+      },
+      {
+        "id": "few-little-review-9-s1",
+        "text": "I printed few copies for the visitors who forgot theirs."
+      },
+      {
+        "id": "few-little-review-9-s2",
+        "text": "I printed little copies for the visitors who forgot theirs."
+      },
+      {
+        "id": "few-little-review-9-s3",
+        "text": "I printed a little copies for the visitors who forgot theirs."
+      }
+    ],
+    "correctOptionId": "few-little-review-9-s0",
+    "completedSentence": "I printed a few copies for the visitors who forgot theirs."
+  },
+  {
+    "id": "few-little-review-10-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-9f2f0897eb56c86e",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "We have _____ money available for refreshments.",
+    "options": [
+      {
+        "id": "few-little-review-10-o0",
+        "text": "a little"
+      },
+      {
+        "id": "few-little-review-10-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-10-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-10-o3",
+        "text": "little"
+      }
+    ],
+    "correctOptionId": "few-little-review-10-o0",
+    "completedSentence": "We have a little money available for refreshments."
+  },
+  {
+    "id": "few-little-review-10-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-9f2f0897eb56c86e",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi vẫn có chút tiền để mua đồ ăn nhẹ.",
+    "options": [
+      {
+        "id": "few-little-review-10-s0",
+        "text": "We have a little money available for refreshments."
+      },
+      {
+        "id": "few-little-review-10-s1",
+        "text": "We have few money available for refreshments."
+      },
+      {
+        "id": "few-little-review-10-s2",
+        "text": "We have a few money available for refreshments."
+      },
+      {
+        "id": "few-little-review-10-s3",
+        "text": "We have little money available for refreshments."
+      }
+    ],
+    "correctOptionId": "few-little-review-10-s0",
+    "completedSentence": "We have a little money available for refreshments."
+  },
+  {
+    "id": "few-little-review-13-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-8bc63053917f8c60",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There are _____ opportunities for staff to join the pilot.",
+    "options": [
+      {
+        "id": "few-little-review-13-o0",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-13-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-13-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-13-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-13-o0",
+    "completedSentence": "There are a few opportunities for staff to join the pilot."
+  },
+  {
+    "id": "few-little-review-13-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-8bc63053917f8c60",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Vẫn có vài cơ hội cho nhân viên tham gia thử nghiệm.",
+    "options": [
+      {
+        "id": "few-little-review-13-s0",
+        "text": "There are a few opportunities for staff to join the pilot."
+      },
+      {
+        "id": "few-little-review-13-s1",
+        "text": "There are few opportunities for staff to join the pilot."
+      },
+      {
+        "id": "few-little-review-13-s2",
+        "text": "There are little opportunities for staff to join the pilot."
+      },
+      {
+        "id": "few-little-review-13-s3",
+        "text": "There are a little opportunities for staff to join the pilot."
+      }
+    ],
+    "correctOptionId": "few-little-review-13-s0",
+    "completedSentence": "There are a few opportunities for staff to join the pilot."
+  },
+  {
+    "id": "few-little-review-14-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-cf79985098edf3ef",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There is _____ water in the jug if you are thirsty.",
+    "options": [
+      {
+        "id": "few-little-review-14-o0",
+        "text": "a little"
+      },
+      {
+        "id": "few-little-review-14-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-14-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-14-o3",
+        "text": "little"
+      }
+    ],
+    "correctOptionId": "few-little-review-14-o0",
+    "completedSentence": "There is a little water in the jug if you are thirsty."
+  },
+  {
+    "id": "few-little-review-14-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-cf79985098edf3ef",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Trong bình vẫn có một ít nước nếu bạn khát.",
+    "options": [
+      {
+        "id": "few-little-review-14-s0",
+        "text": "There is a little water in the jug if you are thirsty."
+      },
+      {
+        "id": "few-little-review-14-s1",
+        "text": "There is few water in the jug if you are thirsty."
+      },
+      {
+        "id": "few-little-review-14-s2",
+        "text": "There is a few water in the jug if you are thirsty."
+      },
+      {
+        "id": "few-little-review-14-s3",
+        "text": "There is little water in the jug if you are thirsty."
+      }
+    ],
+    "correctOptionId": "few-little-review-14-s0",
+    "completedSentence": "There is a little water in the jug if you are thirsty."
+  },
+  {
+    "id": "few-little-review-17-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-b14ddd03e4b2d6a2",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "We have _____ tools that may help with the repair.",
+    "options": [
+      {
+        "id": "few-little-review-17-o0",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-17-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-17-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-17-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-17-o0",
+    "completedSentence": "We have a few tools that may help with the repair."
+  },
+  {
+    "id": "few-little-review-17-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-b14ddd03e4b2d6a2",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi có vài dụng cụ có thể giúp sửa chữa.",
+    "options": [
+      {
+        "id": "few-little-review-17-s0",
+        "text": "We have a few tools that may help with the repair."
+      },
+      {
+        "id": "few-little-review-17-s1",
+        "text": "We have few tools that may help with the repair."
+      },
+      {
+        "id": "few-little-review-17-s2",
+        "text": "We have little tools that may help with the repair."
+      },
+      {
+        "id": "few-little-review-17-s3",
+        "text": "We have a little tools that may help with the repair."
+      }
+    ],
+    "correctOptionId": "few-little-review-17-s0",
+    "completedSentence": "We have a few tools that may help with the repair."
+  },
+  {
+    "id": "few-little-review-18-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-d3c98f2083adf678",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "She has _____ experience with the system and can handle basic requests.",
+    "options": [
+      {
+        "id": "few-little-review-18-o0",
+        "text": "a little"
+      },
+      {
+        "id": "few-little-review-18-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-18-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-18-o3",
+        "text": "little"
+      }
+    ],
+    "correctOptionId": "few-little-review-18-o0",
+    "completedSentence": "She has a little experience with the system and can handle basic requests."
+  },
+  {
+    "id": "few-little-review-18-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r1",
+    "ruleId": "few-little-r1",
+    "variantGroupId": "context-d3c98f2083adf678",
+    "contextVi": "Người nói muốn nhấn mạnh vẫn còn một lượng để dùng.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có chút kinh nghiệm hệ thống và xử lý được yêu cầu cơ bản.",
+    "options": [
+      {
+        "id": "few-little-review-18-s0",
+        "text": "She has a little experience with the system and can handle basic requests."
+      },
+      {
+        "id": "few-little-review-18-s1",
+        "text": "She has few experience with the system and can handle basic requests."
+      },
+      {
+        "id": "few-little-review-18-s2",
+        "text": "She has a few experience with the system and can handle basic requests."
+      },
+      {
+        "id": "few-little-review-18-s3",
+        "text": "She has little experience with the system and can handle basic requests."
+      }
+    ],
+    "correctOptionId": "few-little-review-18-s0",
+    "completedSentence": "She has a little experience with the system and can handle basic requests."
   },
   {
     "id": "few-little-r2-q1-mc",
@@ -1305,8 +1285,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-115aa0e149ba8eb3",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "There are _____ jobs here, so finding work is hard.",
     "options": [
@@ -1316,11 +1297,15 @@
       },
       {
         "id": "few-little-r2-q1-o1",
-        "text": "little"
+        "text": "a few"
       },
       {
         "id": "few-little-r2-q1-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r2-q1-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q1-o0",
@@ -1332,8 +1317,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-115aa0e149ba8eb3",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ở đây ít việc nên tìm việc rất khó.",
     "options": [
@@ -1343,90 +1329,18 @@
       },
       {
         "id": "few-little-r2-q1-s1",
-        "text": "There are little jobs here, so finding work is hard."
+        "text": "There are a few jobs here, so finding work is hard."
       },
       {
         "id": "few-little-r2-q1-s2",
-        "text": "There are much jobs here, so finding work is hard."
+        "text": "There are little jobs here, so finding work is hard."
+      },
+      {
+        "id": "few-little-r2-q1-s3",
+        "text": "There are a little jobs here, so finding work is hard."
       }
     ],
     "correctOptionId": "few-little-r2-q1-s0",
-    "completedSentence": "There are few jobs here, so finding work is hard."
-  },
-  {
-    "id": "few-little-r2-q1-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-115aa0e149ba8eb3",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Ở đây ít việc nên tìm việc rất khó.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q1-t0",
-        "text": "There are"
-      },
-      {
-        "id": "few-little-r2-q1-t1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q1-t2",
-        "text": "jobs here, so finding work is hard"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q1-t0",
-        "few-little-r2-q1-t1",
-        "few-little-r2-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q1-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-115aa0e149ba8eb3",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There are little jobs here, so finding work is hard.",
-    "segments": [
-      {
-        "id": "few-little-r2-q1-before",
-        "text": "There are "
-      },
-      {
-        "id": "few-little-r2-q1-error",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q1-after",
-        "text": " jobs here, so finding work is hard."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q1-error",
-    "options": [
-      {
-        "id": "few-little-r2-q1-o0",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q1-o1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q1-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q1-o0",
     "completedSentence": "There are few jobs here, so finding work is hard."
   },
   {
@@ -1435,8 +1349,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-5e0acde0b26a7a93",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "We have _____ time, so hurry.",
     "options": [
@@ -1450,7 +1365,11 @@
       },
       {
         "id": "few-little-r2-q2-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r2-q2-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q2-o0",
@@ -1462,8 +1381,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-5e0acde0b26a7a93",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta có ít thời gian nên hãy nhanh lên.",
     "options": [
@@ -1477,86 +1397,14 @@
       },
       {
         "id": "few-little-r2-q2-s2",
-        "text": "We have many time, so hurry."
+        "text": "We have a few time, so hurry."
+      },
+      {
+        "id": "few-little-r2-q2-s3",
+        "text": "We have a little time, so hurry."
       }
     ],
     "correctOptionId": "few-little-r2-q2-s0",
-    "completedSentence": "We have little time, so hurry."
-  },
-  {
-    "id": "few-little-r2-q2-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-5e0acde0b26a7a93",
-    "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng ta có ít thời gian nên hãy nhanh lên.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q2-t0",
-        "text": "We have"
-      },
-      {
-        "id": "few-little-r2-q2-t1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q2-t2",
-        "text": "time, so hurry"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q2-t0",
-        "few-little-r2-q2-t1",
-        "few-little-r2-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q2-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-5e0acde0b26a7a93",
-    "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We have few time, so hurry.",
-    "segments": [
-      {
-        "id": "few-little-r2-q2-before",
-        "text": "We have "
-      },
-      {
-        "id": "few-little-r2-q2-error",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q2-after",
-        "text": " time, so hurry."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q2-error",
-    "options": [
-      {
-        "id": "few-little-r2-q2-o0",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q2-o1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q2-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q2-o0",
     "completedSentence": "We have little time, so hurry."
   },
   {
@@ -1565,8 +1413,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-96a6c26f1d1dca29",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "He has _____ friends and feels lonely.",
     "options": [
@@ -1576,11 +1425,15 @@
       },
       {
         "id": "few-little-r2-q3-o1",
-        "text": "little"
+        "text": "a few"
       },
       {
         "id": "few-little-r2-q3-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r2-q3-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q3-o0",
@@ -1592,8 +1445,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-96a6c26f1d1dca29",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy có ít bạn và thấy cô đơn.",
     "options": [
@@ -1603,90 +1457,18 @@
       },
       {
         "id": "few-little-r2-q3-s1",
-        "text": "He has little friends and feels lonely."
+        "text": "He has a few friends and feels lonely."
       },
       {
         "id": "few-little-r2-q3-s2",
-        "text": "He has much friends and feels lonely."
+        "text": "He has little friends and feels lonely."
+      },
+      {
+        "id": "few-little-r2-q3-s3",
+        "text": "He has a little friends and feels lonely."
       }
     ],
     "correctOptionId": "few-little-r2-q3-s0",
-    "completedSentence": "He has few friends and feels lonely."
-  },
-  {
-    "id": "few-little-r2-q3-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-96a6c26f1d1dca29",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy có ít bạn và thấy cô đơn.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q3-t0",
-        "text": "He has"
-      },
-      {
-        "id": "few-little-r2-q3-t1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q3-t2",
-        "text": "friends and feels lonely"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q3-t0",
-        "few-little-r2-q3-t1",
-        "few-little-r2-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q3-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-96a6c26f1d1dca29",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: He has little friends and feels lonely.",
-    "segments": [
-      {
-        "id": "few-little-r2-q3-before",
-        "text": "He has "
-      },
-      {
-        "id": "few-little-r2-q3-error",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q3-after",
-        "text": " friends and feels lonely."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q3-error",
-    "options": [
-      {
-        "id": "few-little-r2-q3-o0",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q3-o1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q3-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q3-o0",
     "completedSentence": "He has few friends and feels lonely."
   },
   {
@@ -1695,8 +1477,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-7a747d2137210569",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "There is _____ food, so we may go hungry.",
     "options": [
@@ -1710,7 +1493,11 @@
       },
       {
         "id": "few-little-r2-q4-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r2-q4-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q4-o0",
@@ -1722,8 +1509,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-7a747d2137210569",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ít thức ăn nên chúng ta có thể đói.",
     "options": [
@@ -1737,86 +1525,14 @@
       },
       {
         "id": "few-little-r2-q4-s2",
-        "text": "There is many food, so we may go hungry."
+        "text": "There is a few food, so we may go hungry."
+      },
+      {
+        "id": "few-little-r2-q4-s3",
+        "text": "There is a little food, so we may go hungry."
       }
     ],
     "correctOptionId": "few-little-r2-q4-s0",
-    "completedSentence": "There is little food, so we may go hungry."
-  },
-  {
-    "id": "few-little-r2-q4-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-7a747d2137210569",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có ít thức ăn nên chúng ta có thể đói.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q4-t0",
-        "text": "There is"
-      },
-      {
-        "id": "few-little-r2-q4-t1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q4-t2",
-        "text": "food, so we may go hungry"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q4-t0",
-        "few-little-r2-q4-t1",
-        "few-little-r2-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q4-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-7a747d2137210569",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There is few food, so we may go hungry.",
-    "segments": [
-      {
-        "id": "few-little-r2-q4-before",
-        "text": "There is "
-      },
-      {
-        "id": "few-little-r2-q4-error",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q4-after",
-        "text": " food, so we may go hungry."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q4-error",
-    "options": [
-      {
-        "id": "few-little-r2-q4-o0",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q4-o1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q4-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q4-o0",
     "completedSentence": "There is little food, so we may go hungry."
   },
   {
@@ -1825,8 +1541,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-38622acea3843ad9",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "There were _____ visitors because of the storm.",
     "options": [
@@ -1836,11 +1553,15 @@
       },
       {
         "id": "few-little-r2-q5-o1",
-        "text": "little"
+        "text": "a few"
       },
       {
         "id": "few-little-r2-q5-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r2-q5-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q5-o0",
@@ -1852,8 +1573,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-38622acea3843ad9",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ít khách vì bão.",
     "options": [
@@ -1863,90 +1585,18 @@
       },
       {
         "id": "few-little-r2-q5-s1",
-        "text": "There were little visitors because of the storm."
+        "text": "There were a few visitors because of the storm."
       },
       {
         "id": "few-little-r2-q5-s2",
-        "text": "There were much visitors because of the storm."
+        "text": "There were little visitors because of the storm."
+      },
+      {
+        "id": "few-little-r2-q5-s3",
+        "text": "There were a little visitors because of the storm."
       }
     ],
     "correctOptionId": "few-little-r2-q5-s0",
-    "completedSentence": "There were few visitors because of the storm."
-  },
-  {
-    "id": "few-little-r2-q5-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-38622acea3843ad9",
-    "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Có ít khách vì bão.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q5-t0",
-        "text": "There were"
-      },
-      {
-        "id": "few-little-r2-q5-t1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q5-t2",
-        "text": "visitors because of the storm"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q5-t0",
-        "few-little-r2-q5-t1",
-        "few-little-r2-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q5-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-38622acea3843ad9",
-    "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There were little visitors because of the storm.",
-    "segments": [
-      {
-        "id": "few-little-r2-q5-before",
-        "text": "There were "
-      },
-      {
-        "id": "few-little-r2-q5-error",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q5-after",
-        "text": " visitors because of the storm."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q5-error",
-    "options": [
-      {
-        "id": "few-little-r2-q5-o0",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q5-o1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q5-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q5-o0",
     "completedSentence": "There were few visitors because of the storm."
   },
   {
@@ -1955,8 +1605,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-7bd7fc1f1319cef9",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "She has _____ energy after the long trip.",
     "options": [
@@ -1970,7 +1621,11 @@
       },
       {
         "id": "few-little-r2-q6-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r2-q6-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q6-o0",
@@ -1982,8 +1637,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-7bd7fc1f1319cef9",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy còn ít sức sau chuyến đi dài.",
     "options": [
@@ -1997,86 +1653,14 @@
       },
       {
         "id": "few-little-r2-q6-s2",
-        "text": "She has many energy after the long trip."
+        "text": "She has a few energy after the long trip."
+      },
+      {
+        "id": "few-little-r2-q6-s3",
+        "text": "She has a little energy after the long trip."
       }
     ],
     "correctOptionId": "few-little-r2-q6-s0",
-    "completedSentence": "She has little energy after the long trip."
-  },
-  {
-    "id": "few-little-r2-q6-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-7bd7fc1f1319cef9",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy còn ít sức sau chuyến đi dài.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q6-t0",
-        "text": "She has"
-      },
-      {
-        "id": "few-little-r2-q6-t1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q6-t2",
-        "text": "energy after the long trip"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q6-t0",
-        "few-little-r2-q6-t1",
-        "few-little-r2-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q6-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-7bd7fc1f1319cef9",
-    "difficulty": 3,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She has few energy after the long trip.",
-    "segments": [
-      {
-        "id": "few-little-r2-q6-before",
-        "text": "She has "
-      },
-      {
-        "id": "few-little-r2-q6-error",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q6-after",
-        "text": " energy after the long trip."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q6-error",
-    "options": [
-      {
-        "id": "few-little-r2-q6-o0",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q6-o1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q6-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q6-o0",
     "completedSentence": "She has little energy after the long trip."
   },
   {
@@ -2085,8 +1669,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-b76d04aa72c462b5",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "There are _____ customers today, so sales are poor.",
     "options": [
@@ -2096,11 +1681,15 @@
       },
       {
         "id": "few-little-r2-q7-o1",
-        "text": "little"
+        "text": "a few"
       },
       {
         "id": "few-little-r2-q7-o2",
-        "text": "much"
+        "text": "little"
+      },
+      {
+        "id": "few-little-r2-q7-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q7-o0",
@@ -2112,8 +1701,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-b76d04aa72c462b5",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
+    "difficulty": 2,
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hôm nay ít khách nên bán kém.",
     "options": [
@@ -2123,90 +1713,18 @@
       },
       {
         "id": "few-little-r2-q7-s1",
-        "text": "There are little customers today, so sales are poor."
+        "text": "There are a few customers today, so sales are poor."
       },
       {
         "id": "few-little-r2-q7-s2",
-        "text": "There are much customers today, so sales are poor."
+        "text": "There are little customers today, so sales are poor."
+      },
+      {
+        "id": "few-little-r2-q7-s3",
+        "text": "There are a little customers today, so sales are poor."
       }
     ],
     "correctOptionId": "few-little-r2-q7-s0",
-    "completedSentence": "There are few customers today, so sales are poor."
-  },
-  {
-    "id": "few-little-r2-q7-order",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-b76d04aa72c462b5",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hôm nay ít khách nên bán kém.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q7-t0",
-        "text": "There are"
-      },
-      {
-        "id": "few-little-r2-q7-t1",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q7-t2",
-        "text": "customers today, so sales are poor"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q7-t0",
-        "few-little-r2-q7-t1",
-        "few-little-r2-q7-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q7-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-b76d04aa72c462b5",
-    "difficulty": 1,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “few”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: There are little customers today, so sales are poor.",
-    "segments": [
-      {
-        "id": "few-little-r2-q7-before",
-        "text": "There are "
-      },
-      {
-        "id": "few-little-r2-q7-error",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q7-after",
-        "text": " customers today, so sales are poor."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q7-error",
-    "options": [
-      {
-        "id": "few-little-r2-q7-o0",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q7-o1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q7-o2",
-        "text": "much"
-      }
-    ],
-    "correctOptionId": "few-little-r2-q7-o0",
     "completedSentence": "There are few customers today, so sales are poor."
   },
   {
@@ -2215,8 +1733,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-a1c181ccdcbf3536",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "multiple-choice",
     "prompt": "He has _____ experience, so he needs training.",
     "options": [
@@ -2230,7 +1749,11 @@
       },
       {
         "id": "few-little-r2-q8-o2",
-        "text": "many"
+        "text": "a few"
+      },
+      {
+        "id": "few-little-r2-q8-o3",
+        "text": "a little"
       }
     ],
     "correctOptionId": "few-little-r2-q8-o0",
@@ -2242,8 +1765,9 @@
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
     "variantGroupId": "context-a1c181ccdcbf3536",
+    "contextVi": "Chọn cách diễn đạt nhấn mạnh lượng ít và sự thiếu hụt hoặc đáng tiếc.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
+    "explanationVi": "Few/a few dùng với danh từ đếm được số nhiều; little/a little với không đếm được. Có a thường mang sắc thái tích cực hơn. Đủ hay thiếu còn phụ thuộc tình huống, không phải quy tắc tuyệt đối.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy ít kinh nghiệm nên cần đào tạo.",
     "options": [
@@ -2257,86 +1781,526 @@
       },
       {
         "id": "few-little-r2-q8-s2",
-        "text": "He has many experience, so he needs training."
+        "text": "He has a few experience, so he needs training."
+      },
+      {
+        "id": "few-little-r2-q8-s3",
+        "text": "He has a little experience, so he needs training."
       }
     ],
     "correctOptionId": "few-little-r2-q8-s0",
     "completedSentence": "He has little experience, so he needs training."
   },
   {
-    "id": "few-little-r2-q8-order",
+    "id": "few-little-review-3-mc",
     "lessonId": "few-little",
     "skillId": "few-little-r2",
     "ruleId": "few-little-r2",
-    "variantGroupId": "context-a1c181ccdcbf3536",
+    "variantGroupId": "context-c3c2b452966adbf6",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
     "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy ít kinh nghiệm nên cần đào tạo.",
-    "tokens": [
-      {
-        "id": "few-little-r2-q8-t0",
-        "text": "He has"
-      },
-      {
-        "id": "few-little-r2-q8-t1",
-        "text": "little"
-      },
-      {
-        "id": "few-little-r2-q8-t2",
-        "text": "experience, so he needs training"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "few-little-r2-q8-t0",
-        "few-little-r2-q8-t1",
-        "few-little-r2-q8-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "few-little-r2-q8-error",
-    "lessonId": "few-little",
-    "skillId": "few-little-r2",
-    "ruleId": "few-little-r2",
-    "variantGroupId": "context-a1c181ccdcbf3536",
-    "difficulty": 2,
-    "explanationVi": "Few/little không có a nhấn mạnh lượng ít, thường không đủ hoặc đáng tiếc. Trong câu này dùng “little”. Few dùng với số nhiều; little dùng với không đếm được.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: He has few experience, so he needs training.",
-    "segments": [
-      {
-        "id": "few-little-r2-q8-before",
-        "text": "He has "
-      },
-      {
-        "id": "few-little-r2-q8-error",
-        "text": "few"
-      },
-      {
-        "id": "few-little-r2-q8-after",
-        "text": " experience, so he needs training."
-      }
-    ],
-    "errorSegmentId": "few-little-r2-q8-error",
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "_____ volunteers signed up, so we need to recruit more.",
     "options": [
       {
-        "id": "few-little-r2-q8-o0",
+        "id": "few-little-review-3-o0",
+        "text": "Few"
+      },
+      {
+        "id": "few-little-review-3-o1",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-3-o2",
         "text": "little"
       },
       {
-        "id": "few-little-r2-q8-o1",
+        "id": "few-little-review-3-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-3-o0",
+    "completedSentence": "Few volunteers signed up, so we need to recruit more."
+  },
+  {
+    "id": "few-little-review-3-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-c3c2b452966adbf6",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Rất ít tình nguyện viên đăng ký nên cần tuyển thêm.",
+    "options": [
+      {
+        "id": "few-little-review-3-s0",
+        "text": "Few volunteers signed up, so we need to recruit more."
+      },
+      {
+        "id": "few-little-review-3-s1",
+        "text": "a few volunteers signed up, so we need to recruit more."
+      },
+      {
+        "id": "few-little-review-3-s2",
+        "text": "little volunteers signed up, so we need to recruit more."
+      },
+      {
+        "id": "few-little-review-3-s3",
+        "text": "a little volunteers signed up, so we need to recruit more."
+      }
+    ],
+    "correctOptionId": "few-little-review-3-s0",
+    "completedSentence": "Few volunteers signed up, so we need to recruit more."
+  },
+  {
+    "id": "few-little-review-4-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-339817941e7e35db",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "We have _____ fuel left, so we should stop at the next station.",
+    "options": [
+      {
+        "id": "few-little-review-4-o0",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-4-o1",
         "text": "few"
       },
       {
-        "id": "few-little-r2-q8-o2",
-        "text": "many"
+        "id": "few-little-review-4-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-4-o3",
+        "text": "a little"
       }
     ],
-    "correctOptionId": "few-little-r2-q8-o0",
-    "completedSentence": "He has little experience, so he needs training."
+    "correctOptionId": "few-little-review-4-o0",
+    "completedSentence": "We have little fuel left, so we should stop at the next station."
+  },
+  {
+    "id": "few-little-review-4-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-339817941e7e35db",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng ta còn rất ít nhiên liệu nên cần dừng ở trạm tiếp theo.",
+    "options": [
+      {
+        "id": "few-little-review-4-s0",
+        "text": "We have little fuel left, so we should stop at the next station."
+      },
+      {
+        "id": "few-little-review-4-s1",
+        "text": "We have few fuel left, so we should stop at the next station."
+      },
+      {
+        "id": "few-little-review-4-s2",
+        "text": "We have a few fuel left, so we should stop at the next station."
+      },
+      {
+        "id": "few-little-review-4-s3",
+        "text": "We have a little fuel left, so we should stop at the next station."
+      }
+    ],
+    "correctOptionId": "few-little-review-4-s0",
+    "completedSentence": "We have little fuel left, so we should stop at the next station."
+  },
+  {
+    "id": "few-little-review-7-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-694007b9cbbc8f4d",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "_____ customers came on opening day, and sales were disappointing.",
+    "options": [
+      {
+        "id": "few-little-review-7-o0",
+        "text": "Few"
+      },
+      {
+        "id": "few-little-review-7-o1",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-7-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-7-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-7-o0",
+    "completedSentence": "Few customers came on opening day, and sales were disappointing."
+  },
+  {
+    "id": "few-little-review-7-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-694007b9cbbc8f4d",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Rất ít khách đến ngày mở cửa và doanh thu gây thất vọng.",
+    "options": [
+      {
+        "id": "few-little-review-7-s0",
+        "text": "Few customers came on opening day, and sales were disappointing."
+      },
+      {
+        "id": "few-little-review-7-s1",
+        "text": "a few customers came on opening day, and sales were disappointing."
+      },
+      {
+        "id": "few-little-review-7-s2",
+        "text": "little customers came on opening day, and sales were disappointing."
+      },
+      {
+        "id": "few-little-review-7-s3",
+        "text": "a little customers came on opening day, and sales were disappointing."
+      }
+    ],
+    "correctOptionId": "few-little-review-7-s0",
+    "completedSentence": "Few customers came on opening day, and sales were disappointing."
+  },
+  {
+    "id": "few-little-review-8-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-25c5e4f4918f1502",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There is _____ support for the proposal, so it cannot proceed yet.",
+    "options": [
+      {
+        "id": "few-little-review-8-o0",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-8-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-8-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-8-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-8-o0",
+    "completedSentence": "There is little support for the proposal, so it cannot proceed yet."
+  },
+  {
+    "id": "few-little-review-8-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-25c5e4f4918f1502",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Đề xuất nhận rất ít ủng hộ nên chưa thể tiến hành.",
+    "options": [
+      {
+        "id": "few-little-review-8-s0",
+        "text": "There is little support for the proposal, so it cannot proceed yet."
+      },
+      {
+        "id": "few-little-review-8-s1",
+        "text": "There is few support for the proposal, so it cannot proceed yet."
+      },
+      {
+        "id": "few-little-review-8-s2",
+        "text": "There is a few support for the proposal, so it cannot proceed yet."
+      },
+      {
+        "id": "few-little-review-8-s3",
+        "text": "There is a little support for the proposal, so it cannot proceed yet."
+      }
+    ],
+    "correctOptionId": "few-little-review-8-s0",
+    "completedSentence": "There is little support for the proposal, so it cannot proceed yet."
+  },
+  {
+    "id": "few-little-review-11-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-3a24ddfa9f2dc459",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "_____ suppliers stock this part, making replacements difficult to find.",
+    "options": [
+      {
+        "id": "few-little-review-11-o0",
+        "text": "Few"
+      },
+      {
+        "id": "few-little-review-11-o1",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-11-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-11-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-11-o0",
+    "completedSentence": "Few suppliers stock this part, making replacements difficult to find."
+  },
+  {
+    "id": "few-little-review-11-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-3a24ddfa9f2dc459",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Rất ít nhà cung cấp có linh kiện này nên khó tìm đồ thay.",
+    "options": [
+      {
+        "id": "few-little-review-11-s0",
+        "text": "Few suppliers stock this part, making replacements difficult to find."
+      },
+      {
+        "id": "few-little-review-11-s1",
+        "text": "a few suppliers stock this part, making replacements difficult to find."
+      },
+      {
+        "id": "few-little-review-11-s2",
+        "text": "little suppliers stock this part, making replacements difficult to find."
+      },
+      {
+        "id": "few-little-review-11-s3",
+        "text": "a little suppliers stock this part, making replacements difficult to find."
+      }
+    ],
+    "correctOptionId": "few-little-review-11-s0",
+    "completedSentence": "Few suppliers stock this part, making replacements difficult to find."
+  },
+  {
+    "id": "few-little-review-12-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-3ebb6f6dc0fb4514",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "She has _____ patience for repeated delays and wants a firm date.",
+    "options": [
+      {
+        "id": "few-little-review-12-o0",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-12-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-12-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-12-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-12-o0",
+    "completedSentence": "She has little patience for repeated delays and wants a firm date."
+  },
+  {
+    "id": "few-little-review-12-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-3ebb6f6dc0fb4514",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy gần như hết kiên nhẫn với chậm trễ và muốn ngày chắc chắn.",
+    "options": [
+      {
+        "id": "few-little-review-12-s0",
+        "text": "She has little patience for repeated delays and wants a firm date."
+      },
+      {
+        "id": "few-little-review-12-s1",
+        "text": "She has few patience for repeated delays and wants a firm date."
+      },
+      {
+        "id": "few-little-review-12-s2",
+        "text": "She has a few patience for repeated delays and wants a firm date."
+      },
+      {
+        "id": "few-little-review-12-s3",
+        "text": "She has a little patience for repeated delays and wants a firm date."
+      }
+    ],
+    "correctOptionId": "few-little-review-12-s0",
+    "completedSentence": "She has little patience for repeated delays and wants a firm date."
+  },
+  {
+    "id": "few-little-review-15-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-71309a42fd12b7e8",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "_____ applications arrived, so the recruitment deadline was extended.",
+    "options": [
+      {
+        "id": "few-little-review-15-o0",
+        "text": "Few"
+      },
+      {
+        "id": "few-little-review-15-o1",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-15-o2",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-15-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-15-o0",
+    "completedSentence": "Few applications arrived, so the recruitment deadline was extended."
+  },
+  {
+    "id": "few-little-review-15-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-71309a42fd12b7e8",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ đếm được số nhiều và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Rất ít hồ sơ đến nên hạn tuyển được kéo dài.",
+    "options": [
+      {
+        "id": "few-little-review-15-s0",
+        "text": "Few applications arrived, so the recruitment deadline was extended."
+      },
+      {
+        "id": "few-little-review-15-s1",
+        "text": "a few applications arrived, so the recruitment deadline was extended."
+      },
+      {
+        "id": "few-little-review-15-s2",
+        "text": "little applications arrived, so the recruitment deadline was extended."
+      },
+      {
+        "id": "few-little-review-15-s3",
+        "text": "a little applications arrived, so the recruitment deadline was extended."
+      }
+    ],
+    "correctOptionId": "few-little-review-15-s0",
+    "completedSentence": "Few applications arrived, so the recruitment deadline was extended."
+  },
+  {
+    "id": "few-little-review-16-mc",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-a63ae1b11be22e72",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "multiple-choice",
+    "prompt": "There is _____ evidence to support a permanent rollout.",
+    "options": [
+      {
+        "id": "few-little-review-16-o0",
+        "text": "little"
+      },
+      {
+        "id": "few-little-review-16-o1",
+        "text": "few"
+      },
+      {
+        "id": "few-little-review-16-o2",
+        "text": "a few"
+      },
+      {
+        "id": "few-little-review-16-o3",
+        "text": "a little"
+      }
+    ],
+    "correctOptionId": "few-little-review-16-o0",
+    "completedSentence": "There is little evidence to support a permanent rollout."
+  },
+  {
+    "id": "few-little-review-16-choice",
+    "lessonId": "few-little",
+    "skillId": "few-little-r2",
+    "ruleId": "few-little-r2",
+    "variantGroupId": "context-a63ae1b11be22e72",
+    "contextVi": "Người nói muốn nhấn mạnh nguồn lực ít và thấy thiếu.",
+    "difficulty": 2,
+    "explanationVi": "Chọn theo danh từ không đếm được và sắc thái được yêu cầu, không chỉ xét bản dịch ít/nhiều.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Có rất ít bằng chứng để ủng hộ triển khai lâu dài.",
+    "options": [
+      {
+        "id": "few-little-review-16-s0",
+        "text": "There is little evidence to support a permanent rollout."
+      },
+      {
+        "id": "few-little-review-16-s1",
+        "text": "There is few evidence to support a permanent rollout."
+      },
+      {
+        "id": "few-little-review-16-s2",
+        "text": "There is a few evidence to support a permanent rollout."
+      },
+      {
+        "id": "few-little-review-16-s3",
+        "text": "There is a little evidence to support a permanent rollout."
+      }
+    ],
+    "correctOptionId": "few-little-review-16-s0",
+    "completedSentence": "There is little evidence to support a permanent rollout."
   }
 ]

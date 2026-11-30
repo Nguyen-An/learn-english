@@ -1,0 +1,1729 @@
+{
+  "unit": {
+    "id": "paraphrase-basics",
+    "stageId": "developing",
+    "status": "ready",
+    "title": "Nhận diện diễn đạt tương đương",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: nhận diện diễn đạt tương đương.",
+    "order": 16,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Nhận diện diễn đạt tương đương.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "relative-review",
+      "passive-present",
+      "adjective-position"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "paraphrase-basics-p5-1",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The proposal from Willow Museum requires further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-1-o0",
+              "text": "consideration"
+            },
+            {
+              "id": "paraphrase-basics-p5-1-o1",
+              "text": "consider"
+            },
+            {
+              "id": "paraphrase-basics-p5-1-o2",
+              "text": "considerate"
+            },
+            {
+              "id": "paraphrase-basics-p5-1-o3",
+              "text": "considerably"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau requires further cần danh từ consideration.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-1-text",
+              "quote": "The proposal from Willow Museum requires further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-2",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The visitors _____ registered at Willow Museum will receive an email.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-2-o0",
+              "text": "who"
+            },
+            {
+              "id": "paraphrase-basics-p5-2-o1",
+              "text": "which"
+            },
+            {
+              "id": "paraphrase-basics-p5-2-o2",
+              "text": "where"
+            },
+            {
+              "id": "paraphrase-basics-p5-2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who chỉ người và làm chủ ngữ của mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-2-text",
+              "quote": "The visitors _____ registered at Willow Museum will receive an email."
+            }
+          ],
+          "grammarLessonId": "relative-who"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-3",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The order from Willow Museum _____ yesterday.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-3-o0",
+              "text": "was dispatched"
+            },
+            {
+              "id": "paraphrase-basics-p5-3-o1",
+              "text": "dispatches"
+            },
+            {
+              "id": "paraphrase-basics-p5-3-o2",
+              "text": "is dispatch"
+            },
+            {
+              "id": "paraphrase-basics-p5-3-o3",
+              "text": "were dispatched"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Order số ít, thời gian yesterday: was dispatched.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-3-text",
+              "quote": "The order from Willow Museum _____ yesterday."
+            }
+          ],
+          "grammarLessonId": "passive-past"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-4",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Willow Museum will confirm the booking if payment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-4-o0",
+              "text": "is received"
+            },
+            {
+              "id": "paraphrase-basics-p5-4-o1",
+              "text": "will receive"
+            },
+            {
+              "id": "paraphrase-basics-p5-4-o2",
+              "text": "receive"
+            },
+            {
+              "id": "paraphrase-basics-p5-4-o3",
+              "text": "receiving"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề if dùng hiện tại; payment nhận hành động nên dùng bị động.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-4-text",
+              "quote": "Willow Museum will confirm the booking if payment _____."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-5",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The coordinator at Willow Museum apologised for _____ the wrong file.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-5-o0",
+              "text": "sending"
+            },
+            {
+              "id": "paraphrase-basics-p5-5-o1",
+              "text": "to send"
+            },
+            {
+              "id": "paraphrase-basics-p5-5-o2",
+              "text": "sent"
+            },
+            {
+              "id": "paraphrase-basics-p5-5-o3",
+              "text": "sends"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau giới từ for dùng V-ing.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-5-text",
+              "quote": "The coordinator at Willow Museum apologised for _____ the wrong file."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-6",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The room at Willow Museum is not large _____ for fifty people.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-6-o0",
+              "text": "enough"
+            },
+            {
+              "id": "paraphrase-basics-p5-6-o1",
+              "text": "too"
+            },
+            {
+              "id": "paraphrase-basics-p5-6-o2",
+              "text": "many"
+            },
+            {
+              "id": "paraphrase-basics-p5-6-o3",
+              "text": "very of"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Enough đứng sau tính từ large.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-6-text",
+              "quote": "The room at Willow Museum is not large _____ for fifty people."
+            }
+          ],
+          "grammarLessonId": "too-enough"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-7",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "_____ the fee at Willow Museum is higher, the service includes delivery.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-7-o0",
+              "text": "Although"
+            },
+            {
+              "id": "paraphrase-basics-p5-7-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "paraphrase-basics-p5-7-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "paraphrase-basics-p5-7-o3",
+              "text": "In spite"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-7-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ; despite nhận cụm danh từ.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-7-text",
+              "quote": "_____ the fee at Willow Museum is higher, the service includes delivery."
+            }
+          ],
+          "grammarLessonId": "although"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-8",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The delivery to Willow Museum arrived _____ than expected.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-8-o0",
+              "text": "earlier"
+            },
+            {
+              "id": "paraphrase-basics-p5-8-o1",
+              "text": "earliest"
+            },
+            {
+              "id": "paraphrase-basics-p5-8-o2",
+              "text": "early than"
+            },
+            {
+              "id": "paraphrase-basics-p5-8-o3",
+              "text": "more earlier"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần dạng so sánh hơn earlier trước than.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-8-text",
+              "quote": "The delivery to Willow Museum arrived _____ than expected."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-9",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The reports for Willow Museum must _____ before publication.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-9-o0",
+              "text": "be reviewed"
+            },
+            {
+              "id": "paraphrase-basics-p5-9-o1",
+              "text": "reviewed"
+            },
+            {
+              "id": "paraphrase-basics-p5-9-o2",
+              "text": "reviewing"
+            },
+            {
+              "id": "paraphrase-basics-p5-9-o3",
+              "text": "be review"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Modal + be + V3 tạo bị động.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-9-text",
+              "quote": "The reports for Willow Museum must _____ before publication."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-10",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The supplier _____ invoice was sent to Willow Museum has called.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-10-o0",
+              "text": "whose"
+            },
+            {
+              "id": "paraphrase-basics-p5-10-o1",
+              "text": "who"
+            },
+            {
+              "id": "paraphrase-basics-p5-10-o2",
+              "text": "which"
+            },
+            {
+              "id": "paraphrase-basics-p5-10-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-10-o0",
+          "skill": "verb-form",
+          "explanationVi": "Whose bổ nghĩa danh từ invoice, chỉ hóa đơn của nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-10-text",
+              "quote": "The supplier _____ invoice was sent to Willow Museum has called."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-11",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Willow Museum remains _____ until December.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-11-o0",
+              "text": "valid"
+            },
+            {
+              "id": "paraphrase-basics-p5-11-o1",
+              "text": "validly"
+            },
+            {
+              "id": "paraphrase-basics-p5-11-o2",
+              "text": "validity"
+            },
+            {
+              "id": "paraphrase-basics-p5-11-o3",
+              "text": "validate"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Remain là động từ nối; sau đó dùng tính từ valid.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-11-text",
+              "quote": "The agreement with Willow Museum remains _____ until December."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p5-12",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The technician had already left when the manager of Willow Museum _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p5-12-o0",
+              "text": "called"
+            },
+            {
+              "id": "paraphrase-basics-p5-12-o1",
+              "text": "calls"
+            },
+            {
+              "id": "paraphrase-basics-p5-12-o2",
+              "text": "call"
+            },
+            {
+              "id": "paraphrase-basics-p5-12-o3",
+              "text": "calling"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p5-12-o0",
+          "skill": "verb-form",
+          "explanationVi": "Called là sự kiện quá khứ xảy ra sau hành động had left.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p5-12-text",
+              "quote": "The technician had already left when the manager of Willow Museum _____."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-p6",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-application-review",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "paraphrase-basics-p6-text",
+          "title": "Application review",
+          "body": "Thank you for your application to Willow Museum. The panel will assess each candidate's [[1]] against the published requirements. Applicants [[2]] are shortlisted will be contacted next week. [[3]] you have not heard from us by Friday, please check your spam folder before contacting the office. [[4]] Unrequested documents may delay the review.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p6-q1-o0",
+              "text": "qualifications"
+            },
+            {
+              "id": "paraphrase-basics-p6-q1-o1",
+              "text": "qualify"
+            },
+            {
+              "id": "paraphrase-basics-p6-q1-o2",
+              "text": "qualified"
+            },
+            {
+              "id": "paraphrase-basics-p6-q1-o3",
+              "text": "qualifyingly"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sở hữu candidate’s cần danh từ qualifications.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p6-text",
+              "quote": "candidate's [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p6-q2-o0",
+              "text": "who"
+            },
+            {
+              "id": "paraphrase-basics-p6-q2-o1",
+              "text": "which"
+            },
+            {
+              "id": "paraphrase-basics-p6-q2-o2",
+              "text": "where"
+            },
+            {
+              "id": "paraphrase-basics-p6-q2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who thay cho applicants làm chủ ngữ mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p6-text",
+              "quote": "Applicants [[2]] are shortlisted"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p6-q3-o0",
+              "text": "If"
+            },
+            {
+              "id": "paraphrase-basics-p6-q3-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "paraphrase-basics-p6-q3-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "paraphrase-basics-p6-q3-o3",
+              "text": "During"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "If giới thiệu điều kiện đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p6-text",
+              "quote": "[[3]] you have not heard"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "paraphrase-basics-p6-q4-o0",
+              "text": "Please send additional documents only if we ask for them."
+            },
+            {
+              "id": "paraphrase-basics-p6-q4-o1",
+              "text": "All applicants must resend every document daily."
+            },
+            {
+              "id": "paraphrase-basics-p6-q4-o2",
+              "text": "Our panel does not read any applications."
+            },
+            {
+              "id": "paraphrase-basics-p6-q4-o3",
+              "text": "The requirements were withdrawn permanently."
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng giải thích vì sao không nên gửi tài liệu chưa được yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-p6-text",
+              "quote": "Unrequested documents may delay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-reading",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "paraphrase-basics-reading-text",
+          "title": "Membership renewal",
+          "body": "Membership renewal\nOur annual membership fee remains unchanged this year. However, members who renew before 30 September will receive a complimentary guest pass. The pass may be used once during October and cannot be exchanged for cash. Existing members do not need to complete a new application form; confirming their contact details on the renewal page is sufficient. Anyone whose employer pays the fee should ask for an invoice before making a personal payment.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-reading-q1",
+          "prompt": "What has stayed the same?",
+          "options": [
+            {
+              "id": "paraphrase-basics-reading-q1-o0",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-reading-q1-o1",
+              "text": "Free admission for one guest"
+            },
+            {
+              "id": "paraphrase-basics-reading-q1-o2",
+              "text": "Their contact information"
+            },
+            {
+              "id": "paraphrase-basics-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-reading-q1-o0",
+          "skill": "paraphrase",
+          "explanationVi": "Remains unchanged tương đương has stayed the same.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-reading-text",
+              "quote": "fee remains unchanged"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-reading-q2",
+          "prompt": "What is offered for early renewal?",
+          "options": [
+            {
+              "id": "paraphrase-basics-reading-q2-o0",
+              "text": "Free admission for one guest"
+            },
+            {
+              "id": "paraphrase-basics-reading-q2-o1",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-reading-q2-o2",
+              "text": "Their contact information"
+            },
+            {
+              "id": "paraphrase-basics-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Complimentary nghĩa là miễn phí, không phải giảm phí thành viên.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-reading-text",
+              "quote": "a complimentary guest pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-multi",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "paraphrase-basics-multi-a",
+          "title": "Membership renewal",
+          "body": "Membership renewal\nOur annual membership fee remains unchanged this year. However, members who renew before 30 September will receive a complimentary guest pass. The pass may be used once during October and cannot be exchanged for cash. Existing members do not need to complete a new application form; confirming their contact details on the renewal page is sufficient. Anyone whose employer pays the fee should ask for an invoice before making a personal payment.",
+          "kind": "email"
+        },
+        {
+          "id": "paraphrase-basics-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-017. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination17@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "paraphrase-basics-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-017\nThank you for your enquiry. We will send written confirmation to coordination17@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-017. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-multi-q1",
+          "prompt": "What has stayed the same?",
+          "options": [
+            {
+              "id": "paraphrase-basics-multi-q1-o0",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-multi-q1-o1",
+              "text": "coordination17@example.com"
+            },
+            {
+              "id": "paraphrase-basics-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "paraphrase-basics-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Remains unchanged tương đương has stayed the same.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-multi-a",
+              "quote": "fee remains unchanged"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "paraphrase-basics-multi-q2-o0",
+              "text": "coordination17@example.com"
+            },
+            {
+              "id": "paraphrase-basics-multi-q2-o1",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "paraphrase-basics-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-multi-b",
+              "quote": "coordination17@example.com"
+            },
+            {
+              "sourceId": "paraphrase-basics-multi-c",
+              "quote": "coordination17@example.com"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "paraphrase-basics-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "paraphrase-basics-multi-q3-o1",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-multi-q3-o2",
+              "text": "coordination17@example.com"
+            },
+            {
+              "id": "paraphrase-basics-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "paraphrase-basics-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "paraphrase-basics-multi-q4-o1",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-multi-q4-o2",
+              "text": "coordination17@example.com"
+            },
+            {
+              "id": "paraphrase-basics-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "paraphrase-basics-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "paraphrase-basics-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "paraphrase-basics-multi-q5-o1",
+              "text": "The annual fee"
+            },
+            {
+              "id": "paraphrase-basics-multi-q5-o2",
+              "text": "coordination17@example.com"
+            },
+            {
+              "id": "paraphrase-basics-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-dialogue",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/paraphrase-basics-dialogue.mp3",
+        "transcript": "Speaker 1: The supplier says the replacement screens will be here by the end of the week.\nSpeaker 2: That is earlier than expected. Could we bring the installation forward?\nSpeaker 1: Possibly, but the meeting rooms are fully booked until Friday afternoon.\nSpeaker 2: Then let's keep the original installation date. We cannot interrupt those meetings.",
+        "translationVi": "Sooner và earlier diễn đạt cùng ý. Fully booked nghĩa là đã kín lịch. Giữ ngày ban đầu thay vì đẩy sớm.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The supplier says the replacement screens will be here by the end of the week."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "That is earlier than expected. Could we bring the installation forward?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Possibly, but the meeting rooms are fully booked until Friday afternoon."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Then let's keep the original installation date. We cannot interrupt those meetings."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "paraphrase-basics-dialogue-q1",
+          "prompt": "What news has the supplier provided?",
+          "options": [
+            {
+              "id": "paraphrase-basics-dialogue-q1-o0",
+              "text": "The screens will arrive sooner than expected"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q1-o1",
+              "text": "The rooms are already reserved"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q1-o2",
+              "text": "Not to change the installation date"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Sooner và earlier diễn đạt cùng ý.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "earlier than expected"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-dialogue-q2",
+          "prompt": "Why is an earlier installation difficult?",
+          "options": [
+            {
+              "id": "paraphrase-basics-dialogue-q2-o0",
+              "text": "The rooms are already reserved"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q2-o1",
+              "text": "The screens will arrive sooner than expected"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q2-o2",
+              "text": "Not to change the installation date"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-dialogue-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Fully booked nghĩa là đã kín lịch.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "fully booked"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-dialogue-q3",
+          "prompt": "What do the speakers decide?",
+          "options": [
+            {
+              "id": "paraphrase-basics-dialogue-q3-o0",
+              "text": "Not to change the installation date"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q3-o1",
+              "text": "The screens will arrive sooner than expected"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q3-o2",
+              "text": "The rooms are already reserved"
+            },
+            {
+              "id": "paraphrase-basics-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Giữ ngày ban đầu thay vì đẩy sớm.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "keep the original installation date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-response1",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/paraphrase-basics-response1.mp3",
+        "transcript": "What news has the supplier provided? A. The office is closed on public holidays. B. Yes, I have already sent it. C. The screens will arrive sooner than expected.",
+        "translationVi": "Sooner và earlier diễn đạt cùng ý.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What news has the supplier provided? A. The office is closed on public holidays. B. Yes, I have already sent it. C. The screens will arrive sooner than expected."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "paraphrase-basics-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "paraphrase-basics-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "paraphrase-basics-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "paraphrase-basics-response1-o0",
+              "text": "The screens will arrive sooner than expected."
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Sooner và earlier diễn đạt cùng ý.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The screens will arrive sooner than expected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-response2",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Nhận diện diễn đạt tương đương · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/paraphrase-basics-response2.mp3",
+        "transcript": "Why is an earlier installation difficult? A. I have not ordered lunch yet. B. The rooms are already reserved. C. Please leave your coat by the door.",
+        "translationVi": "Fully booked nghĩa là đã kín lịch.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why is an earlier installation difficult? A. I have not ordered lunch yet. B. The rooms are already reserved. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "paraphrase-basics-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "paraphrase-basics-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "paraphrase-basics-response2-o0",
+              "text": "The rooms are already reserved."
+            },
+            {
+              "id": "paraphrase-basics-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Fully booked nghĩa là đã kín lịch.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The rooms are already reserved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-talk",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Nhận diện diễn đạt tương đương · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/paraphrase-basics-talk.mp3",
+        "transcript": "Attention annual members at Willow Museum. Membership cards are being replaced. Existing cards remain valid until the new ones arrive. Please confirm your postal address online. You should do this by the end of this month. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Existing cards remain valid until the new ones arrive. Yêu cầu: confirm your postal address online. Thời điểm: by the end of this month.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention annual members at Willow Museum. Membership cards are being replaced. Existing cards remain valid until the new ones arrive. Please confirm your postal address online. You should do this by the end of this month. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "paraphrase-basics-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "paraphrase-basics-talk-q1-o0",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-talk-q1-o1",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-talk-q1-o2",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "annual members"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "paraphrase-basics-talk-q2-o0",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-talk-q2-o1",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-talk-q2-o2",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Existing cards remain valid until the new ones arrive"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "paraphrase-basics-talk-q3-o0",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-talk-q3-o1",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-talk-q3-o2",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “confirm your postal address online”; mốc thực hiện: by the end of this month.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "confirm your postal address online"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-basics-checkpoint-reading",
+      "unitId": "paraphrase-basics",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "paraphrase-basics-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Nhận diện diễn đạt tương đương · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "paraphrase-basics-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention annual members at Willow Museum. Membership cards are being replaced. Existing cards remain valid until the new ones arrive. Please confirm your postal address online. You should do this by the end of this month. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "paraphrase-basics-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "paraphrase-basics-checkpoint-q1-o0",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q1-o1",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q1-o2",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-checkpoint-text",
+              "quote": "annual members"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "paraphrase-basics-checkpoint-q2-o0",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q2-o1",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q2-o2",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-checkpoint-text",
+              "quote": "Existing cards remain valid until the new ones arrive"
+            }
+          ]
+        },
+        {
+          "id": "paraphrase-basics-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "paraphrase-basics-checkpoint-q3-o0",
+              "text": "confirm your postal address online"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q3-o1",
+              "text": "annual members"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q3-o2",
+              "text": "Existing cards remain valid until the new ones arrive"
+            },
+            {
+              "id": "paraphrase-basics-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "paraphrase-basics-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “confirm your postal address online”; mốc thực hiện: by the end of this month.",
+          "evidence": [
+            {
+              "sourceId": "paraphrase-basics-checkpoint-text",
+              "quote": "confirm your postal address online"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

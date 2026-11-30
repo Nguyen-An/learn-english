@@ -60,7 +60,8 @@
             "The man which is wearing a green hat.",
             "The man who he is wearing a green hat."
           ],
-          "explanation": "Who chỉ người và đã làm chủ ngữ nên không thêm he."
+          "explanation": "Who chỉ người và đã làm chủ ngữ nên không thêm he.",
+          "rule": 0
         }
       ]
     },
@@ -206,7 +207,8 @@
           "translation": "Tôi biết người phụ nữ dạy toán.",
           "prompt": "Nối hai câu dùng who, không lặp she.",
           "explanation": "Who thay chủ ngữ she của câu thứ hai.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -276,7 +278,8 @@
             ]
           ],
           "prompt": "Ghép định nghĩa dùng mệnh đề quan hệ.",
-          "explanation": "Who chỉ người; which chỉ vật; nội dung định nghĩa giúp chọn vế phù hợp."
+          "explanation": "Who chỉ người; which chỉ vật; nội dung định nghĩa giúp chọn vế phù hợp.",
+          "rule": 0
         }
       ]
     }

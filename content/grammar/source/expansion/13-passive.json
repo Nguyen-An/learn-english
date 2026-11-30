@@ -62,7 +62,8 @@
           "translation": "Cà phê được trồng ở Brazil.",
           "prompt": "Đổi sang bị động, bắt đầu bằng Coffee.",
           "explanation": "Coffee không đếm được dùng is; grow có V3 grown.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -121,7 +122,8 @@
             "It built in 1980.",
             "It was build in 1980."
           ],
-          "explanation": "Was built là quá khứ đơn bị động; built là V3 của build."
+          "explanation": "Was built là quá khứ đơn bị động; built là V3 của build.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -130,7 +132,8 @@
           "translation": "Đường được sửa tuần trước.",
           "prompt": "Đổi sang bị động, bắt đầu bằng The road.",
           "explanation": "Quá khứ đơn bị động dùng was/were + V3.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },

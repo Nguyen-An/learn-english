@@ -6,7 +6,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-43a8a26be2076a48",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "multiple-choice",
     "prompt": "My sister _____ a bicycle.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-43a8a26be2076a48",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chị tôi có xe đạp.",
     "options": [
@@ -60,29 +60,39 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-43a8a26be2076a48",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chị tôi có xe đạp.",
     "tokens": [
       {
         "id": "have-has-r1-q1-t0",
-        "text": "My sister"
+        "text": "My"
       },
       {
         "id": "have-has-r1-q1-t1",
-        "text": "has"
+        "text": "sister"
       },
       {
         "id": "have-has-r1-q1-t2",
-        "text": "a bicycle"
+        "text": "has"
+      },
+      {
+        "id": "have-has-r1-q1-t3",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r1-q1-t4",
+        "text": "bicycle"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q1-t0",
         "have-has-r1-q1-t1",
-        "have-has-r1-q1-t2"
+        "have-has-r1-q1-t2",
+        "have-has-r1-q1-t3",
+        "have-has-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-43a8a26be2076a48",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My sister have a bicycle.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-94cdb2f2d1798baa",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "We _____ a small garden.",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-94cdb2f2d1798baa",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi có vườn nhỏ.",
     "options": [
@@ -189,8 +199,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-94cdb2f2d1798baa",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi có vườn nhỏ.",
@@ -205,14 +215,24 @@
       },
       {
         "id": "have-has-r1-q2-t2",
-        "text": "a small garden"
+        "text": "a"
+      },
+      {
+        "id": "have-has-r1-q2-t3",
+        "text": "small"
+      },
+      {
+        "id": "have-has-r1-q2-t4",
+        "text": "garden"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q2-t0",
         "have-has-r1-q2-t1",
-        "have-has-r1-q2-t2"
+        "have-has-r1-q2-t2",
+        "have-has-r1-q2-t3",
+        "have-has-r1-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -223,8 +243,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-94cdb2f2d1798baa",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We has a small garden.",
     "segments": [
@@ -265,8 +285,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-5437f24e23aa5c32",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "multiple-choice",
     "prompt": "The hotel _____ a swimming pool.",
     "options": [
@@ -292,8 +312,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-5437f24e23aa5c32",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Khách sạn có hồ bơi.",
     "options": [
@@ -319,30 +339,45 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-5437f24e23aa5c32",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Khách sạn có hồ bơi.",
     "tokens": [
       {
         "id": "have-has-r1-q3-t0",
-        "text": "The hotel"
+        "text": "The"
       },
       {
         "id": "have-has-r1-q3-t1",
-        "text": "has"
+        "text": "hotel"
       },
       {
         "id": "have-has-r1-q3-t2",
-        "text": "a swimming pool"
+        "text": "has"
+      },
+      {
+        "id": "have-has-r1-q3-t3",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r1-q3-t4",
+        "text": "swimming"
+      },
+      {
+        "id": "have-has-r1-q3-t5",
+        "text": "pool"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q3-t0",
         "have-has-r1-q3-t1",
-        "have-has-r1-q3-t2"
+        "have-has-r1-q3-t2",
+        "have-has-r1-q3-t3",
+        "have-has-r1-q3-t4",
+        "have-has-r1-q3-t5"
       ]
     ],
     "punctuation": "."
@@ -353,8 +388,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-5437f24e23aa5c32",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The hotel have a swimming pool.",
     "segments": [
@@ -396,7 +431,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b0bd17440c55fc07",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "I _____ two brothers.",
     "options": [
@@ -423,7 +458,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b0bd17440c55fc07",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi có hai anh em trai.",
     "options": [
@@ -444,47 +479,13 @@
     "completedSentence": "I have two brothers."
   },
   {
-    "id": "have-has-r1-q4-order",
-    "lessonId": "have-has",
-    "skillId": "have-has-r1",
-    "ruleId": "have-has-r1",
-    "variantGroupId": "context-b0bd17440c55fc07",
-    "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi có hai anh em trai.",
-    "tokens": [
-      {
-        "id": "have-has-r1-q4-t0",
-        "text": "I"
-      },
-      {
-        "id": "have-has-r1-q4-t1",
-        "text": "have"
-      },
-      {
-        "id": "have-has-r1-q4-t2",
-        "text": "two brothers"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "have-has-r1-q4-t0",
-        "have-has-r1-q4-t1",
-        "have-has-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "have-has-r1-q4-error",
     "lessonId": "have-has",
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b0bd17440c55fc07",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I has two brothers.",
     "segments": [
@@ -525,8 +526,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-1802899239dea411",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "They _____ a meeting today.",
     "options": [
@@ -552,8 +553,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-1802899239dea411",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ có cuộc họp hôm nay.",
     "options": [
@@ -579,8 +580,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-1802899239dea411",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ có cuộc họp hôm nay.",
@@ -595,14 +596,24 @@
       },
       {
         "id": "have-has-r1-q5-t2",
-        "text": "a meeting today"
+        "text": "a"
+      },
+      {
+        "id": "have-has-r1-q5-t3",
+        "text": "meeting"
+      },
+      {
+        "id": "have-has-r1-q5-t4",
+        "text": "today"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q5-t0",
         "have-has-r1-q5-t1",
-        "have-has-r1-q5-t2"
+        "have-has-r1-q5-t2",
+        "have-has-r1-q5-t3",
+        "have-has-r1-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -613,8 +624,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-1802899239dea411",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: They has a meeting today.",
     "segments": [
@@ -655,8 +666,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-d195a3cfaeacf098",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "multiple-choice",
     "prompt": "He _____ a headache.",
     "options": [
@@ -682,8 +693,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-d195a3cfaeacf098",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy đau đầu.",
     "options": [
@@ -704,47 +715,13 @@
     "completedSentence": "He has a headache."
   },
   {
-    "id": "have-has-r1-q6-order",
-    "lessonId": "have-has",
-    "skillId": "have-has-r1",
-    "ruleId": "have-has-r1",
-    "variantGroupId": "context-d195a3cfaeacf098",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy đau đầu.",
-    "tokens": [
-      {
-        "id": "have-has-r1-q6-t0",
-        "text": "He"
-      },
-      {
-        "id": "have-has-r1-q6-t1",
-        "text": "has"
-      },
-      {
-        "id": "have-has-r1-q6-t2",
-        "text": "a headache"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "have-has-r1-q6-t0",
-        "have-has-r1-q6-t1",
-        "have-has-r1-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "have-has-r1-q6-error",
     "lessonId": "have-has",
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-d195a3cfaeacf098",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He have a headache.",
     "segments": [
@@ -786,7 +763,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-29a123483534750c",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "multiple-choice",
     "prompt": "The library _____ free internet.",
     "options": [
@@ -813,7 +790,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-29a123483534750c",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thư viện có mạng miễn phí.",
     "options": [
@@ -840,29 +817,39 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-29a123483534750c",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Thư viện có mạng miễn phí.",
     "tokens": [
       {
         "id": "have-has-r1-q7-t0",
-        "text": "The library"
+        "text": "The"
       },
       {
         "id": "have-has-r1-q7-t1",
-        "text": "has"
+        "text": "library"
       },
       {
         "id": "have-has-r1-q7-t2",
-        "text": "free internet"
+        "text": "has"
+      },
+      {
+        "id": "have-has-r1-q7-t3",
+        "text": "free"
+      },
+      {
+        "id": "have-has-r1-q7-t4",
+        "text": "internet"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q7-t0",
         "have-has-r1-q7-t1",
-        "have-has-r1-q7-t2"
+        "have-has-r1-q7-t2",
+        "have-has-r1-q7-t3",
+        "have-has-r1-q7-t4"
       ]
     ],
     "punctuation": "."
@@ -874,7 +861,7 @@
     "ruleId": "have-has-r1",
     "variantGroupId": "context-29a123483534750c",
     "difficulty": 1,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The library have free internet.",
     "segments": [
@@ -915,8 +902,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b4d5110560a426a0",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "You _____ a beautiful voice.",
     "options": [
@@ -942,8 +929,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b4d5110560a426a0",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn có giọng đẹp.",
     "options": [
@@ -969,8 +956,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b4d5110560a426a0",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn có giọng đẹp.",
@@ -985,14 +972,24 @@
       },
       {
         "id": "have-has-r1-q8-t2",
-        "text": "a beautiful voice"
+        "text": "a"
+      },
+      {
+        "id": "have-has-r1-q8-t3",
+        "text": "beautiful"
+      },
+      {
+        "id": "have-has-r1-q8-t4",
+        "text": "voice"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q8-t0",
         "have-has-r1-q8-t1",
-        "have-has-r1-q8-t2"
+        "have-has-r1-q8-t2",
+        "have-has-r1-q8-t3",
+        "have-has-r1-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -1003,8 +1000,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-b4d5110560a426a0",
-    "difficulty": 2,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “have”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: You has a beautiful voice.",
     "segments": [
@@ -1045,8 +1042,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-8d52498c96f4e3e9",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "multiple-choice",
     "prompt": "Our cat _____ green eyes.",
     "options": [
@@ -1072,8 +1069,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-8d52498c96f4e3e9",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mèo chúng tôi có mắt xanh.",
     "options": [
@@ -1099,30 +1096,40 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-8d52498c96f4e3e9",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Mèo chúng tôi có mắt xanh.",
     "tokens": [
       {
         "id": "have-has-r1-q9-t0",
-        "text": "Our cat"
+        "text": "Our"
       },
       {
         "id": "have-has-r1-q9-t1",
-        "text": "has"
+        "text": "cat"
       },
       {
         "id": "have-has-r1-q9-t2",
-        "text": "green eyes"
+        "text": "has"
+      },
+      {
+        "id": "have-has-r1-q9-t3",
+        "text": "green"
+      },
+      {
+        "id": "have-has-r1-q9-t4",
+        "text": "eyes"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r1-q9-t0",
         "have-has-r1-q9-t1",
-        "have-has-r1-q9-t2"
+        "have-has-r1-q9-t2",
+        "have-has-r1-q9-t3",
+        "have-has-r1-q9-t4"
       ]
     ],
     "punctuation": "."
@@ -1133,8 +1140,8 @@
     "skillId": "have-has-r1",
     "ruleId": "have-has-r1",
     "variantGroupId": "context-8d52498c96f4e3e9",
-    "difficulty": 3,
-    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Trong câu này dùng “has”. Không thêm s vào have để tạo haves.",
+    "difficulty": 1,
+    "explanationVi": "He/she/it dùng has; I/you/we/they dùng have ở hiện tại đơn. Cụm cần dùng là “has”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Our cat have green eyes.",
     "segments": [
@@ -1175,8 +1182,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-fd79a8090a8bdc8d",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "Does your flat _____ a balcony?",
     "options": [
@@ -1202,8 +1209,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-fd79a8090a8bdc8d",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Căn hộ bạn có ban công không?",
     "options": [
@@ -1229,30 +1236,45 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-fd79a8090a8bdc8d",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Căn hộ bạn có ban công không?",
     "tokens": [
       {
         "id": "have-has-r2-q1-t0",
-        "text": "Does your flat"
+        "text": "Does"
       },
       {
         "id": "have-has-r2-q1-t1",
-        "text": "have"
+        "text": "your"
       },
       {
         "id": "have-has-r2-q1-t2",
-        "text": "a balcony"
+        "text": "flat"
+      },
+      {
+        "id": "have-has-r2-q1-t3",
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q1-t4",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r2-q1-t5",
+        "text": "balcony"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q1-t0",
         "have-has-r2-q1-t1",
-        "have-has-r2-q1-t2"
+        "have-has-r2-q1-t2",
+        "have-has-r2-q1-t3",
+        "have-has-r2-q1-t4",
+        "have-has-r2-q1-t5"
       ]
     ],
     "punctuation": "?"
@@ -1263,8 +1285,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-fd79a8090a8bdc8d",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Does your flat has a balcony?",
     "segments": [
@@ -1306,7 +1328,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-0caff48232d0584c",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "She doesn't _____ a passport.",
     "options": [
@@ -1333,7 +1355,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-0caff48232d0584c",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy không có hộ chiếu.",
     "options": [
@@ -1360,29 +1382,39 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-0caff48232d0584c",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy không có hộ chiếu.",
     "tokens": [
       {
         "id": "have-has-r2-q2-t0",
-        "text": "She doesn't"
+        "text": "She"
       },
       {
         "id": "have-has-r2-q2-t1",
-        "text": "have"
+        "text": "doesn't"
       },
       {
         "id": "have-has-r2-q2-t2",
-        "text": "a passport"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q2-t3",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r2-q2-t4",
+        "text": "passport"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q2-t0",
         "have-has-r2-q2-t1",
-        "have-has-r2-q2-t2"
+        "have-has-r2-q2-t2",
+        "have-has-r2-q2-t3",
+        "have-has-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -1394,7 +1426,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-0caff48232d0584c",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She doesn't has a passport.",
     "segments": [
@@ -1435,8 +1467,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-ead0e4047bc51c4c",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "Do they _____ any children?",
     "options": [
@@ -1462,8 +1494,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-ead0e4047bc51c4c",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ có con không?",
     "options": [
@@ -1489,30 +1521,40 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-ead0e4047bc51c4c",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ có con không?",
     "tokens": [
       {
         "id": "have-has-r2-q3-t0",
-        "text": "Do they"
+        "text": "Do"
       },
       {
         "id": "have-has-r2-q3-t1",
-        "text": "have"
+        "text": "they"
       },
       {
         "id": "have-has-r2-q3-t2",
-        "text": "any children"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q3-t3",
+        "text": "any"
+      },
+      {
+        "id": "have-has-r2-q3-t4",
+        "text": "children"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q3-t0",
         "have-has-r2-q3-t1",
-        "have-has-r2-q3-t2"
+        "have-has-r2-q3-t2",
+        "have-has-r2-q3-t3",
+        "have-has-r2-q3-t4"
       ]
     ],
     "punctuation": "?"
@@ -1523,8 +1565,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-ead0e4047bc51c4c",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do they has any children?",
     "segments": [
@@ -1565,8 +1607,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-068754f352d1e5f4",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "We don't _____ enough chairs.",
     "options": [
@@ -1592,8 +1634,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-068754f352d1e5f4",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi không có đủ ghế.",
     "options": [
@@ -1619,30 +1661,40 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-068754f352d1e5f4",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi không có đủ ghế.",
     "tokens": [
       {
         "id": "have-has-r2-q4-t0",
-        "text": "We don't"
+        "text": "We"
       },
       {
         "id": "have-has-r2-q4-t1",
-        "text": "have"
+        "text": "don't"
       },
       {
         "id": "have-has-r2-q4-t2",
-        "text": "enough chairs"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q4-t3",
+        "text": "enough"
+      },
+      {
+        "id": "have-has-r2-q4-t4",
+        "text": "chairs"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q4-t0",
         "have-has-r2-q4-t1",
-        "have-has-r2-q4-t2"
+        "have-has-r2-q4-t2",
+        "have-has-r2-q4-t3",
+        "have-has-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1653,8 +1705,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-068754f352d1e5f4",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We don't has enough chairs.",
     "segments": [
@@ -1696,7 +1748,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d1cd5c66c3a6eb43",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "Does he _____ your number?",
     "options": [
@@ -1723,7 +1775,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d1cd5c66c3a6eb43",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy có số của bạn không?",
     "options": [
@@ -1750,29 +1802,39 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d1cd5c66c3a6eb43",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy có số của bạn không?",
     "tokens": [
       {
         "id": "have-has-r2-q5-t0",
-        "text": "Does he"
+        "text": "Does"
       },
       {
         "id": "have-has-r2-q5-t1",
-        "text": "have"
+        "text": "he"
       },
       {
         "id": "have-has-r2-q5-t2",
-        "text": "your number"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q5-t3",
+        "text": "your"
+      },
+      {
+        "id": "have-has-r2-q5-t4",
+        "text": "number"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q5-t0",
         "have-has-r2-q5-t1",
-        "have-has-r2-q5-t2"
+        "have-has-r2-q5-t2",
+        "have-has-r2-q5-t3",
+        "have-has-r2-q5-t4"
       ]
     ],
     "punctuation": "?"
@@ -1784,7 +1846,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d1cd5c66c3a6eb43",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Does he has your number?",
     "segments": [
@@ -1825,8 +1887,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d3a6e9c5228d8ccf",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "I don't _____ a car.",
     "options": [
@@ -1852,8 +1914,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d3a6e9c5228d8ccf",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi không có xe hơi.",
     "options": [
@@ -1879,30 +1941,40 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d3a6e9c5228d8ccf",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi không có xe hơi.",
     "tokens": [
       {
         "id": "have-has-r2-q6-t0",
-        "text": "I don't"
+        "text": "I"
       },
       {
         "id": "have-has-r2-q6-t1",
-        "text": "have"
+        "text": "don't"
       },
       {
         "id": "have-has-r2-q6-t2",
-        "text": "a car"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q6-t3",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r2-q6-t4",
+        "text": "car"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q6-t0",
         "have-has-r2-q6-t1",
-        "have-has-r2-q6-t2"
+        "have-has-r2-q6-t2",
+        "have-has-r2-q6-t3",
+        "have-has-r2-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -1913,8 +1985,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-d3a6e9c5228d8ccf",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I don't has a car.",
     "segments": [
@@ -1955,8 +2027,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-99d9729569176afb",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "Does the school _____ a playground?",
     "options": [
@@ -1982,8 +2054,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-99d9729569176afb",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trường có sân chơi không?",
     "options": [
@@ -2009,30 +2081,45 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-99d9729569176afb",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Trường có sân chơi không?",
     "tokens": [
       {
         "id": "have-has-r2-q7-t0",
-        "text": "Does the school"
+        "text": "Does"
       },
       {
         "id": "have-has-r2-q7-t1",
-        "text": "have"
+        "text": "the"
       },
       {
         "id": "have-has-r2-q7-t2",
-        "text": "a playground"
+        "text": "school"
+      },
+      {
+        "id": "have-has-r2-q7-t3",
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q7-t4",
+        "text": "a"
+      },
+      {
+        "id": "have-has-r2-q7-t5",
+        "text": "playground"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q7-t0",
         "have-has-r2-q7-t1",
-        "have-has-r2-q7-t2"
+        "have-has-r2-q7-t2",
+        "have-has-r2-q7-t3",
+        "have-has-r2-q7-t4",
+        "have-has-r2-q7-t5"
       ]
     ],
     "punctuation": "?"
@@ -2043,8 +2130,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-99d9729569176afb",
-    "difficulty": 1,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Does the school has a playground?",
     "segments": [
@@ -2086,7 +2173,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-7ee98a3f8e383379",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "He doesn't _____ any cash.",
     "options": [
@@ -2113,7 +2200,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-7ee98a3f8e383379",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy không có tiền mặt.",
     "options": [
@@ -2140,29 +2227,39 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-7ee98a3f8e383379",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy không có tiền mặt.",
     "tokens": [
       {
         "id": "have-has-r2-q8-t0",
-        "text": "He doesn't"
+        "text": "He"
       },
       {
         "id": "have-has-r2-q8-t1",
-        "text": "have"
+        "text": "doesn't"
       },
       {
         "id": "have-has-r2-q8-t2",
-        "text": "any cash"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q8-t3",
+        "text": "any"
+      },
+      {
+        "id": "have-has-r2-q8-t4",
+        "text": "cash"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q8-t0",
         "have-has-r2-q8-t1",
-        "have-has-r2-q8-t2"
+        "have-has-r2-q8-t2",
+        "have-has-r2-q8-t3",
+        "have-has-r2-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -2174,7 +2271,7 @@
     "ruleId": "have-has-r2",
     "variantGroupId": "context-7ee98a3f8e383379",
     "difficulty": 2,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He doesn't has any cash.",
     "segments": [
@@ -2215,8 +2312,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-925a974330717bbc",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "multiple-choice",
     "prompt": "Do we _____ enough fuel?",
     "options": [
@@ -2242,8 +2339,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-925a974330717bbc",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta có đủ nhiên liệu không?",
     "options": [
@@ -2269,30 +2366,40 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-925a974330717bbc",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta có đủ nhiên liệu không?",
     "tokens": [
       {
         "id": "have-has-r2-q9-t0",
-        "text": "Do we"
+        "text": "Do"
       },
       {
         "id": "have-has-r2-q9-t1",
-        "text": "have"
+        "text": "we"
       },
       {
         "id": "have-has-r2-q9-t2",
-        "text": "enough fuel"
+        "text": "have"
+      },
+      {
+        "id": "have-has-r2-q9-t3",
+        "text": "enough"
+      },
+      {
+        "id": "have-has-r2-q9-t4",
+        "text": "fuel"
       }
     ],
     "acceptedOrders": [
       [
         "have-has-r2-q9-t0",
         "have-has-r2-q9-t1",
-        "have-has-r2-q9-t2"
+        "have-has-r2-q9-t2",
+        "have-has-r2-q9-t3",
+        "have-has-r2-q9-t4"
       ]
     ],
     "punctuation": "?"
@@ -2303,8 +2410,8 @@
     "skillId": "have-has-r2",
     "ruleId": "have-has-r2",
     "variantGroupId": "context-925a974330717bbc",
-    "difficulty": 3,
-    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Trong câu này dùng “have”. Không dùng does she has trong mẫu này.",
+    "difficulty": 2,
+    "explanationVi": "Sau do/does/don’t/doesn’t dùng nguyên mẫu have. Cụm cần dùng là “have”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do we has enough fuel?",
     "segments": [
@@ -2342,8 +2449,8 @@
   {
     "id": "have-has-extra1",
     "lessonId": "have-has",
-    "skillId": "have-has-r1",
-    "ruleId": "have-has-r1",
+    "skillId": "have-has-r2",
+    "ruleId": "have-has-r2",
     "variantGroupId": "have-has-extra1",
     "difficulty": 2,
     "explanationVi": "Câu hỏi dùng does nên trả lời ngắn dùng does.",
@@ -2370,8 +2477,8 @@
   {
     "id": "have-has-extra2",
     "lessonId": "have-has",
-    "skillId": "have-has-r1",
-    "ruleId": "have-has-r1",
+    "skillId": "have-has-r2",
+    "ruleId": "have-has-r2",
     "variantGroupId": "have-has-extra2",
     "difficulty": 2,
     "explanationVi": "Sau does not dùng nguyên mẫu have.",

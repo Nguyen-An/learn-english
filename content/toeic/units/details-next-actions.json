@@ -1,0 +1,1760 @@
+{
+  "unit": {
+    "id": "details-next-actions",
+    "stageId": "developing",
+    "status": "ready",
+    "title": "Chi tiết và hành động tiếp theo",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: chi tiết và hành động tiếp theo.",
+    "order": 18,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Chi tiết và hành động tiếp theo.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "past-continuous",
+      "perfect-past-contrast",
+      "first-conditional"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "details-next-actions-p5-1",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The proposal from Beacon Printworks requires further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-1-o0",
+              "text": "consideration"
+            },
+            {
+              "id": "details-next-actions-p5-1-o1",
+              "text": "consider"
+            },
+            {
+              "id": "details-next-actions-p5-1-o2",
+              "text": "considerate"
+            },
+            {
+              "id": "details-next-actions-p5-1-o3",
+              "text": "considerably"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau requires further cần danh từ consideration.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-1-text",
+              "quote": "The proposal from Beacon Printworks requires further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-2",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The visitors _____ registered at Beacon Printworks will receive an email.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-2-o0",
+              "text": "who"
+            },
+            {
+              "id": "details-next-actions-p5-2-o1",
+              "text": "which"
+            },
+            {
+              "id": "details-next-actions-p5-2-o2",
+              "text": "where"
+            },
+            {
+              "id": "details-next-actions-p5-2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who chỉ người và làm chủ ngữ của mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-2-text",
+              "quote": "The visitors _____ registered at Beacon Printworks will receive an email."
+            }
+          ],
+          "grammarLessonId": "relative-who"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-3",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The order from Beacon Printworks _____ yesterday.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-3-o0",
+              "text": "was dispatched"
+            },
+            {
+              "id": "details-next-actions-p5-3-o1",
+              "text": "dispatches"
+            },
+            {
+              "id": "details-next-actions-p5-3-o2",
+              "text": "is dispatch"
+            },
+            {
+              "id": "details-next-actions-p5-3-o3",
+              "text": "were dispatched"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Order số ít, thời gian yesterday: was dispatched.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-3-text",
+              "quote": "The order from Beacon Printworks _____ yesterday."
+            }
+          ],
+          "grammarLessonId": "passive-past"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-4",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Beacon Printworks will confirm the booking if payment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-4-o0",
+              "text": "is received"
+            },
+            {
+              "id": "details-next-actions-p5-4-o1",
+              "text": "will receive"
+            },
+            {
+              "id": "details-next-actions-p5-4-o2",
+              "text": "receive"
+            },
+            {
+              "id": "details-next-actions-p5-4-o3",
+              "text": "receiving"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề if dùng hiện tại; payment nhận hành động nên dùng bị động.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-4-text",
+              "quote": "Beacon Printworks will confirm the booking if payment _____."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-5",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The coordinator at Beacon Printworks apologised for _____ the wrong file.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-5-o0",
+              "text": "sending"
+            },
+            {
+              "id": "details-next-actions-p5-5-o1",
+              "text": "to send"
+            },
+            {
+              "id": "details-next-actions-p5-5-o2",
+              "text": "sent"
+            },
+            {
+              "id": "details-next-actions-p5-5-o3",
+              "text": "sends"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau giới từ for dùng V-ing.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-5-text",
+              "quote": "The coordinator at Beacon Printworks apologised for _____ the wrong file."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-6",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The room at Beacon Printworks is not large _____ for fifty people.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-6-o0",
+              "text": "enough"
+            },
+            {
+              "id": "details-next-actions-p5-6-o1",
+              "text": "too"
+            },
+            {
+              "id": "details-next-actions-p5-6-o2",
+              "text": "many"
+            },
+            {
+              "id": "details-next-actions-p5-6-o3",
+              "text": "very of"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Enough đứng sau tính từ large.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-6-text",
+              "quote": "The room at Beacon Printworks is not large _____ for fifty people."
+            }
+          ],
+          "grammarLessonId": "too-enough"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-7",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "_____ the fee at Beacon Printworks is higher, the service includes delivery.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-7-o0",
+              "text": "Although"
+            },
+            {
+              "id": "details-next-actions-p5-7-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "details-next-actions-p5-7-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "details-next-actions-p5-7-o3",
+              "text": "In spite"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-7-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ; despite nhận cụm danh từ.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-7-text",
+              "quote": "_____ the fee at Beacon Printworks is higher, the service includes delivery."
+            }
+          ],
+          "grammarLessonId": "although"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-8",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The delivery to Beacon Printworks arrived _____ than expected.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-8-o0",
+              "text": "earlier"
+            },
+            {
+              "id": "details-next-actions-p5-8-o1",
+              "text": "earliest"
+            },
+            {
+              "id": "details-next-actions-p5-8-o2",
+              "text": "early than"
+            },
+            {
+              "id": "details-next-actions-p5-8-o3",
+              "text": "more earlier"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần dạng so sánh hơn earlier trước than.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-8-text",
+              "quote": "The delivery to Beacon Printworks arrived _____ than expected."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-9",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The reports for Beacon Printworks must _____ before publication.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-9-o0",
+              "text": "be reviewed"
+            },
+            {
+              "id": "details-next-actions-p5-9-o1",
+              "text": "reviewed"
+            },
+            {
+              "id": "details-next-actions-p5-9-o2",
+              "text": "reviewing"
+            },
+            {
+              "id": "details-next-actions-p5-9-o3",
+              "text": "be review"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Modal + be + V3 tạo bị động.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-9-text",
+              "quote": "The reports for Beacon Printworks must _____ before publication."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-10",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The supplier _____ invoice was sent to Beacon Printworks has called.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-10-o0",
+              "text": "whose"
+            },
+            {
+              "id": "details-next-actions-p5-10-o1",
+              "text": "who"
+            },
+            {
+              "id": "details-next-actions-p5-10-o2",
+              "text": "which"
+            },
+            {
+              "id": "details-next-actions-p5-10-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-10-o0",
+          "skill": "verb-form",
+          "explanationVi": "Whose bổ nghĩa danh từ invoice, chỉ hóa đơn của nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-10-text",
+              "quote": "The supplier _____ invoice was sent to Beacon Printworks has called."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-11",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Beacon Printworks remains _____ until December.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-11-o0",
+              "text": "valid"
+            },
+            {
+              "id": "details-next-actions-p5-11-o1",
+              "text": "validly"
+            },
+            {
+              "id": "details-next-actions-p5-11-o2",
+              "text": "validity"
+            },
+            {
+              "id": "details-next-actions-p5-11-o3",
+              "text": "validate"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Remain là động từ nối; sau đó dùng tính từ valid.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-11-text",
+              "quote": "The agreement with Beacon Printworks remains _____ until December."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p5-12",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "details-next-actions-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The technician had already left when the manager of Beacon Printworks _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "details-next-actions-p5-12-o0",
+              "text": "called"
+            },
+            {
+              "id": "details-next-actions-p5-12-o1",
+              "text": "calls"
+            },
+            {
+              "id": "details-next-actions-p5-12-o2",
+              "text": "call"
+            },
+            {
+              "id": "details-next-actions-p5-12-o3",
+              "text": "calling"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p5-12-o0",
+          "skill": "verb-form",
+          "explanationVi": "Called là sự kiện quá khứ xảy ra sau hành động had left.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p5-12-text",
+              "quote": "The technician had already left when the manager of Beacon Printworks _____."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-p6",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-application-review",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "details-next-actions-p6-text",
+          "title": "Application review",
+          "body": "Thank you for your application to Beacon Printworks. The panel will assess each candidate's [[1]] against the published requirements. Applicants [[2]] are shortlisted will be contacted next week. [[3]] you have not heard from us by Friday, please check your spam folder before contacting the office. [[4]] Unrequested documents may delay the review.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "details-next-actions-p6-q1-o0",
+              "text": "qualifications"
+            },
+            {
+              "id": "details-next-actions-p6-q1-o1",
+              "text": "qualify"
+            },
+            {
+              "id": "details-next-actions-p6-q1-o2",
+              "text": "qualified"
+            },
+            {
+              "id": "details-next-actions-p6-q1-o3",
+              "text": "qualifyingly"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sở hữu candidate’s cần danh từ qualifications.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p6-text",
+              "quote": "candidate's [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "details-next-actions-p6-q2-o0",
+              "text": "who"
+            },
+            {
+              "id": "details-next-actions-p6-q2-o1",
+              "text": "which"
+            },
+            {
+              "id": "details-next-actions-p6-q2-o2",
+              "text": "where"
+            },
+            {
+              "id": "details-next-actions-p6-q2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who thay cho applicants làm chủ ngữ mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p6-text",
+              "quote": "Applicants [[2]] are shortlisted"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "details-next-actions-p6-q3-o0",
+              "text": "If"
+            },
+            {
+              "id": "details-next-actions-p6-q3-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "details-next-actions-p6-q3-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "details-next-actions-p6-q3-o3",
+              "text": "During"
+            }
+          ],
+          "correctOptionId": "details-next-actions-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "If giới thiệu điều kiện đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p6-text",
+              "quote": "[[3]] you have not heard"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "details-next-actions-p6-q4-o0",
+              "text": "Please send additional documents only if we ask for them."
+            },
+            {
+              "id": "details-next-actions-p6-q4-o1",
+              "text": "All applicants must resend every document daily."
+            },
+            {
+              "id": "details-next-actions-p6-q4-o2",
+              "text": "Our panel does not read any applications."
+            },
+            {
+              "id": "details-next-actions-p6-q4-o3",
+              "text": "The requirements were withdrawn permanently."
+            }
+          ],
+          "correctOptionId": "details-next-actions-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng giải thích vì sao không nên gửi tài liệu chưa được yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-p6-text",
+              "quote": "Unrequested documents may delay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-reading",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "details-next-actions-reading-text",
+          "title": "Project handover",
+          "body": "Project handover\nThe design files have been uploaded to the shared folder, but the printer has asked us to confirm the final paper size before production begins. Please review the two samples on my desk and email your preference by 2 p.m. today. Once I receive your choice, I will approve the order. The delivery date remains Friday, provided approval is sent this afternoon.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-reading-q1",
+          "prompt": "What is preventing production from starting?",
+          "options": [
+            {
+              "id": "details-next-actions-reading-q1-o0",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-reading-q1-o1",
+              "text": "Choose between two samples"
+            },
+            {
+              "id": "details-next-actions-reading-q1-o2",
+              "text": "Approve the order"
+            },
+            {
+              "id": "details-next-actions-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tệp đã được tải lên; khổ giấy mới là điều cần xác nhận.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-reading-text",
+              "quote": "confirm the final paper size"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-reading-q2",
+          "prompt": "What should the recipient do?",
+          "options": [
+            {
+              "id": "details-next-actions-reading-q2-o0",
+              "text": "Choose between two samples"
+            },
+            {
+              "id": "details-next-actions-reading-q2-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-reading-q2-o2",
+              "text": "Approve the order"
+            },
+            {
+              "id": "details-next-actions-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-reading-q2-o0",
+          "skill": "next-action",
+          "explanationVi": "Người nhận cần xem mẫu và gửi lựa chọn.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-reading-text",
+              "quote": "review the two samples"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-reading-q3",
+          "prompt": "What will the sender do after receiving a choice?",
+          "options": [
+            {
+              "id": "details-next-actions-reading-q3-o0",
+              "text": "Approve the order"
+            },
+            {
+              "id": "details-next-actions-reading-q3-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-reading-q3-o2",
+              "text": "Choose between two samples"
+            },
+            {
+              "id": "details-next-actions-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Việc duyệt đơn phụ thuộc vào phản hồi chọn mẫu.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-reading-text",
+              "quote": "I will approve the order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-multi",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "details-next-actions-multi-a",
+          "title": "Project handover",
+          "body": "Project handover\nThe design files have been uploaded to the shared folder, but the printer has asked us to confirm the final paper size before production begins. Please review the two samples on my desk and email your preference by 2 p.m. today. Once I receive your choice, I will approve the order. The delivery date remains Friday, provided approval is sent this afternoon.",
+          "kind": "notice"
+        },
+        {
+          "id": "details-next-actions-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-019. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination19@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "details-next-actions-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-019\nThank you for your enquiry. We will send written confirmation to coordination19@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-019. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-multi-q1",
+          "prompt": "What is preventing production from starting?",
+          "options": [
+            {
+              "id": "details-next-actions-multi-q1-o0",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-multi-q1-o1",
+              "text": "coordination19@example.com"
+            },
+            {
+              "id": "details-next-actions-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "details-next-actions-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "details-next-actions-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tệp đã được tải lên; khổ giấy mới là điều cần xác nhận.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-multi-a",
+              "quote": "confirm the final paper size"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "details-next-actions-multi-q2-o0",
+              "text": "coordination19@example.com"
+            },
+            {
+              "id": "details-next-actions-multi-q2-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "details-next-actions-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "details-next-actions-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-multi-b",
+              "quote": "coordination19@example.com"
+            },
+            {
+              "sourceId": "details-next-actions-multi-c",
+              "quote": "coordination19@example.com"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "details-next-actions-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "details-next-actions-multi-q3-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-multi-q3-o2",
+              "text": "coordination19@example.com"
+            },
+            {
+              "id": "details-next-actions-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "details-next-actions-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "details-next-actions-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "details-next-actions-multi-q4-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-multi-q4-o2",
+              "text": "coordination19@example.com"
+            },
+            {
+              "id": "details-next-actions-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "details-next-actions-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "details-next-actions-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "details-next-actions-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "details-next-actions-multi-q5-o1",
+              "text": "The paper size has not been confirmed"
+            },
+            {
+              "id": "details-next-actions-multi-q5-o2",
+              "text": "coordination19@example.com"
+            },
+            {
+              "id": "details-next-actions-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "details-next-actions-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-dialogue",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/details-next-actions-dialogue.mp3",
+        "transcript": "Speaker 1: I have checked the stock list. We have enough microphones, but one stand is missing.\nSpeaker 2: The events team borrowed it for yesterday's reception. I will ask them to return it.\nSpeaker 1: Could you also confirm the delivery time for the speakers?\nSpeaker 2: Certainly. I will call the hire company as soon as I have spoken to the events team.",
+        "translationVi": "Thiếu chân đỡ, không thiếu micro. Đội sự kiện đã mượn cho buổi đón khách. Liên hệ đội sự kiện trước, rồi mới gọi công ty cho thuê.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "I have checked the stock list. We have enough microphones, but one stand is missing."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "The events team borrowed it for yesterday's reception. I will ask them to return it."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Could you also confirm the delivery time for the speakers?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Certainly. I will call the hire company as soon as I have spoken to the events team."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "details-next-actions-dialogue-q1",
+          "prompt": "What item is currently missing?",
+          "options": [
+            {
+              "id": "details-next-actions-dialogue-q1-o0",
+              "text": "A microphone stand"
+            },
+            {
+              "id": "details-next-actions-dialogue-q1-o1",
+              "text": "The events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q1-o2",
+              "text": "Contact the events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Thiếu chân đỡ, không thiếu micro.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "one stand is missing"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-dialogue-q2",
+          "prompt": "Who borrowed the item?",
+          "options": [
+            {
+              "id": "details-next-actions-dialogue-q2-o0",
+              "text": "The events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q2-o1",
+              "text": "A microphone stand"
+            },
+            {
+              "id": "details-next-actions-dialogue-q2-o2",
+              "text": "Contact the events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đội sự kiện đã mượn cho buổi đón khách.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "events team borrowed it"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-dialogue-q3",
+          "prompt": "What will the second speaker do first?",
+          "options": [
+            {
+              "id": "details-next-actions-dialogue-q3-o0",
+              "text": "Contact the events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q3-o1",
+              "text": "A microphone stand"
+            },
+            {
+              "id": "details-next-actions-dialogue-q3-o2",
+              "text": "The events team"
+            },
+            {
+              "id": "details-next-actions-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-dialogue-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Liên hệ đội sự kiện trước, rồi mới gọi công ty cho thuê.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "as soon as I have spoken to the events team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-response1",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/details-next-actions-response1.mp3",
+        "transcript": "What item is currently missing? A. A microphone stand. B. The office is closed on public holidays. C. Yes, I have already sent it.",
+        "translationVi": "Thiếu chân đỡ, không thiếu micro.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What item is currently missing? A. A microphone stand. B. The office is closed on public holidays. C. Yes, I have already sent it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "details-next-actions-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "details-next-actions-response1-o0",
+              "text": "A microphone stand."
+            },
+            {
+              "id": "details-next-actions-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "details-next-actions-response1-o2",
+              "text": "Yes, I have already sent it."
+            }
+          ],
+          "correctOptionId": "details-next-actions-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Thiếu chân đỡ, không thiếu micro.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "A microphone stand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-response2",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Chi tiết và hành động tiếp theo · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/details-next-actions-response2.mp3",
+        "transcript": "Who borrowed the item? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. The events team.",
+        "translationVi": "Đội sự kiện đã mượn cho buổi đón khách.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Who borrowed the item? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. The events team."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "details-next-actions-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "details-next-actions-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "details-next-actions-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "details-next-actions-response2-o0",
+              "text": "The events team."
+            }
+          ],
+          "correctOptionId": "details-next-actions-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Đội sự kiện đã mượn cho buổi đón khách.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The events team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-talk",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Chi tiết và hành động tiếp theo · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/details-next-actions-talk.mp3",
+        "transcript": "Attention clients awaiting proofs at Beacon Printworks. One colour reference is missing from the order. Production will start after the colour is confirmed. Please approve the digital proof by email. You should do this before 3 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Production will start after the colour is confirmed. Yêu cầu: approve the digital proof by email. Thời điểm: before 3 p.m. today.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention clients awaiting proofs at Beacon Printworks. One colour reference is missing from the order. Production will start after the colour is confirmed. Please approve the digital proof by email. You should do this before 3 p.m. today. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "details-next-actions-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "details-next-actions-talk-q1-o0",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-talk-q1-o1",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-talk-q1-o2",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "clients awaiting proofs"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "details-next-actions-talk-q2-o0",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-talk-q2-o1",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-talk-q2-o2",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Production will start after the colour is confirmed"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "details-next-actions-talk-q3-o0",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-talk-q3-o1",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-talk-q3-o2",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “approve the digital proof by email”; mốc thực hiện: before 3 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "approve the digital proof by email"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details-next-actions-checkpoint-reading",
+      "unitId": "details-next-actions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "details-next-actions-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Chi tiết và hành động tiếp theo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "details-next-actions-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention clients awaiting proofs at Beacon Printworks. One colour reference is missing from the order. Production will start after the colour is confirmed. Please approve the digital proof by email. You should do this before 3 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "details-next-actions-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "details-next-actions-checkpoint-q1-o0",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q1-o1",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q1-o2",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-checkpoint-text",
+              "quote": "clients awaiting proofs"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "details-next-actions-checkpoint-q2-o0",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q2-o1",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q2-o2",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-checkpoint-text",
+              "quote": "Production will start after the colour is confirmed"
+            }
+          ]
+        },
+        {
+          "id": "details-next-actions-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "details-next-actions-checkpoint-q3-o0",
+              "text": "approve the digital proof by email"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q3-o1",
+              "text": "clients awaiting proofs"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q3-o2",
+              "text": "Production will start after the colour is confirmed"
+            },
+            {
+              "id": "details-next-actions-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "details-next-actions-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “approve the digital proof by email”; mốc thực hiện: before 3 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "details-next-actions-checkpoint-text",
+              "quote": "approve the digital proof by email"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

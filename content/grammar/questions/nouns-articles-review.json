@@ -6,7 +6,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-a9eaa848cbbc4721",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “buses”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “buses”.",
     "type": "multiple-choice",
     "prompt": "There are five _____ at the station.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-a9eaa848cbbc4721",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “buses”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “buses”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có năm xe buýt ở bến.",
     "options": [
@@ -60,21 +60,29 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-a9eaa848cbbc4721",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “buses”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “buses”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có năm xe buýt ở bến.",
     "tokens": [
       {
         "id": "nouns-articles-review-r1-q1-t0",
-        "text": "There are five"
+        "text": "There"
       },
       {
         "id": "nouns-articles-review-r1-q1-t1",
-        "text": "buses"
+        "text": "are"
       },
       {
         "id": "nouns-articles-review-r1-q1-t2",
+        "text": "five"
+      },
+      {
+        "id": "nouns-articles-review-r1-q1-t3",
+        "text": "buses"
+      },
+      {
+        "id": "nouns-articles-review-r1-q1-t4",
         "text": "at the station"
       }
     ],
@@ -82,7 +90,9 @@
       [
         "nouns-articles-review-r1-q1-t0",
         "nouns-articles-review-r1-q1-t1",
-        "nouns-articles-review-r1-q1-t2"
+        "nouns-articles-review-r1-q1-t2",
+        "nouns-articles-review-r1-q1-t3",
+        "nouns-articles-review-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-a9eaa848cbbc4721",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “buses”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “buses”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are five bus at the station.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-0208eacbf3755eda",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “bread”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “bread”.",
     "type": "multiple-choice",
     "prompt": "Could you give me some _____?",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-0208eacbf3755eda",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “bread”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “bread”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn cho tôi ít bánh mì được không?",
     "options": [
@@ -189,25 +199,45 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-0208eacbf3755eda",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “bread”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “bread”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn cho tôi ít bánh mì được không?",
     "tokens": [
       {
         "id": "nouns-articles-review-r1-q2-t0",
-        "text": "Could you give me some"
+        "text": "Could"
       },
       {
         "id": "nouns-articles-review-r1-q2-t1",
+        "text": "you"
+      },
+      {
+        "id": "nouns-articles-review-r1-q2-t2",
+        "text": "give"
+      },
+      {
+        "id": "nouns-articles-review-r1-q2-t3",
+        "text": "me"
+      },
+      {
+        "id": "nouns-articles-review-r1-q2-t4",
+        "text": "some"
+      },
+      {
+        "id": "nouns-articles-review-r1-q2-t5",
         "text": "bread"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r1-q2-t0",
-        "nouns-articles-review-r1-q2-t1"
+        "nouns-articles-review-r1-q2-t1",
+        "nouns-articles-review-r1-q2-t2",
+        "nouns-articles-review-r1-q2-t3",
+        "nouns-articles-review-r1-q2-t4",
+        "nouns-articles-review-r1-q2-t5"
       ]
     ],
     "punctuation": "?"
@@ -218,8 +248,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-0208eacbf3755eda",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “bread”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “bread”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Could you give me some breads?",
     "segments": [
@@ -260,8 +290,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-f536eedc485bb465",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “women”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “women”.",
     "type": "multiple-choice",
     "prompt": "The _____ work in this office.",
     "options": [
@@ -287,8 +317,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-f536eedc485bb465",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “women”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “women”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những người phụ nữ làm việc trong văn phòng này.",
     "options": [
@@ -314,8 +344,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-f536eedc485bb465",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “women”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “women”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những người phụ nữ làm việc trong văn phòng này.",
@@ -330,14 +360,19 @@
       },
       {
         "id": "nouns-articles-review-r1-q3-t2",
-        "text": "work in this office"
+        "text": "work"
+      },
+      {
+        "id": "nouns-articles-review-r1-q3-t3",
+        "text": "in this office"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r1-q3-t0",
         "nouns-articles-review-r1-q3-t1",
-        "nouns-articles-review-r1-q3-t2"
+        "nouns-articles-review-r1-q3-t2",
+        "nouns-articles-review-r1-q3-t3"
       ]
     ],
     "punctuation": "."
@@ -348,8 +383,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-f536eedc485bb465",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “women”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “women”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The womans work in this office.",
     "segments": [
@@ -391,7 +426,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-bed48d8668c9f076",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “equipment”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “equipment”.",
     "type": "multiple-choice",
     "prompt": "I need two pieces of _____.",
     "options": [
@@ -418,7 +453,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-bed48d8668c9f076",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “equipment”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “equipment”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi cần hai thiết bị.",
     "options": [
@@ -445,24 +480,44 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-bed48d8668c9f076",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “equipment”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “equipment”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi cần hai thiết bị.",
     "tokens": [
       {
         "id": "nouns-articles-review-r1-q4-t0",
-        "text": "I need two pieces of"
+        "text": "I"
       },
       {
         "id": "nouns-articles-review-r1-q4-t1",
+        "text": "need"
+      },
+      {
+        "id": "nouns-articles-review-r1-q4-t2",
+        "text": "two"
+      },
+      {
+        "id": "nouns-articles-review-r1-q4-t3",
+        "text": "pieces"
+      },
+      {
+        "id": "nouns-articles-review-r1-q4-t4",
+        "text": "of"
+      },
+      {
+        "id": "nouns-articles-review-r1-q4-t5",
         "text": "equipment"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r1-q4-t0",
-        "nouns-articles-review-r1-q4-t1"
+        "nouns-articles-review-r1-q4-t1",
+        "nouns-articles-review-r1-q4-t2",
+        "nouns-articles-review-r1-q4-t3",
+        "nouns-articles-review-r1-q4-t4",
+        "nouns-articles-review-r1-q4-t5"
       ]
     ],
     "punctuation": "."
@@ -474,7 +529,7 @@
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-bed48d8668c9f076",
     "difficulty": 1,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “equipment”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “equipment”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I need two pieces of equipments.",
     "segments": [
@@ -515,8 +570,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-e8995f3ab7193f6c",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “mice”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “mice”.",
     "type": "multiple-choice",
     "prompt": "The two _____ escaped.",
     "options": [
@@ -542,8 +597,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-e8995f3ab7193f6c",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “mice”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “mice”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai con chuột trốn thoát.",
     "options": [
@@ -564,47 +619,13 @@
     "completedSentence": "The two mice escaped."
   },
   {
-    "id": "nouns-articles-review-r1-q5-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r1",
-    "ruleId": "nouns-articles-review-r1",
-    "variantGroupId": "context-e8995f3ab7193f6c",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “mice”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hai con chuột trốn thoát.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r1-q5-t0",
-        "text": "The two"
-      },
-      {
-        "id": "nouns-articles-review-r1-q5-t1",
-        "text": "mice"
-      },
-      {
-        "id": "nouns-articles-review-r1-q5-t2",
-        "text": "escaped"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r1-q5-t0",
-        "nouns-articles-review-r1-q5-t1",
-        "nouns-articles-review-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r1-q5-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-e8995f3ab7193f6c",
-    "difficulty": 2,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “mice”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “mice”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The two mouses escaped.",
     "segments": [
@@ -645,8 +666,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-d4284ea0e02c2903",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “furniture”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “furniture”.",
     "type": "multiple-choice",
     "prompt": "She needs some _____ for her room.",
     "options": [
@@ -672,8 +693,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-d4284ea0e02c2903",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “furniture”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “furniture”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy cần nội thất cho phòng.",
     "options": [
@@ -699,30 +720,50 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-d4284ea0e02c2903",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “furniture”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “furniture”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy cần nội thất cho phòng.",
     "tokens": [
       {
         "id": "nouns-articles-review-r1-q6-t0",
-        "text": "She needs some"
+        "text": "She"
       },
       {
         "id": "nouns-articles-review-r1-q6-t1",
-        "text": "furniture"
+        "text": "needs"
       },
       {
         "id": "nouns-articles-review-r1-q6-t2",
-        "text": "for her room"
+        "text": "some"
+      },
+      {
+        "id": "nouns-articles-review-r1-q6-t3",
+        "text": "furniture"
+      },
+      {
+        "id": "nouns-articles-review-r1-q6-t4",
+        "text": "for"
+      },
+      {
+        "id": "nouns-articles-review-r1-q6-t5",
+        "text": "her"
+      },
+      {
+        "id": "nouns-articles-review-r1-q6-t6",
+        "text": "room"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r1-q6-t0",
         "nouns-articles-review-r1-q6-t1",
-        "nouns-articles-review-r1-q6-t2"
+        "nouns-articles-review-r1-q6-t2",
+        "nouns-articles-review-r1-q6-t3",
+        "nouns-articles-review-r1-q6-t4",
+        "nouns-articles-review-r1-q6-t5",
+        "nouns-articles-review-r1-q6-t6"
       ]
     ],
     "punctuation": "."
@@ -733,8 +774,8 @@
     "skillId": "nouns-articles-review-r1",
     "ruleId": "nouns-articles-review-r1",
     "variantGroupId": "context-d4284ea0e02c2903",
-    "difficulty": 3,
-    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Trong câu này dùng “furniture”. Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
+    "difficulty": 1,
+    "explanationVi": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “furniture”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She needs some furnitures for her room.",
     "segments": [
@@ -775,8 +816,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-ea49765083b6a80a",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "It is _____ European city.",
     "options": [
@@ -802,8 +843,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-ea49765083b6a80a",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đó là một thành phố châu Âu.",
     "options": [
@@ -829,30 +870,40 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-ea49765083b6a80a",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đó là một thành phố châu Âu.",
     "tokens": [
       {
         "id": "nouns-articles-review-r2-q1-t0",
-        "text": "It is"
+        "text": "It"
       },
       {
         "id": "nouns-articles-review-r2-q1-t1",
-        "text": "a"
+        "text": "is"
       },
       {
         "id": "nouns-articles-review-r2-q1-t2",
-        "text": "European city"
+        "text": "a"
+      },
+      {
+        "id": "nouns-articles-review-r2-q1-t3",
+        "text": "European"
+      },
+      {
+        "id": "nouns-articles-review-r2-q1-t4",
+        "text": "city"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r2-q1-t0",
         "nouns-articles-review-r2-q1-t1",
-        "nouns-articles-review-r2-q1-t2"
+        "nouns-articles-review-r2-q1-t2",
+        "nouns-articles-review-r2-q1-t3",
+        "nouns-articles-review-r2-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -863,8 +914,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-ea49765083b6a80a",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: It is an European city.",
     "segments": [
@@ -906,7 +957,7 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f02ed46f1f43c322",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "She gave _____ interesting talk.",
     "options": [
@@ -933,7 +984,7 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f02ed46f1f43c322",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có một bài nói thú vị.",
     "options": [
@@ -960,29 +1011,39 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f02ed46f1f43c322",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy có một bài nói thú vị.",
     "tokens": [
       {
         "id": "nouns-articles-review-r2-q2-t0",
-        "text": "She gave"
+        "text": "She"
       },
       {
         "id": "nouns-articles-review-r2-q2-t1",
-        "text": "an"
+        "text": "gave"
       },
       {
         "id": "nouns-articles-review-r2-q2-t2",
-        "text": "interesting talk"
+        "text": "an"
+      },
+      {
+        "id": "nouns-articles-review-r2-q2-t3",
+        "text": "interesting"
+      },
+      {
+        "id": "nouns-articles-review-r2-q2-t4",
+        "text": "talk"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r2-q2-t0",
         "nouns-articles-review-r2-q2-t1",
-        "nouns-articles-review-r2-q2-t2"
+        "nouns-articles-review-r2-q2-t2",
+        "nouns-articles-review-r2-q2-t3",
+        "nouns-articles-review-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -994,7 +1055,7 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f02ed46f1f43c322",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She gave a interesting talk.",
     "segments": [
@@ -1035,8 +1096,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-20c0738e3b1feb19",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "He wears _____ uniform.",
     "options": [
@@ -1062,8 +1123,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-20c0738e3b1feb19",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy mặc đồng phục.",
     "options": [
@@ -1084,47 +1145,13 @@
     "completedSentence": "He wears a uniform."
   },
   {
-    "id": "nouns-articles-review-r2-q3-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r2",
-    "ruleId": "nouns-articles-review-r2",
-    "variantGroupId": "context-20c0738e3b1feb19",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy mặc đồng phục.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r2-q3-t0",
-        "text": "He wears"
-      },
-      {
-        "id": "nouns-articles-review-r2-q3-t1",
-        "text": "a"
-      },
-      {
-        "id": "nouns-articles-review-r2-q3-t2",
-        "text": "uniform"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r2-q3-t0",
-        "nouns-articles-review-r2-q3-t1",
-        "nouns-articles-review-r2-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r2-q3-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-20c0738e3b1feb19",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He wears an uniform.",
     "segments": [
@@ -1165,8 +1192,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f7e5fb110aedcad6",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "We had _____ early lunch.",
     "options": [
@@ -1192,8 +1219,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f7e5fb110aedcad6",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi ăn trưa sớm.",
     "options": [
@@ -1219,30 +1246,40 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f7e5fb110aedcad6",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi ăn trưa sớm.",
     "tokens": [
       {
         "id": "nouns-articles-review-r2-q4-t0",
-        "text": "We had"
+        "text": "We"
       },
       {
         "id": "nouns-articles-review-r2-q4-t1",
-        "text": "an"
+        "text": "had"
       },
       {
         "id": "nouns-articles-review-r2-q4-t2",
-        "text": "early lunch"
+        "text": "an"
+      },
+      {
+        "id": "nouns-articles-review-r2-q4-t3",
+        "text": "early"
+      },
+      {
+        "id": "nouns-articles-review-r2-q4-t4",
+        "text": "lunch"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r2-q4-t0",
         "nouns-articles-review-r2-q4-t1",
-        "nouns-articles-review-r2-q4-t2"
+        "nouns-articles-review-r2-q4-t2",
+        "nouns-articles-review-r2-q4-t3",
+        "nouns-articles-review-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1253,8 +1290,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-f7e5fb110aedcad6",
-    "difficulty": 1,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We had a early lunch.",
     "segments": [
@@ -1296,7 +1333,7 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-d6d7085bdac42721",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "He is _____ actor.",
     "options": [
@@ -1323,7 +1360,7 @@
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-d6d7085bdac42721",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy là diễn viên.",
     "options": [
@@ -1344,47 +1381,13 @@
     "completedSentence": "He is an actor."
   },
   {
-    "id": "nouns-articles-review-r2-q5-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r2",
-    "ruleId": "nouns-articles-review-r2",
-    "variantGroupId": "context-d6d7085bdac42721",
-    "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy là diễn viên.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r2-q5-t0",
-        "text": "He is"
-      },
-      {
-        "id": "nouns-articles-review-r2-q5-t1",
-        "text": "an"
-      },
-      {
-        "id": "nouns-articles-review-r2-q5-t2",
-        "text": "actor"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r2-q5-t0",
-        "nouns-articles-review-r2-q5-t1",
-        "nouns-articles-review-r2-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r2-q5-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-d6d7085bdac42721",
     "difficulty": 2,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “an”. Chữ u hoặc e không tự động yêu cầu an.",
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He is a actor.",
     "segments": [
@@ -1425,8 +1428,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-029ada7fe539162a",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "I need _____ clean shirt.",
     "options": [
@@ -1452,8 +1455,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-029ada7fe539162a",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi cần áo sạch.",
     "options": [
@@ -1479,30 +1482,40 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-029ada7fe539162a",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi cần áo sạch.",
     "tokens": [
       {
         "id": "nouns-articles-review-r2-q6-t0",
-        "text": "I need"
+        "text": "I"
       },
       {
         "id": "nouns-articles-review-r2-q6-t1",
-        "text": "a"
+        "text": "need"
       },
       {
         "id": "nouns-articles-review-r2-q6-t2",
-        "text": "clean shirt"
+        "text": "a"
+      },
+      {
+        "id": "nouns-articles-review-r2-q6-t3",
+        "text": "clean"
+      },
+      {
+        "id": "nouns-articles-review-r2-q6-t4",
+        "text": "shirt"
       }
     ],
     "acceptedOrders": [
       [
         "nouns-articles-review-r2-q6-t0",
         "nouns-articles-review-r2-q6-t1",
-        "nouns-articles-review-r2-q6-t2"
+        "nouns-articles-review-r2-q6-t2",
+        "nouns-articles-review-r2-q6-t3",
+        "nouns-articles-review-r2-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -1513,8 +1526,8 @@
     "skillId": "nouns-articles-review-r2",
     "ruleId": "nouns-articles-review-r2",
     "variantGroupId": "context-029ada7fe539162a",
-    "difficulty": 3,
-    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Trong câu này dùng “a”. Chữ u hoặc e không tự động yêu cầu an.",
+    "difficulty": 2,
+    "explanationVi": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I need an clean shirt.",
     "segments": [
@@ -1555,8 +1568,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8b1208265cc40e99",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "multiple-choice",
     "prompt": "I saw a dog. _____ dog followed me.",
     "options": [
@@ -1582,8 +1595,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8b1208265cc40e99",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi thấy một con chó. Con chó ấy đi theo tôi.",
     "options": [
@@ -1604,47 +1617,13 @@
     "completedSentence": "I saw a dog. The dog followed me."
   },
   {
-    "id": "nouns-articles-review-r3-q1-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-8b1208265cc40e99",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi thấy một con chó. Con chó ấy đi theo tôi.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q1-t0",
-        "text": "I saw a dog."
-      },
-      {
-        "id": "nouns-articles-review-r3-q1-t1",
-        "text": "The"
-      },
-      {
-        "id": "nouns-articles-review-r3-q1-t2",
-        "text": "dog followed me"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q1-t0",
-        "nouns-articles-review-r3-q1-t1",
-        "nouns-articles-review-r3-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q1-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8b1208265cc40e99",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I saw a dog. An dog followed me.",
     "segments": [
@@ -1686,7 +1665,7 @@
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-c4b99b3a3f020db5",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Advice”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Advice”.",
     "type": "multiple-choice",
     "prompt": "_____ can be helpful.",
     "options": [
@@ -1713,7 +1692,7 @@
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-c4b99b3a3f020db5",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Advice”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Advice”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Lời khuyên có thể hữu ích.",
     "options": [
@@ -1734,42 +1713,13 @@
     "completedSentence": "Advice can be helpful."
   },
   {
-    "id": "nouns-articles-review-r3-q2-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-c4b99b3a3f020db5",
-    "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Advice”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Lời khuyên có thể hữu ích.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q2-t0",
-        "text": "Advice"
-      },
-      {
-        "id": "nouns-articles-review-r3-q2-t1",
-        "text": "can be helpful"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q2-t0",
-        "nouns-articles-review-r3-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q2-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-c4b99b3a3f020db5",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Advice”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Advice”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: A advice can be helpful.",
     "segments": [
@@ -1806,8 +1756,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8ddb3f5838ef8c25",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Elephants”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Elephants”.",
     "type": "multiple-choice",
     "prompt": "_____ are large animals.",
     "options": [
@@ -1833,8 +1783,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8ddb3f5838ef8c25",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Elephants”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Elephants”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Voi là động vật lớn.",
     "options": [
@@ -1855,42 +1805,13 @@
     "completedSentence": "Elephants are large animals."
   },
   {
-    "id": "nouns-articles-review-r3-q3-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-8ddb3f5838ef8c25",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Elephants”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Voi là động vật lớn.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q3-t0",
-        "text": "Elephants"
-      },
-      {
-        "id": "nouns-articles-review-r3-q3-t1",
-        "text": "are large animals"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q3-t0",
-        "nouns-articles-review-r3-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q3-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8ddb3f5838ef8c25",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Elephants”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Elephants”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: A elephants are large animals.",
     "segments": [
@@ -1927,8 +1848,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-b07c653f4ebe0406",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "multiple-choice",
     "prompt": "She opened a book. _____ book was about space.",
     "options": [
@@ -1954,8 +1875,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-b07c653f4ebe0406",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy mở sách. Cuốn sách ấy nói về không gian.",
     "options": [
@@ -1976,47 +1897,13 @@
     "completedSentence": "She opened a book. The book was about space."
   },
   {
-    "id": "nouns-articles-review-r3-q4-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-b07c653f4ebe0406",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy mở sách. Cuốn sách ấy nói về không gian.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q4-t0",
-        "text": "She opened a book."
-      },
-      {
-        "id": "nouns-articles-review-r3-q4-t1",
-        "text": "The"
-      },
-      {
-        "id": "nouns-articles-review-r3-q4-t2",
-        "text": "book was about space"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q4-t0",
-        "nouns-articles-review-r3-q4-t1",
-        "nouns-articles-review-r3-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q4-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-b07c653f4ebe0406",
-    "difficulty": 1,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She opened a book. An book was about space.",
     "segments": [
@@ -2058,7 +1945,7 @@
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8379dd57d6b536ab",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "multiple-choice",
     "prompt": "We rented a flat. _____ flat is near the river.",
     "options": [
@@ -2085,7 +1972,7 @@
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8379dd57d6b536ab",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi thuê căn hộ. Căn hộ ấy gần sông.",
     "options": [
@@ -2106,47 +1993,13 @@
     "completedSentence": "We rented a flat. The flat is near the river."
   },
   {
-    "id": "nouns-articles-review-r3-q5-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-8379dd57d6b536ab",
-    "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi thuê căn hộ. Căn hộ ấy gần sông.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q5-t0",
-        "text": "We rented a flat."
-      },
-      {
-        "id": "nouns-articles-review-r3-q5-t1",
-        "text": "The"
-      },
-      {
-        "id": "nouns-articles-review-r3-q5-t2",
-        "text": "flat is near the river"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q5-t0",
-        "nouns-articles-review-r3-q5-t1",
-        "nouns-articles-review-r3-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q5-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-8379dd57d6b536ab",
     "difficulty": 2,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “The”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We rented a flat. An flat is near the river.",
     "segments": [
@@ -2187,8 +2040,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-55fd461c4c73b7a6",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Homework”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Homework”.",
     "type": "multiple-choice",
     "prompt": "_____ takes time.",
     "options": [
@@ -2214,8 +2067,8 @@
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-55fd461c4c73b7a6",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Homework”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Homework”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bài tập về nhà tốn thời gian.",
     "options": [
@@ -2236,42 +2089,13 @@
     "completedSentence": "Homework takes time."
   },
   {
-    "id": "nouns-articles-review-r3-q6-order",
-    "lessonId": "nouns-articles-review",
-    "skillId": "nouns-articles-review-r3",
-    "ruleId": "nouns-articles-review-r3",
-    "variantGroupId": "context-55fd461c4c73b7a6",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Homework”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bài tập về nhà tốn thời gian.",
-    "tokens": [
-      {
-        "id": "nouns-articles-review-r3-q6-t0",
-        "text": "Homework"
-      },
-      {
-        "id": "nouns-articles-review-r3-q6-t1",
-        "text": "takes time"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "nouns-articles-review-r3-q6-t0",
-        "nouns-articles-review-r3-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "nouns-articles-review-r3-q6-error",
     "lessonId": "nouns-articles-review",
     "skillId": "nouns-articles-review-r3",
     "ruleId": "nouns-articles-review-r3",
     "variantGroupId": "context-55fd461c4c73b7a6",
-    "difficulty": 3,
-    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Trong câu này dùng “Homework”. Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
+    "difficulty": 2,
+    "explanationVi": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Homework”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: A homework takes time.",
     "segments": [

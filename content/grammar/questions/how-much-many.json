@@ -6,7 +6,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-20827764f41f49d9",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ students are in your class?",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-20827764f41f49d9",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Lớp bạn có bao nhiêu học sinh?",
     "options": [
@@ -60,7 +60,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-20827764f41f49d9",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Lớp bạn có bao nhiêu học sinh?",
@@ -75,14 +75,24 @@
       },
       {
         "id": "how-much-many-r1-q1-t2",
-        "text": "students are in your class"
+        "text": "students"
+      },
+      {
+        "id": "how-much-many-r1-q1-t3",
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r1-q1-t4",
+        "text": "in your class"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q1-t0",
         "how-much-many-r1-q1-t1",
-        "how-much-many-r1-q1-t2"
+        "how-much-many-r1-q1-t2",
+        "how-much-many-r1-q1-t3",
+        "how-much-many-r1-q1-t4"
       ]
     ],
     "punctuation": "?"
@@ -94,7 +104,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-20827764f41f49d9",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much students are in your class?",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-7e19584ac9d6933e",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “days”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “days”.",
     "type": "multiple-choice",
     "prompt": "How many _____ will you stay?",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-7e19584ac9d6933e",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “days”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “days”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn sẽ ở bao nhiêu ngày?",
     "options": [
@@ -189,30 +199,45 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-7e19584ac9d6933e",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “days”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “days”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn sẽ ở bao nhiêu ngày?",
     "tokens": [
       {
         "id": "how-much-many-r1-q2-t0",
-        "text": "How many"
+        "text": "How"
       },
       {
         "id": "how-much-many-r1-q2-t1",
-        "text": "days"
+        "text": "many"
       },
       {
         "id": "how-much-many-r1-q2-t2",
-        "text": "will you stay"
+        "text": "days"
+      },
+      {
+        "id": "how-much-many-r1-q2-t3",
+        "text": "will"
+      },
+      {
+        "id": "how-much-many-r1-q2-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r1-q2-t5",
+        "text": "stay"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q2-t0",
         "how-much-many-r1-q2-t1",
-        "how-much-many-r1-q2-t2"
+        "how-much-many-r1-q2-t2",
+        "how-much-many-r1-q2-t3",
+        "how-much-many-r1-q2-t4",
+        "how-much-many-r1-q2-t5"
       ]
     ],
     "punctuation": "?"
@@ -223,8 +248,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-7e19584ac9d6933e",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “days”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “days”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many day will you stay?",
     "segments": [
@@ -265,8 +290,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-d6bfdeea55c9d979",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ tickets do you need?",
     "options": [
@@ -292,8 +317,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-d6bfdeea55c9d979",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn cần bao nhiêu vé?",
     "options": [
@@ -319,8 +344,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-d6bfdeea55c9d979",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn cần bao nhiêu vé?",
@@ -335,14 +360,29 @@
       },
       {
         "id": "how-much-many-r1-q3-t2",
-        "text": "tickets do you need"
+        "text": "tickets"
+      },
+      {
+        "id": "how-much-many-r1-q3-t3",
+        "text": "do"
+      },
+      {
+        "id": "how-much-many-r1-q3-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r1-q3-t5",
+        "text": "need"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q3-t0",
         "how-much-many-r1-q3-t1",
-        "how-much-many-r1-q3-t2"
+        "how-much-many-r1-q3-t2",
+        "how-much-many-r1-q3-t3",
+        "how-much-many-r1-q3-t4",
+        "how-much-many-r1-q3-t5"
       ]
     ],
     "punctuation": "?"
@@ -353,8 +393,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-d6bfdeea55c9d979",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much tickets do you need?",
     "segments": [
@@ -396,7 +436,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-930c24d9849c16f3",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “people”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “people”.",
     "type": "multiple-choice",
     "prompt": "How many _____ came to the party?",
     "options": [
@@ -423,7 +463,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-930c24d9849c16f3",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “people”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “people”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có bao nhiêu người đến tiệc?",
     "options": [
@@ -450,29 +490,49 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-930c24d9849c16f3",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “people”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “people”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có bao nhiêu người đến tiệc?",
     "tokens": [
       {
         "id": "how-much-many-r1-q4-t0",
-        "text": "How many"
+        "text": "How"
       },
       {
         "id": "how-much-many-r1-q4-t1",
-        "text": "people"
+        "text": "many"
       },
       {
         "id": "how-much-many-r1-q4-t2",
-        "text": "came to the party"
+        "text": "people"
+      },
+      {
+        "id": "how-much-many-r1-q4-t3",
+        "text": "came"
+      },
+      {
+        "id": "how-much-many-r1-q4-t4",
+        "text": "to"
+      },
+      {
+        "id": "how-much-many-r1-q4-t5",
+        "text": "the"
+      },
+      {
+        "id": "how-much-many-r1-q4-t6",
+        "text": "party"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q4-t0",
         "how-much-many-r1-q4-t1",
-        "how-much-many-r1-q4-t2"
+        "how-much-many-r1-q4-t2",
+        "how-much-many-r1-q4-t3",
+        "how-much-many-r1-q4-t4",
+        "how-much-many-r1-q4-t5",
+        "how-much-many-r1-q4-t6"
       ]
     ],
     "punctuation": "?"
@@ -484,7 +544,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-930c24d9849c16f3",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “people”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “people”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many person came to the party?",
     "segments": [
@@ -525,8 +585,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-97ba722392466b60",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ languages do you speak?",
     "options": [
@@ -552,8 +612,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-97ba722392466b60",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn nói bao nhiêu ngôn ngữ?",
     "options": [
@@ -579,8 +639,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-97ba722392466b60",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn nói bao nhiêu ngôn ngữ?",
@@ -595,14 +655,29 @@
       },
       {
         "id": "how-much-many-r1-q5-t2",
-        "text": "languages do you speak"
+        "text": "languages"
+      },
+      {
+        "id": "how-much-many-r1-q5-t3",
+        "text": "do"
+      },
+      {
+        "id": "how-much-many-r1-q5-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r1-q5-t5",
+        "text": "speak"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q5-t0",
         "how-much-many-r1-q5-t1",
-        "how-much-many-r1-q5-t2"
+        "how-much-many-r1-q5-t2",
+        "how-much-many-r1-q5-t3",
+        "how-much-many-r1-q5-t4",
+        "how-much-many-r1-q5-t5"
       ]
     ],
     "punctuation": "?"
@@ -613,8 +688,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-97ba722392466b60",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much languages do you speak?",
     "segments": [
@@ -655,8 +730,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-5b1e127df5eca8a6",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “bags”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “bags”.",
     "type": "multiple-choice",
     "prompt": "How many _____ are you carrying?",
     "options": [
@@ -682,8 +757,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-5b1e127df5eca8a6",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “bags”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “bags”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn đang mang bao nhiêu túi?",
     "options": [
@@ -709,30 +784,45 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-5b1e127df5eca8a6",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “bags”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “bags”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn đang mang bao nhiêu túi?",
     "tokens": [
       {
         "id": "how-much-many-r1-q6-t0",
-        "text": "How many"
+        "text": "How"
       },
       {
         "id": "how-much-many-r1-q6-t1",
-        "text": "bags"
+        "text": "many"
       },
       {
         "id": "how-much-many-r1-q6-t2",
-        "text": "are you carrying"
+        "text": "bags"
+      },
+      {
+        "id": "how-much-many-r1-q6-t3",
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r1-q6-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r1-q6-t5",
+        "text": "carrying"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q6-t0",
         "how-much-many-r1-q6-t1",
-        "how-much-many-r1-q6-t2"
+        "how-much-many-r1-q6-t2",
+        "how-much-many-r1-q6-t3",
+        "how-much-many-r1-q6-t4",
+        "how-much-many-r1-q6-t5"
       ]
     ],
     "punctuation": "?"
@@ -743,8 +833,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-5b1e127df5eca8a6",
-    "difficulty": 3,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “bags”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “bags”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many bag are you carrying?",
     "segments": [
@@ -786,7 +876,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-3f53c0604f98997f",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ nights are you staying?",
     "options": [
@@ -813,7 +903,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-3f53c0604f98997f",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn ở bao nhiêu đêm?",
     "options": [
@@ -840,7 +930,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-3f53c0604f98997f",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn ở bao nhiêu đêm?",
@@ -855,14 +945,29 @@
       },
       {
         "id": "how-much-many-r1-q7-t2",
-        "text": "nights are you staying"
+        "text": "nights"
+      },
+      {
+        "id": "how-much-many-r1-q7-t3",
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r1-q7-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r1-q7-t5",
+        "text": "staying"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q7-t0",
         "how-much-many-r1-q7-t1",
-        "how-much-many-r1-q7-t2"
+        "how-much-many-r1-q7-t2",
+        "how-much-many-r1-q7-t3",
+        "how-much-many-r1-q7-t4",
+        "how-much-many-r1-q7-t5"
       ]
     ],
     "punctuation": "?"
@@ -874,7 +979,7 @@
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-3f53c0604f98997f",
     "difficulty": 1,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “many”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much nights are you staying?",
     "segments": [
@@ -915,8 +1020,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-efd9325a9d51a964",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “children”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “children”.",
     "type": "multiple-choice",
     "prompt": "How many _____ are in the group?",
     "options": [
@@ -942,8 +1047,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-efd9325a9d51a964",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “children”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “children”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nhóm có bao nhiêu trẻ?",
     "options": [
@@ -969,30 +1074,40 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-efd9325a9d51a964",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “children”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “children”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Nhóm có bao nhiêu trẻ?",
     "tokens": [
       {
         "id": "how-much-many-r1-q8-t0",
-        "text": "How many"
+        "text": "How"
       },
       {
         "id": "how-much-many-r1-q8-t1",
-        "text": "children"
+        "text": "many"
       },
       {
         "id": "how-much-many-r1-q8-t2",
-        "text": "are in the group"
+        "text": "children"
+      },
+      {
+        "id": "how-much-many-r1-q8-t3",
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r1-q8-t4",
+        "text": "in the group"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r1-q8-t0",
         "how-much-many-r1-q8-t1",
-        "how-much-many-r1-q8-t2"
+        "how-much-many-r1-q8-t2",
+        "how-much-many-r1-q8-t3",
+        "how-much-many-r1-q8-t4"
       ]
     ],
     "punctuation": "?"
@@ -1003,8 +1118,8 @@
     "skillId": "how-much-many-r1",
     "ruleId": "how-much-many-r1",
     "variantGroupId": "context-efd9325a9d51a964",
-    "difficulty": 2,
-    "explanationVi": "How many đi với danh từ đếm được số nhiều. Trong câu này dùng “children”. Không giữ danh từ số ít sau how many trong cấu trúc này.",
+    "difficulty": 1,
+    "explanationVi": "How many đi với danh từ đếm được số nhiều. Cụm cần dùng là “children”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many child are in the group?",
     "segments": [
@@ -1045,8 +1160,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-8dcf3eda9ca38ce8",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ water do you drink?",
     "options": [
@@ -1072,8 +1187,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-8dcf3eda9ca38ce8",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn uống bao nhiêu nước?",
     "options": [
@@ -1099,8 +1214,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-8dcf3eda9ca38ce8",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn uống bao nhiêu nước?",
@@ -1115,14 +1230,29 @@
       },
       {
         "id": "how-much-many-r2-q1-t2",
-        "text": "water do you drink"
+        "text": "water"
+      },
+      {
+        "id": "how-much-many-r2-q1-t3",
+        "text": "do"
+      },
+      {
+        "id": "how-much-many-r2-q1-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r2-q1-t5",
+        "text": "drink"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q1-t0",
         "how-much-many-r2-q1-t1",
-        "how-much-many-r2-q1-t2"
+        "how-much-many-r2-q1-t2",
+        "how-much-many-r2-q1-t3",
+        "how-much-many-r2-q1-t4",
+        "how-much-many-r2-q1-t5"
       ]
     ],
     "punctuation": "?"
@@ -1133,8 +1263,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-8dcf3eda9ca38ce8",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many water do you drink?",
     "segments": [
@@ -1176,7 +1306,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-6aa9aa6da7954d2e",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “is”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "How much _____ this scarf?",
     "options": [
@@ -1203,7 +1333,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-6aa9aa6da7954d2e",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “is”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Khăn này giá bao nhiêu?",
     "options": [
@@ -1230,29 +1360,39 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-6aa9aa6da7954d2e",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “is”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Khăn này giá bao nhiêu?",
     "tokens": [
       {
         "id": "how-much-many-r2-q2-t0",
-        "text": "How much"
+        "text": "How"
       },
       {
         "id": "how-much-many-r2-q2-t1",
-        "text": "is"
+        "text": "much"
       },
       {
         "id": "how-much-many-r2-q2-t2",
-        "text": "this scarf"
+        "text": "is"
+      },
+      {
+        "id": "how-much-many-r2-q2-t3",
+        "text": "this"
+      },
+      {
+        "id": "how-much-many-r2-q2-t4",
+        "text": "scarf"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q2-t0",
         "how-much-many-r2-q2-t1",
-        "how-much-many-r2-q2-t2"
+        "how-much-many-r2-q2-t2",
+        "how-much-many-r2-q2-t3",
+        "how-much-many-r2-q2-t4"
       ]
     ],
     "punctuation": "?"
@@ -1264,7 +1404,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-6aa9aa6da7954d2e",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “is”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much are this scarf?",
     "segments": [
@@ -1305,8 +1445,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-c19fea0eeafdbb67",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ time do we have?",
     "options": [
@@ -1332,8 +1472,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-c19fea0eeafdbb67",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta có bao nhiêu thời gian?",
     "options": [
@@ -1359,8 +1499,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-c19fea0eeafdbb67",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta có bao nhiêu thời gian?",
@@ -1375,14 +1515,29 @@
       },
       {
         "id": "how-much-many-r2-q3-t2",
-        "text": "time do we have"
+        "text": "time"
+      },
+      {
+        "id": "how-much-many-r2-q3-t3",
+        "text": "do"
+      },
+      {
+        "id": "how-much-many-r2-q3-t4",
+        "text": "we"
+      },
+      {
+        "id": "how-much-many-r2-q3-t5",
+        "text": "have"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q3-t0",
         "how-much-many-r2-q3-t1",
-        "how-much-many-r2-q3-t2"
+        "how-much-many-r2-q3-t2",
+        "how-much-many-r2-q3-t3",
+        "how-much-many-r2-q3-t4",
+        "how-much-many-r2-q3-t5"
       ]
     ],
     "punctuation": "?"
@@ -1393,8 +1548,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-c19fea0eeafdbb67",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many time do we have?",
     "segments": [
@@ -1435,8 +1590,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-dc521959a0744d2b",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "How much _____ these shoes?",
     "options": [
@@ -1462,8 +1617,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-dc521959a0744d2b",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đôi giày này giá bao nhiêu?",
     "options": [
@@ -1489,30 +1644,40 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-dc521959a0744d2b",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đôi giày này giá bao nhiêu?",
     "tokens": [
       {
         "id": "how-much-many-r2-q4-t0",
-        "text": "How much"
+        "text": "How"
       },
       {
         "id": "how-much-many-r2-q4-t1",
-        "text": "are"
+        "text": "much"
       },
       {
         "id": "how-much-many-r2-q4-t2",
-        "text": "these shoes"
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r2-q4-t3",
+        "text": "these"
+      },
+      {
+        "id": "how-much-many-r2-q4-t4",
+        "text": "shoes"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q4-t0",
         "how-much-many-r2-q4-t1",
-        "how-much-many-r2-q4-t2"
+        "how-much-many-r2-q4-t2",
+        "how-much-many-r2-q4-t3",
+        "how-much-many-r2-q4-t4"
       ]
     ],
     "punctuation": "?"
@@ -1523,8 +1688,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-dc521959a0744d2b",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much is these shoes?",
     "segments": [
@@ -1566,7 +1731,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-fff4acbc6d807377",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ flour is in the recipe?",
     "options": [
@@ -1593,7 +1758,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-fff4acbc6d807377",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Công thức cần bao nhiêu bột?",
     "options": [
@@ -1620,7 +1785,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-fff4acbc6d807377",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Công thức cần bao nhiêu bột?",
@@ -1635,14 +1800,24 @@
       },
       {
         "id": "how-much-many-r2-q5-t2",
-        "text": "flour is in the recipe"
+        "text": "flour"
+      },
+      {
+        "id": "how-much-many-r2-q5-t3",
+        "text": "is"
+      },
+      {
+        "id": "how-much-many-r2-q5-t4",
+        "text": "in the recipe"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q5-t0",
         "how-much-many-r2-q5-t1",
-        "how-much-many-r2-q5-t2"
+        "how-much-many-r2-q5-t2",
+        "how-much-many-r2-q5-t3",
+        "how-much-many-r2-q5-t4"
       ]
     ],
     "punctuation": "?"
@@ -1654,7 +1829,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-fff4acbc6d807377",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many flour is in the recipe?",
     "segments": [
@@ -1695,8 +1870,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-877c02bb07021764",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ does delivery cost?",
     "options": [
@@ -1722,8 +1897,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-877c02bb07021764",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phí giao hàng bao nhiêu?",
     "options": [
@@ -1749,8 +1924,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-877c02bb07021764",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Phí giao hàng bao nhiêu?",
@@ -1765,14 +1940,24 @@
       },
       {
         "id": "how-much-many-r2-q6-t2",
-        "text": "does delivery cost"
+        "text": "does"
+      },
+      {
+        "id": "how-much-many-r2-q6-t3",
+        "text": "delivery"
+      },
+      {
+        "id": "how-much-many-r2-q6-t4",
+        "text": "cost"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q6-t0",
         "how-much-many-r2-q6-t1",
-        "how-much-many-r2-q6-t2"
+        "how-much-many-r2-q6-t2",
+        "how-much-many-r2-q6-t3",
+        "how-much-many-r2-q6-t4"
       ]
     ],
     "punctuation": "?"
@@ -1783,8 +1968,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-877c02bb07021764",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many does delivery cost?",
     "segments": [
@@ -1825,8 +2010,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-cb3ca2b9fef79a10",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ cheese should I buy?",
     "options": [
@@ -1852,8 +2037,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-cb3ca2b9fef79a10",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi nên mua bao nhiêu phô mai?",
     "options": [
@@ -1879,8 +2064,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-cb3ca2b9fef79a10",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi nên mua bao nhiêu phô mai?",
@@ -1895,14 +2080,29 @@
       },
       {
         "id": "how-much-many-r2-q7-t2",
-        "text": "cheese should I buy"
+        "text": "cheese"
+      },
+      {
+        "id": "how-much-many-r2-q7-t3",
+        "text": "should"
+      },
+      {
+        "id": "how-much-many-r2-q7-t4",
+        "text": "I"
+      },
+      {
+        "id": "how-much-many-r2-q7-t5",
+        "text": "buy"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q7-t0",
         "how-much-many-r2-q7-t1",
-        "how-much-many-r2-q7-t2"
+        "how-much-many-r2-q7-t2",
+        "how-much-many-r2-q7-t3",
+        "how-much-many-r2-q7-t4",
+        "how-much-many-r2-q7-t5"
       ]
     ],
     "punctuation": "?"
@@ -1913,8 +2113,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-cb3ca2b9fef79a10",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many cheese should I buy?",
     "segments": [
@@ -1956,7 +2156,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-16423ea71858a116",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “does”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “does”.",
     "type": "multiple-choice",
     "prompt": "How much _____ this jacket cost?",
     "options": [
@@ -1983,7 +2183,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-16423ea71858a116",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “does”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “does”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Áo này giá bao nhiêu?",
     "options": [
@@ -2010,29 +2210,44 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-16423ea71858a116",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “does”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “does”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Áo này giá bao nhiêu?",
     "tokens": [
       {
         "id": "how-much-many-r2-q8-t0",
-        "text": "How much"
+        "text": "How"
       },
       {
         "id": "how-much-many-r2-q8-t1",
-        "text": "does"
+        "text": "much"
       },
       {
         "id": "how-much-many-r2-q8-t2",
-        "text": "this jacket cost"
+        "text": "does"
+      },
+      {
+        "id": "how-much-many-r2-q8-t3",
+        "text": "this"
+      },
+      {
+        "id": "how-much-many-r2-q8-t4",
+        "text": "jacket"
+      },
+      {
+        "id": "how-much-many-r2-q8-t5",
+        "text": "cost"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q8-t0",
         "how-much-many-r2-q8-t1",
-        "how-much-many-r2-q8-t2"
+        "how-much-many-r2-q8-t2",
+        "how-much-many-r2-q8-t3",
+        "how-much-many-r2-q8-t4",
+        "how-much-many-r2-q8-t5"
       ]
     ],
     "punctuation": "?"
@@ -2044,7 +2259,7 @@
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-16423ea71858a116",
     "difficulty": 2,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “does”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “does”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much do this jacket cost?",
     "segments": [
@@ -2085,8 +2300,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-d43140ff25d6fdff",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ homework do you have?",
     "options": [
@@ -2112,8 +2327,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-d43140ff25d6fdff",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn có bao nhiêu bài tập về nhà?",
     "options": [
@@ -2139,8 +2354,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-d43140ff25d6fdff",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn có bao nhiêu bài tập về nhà?",
@@ -2155,14 +2370,29 @@
       },
       {
         "id": "how-much-many-r2-q9-t2",
-        "text": "homework do you have"
+        "text": "homework"
+      },
+      {
+        "id": "how-much-many-r2-q9-t3",
+        "text": "do"
+      },
+      {
+        "id": "how-much-many-r2-q9-t4",
+        "text": "you"
+      },
+      {
+        "id": "how-much-many-r2-q9-t5",
+        "text": "have"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q9-t0",
         "how-much-many-r2-q9-t1",
-        "how-much-many-r2-q9-t2"
+        "how-much-many-r2-q9-t2",
+        "how-much-many-r2-q9-t3",
+        "how-much-many-r2-q9-t4",
+        "how-much-many-r2-q9-t5"
       ]
     ],
     "punctuation": "?"
@@ -2173,8 +2403,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-d43140ff25d6fdff",
-    "difficulty": 3,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “much”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many homework do you have?",
     "segments": [
@@ -2215,8 +2445,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-b8240da1b4368e77",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "How much _____ the return tickets?",
     "options": [
@@ -2242,8 +2472,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-b8240da1b4368e77",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Vé khứ hồi giá bao nhiêu?",
     "options": [
@@ -2269,30 +2499,45 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-b8240da1b4368e77",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Vé khứ hồi giá bao nhiêu?",
     "tokens": [
       {
         "id": "how-much-many-r2-q10-t0",
-        "text": "How much"
+        "text": "How"
       },
       {
         "id": "how-much-many-r2-q10-t1",
-        "text": "are"
+        "text": "much"
       },
       {
         "id": "how-much-many-r2-q10-t2",
-        "text": "the return tickets"
+        "text": "are"
+      },
+      {
+        "id": "how-much-many-r2-q10-t3",
+        "text": "the"
+      },
+      {
+        "id": "how-much-many-r2-q10-t4",
+        "text": "return"
+      },
+      {
+        "id": "how-much-many-r2-q10-t5",
+        "text": "tickets"
       }
     ],
     "acceptedOrders": [
       [
         "how-much-many-r2-q10-t0",
         "how-much-many-r2-q10-t1",
-        "how-much-many-r2-q10-t2"
+        "how-much-many-r2-q10-t2",
+        "how-much-many-r2-q10-t3",
+        "how-much-many-r2-q10-t4",
+        "how-much-many-r2-q10-t5"
       ]
     ],
     "punctuation": "?"
@@ -2303,8 +2548,8 @@
     "skillId": "how-much-many-r2",
     "ruleId": "how-much-many-r2",
     "variantGroupId": "context-b8240da1b4368e77",
-    "difficulty": 1,
-    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Trong câu này dùng “are”. Much không đứng trước danh từ số nhiều đếm được như apples.",
+    "difficulty": 2,
+    "explanationVi": "How much dùng với danh từ không đếm được; cũng dùng để hỏi giá. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much is the return tickets?",
     "segments": [
@@ -2342,8 +2587,8 @@
   {
     "id": "how-much-many-extra1",
     "lessonId": "how-much-many",
-    "skillId": "how-much-many-r1",
-    "ruleId": "how-much-many-r1",
+    "skillId": "how-much-many-r2",
+    "ruleId": "how-much-many-r2",
     "variantGroupId": "how-much-many-extra1",
     "difficulty": 2,
     "explanationVi": "How much are ... hỏi giá; câu trả lời cần số tiền.",

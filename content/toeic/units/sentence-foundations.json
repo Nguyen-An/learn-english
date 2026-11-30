@@ -1,0 +1,1717 @@
+{
+  "unit": {
+    "id": "sentence-foundations",
+    "stageId": "foundation",
+    "status": "ready",
+    "title": "Nhận diện cấu tạo câu",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: nhận diện cấu tạo câu.",
+    "order": 0,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Nhận diện cấu tạo câu.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "word-order",
+      "present-be",
+      "subject-object-pronouns"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "sentence-foundations-p5-1",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-0",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The staff members at Elm Library _____ ready to help.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-1-o0",
+              "text": "are"
+            },
+            {
+              "id": "sentence-foundations-p5-1-o1",
+              "text": "is"
+            },
+            {
+              "id": "sentence-foundations-p5-1-o2",
+              "text": "am"
+            },
+            {
+              "id": "sentence-foundations-p5-1-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Staff members là chủ ngữ số nhiều; dùng are.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-1-text",
+              "quote": "The staff members at Elm Library _____ ready to help."
+            }
+          ],
+          "grammarLessonId": "present-be"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-2",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-1",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please _____ your identification to Elm Library.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-2-o0",
+              "text": "bring"
+            },
+            {
+              "id": "sentence-foundations-p5-2-o1",
+              "text": "brings"
+            },
+            {
+              "id": "sentence-foundations-p5-2-o2",
+              "text": "bringing"
+            },
+            {
+              "id": "sentence-foundations-p5-2-o3",
+              "text": "to bring"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh lệnh dùng động từ nguyên mẫu không to.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-2-text",
+              "quote": "Please _____ your identification to Elm Library."
+            }
+          ],
+          "grammarLessonId": "imperatives-lets"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-3",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-2",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "There _____ a reception desk at Elm Library.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-3-o0",
+              "text": "is"
+            },
+            {
+              "id": "sentence-foundations-p5-3-o1",
+              "text": "are"
+            },
+            {
+              "id": "sentence-foundations-p5-3-o2",
+              "text": "am"
+            },
+            {
+              "id": "sentence-foundations-p5-3-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "A reception desk là danh từ số ít nên dùng there is.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-3-text",
+              "quote": "There _____ a reception desk at Elm Library."
+            }
+          ],
+          "grammarLessonId": "there-is-are"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-4",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-3",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The manager at Elm Library _____ the schedule every morning.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-4-o0",
+              "text": "checks"
+            },
+            {
+              "id": "sentence-foundations-p5-4-o1",
+              "text": "check"
+            },
+            {
+              "id": "sentence-foundations-p5-4-o2",
+              "text": "checking"
+            },
+            {
+              "id": "sentence-foundations-p5-4-o3",
+              "text": "to check"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Hiện tại đơn, chủ ngữ the manager số ít nên thêm s.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-4-text",
+              "quote": "The manager at Elm Library _____ the schedule every morning."
+            }
+          ],
+          "grammarLessonId": "present-simple-verbs"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-5",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-4",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "Visitors must show _____ passes at Elm Library.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-5-o0",
+              "text": "their"
+            },
+            {
+              "id": "sentence-foundations-p5-5-o1",
+              "text": "theirs"
+            },
+            {
+              "id": "sentence-foundations-p5-5-o2",
+              "text": "them"
+            },
+            {
+              "id": "sentence-foundations-p5-5-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Trước danh từ passes cần tính từ sở hữu their.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-5-text",
+              "quote": "Visitors must show _____ passes at Elm Library."
+            }
+          ],
+          "grammarLessonId": "possessive-adjectives"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-6",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-5",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The team at Elm Library needs two _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-6-o0",
+              "text": "assistants"
+            },
+            {
+              "id": "sentence-foundations-p5-6-o1",
+              "text": "assistant"
+            },
+            {
+              "id": "sentence-foundations-p5-6-o2",
+              "text": "an assistant"
+            },
+            {
+              "id": "sentence-foundations-p5-6-o3",
+              "text": "assisting"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau two cần danh từ số nhiều assistants.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-6-text",
+              "quote": "The team at Elm Library needs two _____."
+            }
+          ],
+          "grammarLessonId": "noun-plurals"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-7",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-6",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "Please arrive at Elm Library _____ nine o'clock.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-7-o0",
+              "text": "at"
+            },
+            {
+              "id": "sentence-foundations-p5-7-o1",
+              "text": "on"
+            },
+            {
+              "id": "sentence-foundations-p5-7-o2",
+              "text": "in"
+            },
+            {
+              "id": "sentence-foundations-p5-7-o3",
+              "text": "by the"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-7-o0",
+          "skill": "prepositions",
+          "explanationVi": "Trước giờ cụ thể dùng at.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-7-text",
+              "quote": "Please arrive at Elm Library _____ nine o'clock."
+            }
+          ],
+          "grammarLessonId": "time-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-8",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-7",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The keys for Elm Library are _____ the drawer, inside a small box.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-8-o0",
+              "text": "in"
+            },
+            {
+              "id": "sentence-foundations-p5-8-o1",
+              "text": "on"
+            },
+            {
+              "id": "sentence-foundations-p5-8-o2",
+              "text": "above"
+            },
+            {
+              "id": "sentence-foundations-p5-8-o3",
+              "text": "towards"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-8-o0",
+          "skill": "prepositions",
+          "explanationVi": "Inside xác định vị trí bên trong ngăn kéo.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-8-text",
+              "quote": "The keys for Elm Library are _____ the drawer, inside a small box."
+            }
+          ],
+          "grammarLessonId": "place-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-9",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-8",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "Does Elm Library _____ a visitor car park?",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-9-o0",
+              "text": "have"
+            },
+            {
+              "id": "sentence-foundations-p5-9-o1",
+              "text": "has"
+            },
+            {
+              "id": "sentence-foundations-p5-9-o2",
+              "text": "having"
+            },
+            {
+              "id": "sentence-foundations-p5-9-o3",
+              "text": "had"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau does dùng nguyên mẫu have.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-9-text",
+              "quote": "Does Elm Library _____ a visitor car park?"
+            }
+          ],
+          "grammarLessonId": "have-has"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-10",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-9",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The guide at Elm Library will help _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-10-o0",
+              "text": "you"
+            },
+            {
+              "id": "sentence-foundations-p5-10-o1",
+              "text": "your"
+            },
+            {
+              "id": "sentence-foundations-p5-10-o2",
+              "text": "yours"
+            },
+            {
+              "id": "sentence-foundations-p5-10-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Help cần tân ngữ you trong mẫu này.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-10-text",
+              "quote": "The guide at Elm Library will help _____."
+            }
+          ],
+          "grammarLessonId": "subject-object-pronouns"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-11",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-10",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The doors at Elm Library _____ locked at eight last night.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-11-o0",
+              "text": "were"
+            },
+            {
+              "id": "sentence-foundations-p5-11-o1",
+              "text": "was"
+            },
+            {
+              "id": "sentence-foundations-p5-11-o2",
+              "text": "are being"
+            },
+            {
+              "id": "sentence-foundations-p5-11-o3",
+              "text": "is"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Doors số nhiều và mốc tối qua yêu cầu were.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-11-text",
+              "quote": "The doors at Elm Library _____ locked at eight last night."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p5-12",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-11",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "sentence-foundations-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please keep the entrance to Elm Library _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "sentence-foundations-p5-12-o0",
+              "text": "clear"
+            },
+            {
+              "id": "sentence-foundations-p5-12-o1",
+              "text": "clearly"
+            },
+            {
+              "id": "sentence-foundations-p5-12-o2",
+              "text": "clearness"
+            },
+            {
+              "id": "sentence-foundations-p5-12-o3",
+              "text": "clearingly"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Keep + tân ngữ + tính từ: giữ lối vào thông thoáng.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p5-12-text",
+              "quote": "Please keep the entrance to Elm Library _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-p6",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-visitor-arrival",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "sentence-foundations-p6-text",
+          "title": "Visitor arrival",
+          "body": "Welcome to Elm Library. Please [[1]] your name at reception. The receptionist will give you a visitor [[2]]. Keep it visible [[3]] your visit. [[4]] Please return it before you leave.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "sentence-foundations-p6-q1-o0",
+              "text": "write"
+            },
+            {
+              "id": "sentence-foundations-p6-q1-o1",
+              "text": "writes"
+            },
+            {
+              "id": "sentence-foundations-p6-q1-o2",
+              "text": "writing"
+            },
+            {
+              "id": "sentence-foundations-p6-q1-o3",
+              "text": "wrote"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau please dùng nguyên mẫu write.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p6-text",
+              "quote": "Please [[1]] your name"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "sentence-foundations-p6-q2-o0",
+              "text": "badge"
+            },
+            {
+              "id": "sentence-foundations-p6-q2-o1",
+              "text": "badges are"
+            },
+            {
+              "id": "sentence-foundations-p6-q2-o2",
+              "text": "badging"
+            },
+            {
+              "id": "sentence-foundations-p6-q2-o3",
+              "text": "badged"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a visitor cần danh từ số ít badge.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p6-text",
+              "quote": "a visitor [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "sentence-foundations-p6-q3-o0",
+              "text": "during"
+            },
+            {
+              "id": "sentence-foundations-p6-q3-o1",
+              "text": "while"
+            },
+            {
+              "id": "sentence-foundations-p6-q3-o2",
+              "text": "between of"
+            },
+            {
+              "id": "sentence-foundations-p6-q3-o3",
+              "text": "since of"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "During đi với cụm danh từ your visit.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p6-text",
+              "quote": "[[3]] your visit"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "sentence-foundations-p6-q4-o0",
+              "text": "The badge shows that you are a visitor."
+            },
+            {
+              "id": "sentence-foundations-p6-q4-o1",
+              "text": "The building has no reception desk."
+            },
+            {
+              "id": "sentence-foundations-p6-q4-o2",
+              "text": "All badges must be returned before they are issued."
+            },
+            {
+              "id": "sentence-foundations-p6-q4-o3",
+              "text": "Visitors should remove their names from the list."
+            }
+          ],
+          "correctOptionId": "sentence-foundations-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng tiếp tục nói về thẻ; it ở câu cuối chỉ badge.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-p6-text",
+              "quote": "Please return it before you leave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-reading",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-reading",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "sentence-foundations-reading-text",
+          "title": "Staff notice: Welcome desk",
+          "body": "Staff notice: Welcome desk\nThe welcome desk is on the ground floor, opposite the lifts. New employees can collect their name badges there from 8:30 a.m. Please bring a photo ID. The desk closes at 10 a.m. After collecting a badge, go to Room 12 for a short introduction.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-reading-q1",
+          "prompt": "Where is the welcome desk?",
+          "options": [
+            {
+              "id": "sentence-foundations-reading-q1-o0",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-reading-q1-o1",
+              "text": "A photo ID"
+            },
+            {
+              "id": "sentence-foundations-reading-q1-o2",
+              "text": "Go to Room 12"
+            },
+            {
+              "id": "sentence-foundations-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Thông báo nêu rõ tầng trệt, không phải phòng giới thiệu.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-reading-text",
+              "quote": "on the ground floor"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-reading-q2",
+          "prompt": "What should new employees bring?",
+          "options": [
+            {
+              "id": "sentence-foundations-reading-q2-o0",
+              "text": "A photo ID"
+            },
+            {
+              "id": "sentence-foundations-reading-q2-o1",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-reading-q2-o2",
+              "text": "Go to Room 12"
+            },
+            {
+              "id": "sentence-foundations-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Cần giấy tờ có ảnh để nhận thẻ tên.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-reading-text",
+              "quote": "bring a photo ID"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-multi",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "sentence-foundations-multi-a",
+          "title": "Staff notice: Welcome desk",
+          "body": "Staff notice: Welcome desk\nThe welcome desk is on the ground floor, opposite the lifts. New employees can collect their name badges there from 8:30 a.m. Please bring a photo ID. The desk closes at 10 a.m. After collecting a badge, go to Room 12 for a short introduction.",
+          "kind": "notice"
+        },
+        {
+          "id": "sentence-foundations-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-001. Please send written confirmation to coordination1@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-multi-q1",
+          "prompt": "Where is the welcome desk?",
+          "options": [
+            {
+              "id": "sentence-foundations-multi-q1-o0",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-multi-q1-o1",
+              "text": "coordination1@example.com"
+            },
+            {
+              "id": "sentence-foundations-multi-q1-o2",
+              "text": "REF-001"
+            },
+            {
+              "id": "sentence-foundations-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Thông báo nêu rõ tầng trệt, không phải phòng giới thiệu.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-multi-a",
+              "quote": "on the ground floor"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "sentence-foundations-multi-q2-o0",
+              "text": "coordination1@example.com"
+            },
+            {
+              "id": "sentence-foundations-multi-q2-o1",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-multi-q2-o2",
+              "text": "REF-001"
+            },
+            {
+              "id": "sentence-foundations-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-multi-b",
+              "quote": "coordination1@example.com"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "sentence-foundations-multi-q3-o0",
+              "text": "REF-001"
+            },
+            {
+              "id": "sentence-foundations-multi-q3-o1",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-multi-q3-o2",
+              "text": "coordination1@example.com"
+            },
+            {
+              "id": "sentence-foundations-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-multi-b",
+              "quote": "REF-001"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "sentence-foundations-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "sentence-foundations-multi-q4-o1",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-multi-q4-o2",
+              "text": "coordination1@example.com"
+            },
+            {
+              "id": "sentence-foundations-multi-q4-o3",
+              "text": "REF-001"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "sentence-foundations-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "sentence-foundations-multi-q5-o1",
+              "text": "On the ground floor"
+            },
+            {
+              "id": "sentence-foundations-multi-q5-o2",
+              "text": "coordination1@example.com"
+            },
+            {
+              "id": "sentence-foundations-multi-q5-o3",
+              "text": "REF-001"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-dialogue",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/sentence-foundations-dialogue.mp3",
+        "transcript": "Speaker 1: Hello, is this seat free?\nSpeaker 2: Yes. The training starts at nine in this room.\nSpeaker 1: Great. Do I need a notebook?\nSpeaker 2: No, we will give everyone a workbook.",
+        "translationVi": "Giờ bắt đầu được nói trực tiếp. This room chỉ nơi hai người đang đứng. Người tham gia không cần mang vở vì được phát sách bài tập.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Hello, is this seat free?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes. The training starts at nine in this room."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Great. Do I need a notebook?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "No, we will give everyone a workbook."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "sentence-foundations-dialogue-q1",
+          "prompt": "When does the training start?",
+          "options": [
+            {
+              "id": "sentence-foundations-dialogue-q1-o0",
+              "text": "At nine"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q1-o1",
+              "text": "In the room where the speakers are"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q1-o2",
+              "text": "A workbook"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Giờ bắt đầu được nói trực tiếp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "starts at nine"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-dialogue-q2",
+          "prompt": "Where will the training take place?",
+          "options": [
+            {
+              "id": "sentence-foundations-dialogue-q2-o0",
+              "text": "In the room where the speakers are"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q2-o1",
+              "text": "At nine"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q2-o2",
+              "text": "A workbook"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "This room chỉ nơi hai người đang đứng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "in this room"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-dialogue-q3",
+          "prompt": "What will participants receive?",
+          "options": [
+            {
+              "id": "sentence-foundations-dialogue-q3-o0",
+              "text": "A workbook"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q3-o1",
+              "text": "At nine"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q3-o2",
+              "text": "In the room where the speakers are"
+            },
+            {
+              "id": "sentence-foundations-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Người tham gia không cần mang vở vì được phát sách bài tập.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "give everyone a workbook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-response1",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/sentence-foundations-response1.mp3",
+        "transcript": "When does the training start? A. At nine. B. The office is closed on public holidays. C. Yes, I have already sent it.",
+        "translationVi": "Giờ bắt đầu được nói trực tiếp.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "When does the training start? A. At nine. B. The office is closed on public holidays. C. Yes, I have already sent it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "sentence-foundations-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "sentence-foundations-response1-o0",
+              "text": "At nine."
+            },
+            {
+              "id": "sentence-foundations-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "sentence-foundations-response1-o2",
+              "text": "Yes, I have already sent it."
+            }
+          ],
+          "correctOptionId": "sentence-foundations-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Giờ bắt đầu được nói trực tiếp.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "At nine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-response2",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Nhận diện cấu tạo câu · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/sentence-foundations-response2.mp3",
+        "transcript": "Where will the training take place? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. In the room where the speakers are.",
+        "translationVi": "This room chỉ nơi hai người đang đứng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Where will the training take place? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. In the room where the speakers are."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "sentence-foundations-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "sentence-foundations-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "sentence-foundations-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "sentence-foundations-response2-o0",
+              "text": "In the room where the speakers are."
+            }
+          ],
+          "correctOptionId": "sentence-foundations-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "This room chỉ nơi hai người đang đứng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "In the room where the speakers are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-talk",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Nhận diện cấu tạo câu · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/sentence-foundations-talk.mp3",
+        "transcript": "Attention new library members at Elm Library. The main entrance is being painted. Use the side door on Oak Street. Please bring a membership card. You should do this before 6 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Use the side door on Oak Street. Yêu cầu: bring a membership card. Thời điểm: before 6 p.m. today.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention new library members at Elm Library. The main entrance is being painted. Use the side door on Oak Street. Please bring a membership card. You should do this before 6 p.m. today. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "sentence-foundations-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "sentence-foundations-talk-q1-o0",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-talk-q1-o1",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-talk-q1-o2",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "new library members"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "sentence-foundations-talk-q2-o0",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-talk-q2-o1",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-talk-q2-o2",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Use the side door on Oak Street"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "sentence-foundations-talk-q3-o0",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-talk-q3-o1",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-talk-q3-o2",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “bring a membership card”; mốc thực hiện: before 6 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "bring a membership card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-foundations-checkpoint-reading",
+      "unitId": "sentence-foundations",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "sentence-foundations-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Nhận diện cấu tạo câu · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "sentence-foundations-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention new library members at Elm Library. The main entrance is being painted. Use the side door on Oak Street. Please bring a membership card. You should do this before 6 p.m. today. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sentence-foundations-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "sentence-foundations-checkpoint-q1-o0",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q1-o1",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q1-o2",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-checkpoint-text",
+              "quote": "new library members"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "sentence-foundations-checkpoint-q2-o0",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q2-o1",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q2-o2",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-checkpoint-text",
+              "quote": "Use the side door on Oak Street"
+            }
+          ]
+        },
+        {
+          "id": "sentence-foundations-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "sentence-foundations-checkpoint-q3-o0",
+              "text": "bring a membership card"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q3-o1",
+              "text": "new library members"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q3-o2",
+              "text": "Use the side door on Oak Street"
+            },
+            {
+              "id": "sentence-foundations-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "sentence-foundations-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “bring a membership card”; mốc thực hiện: before 6 p.m. today.",
+          "evidence": [
+            {
+              "sourceId": "sentence-foundations-checkpoint-text",
+              "quote": "bring a membership card"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

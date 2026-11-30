@@ -21,11 +21,112 @@
           "pattern": "one book → two books",
           "pitfall": "Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
           "items": [
-            "I bought three [books].|Tôi mua ba quyển sách.|book|bookes",
-            "There are two [boxes] by the door.|Có hai chiếc hộp cạnh cửa.|box|boxs",
-            "We need four [chairs].|Chúng tôi cần bốn chiếc ghế.|chair|chaires",
-            "She washes the [dishes] after dinner.|Cô ấy rửa bát sau bữa tối.|dish|dishs",
-            "There are six [watches] in the display.|Có sáu đồng hồ trong tủ trưng bày.|watch|watchs"
+            {
+              "id": "r1-q1",
+              "marked": "I bought three [books].",
+              "translation": "Tôi mua ba quyển sách.",
+              "distractors": [
+                "book",
+                "bookes"
+              ],
+              "difficulty": 1,
+              "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “books”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "There are two [boxes] by the door.",
+              "translation": "Có hai chiếc hộp cạnh cửa.",
+              "distractors": [
+                "box",
+                "boxs"
+              ],
+              "difficulty": 1,
+              "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “boxes”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "two",
+                "boxes",
+                "by",
+                "the",
+                "door"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We need four [chairs].",
+              "translation": "Chúng tôi cần bốn chiếc ghế.",
+              "distractors": [
+                "chair",
+                "chaires"
+              ],
+              "difficulty": 1,
+              "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “chairs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "She washes the [dishes] after dinner.",
+              "translation": "Cô ấy rửa bát sau bữa tối.",
+              "distractors": [
+                "dish",
+                "dishs"
+              ],
+              "difficulty": 1,
+              "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “dishes”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "washes",
+                "the",
+                "dishes",
+                "after dinner"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "There are six [watches] in the display.",
+              "translation": "Có sáu đồng hồ trong tủ trưng bày.",
+              "distractors": [
+                "watch",
+                "watchs"
+              ],
+              "difficulty": 1,
+              "explanation": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “watches”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "six",
+                "watches",
+                "in the display"
+              ]
+            }
           ]
         },
         {
@@ -34,14 +135,168 @@
           "pattern": "city → cities; child → children",
           "pitfall": "Không viết childs hoặc citys.",
           "items": [
-            "The two [cities] are far apart.|Hai thành phố cách xa nhau.|citys|city",
-            "The [children] are playing outside.|Bọn trẻ đang chơi bên ngoài.|childs|child",
-            "My [feet] are cold.|Bàn chân tôi lạnh.|foots|foot",
-            "Several [people] are waiting.|Một vài người đang đợi.|person|peoples",
-            "The farmer keeps ten [sheep].|Nông dân nuôi mười con cừu.|sheeps|a sheep",
-            "Two [men] are fixing the fence.|Hai người đàn ông đang sửa hàng rào.|mans|man",
-            "The [babies] are asleep.|Những em bé đang ngủ.|babys|baby",
-            "Those [teeth] look healthy.|Những chiếc răng ấy trông khỏe.|tooths|tooth"
+            {
+              "id": "r2-q1",
+              "marked": "The two [cities] are far apart.",
+              "translation": "Hai thành phố cách xa nhau.",
+              "distractors": [
+                "citys",
+                "city"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “cities”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "two",
+                "cities",
+                "are",
+                "far",
+                "apart"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "The [children] are playing outside.",
+              "translation": "Bọn trẻ đang chơi bên ngoài.",
+              "distractors": [
+                "childs",
+                "child"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “children”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "children",
+                "are",
+                "playing",
+                "outside"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "My [feet] are cold.",
+              "translation": "Bàn chân tôi lạnh.",
+              "distractors": [
+                "foots",
+                "foot"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “feet”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "Several [people] are waiting.",
+              "translation": "Một vài người đang đợi.",
+              "distractors": [
+                "person",
+                "peoples"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “people”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "The farmer keeps ten [sheep].",
+              "translation": "Nông dân nuôi mười con cừu.",
+              "distractors": [
+                "sheeps",
+                "a sheep"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “sheep”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "farmer",
+                "keeps",
+                "ten",
+                "sheep"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "Two [men] are fixing the fence.",
+              "translation": "Hai người đàn ông đang sửa hàng rào.",
+              "distractors": [
+                "mans",
+                "man"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “men”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Two",
+                "men",
+                "are",
+                "fixing",
+                "the",
+                "fence"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "The [babies] are asleep.",
+              "translation": "Những em bé đang ngủ.",
+              "distractors": [
+                "babys",
+                "baby"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “babies”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q8",
+              "marked": "Those [teeth] look healthy.",
+              "translation": "Những chiếc răng ấy trông khỏe.",
+              "distractors": [
+                "tooths",
+                "tooth"
+              ],
+              "difficulty": 2,
+              "explanation": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “teeth”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         },
         {
@@ -50,11 +305,111 @@
           "pattern": "one ... is; two ... are",
           "pitfall": "News là danh từ không đếm được trong nghĩa tin tức.",
           "items": [
-            "The windows [are] open.|Những cửa sổ đang mở.|is|am",
-            "This child [is] six years old.|Đứa trẻ này sáu tuổi.|are|am",
-            "The buses [are] late today.|Những xe buýt hôm nay bị muộn.|is|am",
-            "The news [is] surprising.|Tin tức thật bất ngờ.|are|am",
-            "The police officers [are] outside.|Những cảnh sát ở bên ngoài.|is|am"
+            {
+              "id": "r3-q1",
+              "marked": "The windows [are] open.",
+              "translation": "Những cửa sổ đang mở.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q2",
+              "marked": "This child [is] six years old.",
+              "translation": "Đứa trẻ này sáu tuổi.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "child",
+                "is",
+                "six",
+                "years",
+                "old"
+              ]
+            },
+            {
+              "id": "r3-q3",
+              "marked": "The buses [are] late today.",
+              "translation": "Những xe buýt hôm nay bị muộn.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "buses",
+                "are",
+                "late",
+                "today"
+              ]
+            },
+            {
+              "id": "r3-q4",
+              "marked": "The news [is] surprising.",
+              "translation": "Tin tức thật bất ngờ.",
+              "distractors": [
+                "are",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q5",
+              "marked": "The police officers [are] outside.",
+              "translation": "Những cảnh sát ở bên ngoài.",
+              "distractors": [
+                "is",
+                "am"
+              ],
+              "difficulty": 2,
+              "explanation": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "police",
+                "officers",
+                "are",
+                "outside"
+              ]
+            }
           ]
         }
       ],
@@ -68,7 +423,8 @@
             "Three child is coming.",
             "Three childs are coming."
           ],
-          "explanation": "Child có số nhiều bất quy tắc children; chủ ngữ số nhiều dùng are."
+          "explanation": "Child có số nhiều bất quy tắc children; chủ ngữ số nhiều dùng are.",
+          "rule": 1
         },
         {
           "type": "sentence-transform",
@@ -77,7 +433,8 @@
           "translation": "Có hai quả cà chua.",
           "prompt": "Đổi thành câu nói về hai quả cà chua.",
           "explanation": "Tomato thêm es ở số nhiều; dùng there are.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     },
@@ -93,12 +450,118 @@
           "pattern": "a cup; two cups",
           "pitfall": "Không bỏ danh từ về số ít sau số lớn hơn một.",
           "items": [
-            "There are three [eggs] in the bowl.|Có ba quả trứng trong bát.|egg|an egg",
-            "I need [a] spoon.|Tôi cần một chiếc thìa.|some|many",
-            "We have two [tickets].|Chúng tôi có hai vé.|ticket|a ticket",
-            "She packed [an] apple.|Cô ấy gói một quả táo.|a|many",
-            "We bought six [bananas].|Chúng tôi mua sáu quả chuối.|banana|a banana",
-            "There are three [sandwiches] in the bag.|Có ba bánh kẹp trong túi.|sandwich|sandwichs"
+            {
+              "id": "r1-q1",
+              "marked": "There are three [eggs] in the bowl.",
+              "translation": "Có ba quả trứng trong bát.",
+              "distractors": [
+                "egg",
+                "an egg"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “eggs”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "three",
+                "eggs",
+                "in the bowl"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "I need [a] spoon.",
+              "translation": "Tôi cần một chiếc thìa.",
+              "distractors": [
+                "some",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We have two [tickets].",
+              "translation": "Chúng tôi có hai vé.",
+              "distractors": [
+                "ticket",
+                "a ticket"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “tickets”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "She packed [an] apple.",
+              "translation": "Cô ấy gói một quả táo.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "We bought six [bananas].",
+              "translation": "Chúng tôi mua sáu quả chuối.",
+              "distractors": [
+                "banana",
+                "a banana"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “bananas”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "There are three [sandwiches] in the bag.",
+              "translation": "Có ba bánh kẹp trong túi.",
+              "distractors": [
+                "sandwich",
+                "sandwichs"
+              ],
+              "difficulty": 1,
+              "explanation": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “sandwiches”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "three",
+                "sandwiches",
+                "in the bag"
+              ]
+            }
           ]
         },
         {
@@ -107,11 +570,110 @@
           "pattern": "some water; some advice",
           "pitfall": "Không nói an advice hoặc informations.",
           "items": [
-            "Could I have some [water]?|Cho tôi xin ít nước được không?|waters|a water",
-            "This [information] is useful.|Thông tin này hữu ích.|informations|an information",
-            "We need some [rice].|Chúng tôi cần ít gạo.|rices|a rice",
-            "She gave me some [advice].|Cô ấy cho tôi vài lời khuyên.|advices|an advice",
-            "Could you bring some [butter]?|Bạn mang ít bơ được không?|butters|a butter"
+            {
+              "id": "r2-q1",
+              "marked": "Could I have some [water]?",
+              "translation": "Cho tôi xin ít nước được không?",
+              "distractors": [
+                "waters",
+                "a water"
+              ],
+              "difficulty": 2,
+              "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “water”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Could",
+                "I",
+                "have",
+                "some",
+                "water"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "This [information] is useful.",
+              "translation": "Thông tin này hữu ích.",
+              "distractors": [
+                "informations",
+                "an information"
+              ],
+              "difficulty": 2,
+              "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “information”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "We need some [rice].",
+              "translation": "Chúng tôi cần ít gạo.",
+              "distractors": [
+                "rices",
+                "a rice"
+              ],
+              "difficulty": 2,
+              "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “rice”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "She gave me some [advice].",
+              "translation": "Cô ấy cho tôi vài lời khuyên.",
+              "distractors": [
+                "advices",
+                "an advice"
+              ],
+              "difficulty": 2,
+              "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “advice”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "gave",
+                "me",
+                "some",
+                "advice"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "Could you bring some [butter]?",
+              "translation": "Bạn mang ít bơ được không?",
+              "distractors": [
+                "butters",
+                "a butter"
+              ],
+              "difficulty": 2,
+              "explanation": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “butter”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Could",
+                "you",
+                "bring",
+                "some",
+                "butter"
+              ]
+            }
           ]
         },
         {
@@ -120,13 +682,183 @@
           "pattern": "a bottle of water",
           "pitfall": "Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
           "items": [
-            "I bought two [bottles] of milk.|Tôi mua hai chai sữa.|bottle|milks",
-            "Please bring a [piece] of paper.|Hãy mang một tờ giấy.|papers|pieces",
-            "We ordered three cups of [tea].|Chúng tôi gọi ba tách trà.|teas|a tea",
-            "There is a [loaf] of bread on the table.|Có một ổ bánh mì trên bàn.|breads|loaves",
-            "He gave me two pieces of [advice].|Anh ấy cho tôi hai lời khuyên.|advices|an advice",
-            "I need a [sheet] of paper.|Tôi cần một tờ giấy.|papers|sheets",
-            "We bought two [bags] of rice.|Chúng tôi mua hai túi gạo.|bag|rices"
+            {
+              "id": "r3-q1",
+              "marked": "I bought two [bottles] of milk.",
+              "translation": "Tôi mua hai chai sữa.",
+              "distractors": [
+                "bottle",
+                "milks"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bottles”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "bought",
+                "two",
+                "bottles",
+                "of",
+                "milk"
+              ]
+            },
+            {
+              "id": "r3-q2",
+              "marked": "Please bring a [piece] of paper.",
+              "translation": "Hãy mang một tờ giấy.",
+              "distractors": [
+                "papers",
+                "pieces"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “piece”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Please",
+                "bring",
+                "a",
+                "piece",
+                "of",
+                "paper"
+              ]
+            },
+            {
+              "id": "r3-q3",
+              "marked": "We ordered three cups of [tea].",
+              "translation": "Chúng tôi gọi ba tách trà.",
+              "distractors": [
+                "teas",
+                "a tea"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “tea”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "ordered",
+                "three",
+                "cups",
+                "of",
+                "tea"
+              ]
+            },
+            {
+              "id": "r3-q4",
+              "marked": "There is a [loaf] of bread on the table.",
+              "translation": "Có một ổ bánh mì trên bàn.",
+              "distractors": [
+                "breads",
+                "loaves"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “loaf”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "is",
+                "a",
+                "loaf",
+                "of",
+                "bread",
+                "on the table"
+              ]
+            },
+            {
+              "id": "r3-q5",
+              "marked": "He gave me two pieces of [advice].",
+              "translation": "Anh ấy cho tôi hai lời khuyên.",
+              "distractors": [
+                "advices",
+                "an advice"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “advice”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "gave",
+                "me",
+                "two",
+                "pieces",
+                "of",
+                "advice"
+              ]
+            },
+            {
+              "id": "r3-q6",
+              "marked": "I need a [sheet] of paper.",
+              "translation": "Tôi cần một tờ giấy.",
+              "distractors": [
+                "papers",
+                "sheets"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “sheet”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "need",
+                "a",
+                "sheet",
+                "of",
+                "paper"
+              ]
+            },
+            {
+              "id": "r3-q7",
+              "marked": "We bought two [bags] of rice.",
+              "translation": "Chúng tôi mua hai túi gạo.",
+              "distractors": [
+                "bag",
+                "rices"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bags”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "bought",
+                "two",
+                "bags",
+                "of",
+                "rice"
+              ]
+            }
           ]
         }
       ],
@@ -140,7 +872,8 @@
             "A glass of waters, please.",
             "An water, please."
           ],
-          "explanation": "Water không đếm được trong nghĩa nước uống; dùng a glass of water để chỉ một phần."
+          "explanation": "Water không đếm được trong nghĩa nước uống; dùng a glass of water để chỉ một phần.",
+          "rule": 2
         }
       ]
     },
@@ -156,13 +889,158 @@
           "pattern": "a + âm phụ âm",
           "pitfall": "Chọn theo âm, không chỉ theo chữ cái.",
           "items": [
-            "He is [a] teacher.|Anh ấy là giáo viên.|an|many",
-            "She studies at [a] university.|Cô ấy học ở một trường đại học.|an|some",
-            "We saw [a] one-eyed cat.|Chúng tôi thấy một con mèo chột.|an|many",
-            "I need [a] useful tool.|Tôi cần một dụng cụ hữu ích.|an|many",
-            "She is [a] nurse.|Cô ấy là y tá.|an|many",
-            "I waited for [a] bus.|Tôi đợi một xe buýt.|an|many",
-            "This is [a] historic building.|Đây là một tòa nhà có tính lịch sử.|many|some"
+            {
+              "id": "r1-q1",
+              "marked": "He is [a] teacher.",
+              "translation": "Anh ấy là giáo viên.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "She studies at [a] university.",
+              "translation": "Cô ấy học ở một trường đại học.",
+              "distractors": [
+                "an",
+                "some"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "studies",
+                "at",
+                "a",
+                "university"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We saw [a] one-eyed cat.",
+              "translation": "Chúng tôi thấy một con mèo chột.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "saw",
+                "a",
+                "one-eyed",
+                "cat"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "I need [a] useful tool.",
+              "translation": "Tôi cần một dụng cụ hữu ích.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "need",
+                "a",
+                "useful",
+                "tool"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "She is [a] nurse.",
+              "translation": "Cô ấy là y tá.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "I waited for [a] bus.",
+              "translation": "Tôi đợi một xe buýt.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "waited",
+                "for",
+                "a",
+                "bus"
+              ]
+            },
+            {
+              "id": "r1-q7",
+              "marked": "This is [a] historic building.",
+              "translation": "Đây là một tòa nhà có tính lịch sử.",
+              "distractors": [
+                "many",
+                "some"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "This",
+                "is",
+                "a",
+                "historic",
+                "building"
+              ]
+            }
           ]
         },
         {
@@ -171,13 +1049,150 @@
           "pattern": "an + âm nguyên âm",
           "pitfall": "Không dùng a trước hour trong cách phát âm thông thường.",
           "items": [
-            "Wait for [an] hour.|Hãy đợi một giờ.|a|many",
-            "She ate [an] orange.|Cô ấy ăn một quả cam.|a|many",
-            "He is [an] honest person.|Anh ấy là người trung thực.|a|many",
-            "It was [an] unusual day.|Đó là một ngày khác thường.|a|many",
-            "He bought [an] electric car.|Anh ấy mua một xe điện.|a|many",
-            "It was [an] exciting journey.|Đó là một hành trình thú vị.|a|many",
-            "He sent [an] email.|Anh ấy gửi một email.|a|many"
+            {
+              "id": "r2-q1",
+              "marked": "Wait for [an] hour.",
+              "translation": "Hãy đợi một giờ.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "She ate [an] orange.",
+              "translation": "Cô ấy ăn một quả cam.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "He is [an] honest person.",
+              "translation": "Anh ấy là người trung thực.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "is",
+                "an",
+                "honest",
+                "person"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "It was [an] unusual day.",
+              "translation": "Đó là một ngày khác thường.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "It",
+                "was",
+                "an",
+                "unusual",
+                "day"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "He bought [an] electric car.",
+              "translation": "Anh ấy mua một xe điện.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "bought",
+                "an",
+                "electric",
+                "car"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "It was [an] exciting journey.",
+              "translation": "Đó là một hành trình thú vị.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "It",
+                "was",
+                "an",
+                "exciting",
+                "journey"
+              ]
+            },
+            {
+              "id": "r2-q7",
+              "marked": "He sent [an] email.",
+              "translation": "Anh ấy gửi một email.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         },
         {
@@ -186,10 +1201,102 @@
           "pattern": "a/an + adjective + singular noun",
           "pitfall": "Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
           "items": [
-            "I bought [a] red umbrella.|Tôi mua một chiếc ô đỏ.|an|many",
-            "She has [an] old bicycle.|Cô ấy có một chiếc xe đạp cũ.|a|many",
-            "We need [a] new idea.|Chúng tôi cần một ý tưởng mới.|an|many",
-            "He found [an] empty seat.|Anh ấy tìm thấy một chỗ trống.|a|many"
+            {
+              "id": "r3-q1",
+              "marked": "I bought [a] red umbrella.",
+              "translation": "Tôi mua một chiếc ô đỏ.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "bought",
+                "a",
+                "red",
+                "umbrella"
+              ]
+            },
+            {
+              "id": "r3-q2",
+              "marked": "She has [an] old bicycle.",
+              "translation": "Cô ấy có một chiếc xe đạp cũ.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "has",
+                "an",
+                "old",
+                "bicycle"
+              ]
+            },
+            {
+              "id": "r3-q3",
+              "marked": "We need [a] new idea.",
+              "translation": "Chúng tôi cần một ý tưởng mới.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "need",
+                "a",
+                "new",
+                "idea"
+              ]
+            },
+            {
+              "id": "r3-q4",
+              "marked": "He found [an] empty seat.",
+              "translation": "Anh ấy tìm thấy một chỗ trống.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "He",
+                "found",
+                "an",
+                "empty",
+                "seat"
+              ]
+            }
           ]
         }
       ],
@@ -206,7 +1313,8 @@
             "She is a engineer.",
             "She is engineer an."
           ],
-          "explanation": "An đứng trước engineer vì âm đầu là nguyên âm."
+          "explanation": "An đứng trước engineer vì âm đầu là nguyên âm.",
+          "rule": 1
         }
       ]
     },
@@ -222,12 +1330,206 @@
           "pattern": "a ... → the ...",
           "pitfall": "Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
           "items": [
-            "I bought a lamp. [The] lamp is blue.|Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh.|A|An",
-            "Please close [the] door behind you.|Hãy đóng cánh cửa phía sau bạn.|an|many",
-            "We stayed at a hotel. [The] hotel had a pool.|Chúng tôi ở một khách sạn. Khách sạn ấy có hồ bơi.|An|Some",
-            "She found a wallet. [The] wallet was empty.|Cô ấy tìm thấy ví. Chiếc ví đó rỗng.|An|Many",
-            "We saw a fox. [The] fox ran away.|Chúng tôi thấy cáo. Con cáo ấy chạy đi.|An|Many",
-            "She bought a necklace. [The] necklace was silver.|Cô ấy mua dây chuyền. Dây ấy bằng bạc.|An|Many"
+            {
+              "id": "r1-q1",
+              "marked": "I bought a lamp. [The lamp] is blue.",
+              "translation": "Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh.",
+              "distractors": [
+                "A lamp",
+                "Lamp"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "r1-q2",
+              "marked": "Please close [the door] behind you.",
+              "translation": "Hãy đóng cánh cửa phía sau bạn.",
+              "distractors": [
+                "a door",
+                "door"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Please",
+                "close",
+                "the",
+                "door",
+                "behind",
+                "you"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "r1-q3",
+              "marked": "We stayed at a hotel. [The hotel] had a pool.",
+              "translation": "Chúng tôi ở một khách sạn. Khách sạn ấy có hồ bơi.",
+              "distractors": [
+                "A hotel",
+                "Hotel"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "r1-q4",
+              "marked": "She found a wallet. [The wallet] was empty.",
+              "translation": "Cô ấy tìm thấy ví. Chiếc ví đó rỗng.",
+              "distractors": [
+                "A wallet",
+                "Wallet"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "r1-q5",
+              "marked": "We saw a fox. [The fox] ran away.",
+              "translation": "Chúng tôi thấy cáo. Con cáo ấy chạy đi.",
+              "distractors": [
+                "A fox",
+                "Fox"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "r1-q6",
+              "marked": "She bought a necklace. [The necklace] was silver.",
+              "translation": "Cô ấy mua dây chuyền. Dây ấy bằng bạc.",
+              "distractors": [
+                "A necklace",
+                "Necklace"
+              ],
+              "difficulty": 1,
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống."
+            },
+            {
+              "id": "review-1",
+              "marked": "I borrowed a camera. [The camera] belongs to the library.",
+              "translation": "Tôi mượn máy ảnh. Chiếc máy đó thuộc thư viện.",
+              "distractors": [
+                "A camera",
+                "Camera"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-2",
+              "marked": "We ordered a salad. [The salad] arrived first.",
+              "translation": "Chúng tôi gọi sa lát. Món sa lát ấy đến trước.",
+              "distractors": [
+                "A salad",
+                "Salad"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-3",
+              "marked": "There is only one main entrance. Please use [the main entrance].",
+              "translation": "Chỉ có một lối chính. Hãy dùng lối chính đó.",
+              "distractors": [
+                "a main entrance",
+                "main entrance"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-4",
+              "marked": "I booked a meeting room. [The room] has a projector.",
+              "translation": "Tôi đặt phòng họp. Phòng ấy có máy chiếu.",
+              "distractors": [
+                "A room",
+                "Room"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-5",
+              "marked": "We hired a van. [The van] broke down on the way.",
+              "translation": "Chúng tôi thuê xe tải nhỏ. Xe đó hỏng trên đường.",
+              "distractors": [
+                "A van",
+                "Van"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-6",
+              "marked": "She received a parcel. [The parcel] contained samples.",
+              "translation": "Cô ấy nhận bưu kiện. Bưu kiện đó chứa mẫu.",
+              "distractors": [
+                "A parcel",
+                "Parcel"
+              ],
+              "contextVi": "Diễn đạt đối tượng đã xác định.",
+              "explanation": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         },
         {
@@ -236,13 +1538,228 @@
           "pattern": "Dogs are ...; Water is ...",
           "pitfall": "Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
           "items": [
-            "[Water] is essential for life.|Nước cần thiết cho sự sống.|A water|An water",
-            "[Cats] are popular pets.|Mèo là vật nuôi phổ biến.|A cats|An cats",
-            "[Music] helps me relax.|Âm nhạc giúp tôi thư giãn.|A music|An music",
-            "[Teachers] work hard.|Giáo viên làm việc chăm chỉ.|A teachers|An teachers",
-            "[Children] need enough sleep.|Trẻ em cần ngủ đủ.|A children|An children",
-            "[Air] is necessary for life.|Không khí cần cho sự sống.|An air|A air",
-            "[Books] can be expensive.|Sách có thể đắt.|A books|An books"
+            {
+              "id": "r2-q1",
+              "marked": "[Water] is essential for life.",
+              "translation": "Nước cần thiết cho sự sống.",
+              "distractors": [
+                "The water",
+                "A water"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Water",
+                "is",
+                "essential",
+                "for",
+                "life"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q2",
+              "marked": "[Cats] are popular pets.",
+              "translation": "Mèo là vật nuôi phổ biến.",
+              "distractors": [
+                "The cats",
+                "A cats"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q3",
+              "marked": "[Music] helps me relax.",
+              "translation": "Âm nhạc giúp tôi thư giãn.",
+              "distractors": [
+                "The music",
+                "A music"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q4",
+              "marked": "[Teachers] work hard.",
+              "translation": "Giáo viên làm việc chăm chỉ.",
+              "distractors": [
+                "The teachers",
+                "A teachers"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q5",
+              "marked": "[Children] need enough sleep.",
+              "translation": "Trẻ em cần ngủ đủ.",
+              "distractors": [
+                "The children",
+                "A children"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q6",
+              "marked": "[Air] is necessary for life.",
+              "translation": "Không khí cần cho sự sống.",
+              "distractors": [
+                "The air",
+                "A air"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Air",
+                "is",
+                "necessary",
+                "for",
+                "life"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "r2-q7",
+              "marked": "[Books] can be expensive.",
+              "translation": "Sách có thể đắt.",
+              "distractors": [
+                "The books",
+                "A books"
+              ],
+              "difficulty": 2,
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể."
+            },
+            {
+              "id": "review-7",
+              "marked": "[Exercise] helps people stay healthy.",
+              "translation": "Tập thể dục nói chung giúp con người khỏe.",
+              "distractors": [
+                "The exercise",
+                "An exercise"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-8",
+              "marked": "[Public transport] reduces traffic in cities.",
+              "translation": "Giao thông công cộng nói chung giúp giảm xe cộ.",
+              "distractors": [
+                "The public transport",
+                "A public transport"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-9",
+              "marked": "[Customers] expect clear information.",
+              "translation": "Khách hàng nói chung mong thông tin rõ.",
+              "distractors": [
+                "The customers",
+                "A customers"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-10",
+              "marked": "[Training] improves workplace skills.",
+              "translation": "Đào tạo nói chung cải thiện kỹ năng làm việc.",
+              "distractors": [
+                "The training",
+                "A training"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-11",
+              "marked": "[Dogs] need regular exercise.",
+              "translation": "Chó nói chung cần vận động thường xuyên.",
+              "distractors": [
+                "The dogs",
+                "A dogs"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-12",
+              "marked": "[Safety] is important in every workplace.",
+              "translation": "An toàn nói chung quan trọng ở mọi nơi làm việc.",
+              "distractors": [
+                "The safety",
+                "A safety"
+              ],
+              "contextVi": "Diễn đạt một nhận định nói chung.",
+              "explanation": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         },
         {
@@ -251,11 +1768,211 @@
           "pattern": "the sun; Vietnam",
           "pitfall": "Có ngoại lệ về tên quốc gia, như the United States.",
           "items": [
-            "[The] sun rises in the east.|Mặt trời mọc ở phía đông.|A|An",
-            "We can see [the] moon tonight.|Tối nay chúng ta có thể thấy mặt trăng.|a|an",
-            "[Vietnam] is in Asia.|Việt Nam ở châu Á.|A vietnam|An vietnam",
-            "She lives in [the] United States.|Cô ấy sống ở Hoa Kỳ.|a|an",
-            "[Japan] is an island country.|Nhật Bản là quốc đảo.|A Japan|An Japan"
+            {
+              "id": "r3-q1",
+              "marked": "[The sun] rises in the east.",
+              "translation": "Mặt trời mọc ở phía đông.",
+              "distractors": [
+                "A sun",
+                "Sun"
+              ],
+              "difficulty": 2,
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "The",
+                "sun",
+                "rises",
+                "in the east"
+              ],
+              "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài."
+            },
+            {
+              "id": "r3-q2",
+              "marked": "We can see [the moon] tonight.",
+              "translation": "Tối nay chúng ta có thể thấy mặt trăng.",
+              "distractors": [
+                "a moon",
+                "moon"
+              ],
+              "difficulty": 2,
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "We",
+                "can",
+                "see",
+                "the",
+                "moon",
+                "tonight"
+              ],
+              "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài."
+            },
+            {
+              "id": "r3-q3",
+              "marked": "[Vietnam] is in Asia.",
+              "translation": "Việt Nam ở châu Á.",
+              "distractors": [
+                "The vietnam",
+                "A vietnam"
+              ],
+              "difficulty": 2,
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài."
+            },
+            {
+              "id": "r3-q4",
+              "marked": "She lives in [the United] States.",
+              "translation": "Cô ấy sống ở Hoa Kỳ.",
+              "distractors": [
+                "a United",
+                "United"
+              ],
+              "difficulty": 2,
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "She",
+                "lives",
+                "in",
+                "the",
+                "United",
+                "States"
+              ],
+              "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài."
+            },
+            {
+              "id": "r3-q5",
+              "marked": "[Japan] is an island country.",
+              "translation": "Nhật Bản là quốc đảo.",
+              "distractors": [
+                "The japan",
+                "A japan"
+              ],
+              "difficulty": 2,
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ],
+              "tokens": [
+                "Japan",
+                "is",
+                "an",
+                "island",
+                "country"
+              ],
+              "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài."
+            },
+            {
+              "id": "review-13",
+              "marked": "[Canada] has two official languages.",
+              "translation": "Canada có hai ngôn ngữ chính thức.",
+              "distractors": [
+                "The Canada",
+                "A Canada"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-14",
+              "marked": "They travelled to [the Netherlands].",
+              "translation": "Họ đi đến Hà Lan.",
+              "distractors": [
+                "Netherlands",
+                "a Netherlands"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-15",
+              "marked": "[The moon] orbits the Earth.",
+              "translation": "Mặt trăng quay quanh Trái Đất.",
+              "distractors": [
+                "A moon",
+                "Moon"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-16",
+              "marked": "[Thailand] is in Southeast Asia.",
+              "translation": "Thái Lan ở Đông Nam Á.",
+              "distractors": [
+                "The Thailand",
+                "A Thailand"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-17",
+              "marked": "We studied [the United Kingdom] in geography class.",
+              "translation": "Chúng tôi học về Vương quốc Anh trong giờ địa lý.",
+              "distractors": [
+                "United Kingdom",
+                "a United Kingdom"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            },
+            {
+              "id": "review-18",
+              "marked": "[The sun] provides energy for life on Earth.",
+              "translation": "Mặt trời cung cấp năng lượng cho sự sống trên Trái Đất.",
+              "distractors": [
+                "A sun",
+                "Sun"
+              ],
+              "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+              "explanation": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+              "difficulty": 2,
+              "formats": [
+                "multiple-choice",
+                "sentence-choice"
+              ]
+            }
           ]
         }
       ],
@@ -275,12 +1992,145 @@
           "pattern": "two buses; some bread",
           "pitfall": "Không biến danh từ chỉ chất thành số nhiều khi không nói về các loại.",
           "items": [
-            "There are five [buses] at the station.|Có năm xe buýt ở bến.|bus|buss",
-            "Could you give me some [bread]?|Bạn cho tôi ít bánh mì được không?|breads|a bread",
-            "The [women] work in this office.|Những người phụ nữ làm việc trong văn phòng này.|womans|woman",
-            "I need two pieces of [equipment].|Tôi cần hai thiết bị.|equipments|an equipment",
-            "The two [mice] escaped.|Hai con chuột trốn thoát.|mouses|mouse",
-            "She needs some [furniture] for her room.|Cô ấy cần nội thất cho phòng.|furnitures|a furniture"
+            {
+              "id": "r1-q1",
+              "marked": "There are five [buses] at the station.",
+              "translation": "Có năm xe buýt ở bến.",
+              "distractors": [
+                "bus",
+                "buss"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “buses”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "There",
+                "are",
+                "five",
+                "buses",
+                "at the station"
+              ]
+            },
+            {
+              "id": "r1-q2",
+              "marked": "Could you give me some [bread]?",
+              "translation": "Bạn cho tôi ít bánh mì được không?",
+              "distractors": [
+                "breads",
+                "a bread"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “bread”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "Could",
+                "you",
+                "give",
+                "me",
+                "some",
+                "bread"
+              ]
+            },
+            {
+              "id": "r1-q3",
+              "marked": "The [women] work in this office.",
+              "translation": "Những người phụ nữ làm việc trong văn phòng này.",
+              "distractors": [
+                "womans",
+                "woman"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “women”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "The",
+                "women",
+                "work",
+                "in this office"
+              ]
+            },
+            {
+              "id": "r1-q4",
+              "marked": "I need two pieces of [equipment].",
+              "translation": "Tôi cần hai thiết bị.",
+              "distractors": [
+                "equipments",
+                "an equipment"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “equipment”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "need",
+                "two",
+                "pieces",
+                "of",
+                "equipment"
+              ]
+            },
+            {
+              "id": "r1-q5",
+              "marked": "The two [mice] escaped.",
+              "translation": "Hai con chuột trốn thoát.",
+              "distractors": [
+                "mouses",
+                "mouse"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “mice”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r1-q6",
+              "marked": "She needs some [furniture] for her room.",
+              "translation": "Cô ấy cần nội thất cho phòng.",
+              "distractors": [
+                "furnitures",
+                "a furniture"
+              ],
+              "difficulty": 1,
+              "explanation": "Xem số lượng và loại danh từ trước khi chọn dạng. Cụm cần dùng là “furniture”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "needs",
+                "some",
+                "furniture",
+                "for",
+                "her",
+                "room"
+              ]
+            }
           ]
         },
         {
@@ -289,12 +2139,134 @@
           "pattern": "a European city; an hour",
           "pitfall": "Chữ u hoặc e không tự động yêu cầu an.",
           "items": [
-            "It is [a] European city.|Đó là một thành phố châu Âu.|an|many",
-            "She gave [an] interesting talk.|Cô ấy có một bài nói thú vị.|a|many",
-            "He wears [a] uniform.|Anh ấy mặc đồng phục.|an|many",
-            "We had [an] early lunch.|Chúng tôi ăn trưa sớm.|a|many",
-            "He is [an] actor.|Anh ấy là diễn viên.|a|many",
-            "I need [a] clean shirt.|Tôi cần áo sạch.|an|many"
+            {
+              "id": "r2-q1",
+              "marked": "It is [a] European city.",
+              "translation": "Đó là một thành phố châu Âu.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "It",
+                "is",
+                "a",
+                "European",
+                "city"
+              ]
+            },
+            {
+              "id": "r2-q2",
+              "marked": "She gave [an] interesting talk.",
+              "translation": "Cô ấy có một bài nói thú vị.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "She",
+                "gave",
+                "an",
+                "interesting",
+                "talk"
+              ]
+            },
+            {
+              "id": "r2-q3",
+              "marked": "He wears [a] uniform.",
+              "translation": "Anh ấy mặc đồng phục.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q4",
+              "marked": "We had [an] early lunch.",
+              "translation": "Chúng tôi ăn trưa sớm.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "We",
+                "had",
+                "an",
+                "early",
+                "lunch"
+              ]
+            },
+            {
+              "id": "r2-q5",
+              "marked": "He is [an] actor.",
+              "translation": "Anh ấy là diễn viên.",
+              "distractors": [
+                "a",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “an”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r2-q6",
+              "marked": "I need [a] clean shirt.",
+              "translation": "Tôi cần áo sạch.",
+              "distractors": [
+                "an",
+                "many"
+              ],
+              "difficulty": 2,
+              "explanation": "A/an dùng trước danh từ đếm được số ít chưa xác định; chọn theo âm ngay sau mạo từ. Cụm cần dùng là “a”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction",
+                "sentence-order"
+              ],
+              "tokens": [
+                "I",
+                "need",
+                "a",
+                "clean",
+                "shirt"
+              ]
+            }
           ]
         },
         {
@@ -303,12 +2275,102 @@
           "pattern": "a bag → the bag; ∅ advice",
           "pitfall": "Đọc cả câu trước để biết đối tượng có được xác định hay chưa.",
           "items": [
-            "I saw a dog. [The] dog followed me.|Tôi thấy một con chó. Con chó ấy đi theo tôi.|An|Many",
-            "[Advice] can be helpful.|Lời khuyên có thể hữu ích.|A advice|An advice",
-            "[Elephants] are large animals.|Voi là động vật lớn.|A elephants|An elephants",
-            "She opened a book. [The] book was about space.|Cô ấy mở sách. Cuốn sách ấy nói về không gian.|An|Many",
-            "We rented a flat. [The] flat is near the river.|Chúng tôi thuê căn hộ. Căn hộ ấy gần sông.|An|Many",
-            "[Homework] takes time.|Bài tập về nhà tốn thời gian.|A homework|An homework"
+            {
+              "id": "r3-q1",
+              "marked": "I saw a dog. [The] dog followed me.",
+              "translation": "Tôi thấy một con chó. Con chó ấy đi theo tôi.",
+              "distractors": [
+                "An",
+                "Many"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q2",
+              "marked": "[Advice] can be helpful.",
+              "translation": "Lời khuyên có thể hữu ích.",
+              "distractors": [
+                "A advice",
+                "An advice"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Advice”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q3",
+              "marked": "[Elephants] are large animals.",
+              "translation": "Voi là động vật lớn.",
+              "distractors": [
+                "A elephants",
+                "An elephants"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Elephants”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q4",
+              "marked": "She opened a book. [The] book was about space.",
+              "translation": "Cô ấy mở sách. Cuốn sách ấy nói về không gian.",
+              "distractors": [
+                "An",
+                "Many"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q5",
+              "marked": "We rented a flat. [The] flat is near the river.",
+              "translation": "Chúng tôi thuê căn hộ. Căn hộ ấy gần sông.",
+              "distractors": [
+                "An",
+                "Many"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “The”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            },
+            {
+              "id": "r3-q6",
+              "marked": "[Homework] takes time.",
+              "translation": "Bài tập về nhà tốn thời gian.",
+              "distractors": [
+                "A homework",
+                "An homework"
+              ],
+              "difficulty": 2,
+              "explanation": "The chỉ đối tượng xác định; danh từ chung không đếm được không dùng a/an. Cụm cần dùng là “Homework”.",
+              "formats": [
+                "multiple-choice",
+                "sentence-choice",
+                "error-correction"
+              ]
+            }
           ]
         }
       ],

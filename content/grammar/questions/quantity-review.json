@@ -6,7 +6,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-9583ea3b6e53beea",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "multiple-choice",
     "prompt": "_____ documents here need signing.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-9583ea3b6e53beea",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những tài liệu này cần ký.",
     "options": [
@@ -60,7 +60,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-9583ea3b6e53beea",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những tài liệu này cần ký.",
@@ -71,13 +71,28 @@
       },
       {
         "id": "quantity-review-r1-q1-t1",
-        "text": "documents here need signing"
+        "text": "documents"
+      },
+      {
+        "id": "quantity-review-r1-q1-t2",
+        "text": "here"
+      },
+      {
+        "id": "quantity-review-r1-q1-t3",
+        "text": "need"
+      },
+      {
+        "id": "quantity-review-r1-q1-t4",
+        "text": "signing"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q1-t0",
-        "quantity-review-r1-q1-t1"
+        "quantity-review-r1-q1-t1",
+        "quantity-review-r1-q1-t2",
+        "quantity-review-r1-q1-t3",
+        "quantity-review-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -89,7 +104,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-9583ea3b6e53beea",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This documents here need signing.",
     "segments": [
@@ -126,8 +141,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-89345b6bb40fd7a7",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "multiple-choice",
     "prompt": "_____ island in the distance is uninhabited.",
     "options": [
@@ -153,8 +168,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-89345b6bb40fd7a7",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hòn đảo xa kia không có người ở.",
     "options": [
@@ -180,8 +195,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-89345b6bb40fd7a7",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hòn đảo xa kia không có người ở.",
@@ -192,13 +207,38 @@
       },
       {
         "id": "quantity-review-r1-q2-t1",
-        "text": "island in the distance is uninhabited"
+        "text": "island"
+      },
+      {
+        "id": "quantity-review-r1-q2-t2",
+        "text": "in"
+      },
+      {
+        "id": "quantity-review-r1-q2-t3",
+        "text": "the"
+      },
+      {
+        "id": "quantity-review-r1-q2-t4",
+        "text": "distance"
+      },
+      {
+        "id": "quantity-review-r1-q2-t5",
+        "text": "is"
+      },
+      {
+        "id": "quantity-review-r1-q2-t6",
+        "text": "uninhabited"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q2-t0",
-        "quantity-review-r1-q2-t1"
+        "quantity-review-r1-q2-t1",
+        "quantity-review-r1-q2-t2",
+        "quantity-review-r1-q2-t3",
+        "quantity-review-r1-q2-t4",
+        "quantity-review-r1-q2-t5",
+        "quantity-review-r1-q2-t6"
       ]
     ],
     "punctuation": "."
@@ -209,8 +249,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-89345b6bb40fd7a7",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Those island in the distance is uninhabited.",
     "segments": [
@@ -247,8 +287,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-1280610bc9c316a2",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “This”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “This”.",
     "type": "multiple-choice",
     "prompt": "_____ sandwich in my hand is yours.",
     "options": [
@@ -274,8 +314,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-1280610bc9c316a2",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “This”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “This”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bánh trong tay tôi là của bạn.",
     "options": [
@@ -301,8 +341,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-1280610bc9c316a2",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “This”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “This”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bánh trong tay tôi là của bạn.",
@@ -313,13 +353,38 @@
       },
       {
         "id": "quantity-review-r1-q3-t1",
-        "text": "sandwich in my hand is yours"
+        "text": "sandwich"
+      },
+      {
+        "id": "quantity-review-r1-q3-t2",
+        "text": "in"
+      },
+      {
+        "id": "quantity-review-r1-q3-t3",
+        "text": "my"
+      },
+      {
+        "id": "quantity-review-r1-q3-t4",
+        "text": "hand"
+      },
+      {
+        "id": "quantity-review-r1-q3-t5",
+        "text": "is"
+      },
+      {
+        "id": "quantity-review-r1-q3-t6",
+        "text": "yours"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q3-t0",
-        "quantity-review-r1-q3-t1"
+        "quantity-review-r1-q3-t1",
+        "quantity-review-r1-q3-t2",
+        "quantity-review-r1-q3-t3",
+        "quantity-review-r1-q3-t4",
+        "quantity-review-r1-q3-t5",
+        "quantity-review-r1-q3-t6"
       ]
     ],
     "punctuation": "."
@@ -330,8 +395,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-1280610bc9c316a2",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “This”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “This”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: These sandwich in my hand is yours.",
     "segments": [
@@ -369,7 +434,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-e1d135d0266d1326",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “Those”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “Those”.",
     "type": "multiple-choice",
     "prompt": "_____ houses across the river look old.",
     "options": [
@@ -396,7 +461,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-e1d135d0266d1326",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “Those”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “Those”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những ngôi nhà bên kia sông trông cũ.",
     "options": [
@@ -423,7 +488,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-e1d135d0266d1326",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “Those”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “Those”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những ngôi nhà bên kia sông trông cũ.",
@@ -434,13 +499,38 @@
       },
       {
         "id": "quantity-review-r1-q4-t1",
-        "text": "houses across the river look old"
+        "text": "houses"
+      },
+      {
+        "id": "quantity-review-r1-q4-t2",
+        "text": "across"
+      },
+      {
+        "id": "quantity-review-r1-q4-t3",
+        "text": "the"
+      },
+      {
+        "id": "quantity-review-r1-q4-t4",
+        "text": "river"
+      },
+      {
+        "id": "quantity-review-r1-q4-t5",
+        "text": "look"
+      },
+      {
+        "id": "quantity-review-r1-q4-t6",
+        "text": "old"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q4-t0",
-        "quantity-review-r1-q4-t1"
+        "quantity-review-r1-q4-t1",
+        "quantity-review-r1-q4-t2",
+        "quantity-review-r1-q4-t3",
+        "quantity-review-r1-q4-t4",
+        "quantity-review-r1-q4-t5",
+        "quantity-review-r1-q4-t6"
       ]
     ],
     "punctuation": "."
@@ -452,7 +542,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-e1d135d0266d1326",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “Those”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “Those”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: That houses across the river look old.",
     "segments": [
@@ -489,8 +579,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-212dc20fe5d1cf9c",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "multiple-choice",
     "prompt": "_____ socks beside me are clean.",
     "options": [
@@ -516,8 +606,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-212dc20fe5d1cf9c",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những chiếc tất cạnh tôi sạch.",
     "options": [
@@ -543,8 +633,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-212dc20fe5d1cf9c",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những chiếc tất cạnh tôi sạch.",
@@ -555,13 +645,33 @@
       },
       {
         "id": "quantity-review-r1-q5-t1",
-        "text": "socks beside me are clean"
+        "text": "socks"
+      },
+      {
+        "id": "quantity-review-r1-q5-t2",
+        "text": "beside"
+      },
+      {
+        "id": "quantity-review-r1-q5-t3",
+        "text": "me"
+      },
+      {
+        "id": "quantity-review-r1-q5-t4",
+        "text": "are"
+      },
+      {
+        "id": "quantity-review-r1-q5-t5",
+        "text": "clean"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q5-t0",
-        "quantity-review-r1-q5-t1"
+        "quantity-review-r1-q5-t1",
+        "quantity-review-r1-q5-t2",
+        "quantity-review-r1-q5-t3",
+        "quantity-review-r1-q5-t4",
+        "quantity-review-r1-q5-t5"
       ]
     ],
     "punctuation": "."
@@ -572,8 +682,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-212dc20fe5d1cf9c",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This socks beside me are clean.",
     "segments": [
@@ -610,8 +720,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-5a92dd763ca9bdd9",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "multiple-choice",
     "prompt": "_____ plane high above us is landing.",
     "options": [
@@ -637,8 +747,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-5a92dd763ca9bdd9",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Máy bay cao phía trên kia đang hạ cánh.",
     "options": [
@@ -664,8 +774,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-5a92dd763ca9bdd9",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Máy bay cao phía trên kia đang hạ cánh.",
@@ -676,13 +786,38 @@
       },
       {
         "id": "quantity-review-r1-q6-t1",
-        "text": "plane high above us is landing"
+        "text": "plane"
+      },
+      {
+        "id": "quantity-review-r1-q6-t2",
+        "text": "high"
+      },
+      {
+        "id": "quantity-review-r1-q6-t3",
+        "text": "above"
+      },
+      {
+        "id": "quantity-review-r1-q6-t4",
+        "text": "us"
+      },
+      {
+        "id": "quantity-review-r1-q6-t5",
+        "text": "is"
+      },
+      {
+        "id": "quantity-review-r1-q6-t6",
+        "text": "landing"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q6-t0",
-        "quantity-review-r1-q6-t1"
+        "quantity-review-r1-q6-t1",
+        "quantity-review-r1-q6-t2",
+        "quantity-review-r1-q6-t3",
+        "quantity-review-r1-q6-t4",
+        "quantity-review-r1-q6-t5",
+        "quantity-review-r1-q6-t6"
       ]
     ],
     "punctuation": "."
@@ -693,8 +828,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-5a92dd763ca9bdd9",
-    "difficulty": 3,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Those plane high above us is landing.",
     "segments": [
@@ -732,7 +867,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-4fa2114bb8d59eb7",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "multiple-choice",
     "prompt": "_____ coins in my hand are old.",
     "options": [
@@ -759,7 +894,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-4fa2114bb8d59eb7",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tiền xu trong tay tôi đã cũ.",
     "options": [
@@ -786,7 +921,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-4fa2114bb8d59eb7",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tiền xu trong tay tôi đã cũ.",
@@ -797,13 +932,38 @@
       },
       {
         "id": "quantity-review-r1-q7-t1",
-        "text": "coins in my hand are old"
+        "text": "coins"
+      },
+      {
+        "id": "quantity-review-r1-q7-t2",
+        "text": "in"
+      },
+      {
+        "id": "quantity-review-r1-q7-t3",
+        "text": "my"
+      },
+      {
+        "id": "quantity-review-r1-q7-t4",
+        "text": "hand"
+      },
+      {
+        "id": "quantity-review-r1-q7-t5",
+        "text": "are"
+      },
+      {
+        "id": "quantity-review-r1-q7-t6",
+        "text": "old"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q7-t0",
-        "quantity-review-r1-q7-t1"
+        "quantity-review-r1-q7-t1",
+        "quantity-review-r1-q7-t2",
+        "quantity-review-r1-q7-t3",
+        "quantity-review-r1-q7-t4",
+        "quantity-review-r1-q7-t5",
+        "quantity-review-r1-q7-t6"
       ]
     ],
     "punctuation": "."
@@ -815,7 +975,7 @@
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-4fa2114bb8d59eb7",
     "difficulty": 1,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “These”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “These”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This coins in my hand are old.",
     "segments": [
@@ -852,8 +1012,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-8c98eeb235e0ff6f",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "multiple-choice",
     "prompt": "_____ building at the far end is a hospital.",
     "options": [
@@ -879,8 +1039,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-8c98eeb235e0ff6f",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tòa ở đầu xa kia là bệnh viện.",
     "options": [
@@ -906,8 +1066,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-8c98eeb235e0ff6f",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tòa ở đầu xa kia là bệnh viện.",
@@ -918,13 +1078,48 @@
       },
       {
         "id": "quantity-review-r1-q8-t1",
-        "text": "building at the far end is a hospital"
+        "text": "building"
+      },
+      {
+        "id": "quantity-review-r1-q8-t2",
+        "text": "at"
+      },
+      {
+        "id": "quantity-review-r1-q8-t3",
+        "text": "the"
+      },
+      {
+        "id": "quantity-review-r1-q8-t4",
+        "text": "far"
+      },
+      {
+        "id": "quantity-review-r1-q8-t5",
+        "text": "end"
+      },
+      {
+        "id": "quantity-review-r1-q8-t6",
+        "text": "is"
+      },
+      {
+        "id": "quantity-review-r1-q8-t7",
+        "text": "a"
+      },
+      {
+        "id": "quantity-review-r1-q8-t8",
+        "text": "hospital"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r1-q8-t0",
-        "quantity-review-r1-q8-t1"
+        "quantity-review-r1-q8-t1",
+        "quantity-review-r1-q8-t2",
+        "quantity-review-r1-q8-t3",
+        "quantity-review-r1-q8-t4",
+        "quantity-review-r1-q8-t5",
+        "quantity-review-r1-q8-t6",
+        "quantity-review-r1-q8-t7",
+        "quantity-review-r1-q8-t8"
       ]
     ],
     "punctuation": "."
@@ -935,8 +1130,8 @@
     "skillId": "quantity-review-r1",
     "ruleId": "quantity-review-r1",
     "variantGroupId": "context-8c98eeb235e0ff6f",
-    "difficulty": 2,
-    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Trong câu này dùng “That”. Hãy đọc dấu hiệu gần/xa trong ngữ cảnh.",
+    "difficulty": 1,
+    "explanationVi": "Chọn this/that cho số ít, these/those cho số nhiều, rồi xét khoảng cách. Cụm cần dùng là “That”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Those building at the far end is a hospital.",
     "segments": [
@@ -973,8 +1168,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b198eebe94406db5",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ bottles are in the fridge?",
     "options": [
@@ -1000,8 +1195,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b198eebe94406db5",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có bao nhiêu chai trong tủ lạnh?",
     "options": [
@@ -1027,8 +1222,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b198eebe94406db5",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có bao nhiêu chai trong tủ lạnh?",
@@ -1043,14 +1238,24 @@
       },
       {
         "id": "quantity-review-r2-q1-t2",
-        "text": "bottles are in the fridge"
+        "text": "bottles"
+      },
+      {
+        "id": "quantity-review-r2-q1-t3",
+        "text": "are"
+      },
+      {
+        "id": "quantity-review-r2-q1-t4",
+        "text": "in the fridge"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q1-t0",
         "quantity-review-r2-q1-t1",
-        "quantity-review-r2-q1-t2"
+        "quantity-review-r2-q1-t2",
+        "quantity-review-r2-q1-t3",
+        "quantity-review-r2-q1-t4"
       ]
     ],
     "punctuation": "?"
@@ -1061,8 +1266,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b198eebe94406db5",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much bottles are in the fridge?",
     "segments": [
@@ -1104,7 +1309,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-71a177f79ec9bdf1",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "We don't have _____ flour.",
     "options": [
@@ -1131,7 +1336,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-71a177f79ec9bdf1",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi không có nhiều bột.",
     "options": [
@@ -1158,21 +1363,29 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-71a177f79ec9bdf1",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi không có nhiều bột.",
     "tokens": [
       {
         "id": "quantity-review-r2-q2-t0",
-        "text": "We don't have"
+        "text": "We"
       },
       {
         "id": "quantity-review-r2-q2-t1",
-        "text": "much"
+        "text": "don't"
       },
       {
         "id": "quantity-review-r2-q2-t2",
+        "text": "have"
+      },
+      {
+        "id": "quantity-review-r2-q2-t3",
+        "text": "much"
+      },
+      {
+        "id": "quantity-review-r2-q2-t4",
         "text": "flour"
       }
     ],
@@ -1180,7 +1393,9 @@
       [
         "quantity-review-r2-q2-t0",
         "quantity-review-r2-q2-t1",
-        "quantity-review-r2-q2-t2"
+        "quantity-review-r2-q2-t2",
+        "quantity-review-r2-q2-t3",
+        "quantity-review-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -1192,7 +1407,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-71a177f79ec9bdf1",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We don't have many flour.",
     "segments": [
@@ -1233,8 +1448,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-e14c44008bf96b5a",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "multiple-choice",
     "prompt": "There are _____ empty seats.",
     "options": [
@@ -1260,8 +1475,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-e14c44008bf96b5a",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có vài chỗ trống.",
     "options": [
@@ -1287,30 +1502,45 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-e14c44008bf96b5a",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có vài chỗ trống.",
     "tokens": [
       {
         "id": "quantity-review-r2-q3-t0",
-        "text": "There are"
+        "text": "There"
       },
       {
         "id": "quantity-review-r2-q3-t1",
-        "text": "a few"
+        "text": "are"
       },
       {
         "id": "quantity-review-r2-q3-t2",
-        "text": "empty seats"
+        "text": "a"
+      },
+      {
+        "id": "quantity-review-r2-q3-t3",
+        "text": "few"
+      },
+      {
+        "id": "quantity-review-r2-q3-t4",
+        "text": "empty"
+      },
+      {
+        "id": "quantity-review-r2-q3-t5",
+        "text": "seats"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q3-t0",
         "quantity-review-r2-q3-t1",
-        "quantity-review-r2-q3-t2"
+        "quantity-review-r2-q3-t2",
+        "quantity-review-r2-q3-t3",
+        "quantity-review-r2-q3-t4",
+        "quantity-review-r2-q3-t5"
       ]
     ],
     "punctuation": "."
@@ -1321,8 +1551,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-e14c44008bf96b5a",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a little empty seats.",
     "segments": [
@@ -1363,8 +1593,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-3cdd8cb17ca9aadb",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a little”.",
     "type": "multiple-choice",
     "prompt": "Please add _____ oil.",
     "options": [
@@ -1390,8 +1620,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-3cdd8cb17ca9aadb",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a little”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy thêm một ít dầu.",
     "options": [
@@ -1417,22 +1647,30 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-3cdd8cb17ca9aadb",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a little”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hãy thêm một ít dầu.",
     "tokens": [
       {
         "id": "quantity-review-r2-q4-t0",
-        "text": "Please add"
+        "text": "Please"
       },
       {
         "id": "quantity-review-r2-q4-t1",
-        "text": "a little"
+        "text": "add"
       },
       {
         "id": "quantity-review-r2-q4-t2",
+        "text": "a"
+      },
+      {
+        "id": "quantity-review-r2-q4-t3",
+        "text": "little"
+      },
+      {
+        "id": "quantity-review-r2-q4-t4",
         "text": "oil"
       }
     ],
@@ -1440,7 +1678,9 @@
       [
         "quantity-review-r2-q4-t0",
         "quantity-review-r2-q4-t1",
-        "quantity-review-r2-q4-t2"
+        "quantity-review-r2-q4-t2",
+        "quantity-review-r2-q4-t3",
+        "quantity-review-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1451,8 +1691,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-3cdd8cb17ca9aadb",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a little”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Please add a few oil.",
     "segments": [
@@ -1494,7 +1734,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-879b63eb12e30a1a",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “any”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “any”.",
     "type": "multiple-choice",
     "prompt": "I haven't got _____ luggage.",
     "options": [
@@ -1521,7 +1761,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-879b63eb12e30a1a",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “any”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “any”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi không có hành lý nào.",
     "options": [
@@ -1548,21 +1788,29 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-879b63eb12e30a1a",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “any”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “any”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi không có hành lý nào.",
     "tokens": [
       {
         "id": "quantity-review-r2-q5-t0",
-        "text": "I haven't got"
+        "text": "I"
       },
       {
         "id": "quantity-review-r2-q5-t1",
-        "text": "any"
+        "text": "haven't"
       },
       {
         "id": "quantity-review-r2-q5-t2",
+        "text": "got"
+      },
+      {
+        "id": "quantity-review-r2-q5-t3",
+        "text": "any"
+      },
+      {
+        "id": "quantity-review-r2-q5-t4",
         "text": "luggage"
       }
     ],
@@ -1570,7 +1818,9 @@
       [
         "quantity-review-r2-q5-t0",
         "quantity-review-r2-q5-t1",
-        "quantity-review-r2-q5-t2"
+        "quantity-review-r2-q5-t2",
+        "quantity-review-r2-q5-t3",
+        "quantity-review-r2-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -1582,7 +1832,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-879b63eb12e30a1a",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “any”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “any”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I haven't got a luggage.",
     "segments": [
@@ -1623,8 +1873,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-75acb78b4866f169",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “some”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “some”.",
     "type": "multiple-choice",
     "prompt": "Would you like _____ soup?",
     "options": [
@@ -1650,8 +1900,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-75acb78b4866f169",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “some”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “some”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn dùng chút súp nhé?",
     "options": [
@@ -1677,22 +1927,30 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-75acb78b4866f169",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “some”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “some”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn dùng chút súp nhé?",
     "tokens": [
       {
         "id": "quantity-review-r2-q6-t0",
-        "text": "Would you like"
+        "text": "Would"
       },
       {
         "id": "quantity-review-r2-q6-t1",
-        "text": "some"
+        "text": "you"
       },
       {
         "id": "quantity-review-r2-q6-t2",
+        "text": "like"
+      },
+      {
+        "id": "quantity-review-r2-q6-t3",
+        "text": "some"
+      },
+      {
+        "id": "quantity-review-r2-q6-t4",
         "text": "soup"
       }
     ],
@@ -1700,7 +1958,9 @@
       [
         "quantity-review-r2-q6-t0",
         "quantity-review-r2-q6-t1",
-        "quantity-review-r2-q6-t2"
+        "quantity-review-r2-q6-t2",
+        "quantity-review-r2-q6-t3",
+        "quantity-review-r2-q6-t4"
       ]
     ],
     "punctuation": "?"
@@ -1711,8 +1971,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-75acb78b4866f169",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “some”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “some”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Would you like a soup?",
     "segments": [
@@ -1753,8 +2013,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b6c6049230fcd95a",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ rain fell last night?",
     "options": [
@@ -1780,8 +2040,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b6c6049230fcd95a",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tối qua mưa bao nhiêu?",
     "options": [
@@ -1807,8 +2067,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b6c6049230fcd95a",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tối qua mưa bao nhiêu?",
@@ -1823,14 +2083,29 @@
       },
       {
         "id": "quantity-review-r2-q7-t2",
-        "text": "rain fell last night"
+        "text": "rain"
+      },
+      {
+        "id": "quantity-review-r2-q7-t3",
+        "text": "fell"
+      },
+      {
+        "id": "quantity-review-r2-q7-t4",
+        "text": "last"
+      },
+      {
+        "id": "quantity-review-r2-q7-t5",
+        "text": "night"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q7-t0",
         "quantity-review-r2-q7-t1",
-        "quantity-review-r2-q7-t2"
+        "quantity-review-r2-q7-t2",
+        "quantity-review-r2-q7-t3",
+        "quantity-review-r2-q7-t4",
+        "quantity-review-r2-q7-t5"
       ]
     ],
     "punctuation": "?"
@@ -1841,8 +2116,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-b6c6049230fcd95a",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “much”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many rain fell last night?",
     "segments": [
@@ -1884,7 +2159,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-458fb5c573f0089f",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ copies should I print?",
     "options": [
@@ -1911,7 +2186,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-458fb5c573f0089f",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi nên in bao nhiêu bản?",
     "options": [
@@ -1938,7 +2213,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-458fb5c573f0089f",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi nên in bao nhiêu bản?",
@@ -1953,14 +2228,29 @@
       },
       {
         "id": "quantity-review-r2-q8-t2",
-        "text": "copies should I print"
+        "text": "copies"
+      },
+      {
+        "id": "quantity-review-r2-q8-t3",
+        "text": "should"
+      },
+      {
+        "id": "quantity-review-r2-q8-t4",
+        "text": "I"
+      },
+      {
+        "id": "quantity-review-r2-q8-t5",
+        "text": "print"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q8-t0",
         "quantity-review-r2-q8-t1",
-        "quantity-review-r2-q8-t2"
+        "quantity-review-r2-q8-t2",
+        "quantity-review-r2-q8-t3",
+        "quantity-review-r2-q8-t4",
+        "quantity-review-r2-q8-t5"
       ]
     ],
     "punctuation": "?"
@@ -1972,7 +2262,7 @@
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-458fb5c573f0089f",
     "difficulty": 2,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “many”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much copies should I print?",
     "segments": [
@@ -2013,8 +2303,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-215d1c215d2247cc",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "multiple-choice",
     "prompt": "There are _____ biscuits on the plate.",
     "options": [
@@ -2040,8 +2330,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-215d1c215d2247cc",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có vài bánh quy trên đĩa.",
     "options": [
@@ -2067,30 +2357,45 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-215d1c215d2247cc",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có vài bánh quy trên đĩa.",
     "tokens": [
       {
         "id": "quantity-review-r2-q9-t0",
-        "text": "There are"
+        "text": "There"
       },
       {
         "id": "quantity-review-r2-q9-t1",
-        "text": "a few"
+        "text": "are"
       },
       {
         "id": "quantity-review-r2-q9-t2",
-        "text": "biscuits on the plate"
+        "text": "a"
+      },
+      {
+        "id": "quantity-review-r2-q9-t3",
+        "text": "few"
+      },
+      {
+        "id": "quantity-review-r2-q9-t4",
+        "text": "biscuits"
+      },
+      {
+        "id": "quantity-review-r2-q9-t5",
+        "text": "on the plate"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q9-t0",
         "quantity-review-r2-q9-t1",
-        "quantity-review-r2-q9-t2"
+        "quantity-review-r2-q9-t2",
+        "quantity-review-r2-q9-t3",
+        "quantity-review-r2-q9-t4",
+        "quantity-review-r2-q9-t5"
       ]
     ],
     "punctuation": "."
@@ -2101,8 +2406,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-215d1c215d2247cc",
-    "difficulty": 3,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “a few”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “a few”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a little biscuits on the plate.",
     "segments": [
@@ -2143,8 +2448,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-a7fc1e7e3b8a428c",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “little”.",
     "type": "multiple-choice",
     "prompt": "We have _____ hope of catching the last train.",
     "options": [
@@ -2170,8 +2475,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-a7fc1e7e3b8a428c",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “little”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta ít hy vọng kịp tàu cuối.",
     "options": [
@@ -2197,30 +2502,60 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-a7fc1e7e3b8a428c",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “little”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta ít hy vọng kịp tàu cuối.",
     "tokens": [
       {
         "id": "quantity-review-r2-q10-t0",
-        "text": "We have"
+        "text": "We"
       },
       {
         "id": "quantity-review-r2-q10-t1",
-        "text": "little"
+        "text": "have"
       },
       {
         "id": "quantity-review-r2-q10-t2",
-        "text": "hope of catching the last train"
+        "text": "little"
+      },
+      {
+        "id": "quantity-review-r2-q10-t3",
+        "text": "hope"
+      },
+      {
+        "id": "quantity-review-r2-q10-t4",
+        "text": "of"
+      },
+      {
+        "id": "quantity-review-r2-q10-t5",
+        "text": "catching"
+      },
+      {
+        "id": "quantity-review-r2-q10-t6",
+        "text": "the"
+      },
+      {
+        "id": "quantity-review-r2-q10-t7",
+        "text": "last"
+      },
+      {
+        "id": "quantity-review-r2-q10-t8",
+        "text": "train"
       }
     ],
     "acceptedOrders": [
       [
         "quantity-review-r2-q10-t0",
         "quantity-review-r2-q10-t1",
-        "quantity-review-r2-q10-t2"
+        "quantity-review-r2-q10-t2",
+        "quantity-review-r2-q10-t3",
+        "quantity-review-r2-q10-t4",
+        "quantity-review-r2-q10-t5",
+        "quantity-review-r2-q10-t6",
+        "quantity-review-r2-q10-t7",
+        "quantity-review-r2-q10-t8"
       ]
     ],
     "punctuation": "."
@@ -2231,8 +2566,8 @@
     "skillId": "quantity-review-r2",
     "ruleId": "quantity-review-r2",
     "variantGroupId": "context-a7fc1e7e3b8a428c",
-    "difficulty": 1,
-    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Trong câu này dùng “little”. Không đoán theo bản dịch nhiều/ít mà bỏ qua danh từ.",
+    "difficulty": 2,
+    "explanationVi": "Many/few dùng với số nhiều; much/little dùng với không đếm được; some/any tùy kiểu câu. Cụm cần dùng là “little”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We have few hope of catching the last train.",
     "segments": [

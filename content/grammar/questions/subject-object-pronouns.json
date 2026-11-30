@@ -6,7 +6,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-e18323122046fc24",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “She”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “She”.",
     "type": "multiple-choice",
     "prompt": "_____ works at the library.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-e18323122046fc24",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “She”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “She”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy làm việc ở thư viện.",
     "options": [
@@ -60,7 +60,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-e18323122046fc24",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “She”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “She”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy làm việc ở thư viện.",
@@ -71,13 +71,28 @@
       },
       {
         "id": "subject-object-pronouns-r1-q1-t1",
-        "text": "works at the library"
+        "text": "works"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q1-t2",
+        "text": "at"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q1-t3",
+        "text": "the"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q1-t4",
+        "text": "library"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r1-q1-t0",
-        "subject-object-pronouns-r1-q1-t1"
+        "subject-object-pronouns-r1-q1-t1",
+        "subject-object-pronouns-r1-q1-t2",
+        "subject-object-pronouns-r1-q1-t3",
+        "subject-object-pronouns-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -89,7 +104,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-e18323122046fc24",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “She”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “She”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Her works at the library.",
     "segments": [
@@ -126,8 +141,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-10bc56e734a6479f",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "multiple-choice",
     "prompt": "_____ are my neighbours.",
     "options": [
@@ -153,8 +168,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-10bc56e734a6479f",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ là hàng xóm của tôi.",
     "options": [
@@ -175,42 +190,13 @@
     "completedSentence": "They are my neighbours."
   },
   {
-    "id": "subject-object-pronouns-r1-q2-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
-    "variantGroupId": "context-10bc56e734a6479f",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Họ là hàng xóm của tôi.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r1-q2-t0",
-        "text": "They"
-      },
-      {
-        "id": "subject-object-pronouns-r1-q2-t1",
-        "text": "are my neighbours"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r1-q2-t0",
-        "subject-object-pronouns-r1-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r1-q2-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-10bc56e734a6479f",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Them are my neighbours.",
     "segments": [
@@ -247,8 +233,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-0fcd21725623b63b",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "multiple-choice",
     "prompt": "_____ live near the park.",
     "options": [
@@ -274,8 +260,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-0fcd21725623b63b",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi sống gần công viên.",
     "options": [
@@ -301,8 +287,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-0fcd21725623b63b",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi sống gần công viên.",
@@ -313,13 +299,28 @@
       },
       {
         "id": "subject-object-pronouns-r1-q3-t1",
-        "text": "live near the park"
+        "text": "live"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q3-t2",
+        "text": "near"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q3-t3",
+        "text": "the"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q3-t4",
+        "text": "park"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r1-q3-t0",
-        "subject-object-pronouns-r1-q3-t1"
+        "subject-object-pronouns-r1-q3-t1",
+        "subject-object-pronouns-r1-q3-t2",
+        "subject-object-pronouns-r1-q3-t3",
+        "subject-object-pronouns-r1-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -330,8 +331,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-0fcd21725623b63b",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Us live near the park.",
     "segments": [
@@ -369,7 +370,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-992c0eb3f8cca3d7",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "multiple-choice",
     "prompt": "_____ likes cooking.",
     "options": [
@@ -396,7 +397,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-992c0eb3f8cca3d7",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy thích nấu ăn.",
     "options": [
@@ -417,42 +418,13 @@
     "completedSentence": "He likes cooking."
   },
   {
-    "id": "subject-object-pronouns-r1-q4-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
-    "variantGroupId": "context-992c0eb3f8cca3d7",
-    "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy thích nấu ăn.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r1-q4-t0",
-        "text": "He"
-      },
-      {
-        "id": "subject-object-pronouns-r1-q4-t1",
-        "text": "likes cooking"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r1-q4-t0",
-        "subject-object-pronouns-r1-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r1-q4-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-992c0eb3f8cca3d7",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Him likes cooking.",
     "segments": [
@@ -489,8 +461,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-9aef589e19e02037",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “It”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “It”.",
     "type": "multiple-choice",
     "prompt": "_____ is raining.",
     "options": [
@@ -516,8 +488,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-9aef589e19e02037",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “It”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “It”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trời đang mưa.",
     "options": [
@@ -538,42 +510,13 @@
     "completedSentence": "It is raining."
   },
   {
-    "id": "subject-object-pronouns-r1-q5-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
-    "variantGroupId": "context-9aef589e19e02037",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “It”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Trời đang mưa.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r1-q5-t0",
-        "text": "It"
-      },
-      {
-        "id": "subject-object-pronouns-r1-q5-t1",
-        "text": "is raining"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r1-q5-t0",
-        "subject-object-pronouns-r1-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r1-q5-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-9aef589e19e02037",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “It”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “It”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Its is raining.",
     "segments": [
@@ -610,8 +553,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-ea8ab79e1fe1463a",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “I”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “I”.",
     "type": "multiple-choice",
     "prompt": "_____ can help you.",
     "options": [
@@ -637,8 +580,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-ea8ab79e1fe1463a",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “I”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “I”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi có thể giúp bạn.",
     "options": [
@@ -659,42 +602,13 @@
     "completedSentence": "I can help you."
   },
   {
-    "id": "subject-object-pronouns-r1-q6-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
-    "variantGroupId": "context-ea8ab79e1fe1463a",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “I”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi có thể giúp bạn.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r1-q6-t0",
-        "text": "I"
-      },
-      {
-        "id": "subject-object-pronouns-r1-q6-t1",
-        "text": "can help you"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r1-q6-t0",
-        "subject-object-pronouns-r1-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r1-q6-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-ea8ab79e1fe1463a",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “I”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “I”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Me can help you.",
     "segments": [
@@ -732,7 +646,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-a417ee5e6049ce3f",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "multiple-choice",
     "prompt": "_____ travel by train every week.",
     "options": [
@@ -759,7 +673,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-a417ee5e6049ce3f",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ đi tàu mỗi tuần.",
     "options": [
@@ -786,7 +700,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-a417ee5e6049ce3f",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ đi tàu mỗi tuần.",
@@ -797,13 +711,33 @@
       },
       {
         "id": "subject-object-pronouns-r1-q7-t1",
-        "text": "travel by train every week"
+        "text": "travel"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q7-t2",
+        "text": "by"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q7-t3",
+        "text": "train"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q7-t4",
+        "text": "every"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q7-t5",
+        "text": "week"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r1-q7-t0",
-        "subject-object-pronouns-r1-q7-t1"
+        "subject-object-pronouns-r1-q7-t1",
+        "subject-object-pronouns-r1-q7-t2",
+        "subject-object-pronouns-r1-q7-t3",
+        "subject-object-pronouns-r1-q7-t4",
+        "subject-object-pronouns-r1-q7-t5"
       ]
     ],
     "punctuation": "."
@@ -815,7 +749,7 @@
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-a417ee5e6049ce3f",
     "difficulty": 1,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “They”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “They”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Them travel by train every week.",
     "segments": [
@@ -852,8 +786,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-6728c36f8a5dc914",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "multiple-choice",
     "prompt": "_____ is waiting downstairs.",
     "options": [
@@ -879,8 +813,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-6728c36f8a5dc914",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy đang đợi dưới nhà.",
     "options": [
@@ -901,42 +835,13 @@
     "completedSentence": "He is waiting downstairs."
   },
   {
-    "id": "subject-object-pronouns-r1-q8-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
-    "variantGroupId": "context-6728c36f8a5dc914",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy đang đợi dưới nhà.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r1-q8-t0",
-        "text": "He"
-      },
-      {
-        "id": "subject-object-pronouns-r1-q8-t1",
-        "text": "is waiting downstairs"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r1-q8-t0",
-        "subject-object-pronouns-r1-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r1-q8-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-6728c36f8a5dc914",
-    "difficulty": 2,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “He”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “He”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Him is waiting downstairs.",
     "segments": [
@@ -973,8 +878,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-08a3819cf9f565d7",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "multiple-choice",
     "prompt": "_____ are planning a trip.",
     "options": [
@@ -1000,8 +905,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-08a3819cf9f565d7",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi đang lên kế hoạch đi chơi.",
     "options": [
@@ -1027,8 +932,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-08a3819cf9f565d7",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi đang lên kế hoạch đi chơi.",
@@ -1039,13 +944,28 @@
       },
       {
         "id": "subject-object-pronouns-r1-q9-t1",
-        "text": "are planning a trip"
+        "text": "are"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q9-t2",
+        "text": "planning"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q9-t3",
+        "text": "a"
+      },
+      {
+        "id": "subject-object-pronouns-r1-q9-t4",
+        "text": "trip"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r1-q9-t0",
-        "subject-object-pronouns-r1-q9-t1"
+        "subject-object-pronouns-r1-q9-t1",
+        "subject-object-pronouns-r1-q9-t2",
+        "subject-object-pronouns-r1-q9-t3",
+        "subject-object-pronouns-r1-q9-t4"
       ]
     ],
     "punctuation": "."
@@ -1056,8 +976,8 @@
     "skillId": "subject-object-pronouns-r1",
     "ruleId": "subject-object-pronouns-r1",
     "variantGroupId": "context-08a3819cf9f565d7",
-    "difficulty": 3,
-    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Trong câu này dùng “We”. Không dùng me hoặc him làm chủ ngữ trong câu cơ bản.",
+    "difficulty": 1,
+    "explanationVi": "I, you, he, she, it, we, they làm chủ ngữ đứng trước động từ. Cụm cần dùng là “We”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Us are planning a trip.",
     "segments": [
@@ -1094,8 +1014,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b195d96957715076",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "multiple-choice",
     "prompt": "Please call _____ tomorrow.",
     "options": [
@@ -1121,8 +1041,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b195d96957715076",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy gọi tôi ngày mai.",
     "options": [
@@ -1143,47 +1063,13 @@
     "completedSentence": "Please call me tomorrow."
   },
   {
-    "id": "subject-object-pronouns-r2-q1-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r2",
-    "ruleId": "subject-object-pronouns-r2",
-    "variantGroupId": "context-b195d96957715076",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hãy gọi tôi ngày mai.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r2-q1-t0",
-        "text": "Please call"
-      },
-      {
-        "id": "subject-object-pronouns-r2-q1-t1",
-        "text": "me"
-      },
-      {
-        "id": "subject-object-pronouns-r2-q1-t2",
-        "text": "tomorrow"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r2-q1-t0",
-        "subject-object-pronouns-r2-q1-t1",
-        "subject-object-pronouns-r2-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r2-q1-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b195d96957715076",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Please call I tomorrow.",
     "segments": [
@@ -1225,7 +1111,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-17c31a1ac737892c",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "multiple-choice",
     "prompt": "We invited _____ to dinner.",
     "options": [
@@ -1252,7 +1138,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-17c31a1ac737892c",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi mời họ ăn tối.",
     "options": [
@@ -1279,29 +1165,39 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-17c31a1ac737892c",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi mời họ ăn tối.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q2-t0",
-        "text": "We invited"
+        "text": "We"
       },
       {
         "id": "subject-object-pronouns-r2-q2-t1",
-        "text": "them"
+        "text": "invited"
       },
       {
         "id": "subject-object-pronouns-r2-q2-t2",
-        "text": "to dinner"
+        "text": "them"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q2-t3",
+        "text": "to"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q2-t4",
+        "text": "dinner"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r2-q2-t0",
         "subject-object-pronouns-r2-q2-t1",
-        "subject-object-pronouns-r2-q2-t2"
+        "subject-object-pronouns-r2-q2-t2",
+        "subject-object-pronouns-r2-q2-t3",
+        "subject-object-pronouns-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -1313,7 +1209,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-17c31a1ac737892c",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We invited they to dinner.",
     "segments": [
@@ -1354,8 +1250,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-5be0962b7b211498",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "multiple-choice",
     "prompt": "This letter is for _____.",
     "options": [
@@ -1381,8 +1277,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-5be0962b7b211498",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Lá thư này dành cho cô ấy.",
     "options": [
@@ -1408,25 +1304,40 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-5be0962b7b211498",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Lá thư này dành cho cô ấy.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q3-t0",
-        "text": "This letter is for"
+        "text": "This"
       },
       {
         "id": "subject-object-pronouns-r2-q3-t1",
+        "text": "letter"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q3-t2",
+        "text": "is"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q3-t3",
+        "text": "for"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q3-t4",
         "text": "her"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r2-q3-t0",
-        "subject-object-pronouns-r2-q3-t1"
+        "subject-object-pronouns-r2-q3-t1",
+        "subject-object-pronouns-r2-q3-t2",
+        "subject-object-pronouns-r2-q3-t3",
+        "subject-object-pronouns-r2-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -1437,8 +1348,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-5be0962b7b211498",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This letter is for she.",
     "segments": [
@@ -1479,8 +1390,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b6d9be193e91b9c3",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "multiple-choice",
     "prompt": "Come with _____.",
     "options": [
@@ -1506,8 +1417,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b6d9be193e91b9c3",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy đi cùng chúng tôi.",
     "options": [
@@ -1528,42 +1439,13 @@
     "completedSentence": "Come with us."
   },
   {
-    "id": "subject-object-pronouns-r2-q4-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r2",
-    "ruleId": "subject-object-pronouns-r2",
-    "variantGroupId": "context-b6d9be193e91b9c3",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hãy đi cùng chúng tôi.",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r2-q4-t0",
-        "text": "Come with"
-      },
-      {
-        "id": "subject-object-pronouns-r2-q4-t1",
-        "text": "us"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r2-q4-t0",
-        "subject-object-pronouns-r2-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "subject-object-pronouns-r2-q4-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-b6d9be193e91b9c3",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Come with we.",
     "segments": [
@@ -1605,7 +1487,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-7c9ae2b131718882",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “him”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “him”.",
     "type": "multiple-choice",
     "prompt": "I often see _____ on the bus.",
     "options": [
@@ -1632,7 +1514,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-7c9ae2b131718882",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “him”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “him”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi thường gặp anh ấy trên xe buýt.",
     "options": [
@@ -1659,21 +1541,29 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-7c9ae2b131718882",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “him”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “him”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi thường gặp anh ấy trên xe buýt.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q5-t0",
-        "text": "I often see"
+        "text": "I"
       },
       {
         "id": "subject-object-pronouns-r2-q5-t1",
-        "text": "him"
+        "text": "often"
       },
       {
         "id": "subject-object-pronouns-r2-q5-t2",
+        "text": "see"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q5-t3",
+        "text": "him"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q5-t4",
         "text": "on the bus"
       }
     ],
@@ -1681,7 +1571,9 @@
       [
         "subject-object-pronouns-r2-q5-t0",
         "subject-object-pronouns-r2-q5-t1",
-        "subject-object-pronouns-r2-q5-t2"
+        "subject-object-pronouns-r2-q5-t2",
+        "subject-object-pronouns-r2-q5-t3",
+        "subject-object-pronouns-r2-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -1693,7 +1585,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-7c9ae2b131718882",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “him”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “him”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I often see he on the bus.",
     "segments": [
@@ -1734,8 +1626,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-45373b6c4aa128f2",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "multiple-choice",
     "prompt": "She sat next to _____.",
     "options": [
@@ -1761,8 +1653,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-45373b6c4aa128f2",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy ngồi cạnh tôi.",
     "options": [
@@ -1788,25 +1680,40 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-45373b6c4aa128f2",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy ngồi cạnh tôi.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q6-t0",
-        "text": "She sat next to"
+        "text": "She"
       },
       {
         "id": "subject-object-pronouns-r2-q6-t1",
+        "text": "sat"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q6-t2",
+        "text": "next"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q6-t3",
+        "text": "to"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q6-t4",
         "text": "me"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r2-q6-t0",
-        "subject-object-pronouns-r2-q6-t1"
+        "subject-object-pronouns-r2-q6-t1",
+        "subject-object-pronouns-r2-q6-t2",
+        "subject-object-pronouns-r2-q6-t3",
+        "subject-object-pronouns-r2-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -1817,8 +1724,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-45373b6c4aa128f2",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “me”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “me”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She sat next to I.",
     "segments": [
@@ -1859,8 +1766,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-77f522e9f8e5eed9",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "multiple-choice",
     "prompt": "Can you help _____?",
     "options": [
@@ -1886,8 +1793,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-77f522e9f8e5eed9",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn giúp chúng tôi được không?",
     "options": [
@@ -1908,42 +1815,13 @@
     "completedSentence": "Can you help us?"
   },
   {
-    "id": "subject-object-pronouns-r2-q7-order",
-    "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r2",
-    "ruleId": "subject-object-pronouns-r2",
-    "variantGroupId": "context-77f522e9f8e5eed9",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn giúp chúng tôi được không?",
-    "tokens": [
-      {
-        "id": "subject-object-pronouns-r2-q7-t0",
-        "text": "Can you help"
-      },
-      {
-        "id": "subject-object-pronouns-r2-q7-t1",
-        "text": "us"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "subject-object-pronouns-r2-q7-t0",
-        "subject-object-pronouns-r2-q7-t1"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
     "id": "subject-object-pronouns-r2-q7-error",
     "lessonId": "subject-object-pronouns",
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-77f522e9f8e5eed9",
-    "difficulty": 1,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “us”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “us”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Can you help we?",
     "segments": [
@@ -1985,7 +1863,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-6cea4111c9b0b835",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "multiple-choice",
     "prompt": "I sent a postcard to _____.",
     "options": [
@@ -2012,7 +1890,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-6cea4111c9b0b835",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi gửi bưu thiếp cho cô ấy.",
     "options": [
@@ -2039,24 +1917,44 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-6cea4111c9b0b835",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi gửi bưu thiếp cho cô ấy.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q8-t0",
-        "text": "I sent a postcard to"
+        "text": "I"
       },
       {
         "id": "subject-object-pronouns-r2-q8-t1",
+        "text": "sent"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q8-t2",
+        "text": "a"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q8-t3",
+        "text": "postcard"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q8-t4",
+        "text": "to"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q8-t5",
         "text": "her"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r2-q8-t0",
-        "subject-object-pronouns-r2-q8-t1"
+        "subject-object-pronouns-r2-q8-t1",
+        "subject-object-pronouns-r2-q8-t2",
+        "subject-object-pronouns-r2-q8-t3",
+        "subject-object-pronouns-r2-q8-t4",
+        "subject-object-pronouns-r2-q8-t5"
       ]
     ],
     "punctuation": "."
@@ -2068,7 +1966,7 @@
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-6cea4111c9b0b835",
     "difficulty": 2,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “her”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “her”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I sent a postcard to she.",
     "segments": [
@@ -2109,8 +2007,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-e7c0f8068136cf81",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "multiple-choice",
     "prompt": "The teacher asked _____ to wait.",
     "options": [
@@ -2136,8 +2034,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-e7c0f8068136cf81",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Giáo viên bảo họ đợi.",
     "options": [
@@ -2163,30 +2061,45 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-e7c0f8068136cf81",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Giáo viên bảo họ đợi.",
     "tokens": [
       {
         "id": "subject-object-pronouns-r2-q9-t0",
-        "text": "The teacher asked"
+        "text": "The"
       },
       {
         "id": "subject-object-pronouns-r2-q9-t1",
-        "text": "them"
+        "text": "teacher"
       },
       {
         "id": "subject-object-pronouns-r2-q9-t2",
-        "text": "to wait"
+        "text": "asked"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q9-t3",
+        "text": "them"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q9-t4",
+        "text": "to"
+      },
+      {
+        "id": "subject-object-pronouns-r2-q9-t5",
+        "text": "wait"
       }
     ],
     "acceptedOrders": [
       [
         "subject-object-pronouns-r2-q9-t0",
         "subject-object-pronouns-r2-q9-t1",
-        "subject-object-pronouns-r2-q9-t2"
+        "subject-object-pronouns-r2-q9-t2",
+        "subject-object-pronouns-r2-q9-t3",
+        "subject-object-pronouns-r2-q9-t4",
+        "subject-object-pronouns-r2-q9-t5"
       ]
     ],
     "punctuation": "."
@@ -2197,8 +2110,8 @@
     "skillId": "subject-object-pronouns-r2",
     "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "context-e7c0f8068136cf81",
-    "difficulty": 3,
-    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Trong câu này dùng “them”. You và it không đổi dạng giữa chủ ngữ và tân ngữ.",
+    "difficulty": 2,
+    "explanationVi": "Me, him, her, us, them đứng sau động từ hoặc giới từ khi làm tân ngữ. Cụm cần dùng là “them”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The teacher asked they to wait.",
     "segments": [
@@ -2236,8 +2149,8 @@
   {
     "id": "subject-object-pronouns-extra1",
     "lessonId": "subject-object-pronouns",
-    "skillId": "subject-object-pronouns-r1",
-    "ruleId": "subject-object-pronouns-r1",
+    "skillId": "subject-object-pronouns-r2",
+    "ruleId": "subject-object-pronouns-r2",
     "variantGroupId": "subject-object-pronouns-extra1",
     "difficulty": 2,
     "explanationVi": "Sau to cần đại từ tân ngữ her.",

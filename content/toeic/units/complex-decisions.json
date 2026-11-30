@@ -1,0 +1,1765 @@
+{
+  "unit": {
+    "id": "complex-decisions",
+    "stageId": "precision",
+    "status": "ready",
+    "title": "Tình huống công việc phức tạp",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: tình huống công việc phức tạp.",
+    "order": 33,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Tình huống công việc phức tạp.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "conditionals-review",
+      "relative-review",
+      "active-passive"
+    ],
+    "vocabulary": [
+      {
+        "term": "maintenance",
+        "meaningVi": "bảo trì",
+        "example": "Regular maintenance prevents breakdowns."
+      },
+      {
+        "term": "inspection",
+        "meaningVi": "kiểm tra",
+        "example": "The inspection will take an hour."
+      },
+      {
+        "term": "capacity",
+        "meaningVi": "sức chứa, công suất",
+        "example": "The room has a capacity of thirty people."
+      },
+      {
+        "term": "authorisation",
+        "meaningVi": "sự cho phép chính thức",
+        "example": "Written authorisation is required."
+      },
+      {
+        "term": "sensor",
+        "meaningVi": "cảm biến",
+        "example": "A worn sensor caused the fault."
+      },
+      {
+        "term": "manual",
+        "meaningVi": "thủ công, bằng tay",
+        "example": "The door has a manual control."
+      },
+      {
+        "term": "disruption",
+        "meaningVi": "sự gián đoạn",
+        "example": "The work will cause minimal disruption."
+      },
+      {
+        "term": "contingency",
+        "meaningVi": "phương án dự phòng",
+        "example": "We need a contingency plan for late delivery."
+      },
+      {
+        "term": "compatible",
+        "meaningVi": "tương thích",
+        "example": "The new device is compatible with the system."
+      },
+      {
+        "term": "implementation",
+        "meaningVi": "việc triển khai",
+        "example": "Implementation will begin after approval."
+      },
+      {
+        "term": "printer",
+        "meaningVi": "máy in",
+        "example": "I need to load paper into the printer."
+      },
+      {
+        "term": "scanner",
+        "meaningVi": "máy quét",
+        "example": "I need to scan a document with the scanner."
+      },
+      {
+        "term": "keyboard",
+        "meaningVi": "bàn phím",
+        "example": "I need to type on a wireless keyboard."
+      },
+      {
+        "term": "mouse",
+        "meaningVi": "chuột máy tính",
+        "example": "I need to connect the mouse to my laptop."
+      },
+      {
+        "term": "monitor",
+        "meaningVi": "màn hình máy tính",
+        "example": "I need to adjust the height of the monitor."
+      },
+      {
+        "term": "stapler",
+        "meaningVi": "dập ghim",
+        "example": "I need to use a stapler to join the pages."
+      },
+      {
+        "term": "folder",
+        "meaningVi": "bìa hồ sơ",
+        "example": "I need to put documents in a folder."
+      },
+      {
+        "term": "whiteboard",
+        "meaningVi": "bảng trắng",
+        "example": "I need to write ideas on the whiteboard."
+      },
+      {
+        "term": "photocopier",
+        "meaningVi": "máy photocopy",
+        "example": "I need to copy a form on the photocopier."
+      },
+      {
+        "term": "stationery",
+        "meaningVi": "văn phòng phẩm",
+        "example": "I need to order stationery for the office."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "complex-decisions-p5-1",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The commitment made by Ashford Systems must be stated _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-1-o0",
+              "text": "unambiguously"
+            },
+            {
+              "id": "complex-decisions-p5-1-o1",
+              "text": "unambiguous"
+            },
+            {
+              "id": "complex-decisions-p5-1-o2",
+              "text": "ambiguity"
+            },
+            {
+              "id": "complex-decisions-p5-1-o3",
+              "text": "ambiguousness"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ: nêu một cách không mơ hồ.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-1-text",
+              "quote": "The commitment made by Ashford Systems must be stated _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-2",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The figures from Ashford Systems should be interpreted with _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-2-o0",
+              "text": "caution"
+            },
+            {
+              "id": "complex-decisions-p5-2-o1",
+              "text": "cautious"
+            },
+            {
+              "id": "complex-decisions-p5-2-o2",
+              "text": "cautiously"
+            },
+            {
+              "id": "complex-decisions-p5-2-o3",
+              "text": "cautioned"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "With caution là cụm danh từ, nghĩa là thận trọng.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-2-text",
+              "quote": "The figures from Ashford Systems should be interpreted with _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-3",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Ashford Systems takes _____ over the earlier quotation.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-3-o0",
+              "text": "precedence"
+            },
+            {
+              "id": "complex-decisions-p5-3-o1",
+              "text": "precede"
+            },
+            {
+              "id": "complex-decisions-p5-3-o2",
+              "text": "preceding"
+            },
+            {
+              "id": "complex-decisions-p5-3-o3",
+              "text": "precedently"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-3-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Take precedence over nghĩa là được ưu tiên áp dụng hơn.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-3-text",
+              "quote": "The agreement with Ashford Systems takes _____ over the earlier quotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-4",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Ashford Systems accepts the amendment _____ that the total cost remains unchanged.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-4-o0",
+              "text": "provided"
+            },
+            {
+              "id": "complex-decisions-p5-4-o1",
+              "text": "despite"
+            },
+            {
+              "id": "complex-decisions-p5-4-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "complex-decisions-p5-4-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện cho việc chấp nhận.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-4-text",
+              "quote": "Ashford Systems accepts the amendment _____ that the total cost remains unchanged."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-5",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The discrepancy identified by Ashford Systems warrants further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-5-o0",
+              "text": "investigation"
+            },
+            {
+              "id": "complex-decisions-p5-5-o1",
+              "text": "investigate"
+            },
+            {
+              "id": "complex-decisions-p5-5-o2",
+              "text": "investigative"
+            },
+            {
+              "id": "complex-decisions-p5-5-o3",
+              "text": "investigated"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau warrants further cần danh từ investigation.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-5-text",
+              "quote": "The discrepancy identified by Ashford Systems warrants further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-6",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The interpretation proposed by Ashford Systems is not _____ supported by the data.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-6-o0",
+              "text": "necessarily"
+            },
+            {
+              "id": "complex-decisions-p5-6-o1",
+              "text": "necessary"
+            },
+            {
+              "id": "complex-decisions-p5-6-o2",
+              "text": "necessity"
+            },
+            {
+              "id": "complex-decisions-p5-6-o3",
+              "text": "necessitate"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Not necessarily nghĩa là không nhất thiết; cần trạng từ.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-6-text",
+              "quote": "The interpretation proposed by Ashford Systems is not _____ supported by the data."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-7",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The two clauses in the contract from Ashford Systems are mutually _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-7-o0",
+              "text": "inconsistent"
+            },
+            {
+              "id": "complex-decisions-p5-7-o1",
+              "text": "inconsistency"
+            },
+            {
+              "id": "complex-decisions-p5-7-o2",
+              "text": "inconsistently"
+            },
+            {
+              "id": "complex-decisions-p5-7-o3",
+              "text": "consist"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau are cần tính từ; mutually inconsistent là mâu thuẫn nhau.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-7-text",
+              "quote": "The two clauses in the contract from Ashford Systems are mutually _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-8",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Payment to Ashford Systems is _____ upon receipt of the certificate.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-8-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "complex-decisions-p5-8-o1",
+              "text": "condition"
+            },
+            {
+              "id": "complex-decisions-p5-8-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "complex-decisions-p5-8-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon diễn tả phụ thuộc việc nhận chứng nhận.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-8-text",
+              "quote": "Payment to Ashford Systems is _____ upon receipt of the certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-9",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The assessment by Ashford Systems distinguishes initial expenditure _____ recurring costs.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-9-o0",
+              "text": "from"
+            },
+            {
+              "id": "complex-decisions-p5-9-o1",
+              "text": "with"
+            },
+            {
+              "id": "complex-decisions-p5-9-o2",
+              "text": "to"
+            },
+            {
+              "id": "complex-decisions-p5-9-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-9-o0",
+          "skill": "prepositions",
+          "explanationVi": "Distinguish A from B nghĩa là phân biệt hai khoản.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-9-text",
+              "quote": "The assessment by Ashford Systems distinguishes initial expenditure _____ recurring costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-10",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The panel advised Ashford Systems to refrain _____ making a permanent commitment.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-10-o0",
+              "text": "from"
+            },
+            {
+              "id": "complex-decisions-p5-10-o1",
+              "text": "to"
+            },
+            {
+              "id": "complex-decisions-p5-10-o2",
+              "text": "at"
+            },
+            {
+              "id": "complex-decisions-p5-10-o3",
+              "text": "with"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-10-o0",
+          "skill": "prepositions",
+          "explanationVi": "Refrain from + V-ing nghĩa là tránh thực hiện hành động.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-10-text",
+              "quote": "The panel advised Ashford Systems to refrain _____ making a permanent commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-11",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The schedule issued by Ashford Systems remains unchanged, _____ the revised inspection order.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-11-o0",
+              "text": "notwithstanding"
+            },
+            {
+              "id": "complex-decisions-p5-11-o1",
+              "text": "although"
+            },
+            {
+              "id": "complex-decisions-p5-11-o2",
+              "text": "because"
+            },
+            {
+              "id": "complex-decisions-p5-11-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-11-o0",
+          "skill": "cohesion",
+          "explanationVi": "Notwithstanding nhận cụm danh từ, nghĩa là mặc dù.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-11-text",
+              "quote": "The schedule issued by Ashford Systems remains unchanged, _____ the revised inspection order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p5-12",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "complex-decisions-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The report from Ashford Systems describes the findings as promising rather than _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "complex-decisions-p5-12-o0",
+              "text": "definitive"
+            },
+            {
+              "id": "complex-decisions-p5-12-o1",
+              "text": "definitively"
+            },
+            {
+              "id": "complex-decisions-p5-12-o2",
+              "text": "definition"
+            },
+            {
+              "id": "complex-decisions-p5-12-o3",
+              "text": "define"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Promising và definitive là hai tính từ song song; kết quả tích cực chưa phải kết luận cuối.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p5-12-text",
+              "quote": "The report from Ashford Systems describes the findings as promising rather than _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-p6",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-contract-wording",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "complex-decisions-p6-text",
+          "title": "Contract wording review",
+          "body": "The service schedule describes the response time as a target, [[1]] the main agreement calls it a guarantee. That discrepancy must be resolved before signature. The two descriptions imply different levels of [[2]] and are not interchangeable. Reviewers should request [[3]] rather than assume that the more favourable term automatically prevails. [[4]] This will allow both teams to plan on the same basis.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "complex-decisions-p6-q1-o0",
+              "text": "whereas"
+            },
+            {
+              "id": "complex-decisions-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "complex-decisions-p6-q1-o2",
+              "text": "because of"
+            },
+            {
+              "id": "complex-decisions-p6-q1-o3",
+              "text": "regardless"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p6-q1-o0",
+          "skill": "cohesion",
+          "explanationVi": "Whereas nối hai mệnh đề tương phản về cách mô tả cam kết.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p6-text",
+              "quote": "main agreement calls it a guarantee"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "complex-decisions-p6-q2-o0",
+              "text": "commitment"
+            },
+            {
+              "id": "complex-decisions-p6-q2-o1",
+              "text": "commit"
+            },
+            {
+              "id": "complex-decisions-p6-q2-o2",
+              "text": "committed"
+            },
+            {
+              "id": "complex-decisions-p6-q2-o3",
+              "text": "committingly"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau levels of cần danh từ commitment.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p6-text",
+              "quote": "levels of [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "complex-decisions-p6-q3-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "complex-decisions-p6-q3-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "complex-decisions-p6-q3-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "complex-decisions-p6-q3-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "complex-decisions-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Request nhận danh từ clarification trong nghĩa yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p6-text",
+              "quote": "request [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "complex-decisions-p6-q4-o0",
+              "text": "The final documents should use one consistent description of the obligation."
+            },
+            {
+              "id": "complex-decisions-p6-q4-o1",
+              "text": "Each team should rely on a different interpretation."
+            },
+            {
+              "id": "complex-decisions-p6-q4-o2",
+              "text": "The supplier has already refused to provide any service."
+            },
+            {
+              "id": "complex-decisions-p6-q4-o3",
+              "text": "The target should be removed from every internal record immediately."
+            }
+          ],
+          "correctOptionId": "complex-decisions-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Cách mô tả thống nhất giúp hai đội có chung cơ sở lập kế hoạch.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-p6-text",
+              "quote": "on the same basis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-reading",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "complex-decisions-reading-text",
+          "title": "Contingency plan",
+          "body": "Contingency plan\nIf the replacement server arrives by Wednesday, installation will proceed on Friday evening as planned. Otherwise, the existing server will remain in use for another week, and the supplier must provide a temporary support extension at no extra charge. The training session on Thursday will go ahead in either case, as it covers procedures that do not depend on the new hardware. Please do not cancel travel arrangements for the trainer.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-reading-q1",
+          "prompt": "What determines whether installation proceeds on Friday?",
+          "options": [
+            {
+              "id": "complex-decisions-reading-q1-o0",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-reading-q1-o1",
+              "text": "A free temporary support extension"
+            },
+            {
+              "id": "complex-decisions-reading-q1-o2",
+              "text": "Thursday's training session"
+            },
+            {
+              "id": "complex-decisions-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là điều kiện quyết định lịch lắp đặt.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-reading-text",
+              "quote": "arrives by Wednesday"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-reading-q2",
+          "prompt": "What must the supplier provide if delivery is late?",
+          "options": [
+            {
+              "id": "complex-decisions-reading-q2-o0",
+              "text": "A free temporary support extension"
+            },
+            {
+              "id": "complex-decisions-reading-q2-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-reading-q2-o2",
+              "text": "Thursday's training session"
+            },
+            {
+              "id": "complex-decisions-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Chậm hàng dẫn tới yêu cầu gia hạn hỗ trợ miễn phí.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-reading-text",
+              "quote": "at no extra charge"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-reading-q3",
+          "prompt": "What will happen regardless of delivery?",
+          "options": [
+            {
+              "id": "complex-decisions-reading-q3-o0",
+              "text": "Thursday's training session"
+            },
+            {
+              "id": "complex-decisions-reading-q3-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-reading-q3-o2",
+              "text": "A free temporary support extension"
+            },
+            {
+              "id": "complex-decisions-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Đào tạo không phụ thuộc phần cứng mới.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-reading-text",
+              "quote": "go ahead in either case"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-multi",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "complex-decisions-multi-a",
+          "title": "Contingency plan",
+          "body": "Contingency plan\nIf the replacement server arrives by Wednesday, installation will proceed on Friday evening as planned. Otherwise, the existing server will remain in use for another week, and the supplier must provide a temporary support extension at no extra charge. The training session on Thursday will go ahead in either case, as it covers procedures that do not depend on the new hardware. Please do not cancel travel arrangements for the trainer.",
+          "kind": "notice"
+        },
+        {
+          "id": "complex-decisions-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-034. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination34@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "complex-decisions-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-034\nThank you for your enquiry. We will send written confirmation to coordination34@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-034. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-multi-q1",
+          "prompt": "What determines whether installation proceeds on Friday?",
+          "options": [
+            {
+              "id": "complex-decisions-multi-q1-o0",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-multi-q1-o1",
+              "text": "coordination34@example.com"
+            },
+            {
+              "id": "complex-decisions-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "complex-decisions-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "complex-decisions-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là điều kiện quyết định lịch lắp đặt.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-multi-a",
+              "quote": "arrives by Wednesday"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "complex-decisions-multi-q2-o0",
+              "text": "coordination34@example.com"
+            },
+            {
+              "id": "complex-decisions-multi-q2-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "complex-decisions-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "complex-decisions-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-multi-b",
+              "quote": "coordination34@example.com"
+            },
+            {
+              "sourceId": "complex-decisions-multi-c",
+              "quote": "coordination34@example.com"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "complex-decisions-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "complex-decisions-multi-q3-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-multi-q3-o2",
+              "text": "coordination34@example.com"
+            },
+            {
+              "id": "complex-decisions-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "complex-decisions-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "complex-decisions-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "complex-decisions-multi-q4-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-multi-q4-o2",
+              "text": "coordination34@example.com"
+            },
+            {
+              "id": "complex-decisions-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "complex-decisions-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "complex-decisions-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "complex-decisions-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "complex-decisions-multi-q5-o1",
+              "text": "The arrival of the replacement server by Wednesday"
+            },
+            {
+              "id": "complex-decisions-multi-q5-o2",
+              "text": "coordination34@example.com"
+            },
+            {
+              "id": "complex-decisions-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "complex-decisions-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-dialogue",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/complex-decisions-dialogue.mp3",
+        "transcript": "Speaker 1: The cheaper venue has enough seats, but it cannot provide the secure network the client requires.\nSpeaker 2: Could we hire a separate network service and still stay within budget?\nSpeaker 1: Possibly, but we would need written permission to install it, and the venue has not agreed to that.\nSpeaker 2: Then we should compare the combined cost only after permission is confirmed. Otherwise the cheaper option may not be usable at all.",
+        "translationVi": "Sức chứa đủ nhưng thiếu yêu cầu mạng. Chưa thể chỉ so giá khi chưa được phép lắp mạng. Rẻ hơn không đồng nghĩa có thể sử dụng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The cheaper venue has enough seats, but it cannot provide the secure network the client requires."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Could we hire a separate network service and still stay within budget?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Possibly, but we would need written permission to install it, and the venue has not agreed to that."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Then we should compare the combined cost only after permission is confirmed. Otherwise the cheaper option may not be usable at all."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "complex-decisions-dialogue-q1",
+          "prompt": "What makes the cheaper venue problematic?",
+          "options": [
+            {
+              "id": "complex-decisions-dialogue-q1-o0",
+              "text": "It lacks a required secure network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q1-o1",
+              "text": "Permission to install an external network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q1-o2",
+              "text": "The cheaper option may not be feasible"
+            },
+            {
+              "id": "complex-decisions-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Sức chứa đủ nhưng thiếu yêu cầu mạng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "cannot provide the secure network"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-dialogue-q2",
+          "prompt": "What uncertainty must be resolved first?",
+          "options": [
+            {
+              "id": "complex-decisions-dialogue-q2-o0",
+              "text": "Permission to install an external network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q2-o1",
+              "text": "It lacks a required secure network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q2-o2",
+              "text": "The cheaper option may not be feasible"
+            },
+            {
+              "id": "complex-decisions-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-dialogue-q2-o0",
+          "skill": "next-action",
+          "explanationVi": "Chưa thể chỉ so giá khi chưa được phép lắp mạng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "written permission to install it"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-dialogue-q3",
+          "prompt": "What does the final speaker warn about?",
+          "options": [
+            {
+              "id": "complex-decisions-dialogue-q3-o0",
+              "text": "The cheaper option may not be feasible"
+            },
+            {
+              "id": "complex-decisions-dialogue-q3-o1",
+              "text": "It lacks a required secure network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q3-o2",
+              "text": "Permission to install an external network"
+            },
+            {
+              "id": "complex-decisions-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Rẻ hơn không đồng nghĩa có thể sử dụng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "may not be usable at all"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-response1",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/complex-decisions-response1.mp3",
+        "transcript": "Should we cancel the trainer's travel if the server is late? A. The training does not depend on the new hardware. B. The train was delayed yesterday. C. The trainer has a return ticket.",
+        "translationVi": "Sức chứa đủ nhưng thiếu yêu cầu mạng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should we cancel the trainer's travel if the server is late? A. The training does not depend on the new hardware. B. The train was delayed yesterday. C. The trainer has a return ticket."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "complex-decisions-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "complex-decisions-response1-o0",
+              "text": "The training does not depend on the new hardware."
+            },
+            {
+              "id": "complex-decisions-response1-o1",
+              "text": "The train was delayed yesterday."
+            },
+            {
+              "id": "complex-decisions-response1-o2",
+              "text": "The trainer has a return ticket."
+            }
+          ],
+          "correctOptionId": "complex-decisions-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Đào tạo không phụ thuộc máy mới nên việc giao chậm không phải lý do hủy chuyến đi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The training does not depend on the new hardware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-response2",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Tình huống công việc phức tạp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/complex-decisions-response2.mp3",
+        "transcript": "Can we choose the cheaper venue now? A. The venue is cheaper than last year. B. Yes, I enjoy choosing new designs. C. We still need permission to install the network.",
+        "translationVi": "Chưa thể chỉ so giá khi chưa được phép lắp mạng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can we choose the cheaper venue now? A. The venue is cheaper than last year. B. Yes, I enjoy choosing new designs. C. We still need permission to install the network."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "complex-decisions-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "complex-decisions-response2-o1",
+              "text": "The venue is cheaper than last year."
+            },
+            {
+              "id": "complex-decisions-response2-o2",
+              "text": "Yes, I enjoy choosing new designs."
+            },
+            {
+              "id": "complex-decisions-response2-o0",
+              "text": "We still need permission to install the network."
+            }
+          ],
+          "correctOptionId": "complex-decisions-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Thiếu điều kiện sử dụng quan trọng nên chưa thể quyết định chỉ dựa vào giá.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "We still need permission to install the network."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-talk",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Tình huống công việc phức tạp · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/complex-decisions-talk.mp3",
+        "transcript": "Attention installation coordinators at Ashford Systems. A hardware delivery may miss the planned date. Training will proceed even if installation is delayed. Please keep the trainer's travel booking unchanged. You should do this until the revised installation decision is issued. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Training will proceed even if installation is delayed. Yêu cầu: keep the trainer's travel booking unchanged. Thời điểm: until the revised installation decision is issued.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention installation coordinators at Ashford Systems. A hardware delivery may miss the planned date. Training will proceed even if installation is delayed. Please keep the trainer's travel booking unchanged. You should do this until the revised installation decision is issued. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "complex-decisions-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "complex-decisions-talk-q1-o0",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-talk-q1-o1",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-talk-q1-o2",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "installation coordinators"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "complex-decisions-talk-q2-o0",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-talk-q2-o1",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-talk-q2-o2",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Training will proceed even if installation is delayed"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "complex-decisions-talk-q3-o0",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-talk-q3-o1",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-talk-q3-o2",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep the trainer's travel booking unchanged”; mốc thực hiện: until the revised installation decision is issued.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "keep the trainer's travel booking unchanged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-decisions-checkpoint-reading",
+      "unitId": "complex-decisions",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "complex-decisions-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Tình huống công việc phức tạp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "complex-decisions-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention installation coordinators at Ashford Systems. A hardware delivery may miss the planned date. Training will proceed even if installation is delayed. Please keep the trainer's travel booking unchanged. You should do this until the revised installation decision is issued. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "complex-decisions-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "complex-decisions-checkpoint-q1-o0",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q1-o1",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q1-o2",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-checkpoint-text",
+              "quote": "installation coordinators"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "complex-decisions-checkpoint-q2-o0",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q2-o1",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q2-o2",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-checkpoint-text",
+              "quote": "Training will proceed even if installation is delayed"
+            }
+          ]
+        },
+        {
+          "id": "complex-decisions-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "complex-decisions-checkpoint-q3-o0",
+              "text": "keep the trainer's travel booking unchanged"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q3-o1",
+              "text": "installation coordinators"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q3-o2",
+              "text": "Training will proceed even if installation is delayed"
+            },
+            {
+              "id": "complex-decisions-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "complex-decisions-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “keep the trainer's travel booking unchanged”; mốc thực hiện: until the revised installation decision is issued.",
+          "evidence": [
+            {
+              "sourceId": "complex-decisions-checkpoint-text",
+              "quote": "keep the trainer's travel booking unchanged"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1758 @@
+{
+  "unit": {
+    "id": "building-application",
+    "stageId": "building",
+    "status": "ready",
+    "title": "Vận dụng 350–500",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: vận dụng 350–500.",
+    "order": 15,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Vận dụng 350–500.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "modals-review",
+      "verb-patterns-review",
+      "present-perfect"
+    ],
+    "vocabulary": [
+      {
+        "term": "appointment",
+        "meaningVi": "cuộc hẹn",
+        "example": "Your appointment is at ten."
+      },
+      {
+        "term": "reschedule",
+        "meaningVi": "đổi lịch",
+        "example": "Can we reschedule the visit?"
+      },
+      {
+        "term": "enquiry",
+        "meaningVi": "câu hỏi, yêu cầu thông tin",
+        "example": "Send your enquiry to reception."
+      },
+      {
+        "term": "complaint",
+        "meaningVi": "khiếu nại",
+        "example": "We received a complaint about the delay."
+      },
+      {
+        "term": "replacement",
+        "meaningVi": "sản phẩm thay thế",
+        "example": "A replacement will arrive tomorrow."
+      },
+      {
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Keep the receipt for your records."
+      },
+      {
+        "term": "assistance",
+        "meaningVi": "sự trợ giúp",
+        "example": "Ask the desk for assistance."
+      },
+      {
+        "term": "available",
+        "meaningVi": "còn chỗ, sẵn có",
+        "example": "A technician is available on Tuesday."
+      },
+      {
+        "term": "waive",
+        "meaningVi": "miễn một khoản phí",
+        "example": "The company agreed to waive the fee."
+      },
+      {
+        "term": "resolve",
+        "meaningVi": "giải quyết",
+        "example": "The team resolved the booking problem."
+      },
+      {
+        "term": "vegetarian",
+        "meaningVi": "chay, không ăn thịt",
+        "example": "I would like to order a vegetarian meal."
+      },
+      {
+        "term": "vegan",
+        "meaningVi": "thuần chay",
+        "example": "I would like to choose a vegan dessert."
+      },
+      {
+        "term": "allergy",
+        "meaningVi": "dị ứng",
+        "example": "I would like to mention my nut allergy."
+      },
+      {
+        "term": "portion",
+        "meaningVi": "khẩu phần",
+        "example": "I would like to order a smaller portion."
+      },
+      {
+        "term": "takeaway",
+        "meaningVi": "đồ ăn mang đi",
+        "example": "I would like to order a takeaway after work."
+      },
+      {
+        "term": "refill",
+        "meaningVi": "lần rót thêm",
+        "example": "I would like to ask for a free refill."
+      },
+      {
+        "term": "napkin",
+        "meaningVi": "khăn ăn",
+        "example": "I would like to ask for an extra napkin."
+      },
+      {
+        "term": "fork",
+        "meaningVi": "nĩa",
+        "example": "I would like to ask for a clean fork."
+      },
+      {
+        "term": "spoon",
+        "meaningVi": "thìa",
+        "example": "I would like to stir soup with a spoon."
+      },
+      {
+        "term": "chopsticks",
+        "meaningVi": "đũa",
+        "example": "I would like to eat noodles with chopsticks."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "building-application-p5-1",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The receptionist at Riverside Centre answered the question _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-1-o0",
+              "text": "politely"
+            },
+            {
+              "id": "building-application-p5-1-o1",
+              "text": "polite"
+            },
+            {
+              "id": "building-application-p5-1-o2",
+              "text": "politeness"
+            },
+            {
+              "id": "building-application-p5-1-o3",
+              "text": "politer"
+            }
+          ],
+          "correctOptionId": "building-application-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ bổ nghĩa cho answered.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-1-text",
+              "quote": "The receptionist at Riverside Centre answered the question _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-2",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please send a booking _____ to Riverside Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-2-o0",
+              "text": "confirmation"
+            },
+            {
+              "id": "building-application-p5-2-o1",
+              "text": "confirm"
+            },
+            {
+              "id": "building-application-p5-2-o2",
+              "text": "confirmed"
+            },
+            {
+              "id": "building-application-p5-2-o3",
+              "text": "confidently"
+            }
+          ],
+          "correctOptionId": "building-application-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a booking cần danh từ confirmation.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-2-text",
+              "quote": "Please send a booking _____ to Riverside Centre."
+            }
+          ],
+          "grammarLessonId": "countable-nouns"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-3",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The equipment at Riverside Centre _____ every week.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-3-o0",
+              "text": "is checked"
+            },
+            {
+              "id": "building-application-p5-3-o1",
+              "text": "checks"
+            },
+            {
+              "id": "building-application-p5-3-o2",
+              "text": "check"
+            },
+            {
+              "id": "building-application-p5-3-o3",
+              "text": "are checked"
+            }
+          ],
+          "correctOptionId": "building-application-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Equipment không đếm được và nhận hành động: is checked.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-3-text",
+              "quote": "The equipment at Riverside Centre _____ every week."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-4",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "We will call Riverside Centre when the delivery _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-4-o0",
+              "text": "arrives"
+            },
+            {
+              "id": "building-application-p5-4-o1",
+              "text": "will arrive"
+            },
+            {
+              "id": "building-application-p5-4-o2",
+              "text": "arrive"
+            },
+            {
+              "id": "building-application-p5-4-o3",
+              "text": "arriving"
+            }
+          ],
+          "correctOptionId": "building-application-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề thời gian tương lai dùng hiện tại đơn.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-4-text",
+              "quote": "We will call Riverside Centre when the delivery _____."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-5",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The team at Riverside Centre decided _____ the meeting.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-5-o0",
+              "text": "to postpone"
+            },
+            {
+              "id": "building-application-p5-5-o1",
+              "text": "postponing"
+            },
+            {
+              "id": "building-application-p5-5-o2",
+              "text": "postponed"
+            },
+            {
+              "id": "building-application-p5-5-o3",
+              "text": "postpones"
+            }
+          ],
+          "correctOptionId": "building-application-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Decide đi với to V trong nghĩa quyết định làm gì.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-5-text",
+              "quote": "The team at Riverside Centre decided _____ the meeting."
+            }
+          ],
+          "grammarLessonId": "to-infinitive"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-6",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The assistant at Riverside Centre finished _____ the labels.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-6-o0",
+              "text": "printing"
+            },
+            {
+              "id": "building-application-p5-6-o1",
+              "text": "to print"
+            },
+            {
+              "id": "building-application-p5-6-o2",
+              "text": "prints"
+            },
+            {
+              "id": "building-application-p5-6-o3",
+              "text": "print"
+            }
+          ],
+          "correctOptionId": "building-application-p5-6-o0",
+          "skill": "verb-form",
+          "explanationVi": "Finish đi với V-ing.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-6-text",
+              "quote": "The assistant at Riverside Centre finished _____ the labels."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-7",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The new room at Riverside Centre is _____ than the old one.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-7-o0",
+              "text": "larger"
+            },
+            {
+              "id": "building-application-p5-7-o1",
+              "text": "largest"
+            },
+            {
+              "id": "building-application-p5-7-o2",
+              "text": "large"
+            },
+            {
+              "id": "building-application-p5-7-o3",
+              "text": "more larger"
+            }
+          ],
+          "correctOptionId": "building-application-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Than đánh dấu so sánh hơn; không thêm more trước larger.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-7-text",
+              "quote": "The new room at Riverside Centre is _____ than the old one."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-8",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Visitors to Riverside Centre do not _____ register; entry is unrestricted.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-8-o0",
+              "text": "have to"
+            },
+            {
+              "id": "building-application-p5-8-o1",
+              "text": "has to"
+            },
+            {
+              "id": "building-application-p5-8-o2",
+              "text": "had to"
+            },
+            {
+              "id": "building-application-p5-8-o3",
+              "text": "having to"
+            }
+          ],
+          "correctOptionId": "building-application-p5-8-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau do not dùng nguyên mẫu have; ngữ cảnh nói không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-8-text",
+              "quote": "Visitors to Riverside Centre do not _____ register; entry is unrestricted."
+            }
+          ],
+          "grammarLessonId": "prohibition-no-obligation"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-9",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The invoice from Riverside Centre has _____ been paid.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-9-o0",
+              "text": "already"
+            },
+            {
+              "id": "building-application-p5-9-o1",
+              "text": "yet since"
+            },
+            {
+              "id": "building-application-p5-9-o2",
+              "text": "ever since yesterday ago"
+            },
+            {
+              "id": "building-application-p5-9-o3",
+              "text": "ago"
+            }
+          ],
+          "correctOptionId": "building-application-p5-9-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Already phù hợp để nói khoản tiền đã được trả.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-9-text",
+              "quote": "The invoice from Riverside Centre has _____ been paid."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-10",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "Riverside Centre will close early _____ the water supply is being repaired.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-10-o0",
+              "text": "because"
+            },
+            {
+              "id": "building-application-p5-10-o1",
+              "text": "so"
+            },
+            {
+              "id": "building-application-p5-10-o2",
+              "text": "although of"
+            },
+            {
+              "id": "building-application-p5-10-o3",
+              "text": "despite of"
+            }
+          ],
+          "correctOptionId": "building-application-p5-10-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because dẫn mệnh đề nguyên nhân đầy đủ.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-10-text",
+              "quote": "Riverside Centre will close early _____ the water supply is being repaired."
+            }
+          ],
+          "grammarLessonId": "because-so"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-11",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The technician at Riverside Centre _____ repaired the printer.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-11-o0",
+              "text": "has"
+            },
+            {
+              "id": "building-application-p5-11-o1",
+              "text": "have"
+            },
+            {
+              "id": "building-application-p5-11-o2",
+              "text": "is"
+            },
+            {
+              "id": "building-application-p5-11-o3",
+              "text": "does"
+            }
+          ],
+          "correctOptionId": "building-application-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Chủ ngữ số ít dùng has + V3.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-11-text",
+              "quote": "The technician at Riverside Centre _____ repaired the printer."
+            }
+          ],
+          "grammarLessonId": "present-perfect"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p5-12",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-building-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "building-application-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please wait at Riverside Centre _____ the technician returns.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "building-application-p5-12-o0",
+              "text": "until"
+            },
+            {
+              "id": "building-application-p5-12-o1",
+              "text": "during"
+            },
+            {
+              "id": "building-application-p5-12-o2",
+              "text": "since of"
+            },
+            {
+              "id": "building-application-p5-12-o3",
+              "text": "by of"
+            }
+          ],
+          "correctOptionId": "building-application-p5-12-o0",
+          "skill": "prepositions",
+          "explanationVi": "Until diễn tả chờ cho đến khi một sự việc xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p5-12-text",
+              "quote": "Please wait at Riverside Centre _____ the technician returns."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "building-application-p6",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-staff-room",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "building-application-p6-text",
+          "title": "Staff room notice",
+          "body": "The staff room will be [[1]] tomorrow morning. Please remove all personal items [[2]] the tables before leaving today. The work should be completed [[3]]. [[4]] Staff may use the small kitchen upstairs until the room reopens.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "building-application-p6-q1-o0",
+              "text": "painted"
+            },
+            {
+              "id": "building-application-p6-q1-o1",
+              "text": "paint"
+            },
+            {
+              "id": "building-application-p6-q1-o2",
+              "text": "painting"
+            },
+            {
+              "id": "building-application-p6-q1-o3",
+              "text": "paints"
+            }
+          ],
+          "correctOptionId": "building-application-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Will be + V3 tạo tương lai bị động.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p6-text",
+              "quote": "will be [[1]]"
+            }
+          ]
+        },
+        {
+          "id": "building-application-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "building-application-p6-q2-o0",
+              "text": "from"
+            },
+            {
+              "id": "building-application-p6-q2-o1",
+              "text": "to"
+            },
+            {
+              "id": "building-application-p6-q2-o2",
+              "text": "towards"
+            },
+            {
+              "id": "building-application-p6-q2-o3",
+              "text": "inside of the"
+            }
+          ],
+          "correctOptionId": "building-application-p6-q2-o0",
+          "skill": "prepositions",
+          "explanationVi": "Remove items from a place là lấy đồ khỏi nơi đó.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p6-text",
+              "quote": "remove all personal items [[2]] the tables"
+            }
+          ]
+        },
+        {
+          "id": "building-application-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "building-application-p6-q3-o0",
+              "text": "quickly"
+            },
+            {
+              "id": "building-application-p6-q3-o1",
+              "text": "quick"
+            },
+            {
+              "id": "building-application-p6-q3-o2",
+              "text": "quickness"
+            },
+            {
+              "id": "building-application-p6-q3-o3",
+              "text": "quicken"
+            }
+          ],
+          "correctOptionId": "building-application-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ quickly bổ nghĩa completed.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p6-text",
+              "quote": "completed [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "building-application-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "building-application-p6-q4-o0",
+              "text": "We expect the room to reopen in the afternoon."
+            },
+            {
+              "id": "building-application-p6-q4-o1",
+              "text": "The room will never be available again."
+            },
+            {
+              "id": "building-application-p6-q4-o2",
+              "text": "The building was demolished yesterday."
+            },
+            {
+              "id": "building-application-p6-q4-o3",
+              "text": "Staff must continue using the room during painting."
+            }
+          ],
+          "correctOptionId": "building-application-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng đưa mốc mở lại, nối hợp lý với until the room reopens.",
+          "evidence": [
+            {
+              "sourceId": "building-application-p6-text",
+              "quote": "until the room reopens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-reading",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "building-application-reading-text",
+          "title": "Customer workshop",
+          "body": "Customer workshop\nOur free repair workshop will teach you how to maintain a bicycle. Bring your bicycle, but leave large bags at home because storage is limited. Tools will be supplied. Places are limited to fifteen people. Register online by Wednesday; confirmation emails will be sent on Thursday. The workshop takes place on Saturday morning.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-reading-q1",
+          "prompt": "What will participants learn?",
+          "options": [
+            {
+              "id": "building-application-reading-q1-o0",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-reading-q1-o1",
+              "text": "There is limited storage"
+            },
+            {
+              "id": "building-application-reading-q1-o2",
+              "text": "On Thursday"
+            },
+            {
+              "id": "building-application-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Chủ đề là bảo dưỡng xe đạp.",
+          "evidence": [
+            {
+              "sourceId": "building-application-reading-text",
+              "quote": "maintain a bicycle"
+            }
+          ]
+        },
+        {
+          "id": "building-application-reading-q2",
+          "prompt": "Why should large bags be left at home?",
+          "options": [
+            {
+              "id": "building-application-reading-q2-o0",
+              "text": "There is limited storage"
+            },
+            {
+              "id": "building-application-reading-q2-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-reading-q2-o2",
+              "text": "On Thursday"
+            },
+            {
+              "id": "building-application-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-reading-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Không gian cất đồ hạn chế.",
+          "evidence": [
+            {
+              "sourceId": "building-application-reading-text",
+              "quote": "storage is limited"
+            }
+          ]
+        },
+        {
+          "id": "building-application-reading-q3",
+          "prompt": "When will registration be confirmed?",
+          "options": [
+            {
+              "id": "building-application-reading-q3-o0",
+              "text": "On Thursday"
+            },
+            {
+              "id": "building-application-reading-q3-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-reading-q3-o2",
+              "text": "There is limited storage"
+            },
+            {
+              "id": "building-application-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Thứ Tư là hạn đăng ký, thứ Năm mới gửi xác nhận.",
+          "evidence": [
+            {
+              "sourceId": "building-application-reading-text",
+              "quote": "confirmation emails will be sent on Thursday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-multi",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "building-application-multi-a",
+          "title": "Customer workshop",
+          "body": "Customer workshop\nOur free repair workshop will teach you how to maintain a bicycle. Bring your bicycle, but leave large bags at home because storage is limited. Tools will be supplied. Places are limited to fifteen people. Register online by Wednesday; confirmation emails will be sent on Thursday. The workshop takes place on Saturday morning.",
+          "kind": "notice"
+        },
+        {
+          "id": "building-application-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-016. Please send written confirmation to coordination16@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-multi-q1",
+          "prompt": "What will participants learn?",
+          "options": [
+            {
+              "id": "building-application-multi-q1-o0",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-multi-q1-o1",
+              "text": "coordination16@example.com"
+            },
+            {
+              "id": "building-application-multi-q1-o2",
+              "text": "REF-016"
+            },
+            {
+              "id": "building-application-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "building-application-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Chủ đề là bảo dưỡng xe đạp.",
+          "evidence": [
+            {
+              "sourceId": "building-application-multi-a",
+              "quote": "maintain a bicycle"
+            }
+          ]
+        },
+        {
+          "id": "building-application-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "building-application-multi-q2-o0",
+              "text": "coordination16@example.com"
+            },
+            {
+              "id": "building-application-multi-q2-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-multi-q2-o2",
+              "text": "REF-016"
+            },
+            {
+              "id": "building-application-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "building-application-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "building-application-multi-b",
+              "quote": "coordination16@example.com"
+            }
+          ]
+        },
+        {
+          "id": "building-application-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "building-application-multi-q3-o0",
+              "text": "REF-016"
+            },
+            {
+              "id": "building-application-multi-q3-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-multi-q3-o2",
+              "text": "coordination16@example.com"
+            },
+            {
+              "id": "building-application-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "building-application-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "building-application-multi-b",
+              "quote": "REF-016"
+            }
+          ]
+        },
+        {
+          "id": "building-application-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "building-application-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "building-application-multi-q4-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-multi-q4-o2",
+              "text": "coordination16@example.com"
+            },
+            {
+              "id": "building-application-multi-q4-o3",
+              "text": "REF-016"
+            }
+          ],
+          "correctOptionId": "building-application-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "building-application-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "building-application-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "building-application-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "building-application-multi-q5-o1",
+              "text": "How to maintain a bicycle"
+            },
+            {
+              "id": "building-application-multi-q5-o2",
+              "text": "coordination16@example.com"
+            },
+            {
+              "id": "building-application-multi-q5-o3",
+              "text": "REF-016"
+            }
+          ],
+          "correctOptionId": "building-application-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "building-application-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-dialogue",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/building-application-dialogue.mp3",
+        "transcript": "Speaker 1: Has the customer survey been sent out?\nSpeaker 2: Yes, yesterday. We have already received thirty replies.\nSpeaker 1: Should we start preparing the summary?\nSpeaker 2: Not yet. The deadline is Friday, so let's wait until Monday to include the remaining responses.",
+        "translationVi": "Khảo sát được gửi hôm qua. Hiện có ba mươi phản hồi. Chờ sau hạn chót để có thêm phản hồi.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Has the customer survey been sent out?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Yes, yesterday. We have already received thirty replies."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should we start preparing the summary?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Not yet. The deadline is Friday, so let's wait until Monday to include the remaining responses."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "building-application-dialogue-q1",
+          "prompt": "When was the survey sent?",
+          "options": [
+            {
+              "id": "building-application-dialogue-q1-o0",
+              "text": "Yesterday"
+            },
+            {
+              "id": "building-application-dialogue-q1-o1",
+              "text": "Thirty"
+            },
+            {
+              "id": "building-application-dialogue-q1-o2",
+              "text": "To include the remaining responses"
+            },
+            {
+              "id": "building-application-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Khảo sát được gửi hôm qua.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "yesterday"
+            }
+          ]
+        },
+        {
+          "id": "building-application-dialogue-q2",
+          "prompt": "How many responses have arrived?",
+          "options": [
+            {
+              "id": "building-application-dialogue-q2-o0",
+              "text": "Thirty"
+            },
+            {
+              "id": "building-application-dialogue-q2-o1",
+              "text": "Yesterday"
+            },
+            {
+              "id": "building-application-dialogue-q2-o2",
+              "text": "To include the remaining responses"
+            },
+            {
+              "id": "building-application-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Hiện có ba mươi phản hồi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "thirty replies"
+            }
+          ]
+        },
+        {
+          "id": "building-application-dialogue-q3",
+          "prompt": "Why will the summary be delayed?",
+          "options": [
+            {
+              "id": "building-application-dialogue-q3-o0",
+              "text": "To include the remaining responses"
+            },
+            {
+              "id": "building-application-dialogue-q3-o1",
+              "text": "Yesterday"
+            },
+            {
+              "id": "building-application-dialogue-q3-o2",
+              "text": "Thirty"
+            },
+            {
+              "id": "building-application-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-dialogue-q3-o0",
+          "skill": "purpose",
+          "explanationVi": "Chờ sau hạn chót để có thêm phản hồi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "include the remaining responses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-response1",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/building-application-response1.mp3",
+        "transcript": "When was the survey sent? A. Yesterday. B. The office is closed on public holidays. C. Yes, I have already sent it.",
+        "translationVi": "Khảo sát được gửi hôm qua.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "When was the survey sent? A. Yesterday. B. The office is closed on public holidays. C. Yes, I have already sent it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "building-application-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "building-application-response1-o0",
+              "text": "Yesterday."
+            },
+            {
+              "id": "building-application-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "building-application-response1-o2",
+              "text": "Yes, I have already sent it."
+            }
+          ],
+          "correctOptionId": "building-application-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Khảo sát được gửi hôm qua.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Yesterday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-response2",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Vận dụng 350–500 · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/building-application-response2.mp3",
+        "transcript": "How many responses have arrived? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Thirty.",
+        "translationVi": "Hiện có ba mươi phản hồi.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "How many responses have arrived? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Thirty."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "building-application-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "building-application-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "building-application-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "building-application-response2-o0",
+              "text": "Thirty."
+            }
+          ],
+          "correctOptionId": "building-application-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Hiện có ba mươi phản hồi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Thirty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-talk",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Vận dụng 350–500 · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/building-application-talk.mp3",
+        "transcript": "Attention workshop participants at Riverside Centre. The bicycle practice area is being resurfaced. The workshop will take place in the rear courtyard. Please follow the signs from reception. You should do this before the session begins at 9 a.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The workshop will take place in the rear courtyard. Yêu cầu: follow the signs from reception. Thời điểm: before the session begins at 9 a.m..",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention workshop participants at Riverside Centre. The bicycle practice area is being resurfaced. The workshop will take place in the rear courtyard. Please follow the signs from reception. You should do this before the session begins at 9 a.m.. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "building-application-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "building-application-talk-q1-o0",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-talk-q1-o1",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-talk-q1-o2",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "workshop participants"
+            }
+          ]
+        },
+        {
+          "id": "building-application-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "building-application-talk-q2-o0",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-talk-q2-o1",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-talk-q2-o2",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The workshop will take place in the rear courtyard"
+            }
+          ]
+        },
+        {
+          "id": "building-application-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "building-application-talk-q3-o0",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-talk-q3-o1",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-talk-q3-o2",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “follow the signs from reception”; mốc thực hiện: before the session begins at 9 a.m..",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "follow the signs from reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-application-checkpoint-reading",
+      "unitId": "building-application",
+      "stageId": "building",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "building-application-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Vận dụng 350–500 · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "building-application-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention workshop participants at Riverside Centre. The bicycle practice area is being resurfaced. The workshop will take place in the rear courtyard. Please follow the signs from reception. You should do this before the session begins at 9 a.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "building-application-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "building-application-checkpoint-q1-o0",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-checkpoint-q1-o1",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-checkpoint-q1-o2",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "building-application-checkpoint-text",
+              "quote": "workshop participants"
+            }
+          ]
+        },
+        {
+          "id": "building-application-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "building-application-checkpoint-q2-o0",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-checkpoint-q2-o1",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-checkpoint-q2-o2",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "building-application-checkpoint-text",
+              "quote": "The workshop will take place in the rear courtyard"
+            }
+          ]
+        },
+        {
+          "id": "building-application-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "building-application-checkpoint-q3-o0",
+              "text": "follow the signs from reception"
+            },
+            {
+              "id": "building-application-checkpoint-q3-o1",
+              "text": "workshop participants"
+            },
+            {
+              "id": "building-application-checkpoint-q3-o2",
+              "text": "The workshop will take place in the rear courtyard"
+            },
+            {
+              "id": "building-application-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "building-application-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “follow the signs from reception”; mốc thực hiện: before the session begins at 9 a.m..",
+          "evidence": [
+            {
+              "sourceId": "building-application-checkpoint-text",
+              "quote": "follow the signs from reception"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

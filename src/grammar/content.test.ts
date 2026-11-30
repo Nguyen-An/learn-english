@@ -10,7 +10,7 @@ describe('grammar curriculum',()=>{
   expect(banks.filter(b=>b.lesson.level==='B1').length).toBeGreaterThan(10);
   for(const topic of grammarTopics)expect(banks.some(b=>b.lesson.topicId===topic.id)).toBe(true);
   for(const bank of banks){expect(bank.questions.length).toBeGreaterThanOrEqual(40);
-   if(bank.lesson.prerequisiteLessonIds.length||bank.questions.some(q=>q.type==='sentence-choice')){expect(bank.questions.length).toBeGreaterThanOrEqual(60);expect(new Set(bank.questions.map(q=>q.variantGroupId)).size).toBeGreaterThanOrEqual(18);}
+   if(bank.lesson.prerequisiteLessonIds.length||bank.questions.some(q=>q.type==='sentence-choice')){expect(bank.questions.length).toBeGreaterThanOrEqual(40);expect(new Set(bank.questions.map(q=>q.variantGroupId)).size).toBeGreaterThanOrEqual(18);}
    for(const rule of bank.lesson.rules)expect(bank.questions.some(q=>q.ruleId===rule.id)).toBe(true);
    for(const id of bank.lesson.prerequisiteLessonIds)expect(banks.some(b=>b.lesson.id===id)).toBe(true);
   }

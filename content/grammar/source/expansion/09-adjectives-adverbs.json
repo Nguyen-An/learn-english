@@ -186,7 +186,8 @@
             "I was really exciting.",
             "I was really excite."
           ],
-          "explanation": "Excited mô tả cảm xúc người trải nghiệm trong câu trả lời này."
+          "explanation": "Excited mô tả cảm xúc người trải nghiệm trong câu trả lời này.",
+          "rule": 0
         }
       ]
     },
@@ -241,7 +242,8 @@
             "she isn’t enough tall.",
             "she isn’t tall many."
           ],
-          "explanation": "Enough đứng sau tính từ tall."
+          "explanation": "Enough đứng sau tính từ tall.",
+          "rule": 0
         },
         {
           "type": "sentence-transform",
@@ -250,7 +252,8 @@
           "translation": "Tôi không đủ khỏe để mang va li.",
           "prompt": "Viết lại từ I với not ... enough, giữ ý không mang được.",
           "explanation": "Enough đứng sau strong; câu phủ định diễn đạt không đủ khả năng.",
-          "punctuation": "."
+          "punctuation": ".",
+          "rule": 0
         }
       ]
     }

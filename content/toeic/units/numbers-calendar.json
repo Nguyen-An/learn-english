@@ -1,0 +1,1753 @@
+{
+  "unit": {
+    "id": "numbers-calendar",
+    "stageId": "foundation",
+    "status": "ready",
+    "title": "Số, giờ và lịch",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: số, giờ và lịch.",
+    "order": 2,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Số, giờ và lịch.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "time-prepositions",
+      "how-much-many",
+      "demonstratives"
+    ],
+    "vocabulary": [
+      {
+        "term": "reservation",
+        "meaningVi": "đặt chỗ",
+        "example": "Your reservation has been confirmed."
+      },
+      {
+        "term": "departure",
+        "meaningVi": "sự khởi hành",
+        "example": "Check the departure time before travelling."
+      },
+      {
+        "term": "itinerary",
+        "meaningVi": "lịch trình chuyến đi",
+        "example": "The itinerary includes two site visits."
+      },
+      {
+        "term": "shuttle",
+        "meaningVi": "xe đưa đón",
+        "example": "The hotel shuttle leaves every hour."
+      },
+      {
+        "term": "fare",
+        "meaningVi": "giá vé phương tiện",
+        "example": "The return fare is six dollars."
+      },
+      {
+        "term": "accommodation",
+        "meaningVi": "chỗ ở",
+        "example": "Accommodation is included in the package."
+      },
+      {
+        "term": "extension",
+        "meaningVi": "sự gia hạn",
+        "example": "Ask reception for an extension of your stay."
+      },
+      {
+        "term": "complimentary",
+        "meaningVi": "miễn phí đi kèm",
+        "example": "Guests receive a complimentary breakfast."
+      },
+      {
+        "term": "venue",
+        "meaningVi": "địa điểm tổ chức",
+        "example": "The venue has limited parking."
+      },
+      {
+        "term": "transfer",
+        "meaningVi": "chuyển, nhượng lại",
+        "example": "You may transfer your ticket to a colleague."
+      },
+      {
+        "term": "passport",
+        "meaningVi": "hộ chiếu",
+        "example": "I need to show my passport at the border."
+      },
+      {
+        "term": "boarding pass",
+        "meaningVi": "thẻ lên máy bay",
+        "example": "I need to show my boarding pass at the gate."
+      },
+      {
+        "term": "gate",
+        "meaningVi": "cửa ra máy bay",
+        "example": "I need to find the departure gate."
+      },
+      {
+        "term": "luggage",
+        "meaningVi": "hành lý",
+        "example": "I need to collect my luggage after landing."
+      },
+      {
+        "term": "delayed",
+        "meaningVi": "bị hoãn",
+        "example": "I need to check whether the flight is delayed."
+      },
+      {
+        "term": "terminal",
+        "meaningVi": "nhà ga sân bay",
+        "example": "I need to find the international terminal."
+      },
+      {
+        "term": "security",
+        "meaningVi": "an ninh",
+        "example": "I need to go through security before boarding."
+      },
+      {
+        "term": "baggage claim",
+        "meaningVi": "khu nhận hành lý",
+        "example": "I need to follow signs to baggage claim."
+      },
+      {
+        "term": "carry-on",
+        "meaningVi": "hành lý xách tay",
+        "example": "I need to pack medicine in my carry-on."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "numbers-calendar-p5-1",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-0",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The staff members at Harbour Sports Centre _____ ready to help.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-1-o0",
+              "text": "are"
+            },
+            {
+              "id": "numbers-calendar-p5-1-o1",
+              "text": "is"
+            },
+            {
+              "id": "numbers-calendar-p5-1-o2",
+              "text": "am"
+            },
+            {
+              "id": "numbers-calendar-p5-1-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Staff members là chủ ngữ số nhiều; dùng are.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-1-text",
+              "quote": "The staff members at Harbour Sports Centre _____ ready to help."
+            }
+          ],
+          "grammarLessonId": "present-be"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-2",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-1",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please _____ your identification to Harbour Sports Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-2-o0",
+              "text": "bring"
+            },
+            {
+              "id": "numbers-calendar-p5-2-o1",
+              "text": "brings"
+            },
+            {
+              "id": "numbers-calendar-p5-2-o2",
+              "text": "bringing"
+            },
+            {
+              "id": "numbers-calendar-p5-2-o3",
+              "text": "to bring"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh lệnh dùng động từ nguyên mẫu không to.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-2-text",
+              "quote": "Please _____ your identification to Harbour Sports Centre."
+            }
+          ],
+          "grammarLessonId": "imperatives-lets"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-3",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-2",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "There _____ a reception desk at Harbour Sports Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-3-o0",
+              "text": "is"
+            },
+            {
+              "id": "numbers-calendar-p5-3-o1",
+              "text": "are"
+            },
+            {
+              "id": "numbers-calendar-p5-3-o2",
+              "text": "am"
+            },
+            {
+              "id": "numbers-calendar-p5-3-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "A reception desk là danh từ số ít nên dùng there is.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-3-text",
+              "quote": "There _____ a reception desk at Harbour Sports Centre."
+            }
+          ],
+          "grammarLessonId": "there-is-are"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-4",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-3",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The manager at Harbour Sports Centre _____ the schedule every morning.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-4-o0",
+              "text": "checks"
+            },
+            {
+              "id": "numbers-calendar-p5-4-o1",
+              "text": "check"
+            },
+            {
+              "id": "numbers-calendar-p5-4-o2",
+              "text": "checking"
+            },
+            {
+              "id": "numbers-calendar-p5-4-o3",
+              "text": "to check"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Hiện tại đơn, chủ ngữ the manager số ít nên thêm s.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-4-text",
+              "quote": "The manager at Harbour Sports Centre _____ the schedule every morning."
+            }
+          ],
+          "grammarLessonId": "present-simple-verbs"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-5",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-4",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "Visitors must show _____ passes at Harbour Sports Centre.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-5-o0",
+              "text": "their"
+            },
+            {
+              "id": "numbers-calendar-p5-5-o1",
+              "text": "theirs"
+            },
+            {
+              "id": "numbers-calendar-p5-5-o2",
+              "text": "them"
+            },
+            {
+              "id": "numbers-calendar-p5-5-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Trước danh từ passes cần tính từ sở hữu their.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-5-text",
+              "quote": "Visitors must show _____ passes at Harbour Sports Centre."
+            }
+          ],
+          "grammarLessonId": "possessive-adjectives"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-6",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-5",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The team at Harbour Sports Centre needs two _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-6-o0",
+              "text": "assistants"
+            },
+            {
+              "id": "numbers-calendar-p5-6-o1",
+              "text": "assistant"
+            },
+            {
+              "id": "numbers-calendar-p5-6-o2",
+              "text": "an assistant"
+            },
+            {
+              "id": "numbers-calendar-p5-6-o3",
+              "text": "assisting"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau two cần danh từ số nhiều assistants.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-6-text",
+              "quote": "The team at Harbour Sports Centre needs two _____."
+            }
+          ],
+          "grammarLessonId": "noun-plurals"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-7",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-6",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "Please arrive at Harbour Sports Centre _____ nine o'clock.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-7-o0",
+              "text": "at"
+            },
+            {
+              "id": "numbers-calendar-p5-7-o1",
+              "text": "on"
+            },
+            {
+              "id": "numbers-calendar-p5-7-o2",
+              "text": "in"
+            },
+            {
+              "id": "numbers-calendar-p5-7-o3",
+              "text": "by the"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-7-o0",
+          "skill": "prepositions",
+          "explanationVi": "Trước giờ cụ thể dùng at.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-7-text",
+              "quote": "Please arrive at Harbour Sports Centre _____ nine o'clock."
+            }
+          ],
+          "grammarLessonId": "time-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-8",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-7",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The keys for Harbour Sports Centre are _____ the drawer, inside a small box.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-8-o0",
+              "text": "in"
+            },
+            {
+              "id": "numbers-calendar-p5-8-o1",
+              "text": "on"
+            },
+            {
+              "id": "numbers-calendar-p5-8-o2",
+              "text": "above"
+            },
+            {
+              "id": "numbers-calendar-p5-8-o3",
+              "text": "towards"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-8-o0",
+          "skill": "prepositions",
+          "explanationVi": "Inside xác định vị trí bên trong ngăn kéo.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-8-text",
+              "quote": "The keys for Harbour Sports Centre are _____ the drawer, inside a small box."
+            }
+          ],
+          "grammarLessonId": "place-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-9",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-8",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "Does Harbour Sports Centre _____ a visitor car park?",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-9-o0",
+              "text": "have"
+            },
+            {
+              "id": "numbers-calendar-p5-9-o1",
+              "text": "has"
+            },
+            {
+              "id": "numbers-calendar-p5-9-o2",
+              "text": "having"
+            },
+            {
+              "id": "numbers-calendar-p5-9-o3",
+              "text": "had"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau does dùng nguyên mẫu have.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-9-text",
+              "quote": "Does Harbour Sports Centre _____ a visitor car park?"
+            }
+          ],
+          "grammarLessonId": "have-has"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-10",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-9",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The guide at Harbour Sports Centre will help _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-10-o0",
+              "text": "you"
+            },
+            {
+              "id": "numbers-calendar-p5-10-o1",
+              "text": "your"
+            },
+            {
+              "id": "numbers-calendar-p5-10-o2",
+              "text": "yours"
+            },
+            {
+              "id": "numbers-calendar-p5-10-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Help cần tân ngữ you trong mẫu này.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-10-text",
+              "quote": "The guide at Harbour Sports Centre will help _____."
+            }
+          ],
+          "grammarLessonId": "subject-object-pronouns"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-11",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-10",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The doors at Harbour Sports Centre _____ locked at eight last night.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-11-o0",
+              "text": "were"
+            },
+            {
+              "id": "numbers-calendar-p5-11-o1",
+              "text": "was"
+            },
+            {
+              "id": "numbers-calendar-p5-11-o2",
+              "text": "are being"
+            },
+            {
+              "id": "numbers-calendar-p5-11-o3",
+              "text": "is"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Doors số nhiều và mốc tối qua yêu cầu were.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-11-text",
+              "quote": "The doors at Harbour Sports Centre _____ locked at eight last night."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p5-12",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-11",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "numbers-calendar-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please keep the entrance to Harbour Sports Centre _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "numbers-calendar-p5-12-o0",
+              "text": "clear"
+            },
+            {
+              "id": "numbers-calendar-p5-12-o1",
+              "text": "clearly"
+            },
+            {
+              "id": "numbers-calendar-p5-12-o2",
+              "text": "clearness"
+            },
+            {
+              "id": "numbers-calendar-p5-12-o3",
+              "text": "clearingly"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Keep + tân ngữ + tính từ: giữ lối vào thông thoáng.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p5-12-text",
+              "quote": "Please keep the entrance to Harbour Sports Centre _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-p6",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-visitor-arrival",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "numbers-calendar-p6-text",
+          "title": "Visitor arrival",
+          "body": "Welcome to Harbour Sports Centre. Please [[1]] your name at reception. The receptionist will give you a visitor [[2]]. Keep it visible [[3]] your visit. [[4]] Please return it before you leave.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "numbers-calendar-p6-q1-o0",
+              "text": "write"
+            },
+            {
+              "id": "numbers-calendar-p6-q1-o1",
+              "text": "writes"
+            },
+            {
+              "id": "numbers-calendar-p6-q1-o2",
+              "text": "writing"
+            },
+            {
+              "id": "numbers-calendar-p6-q1-o3",
+              "text": "wrote"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau please dùng nguyên mẫu write.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p6-text",
+              "quote": "Please [[1]] your name"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "numbers-calendar-p6-q2-o0",
+              "text": "badge"
+            },
+            {
+              "id": "numbers-calendar-p6-q2-o1",
+              "text": "badges are"
+            },
+            {
+              "id": "numbers-calendar-p6-q2-o2",
+              "text": "badging"
+            },
+            {
+              "id": "numbers-calendar-p6-q2-o3",
+              "text": "badged"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau a visitor cần danh từ số ít badge.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p6-text",
+              "quote": "a visitor [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "numbers-calendar-p6-q3-o0",
+              "text": "during"
+            },
+            {
+              "id": "numbers-calendar-p6-q3-o1",
+              "text": "while"
+            },
+            {
+              "id": "numbers-calendar-p6-q3-o2",
+              "text": "between of"
+            },
+            {
+              "id": "numbers-calendar-p6-q3-o3",
+              "text": "since of"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "During đi với cụm danh từ your visit.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p6-text",
+              "quote": "[[3]] your visit"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "numbers-calendar-p6-q4-o0",
+              "text": "The badge shows that you are a visitor."
+            },
+            {
+              "id": "numbers-calendar-p6-q4-o1",
+              "text": "The building has no reception desk."
+            },
+            {
+              "id": "numbers-calendar-p6-q4-o2",
+              "text": "All badges must be returned before they are issued."
+            },
+            {
+              "id": "numbers-calendar-p6-q4-o3",
+              "text": "Visitors should remove their names from the list."
+            }
+          ],
+          "correctOptionId": "numbers-calendar-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu đúng tiếp tục nói về thẻ; it ở câu cuối chỉ badge.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-p6-text",
+              "quote": "Please return it before you leave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-reading",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-reading",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "numbers-calendar-reading-text",
+          "title": "Community class schedule",
+          "body": "Community class schedule\nThe beginner class meets on Tuesdays at 6:15 p.m. in Room 4. Each lesson lasts one hour. A four-week course costs $48, including materials. Pay at reception before your first lesson. Classes begin on 7 May.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-reading-q1",
+          "prompt": "On which day does the class meet?",
+          "options": [
+            {
+              "id": "numbers-calendar-reading-q1-o0",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-reading-q1-o1",
+              "text": "$48"
+            },
+            {
+              "id": "numbers-calendar-reading-q1-o2",
+              "text": "At reception"
+            },
+            {
+              "id": "numbers-calendar-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Lớp diễn ra thứ Ba hằng tuần.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-reading-text",
+              "quote": "on Tuesdays"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-reading-q2",
+          "prompt": "How much does the four-week course cost?",
+          "options": [
+            {
+              "id": "numbers-calendar-reading-q2-o0",
+              "text": "$48"
+            },
+            {
+              "id": "numbers-calendar-reading-q2-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-reading-q2-o2",
+              "text": "At reception"
+            },
+            {
+              "id": "numbers-calendar-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phí cả khóa, đã gồm tài liệu.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-reading-text",
+              "quote": "costs $48"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-reading-q3",
+          "prompt": "Where should students pay?",
+          "options": [
+            {
+              "id": "numbers-calendar-reading-q3-o0",
+              "text": "At reception"
+            },
+            {
+              "id": "numbers-calendar-reading-q3-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-reading-q3-o2",
+              "text": "$48"
+            },
+            {
+              "id": "numbers-calendar-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Quầy lễ tân nhận thanh toán.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-reading-text",
+              "quote": "Pay at reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-multi",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "numbers-calendar-multi-a",
+          "title": "Community class schedule",
+          "body": "Community class schedule\nThe beginner class meets on Tuesdays at 6:15 p.m. in Room 4. Each lesson lasts one hour. A four-week course costs $48, including materials. Pay at reception before your first lesson. Classes begin on 7 May.",
+          "kind": "email"
+        },
+        {
+          "id": "numbers-calendar-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-003. Please send written confirmation to coordination3@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-multi-q1",
+          "prompt": "On which day does the class meet?",
+          "options": [
+            {
+              "id": "numbers-calendar-multi-q1-o0",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-multi-q1-o1",
+              "text": "coordination3@example.com"
+            },
+            {
+              "id": "numbers-calendar-multi-q1-o2",
+              "text": "REF-003"
+            },
+            {
+              "id": "numbers-calendar-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Lớp diễn ra thứ Ba hằng tuần.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-multi-a",
+              "quote": "on Tuesdays"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "numbers-calendar-multi-q2-o0",
+              "text": "coordination3@example.com"
+            },
+            {
+              "id": "numbers-calendar-multi-q2-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-multi-q2-o2",
+              "text": "REF-003"
+            },
+            {
+              "id": "numbers-calendar-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-multi-b",
+              "quote": "coordination3@example.com"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "numbers-calendar-multi-q3-o0",
+              "text": "REF-003"
+            },
+            {
+              "id": "numbers-calendar-multi-q3-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-multi-q3-o2",
+              "text": "coordination3@example.com"
+            },
+            {
+              "id": "numbers-calendar-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-multi-b",
+              "quote": "REF-003"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "numbers-calendar-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "numbers-calendar-multi-q4-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-multi-q4-o2",
+              "text": "coordination3@example.com"
+            },
+            {
+              "id": "numbers-calendar-multi-q4-o3",
+              "text": "REF-003"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "numbers-calendar-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "numbers-calendar-multi-q5-o1",
+              "text": "Tuesday"
+            },
+            {
+              "id": "numbers-calendar-multi-q5-o2",
+              "text": "coordination3@example.com"
+            },
+            {
+              "id": "numbers-calendar-multi-q5-o3",
+              "text": "REF-003"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-dialogue",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/numbers-calendar-dialogue.mp3",
+        "transcript": "Speaker 1: What time is the next bus to the museum?\nSpeaker 2: It leaves at ten thirty from stop three.\nSpeaker 1: How much is a return ticket?\nSpeaker 2: Six dollars. You can buy one from the driver.",
+        "translationVi": "Giờ khởi hành là 10:30. Số ba là điểm đón, không phải giờ khởi hành. Có thể mua vé khứ hồi trên xe từ tài xế.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What time is the next bus to the museum?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "It leaves at ten thirty from stop three."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "How much is a return ticket?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Six dollars. You can buy one from the driver."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "numbers-calendar-dialogue-q1",
+          "prompt": "When does the bus leave?",
+          "options": [
+            {
+              "id": "numbers-calendar-dialogue-q1-o0",
+              "text": "At ten thirty"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q1-o1",
+              "text": "Stop three"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q1-o2",
+              "text": "From the driver"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Giờ khởi hành là 10:30.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "at ten thirty"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-dialogue-q2",
+          "prompt": "Which stop should the passenger use?",
+          "options": [
+            {
+              "id": "numbers-calendar-dialogue-q2-o0",
+              "text": "Stop three"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q2-o1",
+              "text": "At ten thirty"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q2-o2",
+              "text": "From the driver"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Số ba là điểm đón, không phải giờ khởi hành.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "stop three"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-dialogue-q3",
+          "prompt": "Where can a return ticket be bought?",
+          "options": [
+            {
+              "id": "numbers-calendar-dialogue-q3-o0",
+              "text": "From the driver"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q3-o1",
+              "text": "At ten thirty"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q3-o2",
+              "text": "Stop three"
+            },
+            {
+              "id": "numbers-calendar-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Có thể mua vé khứ hồi trên xe từ tài xế.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "from the driver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-response1",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/numbers-calendar-response1.mp3",
+        "transcript": "When does the bus leave? A. Yes, I have already sent it. B. At ten thirty. C. The office is closed on public holidays.",
+        "translationVi": "Giờ khởi hành là 10:30.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "When does the bus leave? A. Yes, I have already sent it. B. At ten thirty. C. The office is closed on public holidays."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "numbers-calendar-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "numbers-calendar-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "numbers-calendar-response1-o0",
+              "text": "At ten thirty."
+            },
+            {
+              "id": "numbers-calendar-response1-o1",
+              "text": "The office is closed on public holidays."
+            }
+          ],
+          "correctOptionId": "numbers-calendar-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Giờ khởi hành là 10:30.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "At ten thirty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-response2",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Số, giờ và lịch · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/numbers-calendar-response2.mp3",
+        "transcript": "Which stop should the passenger use? A. Stop three. B. Please leave your coat by the door. C. I have not ordered lunch yet.",
+        "translationVi": "Số ba là điểm đón, không phải giờ khởi hành.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Which stop should the passenger use? A. Stop three. B. Please leave your coat by the door. C. I have not ordered lunch yet."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "numbers-calendar-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "numbers-calendar-response2-o0",
+              "text": "Stop three."
+            },
+            {
+              "id": "numbers-calendar-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "numbers-calendar-response2-o2",
+              "text": "I have not ordered lunch yet."
+            }
+          ],
+          "correctOptionId": "numbers-calendar-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Số ba là điểm đón, không phải giờ khởi hành.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Stop three."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-talk",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Số, giờ và lịch · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/numbers-calendar-talk.mp3",
+        "transcript": "Attention swimming class participants at Harbour Sports Centre. The small pool is unavailable. Classes will use lane four in the large pool. Please check in at reception. You should do this by 5:45 p.m. on Thursday. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Classes will use lane four in the large pool. Yêu cầu: check in at reception. Thời điểm: by 5:45 p.m. on Thursday.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention swimming class participants at Harbour Sports Centre. The small pool is unavailable. Classes will use lane four in the large pool. Please check in at reception. You should do this by 5:45 p.m. on Thursday. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "numbers-calendar-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "numbers-calendar-talk-q1-o0",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-talk-q1-o1",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-talk-q1-o2",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "swimming class participants"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "numbers-calendar-talk-q2-o0",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-talk-q2-o1",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-talk-q2-o2",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Classes will use lane four in the large pool"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "numbers-calendar-talk-q3-o0",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-talk-q3-o1",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-talk-q3-o2",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “check in at reception”; mốc thực hiện: by 5:45 p.m. on Thursday.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "check in at reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-calendar-checkpoint-reading",
+      "unitId": "numbers-calendar",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "numbers-calendar-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Số, giờ và lịch · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "numbers-calendar-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention swimming class participants at Harbour Sports Centre. The small pool is unavailable. Classes will use lane four in the large pool. Please check in at reception. You should do this by 5:45 p.m. on Thursday. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "numbers-calendar-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "numbers-calendar-checkpoint-q1-o0",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q1-o1",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q1-o2",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-checkpoint-text",
+              "quote": "swimming class participants"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "numbers-calendar-checkpoint-q2-o0",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q2-o1",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q2-o2",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-checkpoint-text",
+              "quote": "Classes will use lane four in the large pool"
+            }
+          ]
+        },
+        {
+          "id": "numbers-calendar-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "numbers-calendar-checkpoint-q3-o0",
+              "text": "check in at reception"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q3-o1",
+              "text": "swimming class participants"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q3-o2",
+              "text": "Classes will use lane four in the large pool"
+            },
+            {
+              "id": "numbers-calendar-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "numbers-calendar-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “check in at reception”; mốc thực hiện: by 5:45 p.m. on Thursday.",
+          "evidence": [
+            {
+              "sourceId": "numbers-calendar-checkpoint-text",
+              "quote": "check in at reception"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

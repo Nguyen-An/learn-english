@@ -1,0 +1,1768 @@
+{
+  "unit": {
+    "id": "evidence-inference",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Suy luận có bằng chứng",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: suy luận có bằng chứng.",
+    "order": 25,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Suy luận có bằng chứng.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "relative-review",
+      "although",
+      "perfect-past-contrast"
+    ],
+    "vocabulary": [
+      {
+        "term": "applicant",
+        "meaningVi": "người ứng tuyển",
+        "example": "Each applicant should submit a CV."
+      },
+      {
+        "term": "vacancy",
+        "meaningVi": "vị trí đang tuyển",
+        "example": "The vacancy is in customer support."
+      },
+      {
+        "term": "qualification",
+        "meaningVi": "bằng cấp, năng lực chuyên môn",
+        "example": "Relevant qualifications are useful."
+      },
+      {
+        "term": "shortlist",
+        "meaningVi": "danh sách ứng viên được chọn",
+        "example": "Five applicants are on the shortlist."
+      },
+      {
+        "term": "reference",
+        "meaningVi": "người hoặc thư giới thiệu",
+        "example": "The employer requested two references."
+      },
+      {
+        "term": "orientation",
+        "meaningVi": "buổi hướng dẫn ban đầu",
+        "example": "New staff attend orientation on Monday."
+      },
+      {
+        "term": "coverage",
+        "meaningVi": "việc bố trí người đảm nhiệm công việc",
+        "example": "The team must maintain service coverage."
+      },
+      {
+        "term": "assessment",
+        "meaningVi": "sự đánh giá",
+        "example": "The assessment includes a practical task."
+      },
+      {
+        "term": "eligible",
+        "meaningVi": "đủ điều kiện",
+        "example": "Part-time staff are eligible to apply."
+      },
+      {
+        "term": "proficiency",
+        "meaningVi": "mức thành thạo",
+        "example": "The role requires proficiency in written English."
+      },
+      {
+        "term": "warm up",
+        "meaningVi": "khởi động",
+        "example": "I want to warm up before a run."
+      },
+      {
+        "term": "cool down",
+        "meaningVi": "thả lỏng sau tập",
+        "example": "I want to cool down after exercise."
+      },
+      {
+        "term": "jog",
+        "meaningVi": "chạy chậm",
+        "example": "I want to jog around the park."
+      },
+      {
+        "term": "jump",
+        "meaningVi": "nhảy",
+        "example": "I want to jump over a low hurdle."
+      },
+      {
+        "term": "throw",
+        "meaningVi": "ném",
+        "example": "I want to throw the ball to a teammate."
+      },
+      {
+        "term": "catch",
+        "meaningVi": "bắt lấy",
+        "example": "I want to catch the ball with both hands."
+      },
+      {
+        "term": "kick",
+        "meaningVi": "đá",
+        "example": "I want to kick the ball towards the goal."
+      },
+      {
+        "term": "raise",
+        "meaningVi": "nâng",
+        "example": "I want to raise weights at the gym."
+      },
+      {
+        "term": "keep my balance",
+        "meaningVi": "giữ thăng bằng",
+        "example": "I want to keep my balance on one leg."
+      },
+      {
+        "term": "work out",
+        "meaningVi": "tập thể dục",
+        "example": "I want to work out at the gym."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "evidence-inference-p5-1",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Kingsway Training is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "evidence-inference-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "evidence-inference-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "evidence-inference-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-1-text",
+              "quote": "Approval of the proposal from Kingsway Training is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-2",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Kingsway Training is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "evidence-inference-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "evidence-inference-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "evidence-inference-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-2-text",
+              "quote": "The quotation from Kingsway Training is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-3",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Kingsway Training will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "evidence-inference-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "evidence-inference-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "evidence-inference-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-3-text",
+              "quote": "Kingsway Training will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-4",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Kingsway Training.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "evidence-inference-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "evidence-inference-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "evidence-inference-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Kingsway Training."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-5",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Kingsway Training for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "evidence-inference-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "evidence-inference-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "evidence-inference-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-5-text",
+              "quote": "The board asked Kingsway Training for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-6",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Kingsway Training is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "evidence-inference-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "evidence-inference-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "evidence-inference-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-6-text",
+              "quote": "The maintenance charge from Kingsway Training is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-7",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Kingsway Training have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "evidence-inference-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "evidence-inference-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "evidence-inference-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-7-text",
+              "quote": "The terms negotiated with Kingsway Training have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-8",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Kingsway Training is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "evidence-inference-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "evidence-inference-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "evidence-inference-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-8-text",
+              "quote": "The evidence from Kingsway Training is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-9",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Kingsway Training cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "evidence-inference-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "evidence-inference-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "evidence-inference-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-9-text",
+              "quote": "The inspection at Kingsway Training cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-10",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Kingsway Training is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "evidence-inference-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "evidence-inference-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "evidence-inference-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-10-text",
+              "quote": "The replacement proposed by Kingsway Training is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-11",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Kingsway Training.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "evidence-inference-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "evidence-inference-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "evidence-inference-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Kingsway Training."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p5-12",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "evidence-inference-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Kingsway Training will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "evidence-inference-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "evidence-inference-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "evidence-inference-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "evidence-inference-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p5-12-text",
+              "quote": "The review at Kingsway Training will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-p6",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-access-policy",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "evidence-inference-p6-text",
+          "title": "Access policy revision",
+          "body": "The revised access policy applies to all contractors, [[1]] of how long they have worked on site. Each supervisor is responsible for [[2]] that credentials remain valid. Temporary access may be granted [[3]] that a security officer accompanies the visitor. [[4]] Such exceptions must be recorded in the daily access log.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "evidence-inference-p6-q1-o0",
+              "text": "regardless"
+            },
+            {
+              "id": "evidence-inference-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "evidence-inference-p6-q1-o2",
+              "text": "although"
+            },
+            {
+              "id": "evidence-inference-p6-q1-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p6-q1-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Regardless of nghĩa là bất kể.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p6-text",
+              "quote": "[[1]] of how long"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "evidence-inference-p6-q2-o0",
+              "text": "ensuring"
+            },
+            {
+              "id": "evidence-inference-p6-q2-o1",
+              "text": "ensure"
+            },
+            {
+              "id": "evidence-inference-p6-q2-o2",
+              "text": "ensured"
+            },
+            {
+              "id": "evidence-inference-p6-q2-o3",
+              "text": "ensures"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p6-q2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau for dùng V-ing ensuring.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p6-text",
+              "quote": "responsible for [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "evidence-inference-p6-q3-o0",
+              "text": "provided"
+            },
+            {
+              "id": "evidence-inference-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "evidence-inference-p6-q3-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "evidence-inference-p6-q3-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "evidence-inference-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện phải có nhân viên an ninh đi cùng.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p6-text",
+              "quote": "[[3]] that a security officer accompanies"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "evidence-inference-p6-q4-o0",
+              "text": "This arrangement is an exception to the normal credential requirement."
+            },
+            {
+              "id": "evidence-inference-p6-q4-o1",
+              "text": "All visitors may enter without supervision."
+            },
+            {
+              "id": "evidence-inference-p6-q4-o2",
+              "text": "Supervisors are no longer responsible for credentials."
+            },
+            {
+              "id": "evidence-inference-p6-q4-o3",
+              "text": "Daily access records have been abolished."
+            }
+          ],
+          "correctOptionId": "evidence-inference-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Such exceptions tham chiếu trường hợp ngoại lệ vừa được giải thích.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-p6-text",
+              "quote": "Such exceptions must be recorded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-reading",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "evidence-inference-reading-text",
+          "title": "Internal recruitment memo",
+          "body": "Internal recruitment memo\nThe advertised role remains full-time, but applications from candidates seeking a four-day schedule will now be considered. The change follows feedback from several qualified applicants who could not commit to five days. The closing date has not been extended. Hiring managers should evaluate the same core responsibilities for every candidate and discuss how coverage would be maintained before recommending a flexible arrangement.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-reading-q1",
+          "prompt": "What can be inferred about the earlier recruitment approach?",
+          "options": [
+            {
+              "id": "evidence-inference-reading-q1-o0",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-reading-q1-o1",
+              "text": "The application deadline"
+            },
+            {
+              "id": "evidence-inference-reading-q1-o2",
+              "text": "How work coverage will be maintained"
+            },
+            {
+              "id": "evidence-inference-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-reading-q1-o0",
+          "skill": "inference",
+          "explanationVi": "Phản hồi cho thấy lịch 5 ngày là trở ngại với một số người phù hợp.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-reading-text",
+              "quote": "qualified applicants who could not commit to five days"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-reading-q2",
+          "prompt": "What has not changed?",
+          "options": [
+            {
+              "id": "evidence-inference-reading-q2-o0",
+              "text": "The application deadline"
+            },
+            {
+              "id": "evidence-inference-reading-q2-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-reading-q2-o2",
+              "text": "How work coverage will be maintained"
+            },
+            {
+              "id": "evidence-inference-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Chỉ thay độ linh hoạt, không thay hạn nộp.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-reading-text",
+              "quote": "closing date has not been extended"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-reading-q3",
+          "prompt": "What must be considered before approving flexibility?",
+          "options": [
+            {
+              "id": "evidence-inference-reading-q3-o0",
+              "text": "How work coverage will be maintained"
+            },
+            {
+              "id": "evidence-inference-reading-q3-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-reading-q3-o2",
+              "text": "The application deadline"
+            },
+            {
+              "id": "evidence-inference-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Cần bảo đảm công việc vẫn được bao phủ.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-reading-text",
+              "quote": "how coverage would be maintained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-multi",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "evidence-inference-multi-a",
+          "title": "Internal recruitment memo",
+          "body": "Internal recruitment memo\nThe advertised role remains full-time, but applications from candidates seeking a four-day schedule will now be considered. The change follows feedback from several qualified applicants who could not commit to five days. The closing date has not been extended. Hiring managers should evaluate the same core responsibilities for every candidate and discuss how coverage would be maintained before recommending a flexible arrangement.",
+          "kind": "email"
+        },
+        {
+          "id": "evidence-inference-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-026. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination26@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "evidence-inference-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-026\nThank you for your enquiry. We will send written confirmation to coordination26@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-026. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-multi-q1",
+          "prompt": "What can be inferred about the earlier recruitment approach?",
+          "options": [
+            {
+              "id": "evidence-inference-multi-q1-o0",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-multi-q1-o1",
+              "text": "coordination26@example.com"
+            },
+            {
+              "id": "evidence-inference-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "evidence-inference-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "evidence-inference-multi-q1-o0",
+          "skill": "inference",
+          "explanationVi": "Phản hồi cho thấy lịch 5 ngày là trở ngại với một số người phù hợp.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-multi-a",
+              "quote": "qualified applicants who could not commit to five days"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "evidence-inference-multi-q2-o0",
+              "text": "coordination26@example.com"
+            },
+            {
+              "id": "evidence-inference-multi-q2-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "evidence-inference-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "evidence-inference-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-multi-b",
+              "quote": "coordination26@example.com"
+            },
+            {
+              "sourceId": "evidence-inference-multi-c",
+              "quote": "coordination26@example.com"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "evidence-inference-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "evidence-inference-multi-q3-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-multi-q3-o2",
+              "text": "coordination26@example.com"
+            },
+            {
+              "id": "evidence-inference-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "evidence-inference-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "evidence-inference-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "evidence-inference-multi-q4-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-multi-q4-o2",
+              "text": "coordination26@example.com"
+            },
+            {
+              "id": "evidence-inference-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "evidence-inference-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "evidence-inference-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "evidence-inference-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "evidence-inference-multi-q5-o1",
+              "text": "It discouraged some qualified candidates"
+            },
+            {
+              "id": "evidence-inference-multi-q5-o2",
+              "text": "coordination26@example.com"
+            },
+            {
+              "id": "evidence-inference-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "evidence-inference-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-dialogue",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/evidence-inference-dialogue.mp3",
+        "transcript": "Speaker 1: The first two training sessions filled up in a day. The third still has several vacancies.\nSpeaker 2: Is the third one at the same time?\nSpeaker 1: No, it starts at seven in the evening, whereas the others are during working hours.\nSpeaker 2: Before we assume there is less interest in the topic, let's ask whether the time is the problem.",
+        "translationVi": "Hai buổi trước trong giờ làm; buổi ba buổi tối. Đây là giả thuyết về lịch, không kết luận chủ đề kém hấp dẫn. Cần thu thập ý kiến trước khi suy đoán.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The first two training sessions filled up in a day. The third still has several vacancies."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Is the third one at the same time?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "No, it starts at seven in the evening, whereas the others are during working hours."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Before we assume there is less interest in the topic, let's ask whether the time is the problem."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "evidence-inference-dialogue-q1",
+          "prompt": "What differs about the third session?",
+          "options": [
+            {
+              "id": "evidence-inference-dialogue-q1-o0",
+              "text": "It is held outside normal working hours"
+            },
+            {
+              "id": "evidence-inference-dialogue-q1-o1",
+              "text": "The timing may discourage attendance"
+            },
+            {
+              "id": "evidence-inference-dialogue-q1-o2",
+              "text": "Ask potential attendees about the time"
+            },
+            {
+              "id": "evidence-inference-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Hai buổi trước trong giờ làm; buổi ba buổi tối.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "seven in the evening"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-dialogue-q2",
+          "prompt": "What explanation does the second speaker consider?",
+          "options": [
+            {
+              "id": "evidence-inference-dialogue-q2-o0",
+              "text": "The timing may discourage attendance"
+            },
+            {
+              "id": "evidence-inference-dialogue-q2-o1",
+              "text": "It is held outside normal working hours"
+            },
+            {
+              "id": "evidence-inference-dialogue-q2-o2",
+              "text": "Ask potential attendees about the time"
+            },
+            {
+              "id": "evidence-inference-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là giả thuyết về lịch, không kết luận chủ đề kém hấp dẫn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "whether the time is the problem"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-dialogue-q3",
+          "prompt": "What is proposed before drawing a conclusion?",
+          "options": [
+            {
+              "id": "evidence-inference-dialogue-q3-o0",
+              "text": "Ask potential attendees about the time"
+            },
+            {
+              "id": "evidence-inference-dialogue-q3-o1",
+              "text": "It is held outside normal working hours"
+            },
+            {
+              "id": "evidence-inference-dialogue-q3-o2",
+              "text": "The timing may discourage attendance"
+            },
+            {
+              "id": "evidence-inference-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Cần thu thập ý kiến trước khi suy đoán.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "let's ask"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-response1",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/evidence-inference-response1.mp3",
+        "transcript": "Why do you think the evening session has fewer bookings? A. Yes, I booked it yesterday. B. It's on the second page of the invoice. C. We should ask people whether the time is convenient.",
+        "translationVi": "Hai buổi trước trong giờ làm; buổi ba buổi tối.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why do you think the evening session has fewer bookings? A. Yes, I booked it yesterday. B. It's on the second page of the invoice. C. We should ask people whether the time is convenient."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "evidence-inference-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "evidence-inference-response1-o1",
+              "text": "Yes, I booked it yesterday."
+            },
+            {
+              "id": "evidence-inference-response1-o2",
+              "text": "It's on the second page of the invoice."
+            },
+            {
+              "id": "evidence-inference-response1-o0",
+              "text": "We should ask people whether the time is convenient."
+            }
+          ],
+          "correctOptionId": "evidence-inference-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Người đáp chưa kết luận nguyên nhân mà đề nghị kiểm tra giả thuyết về giờ học.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "We should ask people whether the time is convenient."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-response2",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Suy luận có bằng chứng · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/evidence-inference-response2.mp3",
+        "transcript": "Can applicants request a four-day schedule? A. I usually drive to work. B. The updated advertisement allows that. C. The application was four pages long.",
+        "translationVi": "Đây là giả thuyết về lịch, không kết luận chủ đề kém hấp dẫn.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can applicants request a four-day schedule? A. I usually drive to work. B. The updated advertisement allows that. C. The application was four pages long."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "evidence-inference-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "evidence-inference-response2-o2",
+              "text": "I usually drive to work."
+            },
+            {
+              "id": "evidence-inference-response2-o0",
+              "text": "The updated advertisement allows that."
+            },
+            {
+              "id": "evidence-inference-response2-o1",
+              "text": "The application was four pages long."
+            }
+          ],
+          "correctOptionId": "evidence-inference-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "That tham chiếu yêu cầu lịch bốn ngày, không phải số trang hồ sơ.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The updated advertisement allows that."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-talk",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Suy luận có bằng chứng · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/evidence-inference-talk.mp3",
+        "transcript": "Attention course coordinators at Kingsway Training. Evening attendance is lower than daytime attendance. The topic will remain unchanged during the review. Please ask registered participants which times are practical. You should do this before opening next month's registration. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The topic will remain unchanged during the review. Yêu cầu: ask registered participants which times are practical. Thời điểm: before opening next month's registration.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention course coordinators at Kingsway Training. Evening attendance is lower than daytime attendance. The topic will remain unchanged during the review. Please ask registered participants which times are practical. You should do this before opening next month's registration. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "evidence-inference-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "evidence-inference-talk-q1-o0",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-talk-q1-o1",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-talk-q1-o2",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "course coordinators"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "evidence-inference-talk-q2-o0",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-talk-q2-o1",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-talk-q2-o2",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The topic will remain unchanged during the review"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "evidence-inference-talk-q3-o0",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-talk-q3-o1",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-talk-q3-o2",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “ask registered participants which times are practical”; mốc thực hiện: before opening next month's registration.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "ask registered participants which times are practical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-inference-checkpoint-reading",
+      "unitId": "evidence-inference",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "evidence-inference-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Suy luận có bằng chứng · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "evidence-inference-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention course coordinators at Kingsway Training. Evening attendance is lower than daytime attendance. The topic will remain unchanged during the review. Please ask registered participants which times are practical. You should do this before opening next month's registration. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "evidence-inference-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "evidence-inference-checkpoint-q1-o0",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q1-o1",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q1-o2",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-checkpoint-text",
+              "quote": "course coordinators"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "evidence-inference-checkpoint-q2-o0",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q2-o1",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q2-o2",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-checkpoint-text",
+              "quote": "The topic will remain unchanged during the review"
+            }
+          ]
+        },
+        {
+          "id": "evidence-inference-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "evidence-inference-checkpoint-q3-o0",
+              "text": "ask registered participants which times are practical"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q3-o1",
+              "text": "course coordinators"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q3-o2",
+              "text": "The topic will remain unchanged during the review"
+            },
+            {
+              "id": "evidence-inference-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "evidence-inference-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “ask registered participants which times are practical”; mốc thực hiện: before opening next month's registration.",
+          "evidence": [
+            {
+              "sourceId": "evidence-inference-checkpoint-text",
+              "quote": "ask registered participants which times are practical"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1765 @@
+{
+  "unit": {
+    "id": "precision-application",
+    "stageId": "precision",
+    "status": "ready",
+    "title": "Vận dụng nâng cao tổng hợp",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: vận dụng nâng cao tổng hợp.",
+    "order": 35,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Vận dụng nâng cao tổng hợp.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "relative-review",
+      "conditionals-review",
+      "passive-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "applicant",
+        "meaningVi": "người ứng tuyển",
+        "example": "Each applicant should submit a CV."
+      },
+      {
+        "term": "vacancy",
+        "meaningVi": "vị trí đang tuyển",
+        "example": "The vacancy is in customer support."
+      },
+      {
+        "term": "qualification",
+        "meaningVi": "bằng cấp, năng lực chuyên môn",
+        "example": "Relevant qualifications are useful."
+      },
+      {
+        "term": "shortlist",
+        "meaningVi": "danh sách ứng viên được chọn",
+        "example": "Five applicants are on the shortlist."
+      },
+      {
+        "term": "reference",
+        "meaningVi": "người hoặc thư giới thiệu",
+        "example": "The employer requested two references."
+      },
+      {
+        "term": "orientation",
+        "meaningVi": "buổi hướng dẫn ban đầu",
+        "example": "New staff attend orientation on Monday."
+      },
+      {
+        "term": "coverage",
+        "meaningVi": "việc bố trí người đảm nhiệm công việc",
+        "example": "The team must maintain service coverage."
+      },
+      {
+        "term": "assessment",
+        "meaningVi": "sự đánh giá",
+        "example": "The assessment includes a practical task."
+      },
+      {
+        "term": "eligible",
+        "meaningVi": "đủ điều kiện",
+        "example": "Part-time staff are eligible to apply."
+      },
+      {
+        "term": "proficiency",
+        "meaningVi": "mức thành thạo",
+        "example": "The role requires proficiency in written English."
+      },
+      {
+        "term": "warm up",
+        "meaningVi": "khởi động",
+        "example": "I want to warm up before a run."
+      },
+      {
+        "term": "cool down",
+        "meaningVi": "thả lỏng sau tập",
+        "example": "I want to cool down after exercise."
+      },
+      {
+        "term": "jog",
+        "meaningVi": "chạy chậm",
+        "example": "I want to jog around the park."
+      },
+      {
+        "term": "jump",
+        "meaningVi": "nhảy",
+        "example": "I want to jump over a low hurdle."
+      },
+      {
+        "term": "throw",
+        "meaningVi": "ném",
+        "example": "I want to throw the ball to a teammate."
+      },
+      {
+        "term": "catch",
+        "meaningVi": "bắt lấy",
+        "example": "I want to catch the ball with both hands."
+      },
+      {
+        "term": "kick",
+        "meaningVi": "đá",
+        "example": "I want to kick the ball towards the goal."
+      },
+      {
+        "term": "raise",
+        "meaningVi": "nâng",
+        "example": "I want to raise weights at the gym."
+      },
+      {
+        "term": "keep my balance",
+        "meaningVi": "giữ thăng bằng",
+        "example": "I want to keep my balance on one leg."
+      },
+      {
+        "term": "work out",
+        "meaningVi": "tập thể dục",
+        "example": "I want to work out at the gym."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "precision-application-p5-1",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The commitment made by Acorn Research must be stated _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-1-o0",
+              "text": "unambiguously"
+            },
+            {
+              "id": "precision-application-p5-1-o1",
+              "text": "unambiguous"
+            },
+            {
+              "id": "precision-application-p5-1-o2",
+              "text": "ambiguity"
+            },
+            {
+              "id": "precision-application-p5-1-o3",
+              "text": "ambiguousness"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ: nêu một cách không mơ hồ.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-1-text",
+              "quote": "The commitment made by Acorn Research must be stated _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-2",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The figures from Acorn Research should be interpreted with _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-2-o0",
+              "text": "caution"
+            },
+            {
+              "id": "precision-application-p5-2-o1",
+              "text": "cautious"
+            },
+            {
+              "id": "precision-application-p5-2-o2",
+              "text": "cautiously"
+            },
+            {
+              "id": "precision-application-p5-2-o3",
+              "text": "cautioned"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "With caution là cụm danh từ, nghĩa là thận trọng.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-2-text",
+              "quote": "The figures from Acorn Research should be interpreted with _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-3",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Acorn Research takes _____ over the earlier quotation.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-3-o0",
+              "text": "precedence"
+            },
+            {
+              "id": "precision-application-p5-3-o1",
+              "text": "precede"
+            },
+            {
+              "id": "precision-application-p5-3-o2",
+              "text": "preceding"
+            },
+            {
+              "id": "precision-application-p5-3-o3",
+              "text": "precedently"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-3-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Take precedence over nghĩa là được ưu tiên áp dụng hơn.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-3-text",
+              "quote": "The agreement with Acorn Research takes _____ over the earlier quotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-4",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Acorn Research accepts the amendment _____ that the total cost remains unchanged.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-4-o0",
+              "text": "provided"
+            },
+            {
+              "id": "precision-application-p5-4-o1",
+              "text": "despite"
+            },
+            {
+              "id": "precision-application-p5-4-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "precision-application-p5-4-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện cho việc chấp nhận.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-4-text",
+              "quote": "Acorn Research accepts the amendment _____ that the total cost remains unchanged."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-5",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The discrepancy identified by Acorn Research warrants further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-5-o0",
+              "text": "investigation"
+            },
+            {
+              "id": "precision-application-p5-5-o1",
+              "text": "investigate"
+            },
+            {
+              "id": "precision-application-p5-5-o2",
+              "text": "investigative"
+            },
+            {
+              "id": "precision-application-p5-5-o3",
+              "text": "investigated"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau warrants further cần danh từ investigation.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-5-text",
+              "quote": "The discrepancy identified by Acorn Research warrants further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-6",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The interpretation proposed by Acorn Research is not _____ supported by the data.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-6-o0",
+              "text": "necessarily"
+            },
+            {
+              "id": "precision-application-p5-6-o1",
+              "text": "necessary"
+            },
+            {
+              "id": "precision-application-p5-6-o2",
+              "text": "necessity"
+            },
+            {
+              "id": "precision-application-p5-6-o3",
+              "text": "necessitate"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Not necessarily nghĩa là không nhất thiết; cần trạng từ.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-6-text",
+              "quote": "The interpretation proposed by Acorn Research is not _____ supported by the data."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-7",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The two clauses in the contract from Acorn Research are mutually _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-7-o0",
+              "text": "inconsistent"
+            },
+            {
+              "id": "precision-application-p5-7-o1",
+              "text": "inconsistency"
+            },
+            {
+              "id": "precision-application-p5-7-o2",
+              "text": "inconsistently"
+            },
+            {
+              "id": "precision-application-p5-7-o3",
+              "text": "consist"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau are cần tính từ; mutually inconsistent là mâu thuẫn nhau.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-7-text",
+              "quote": "The two clauses in the contract from Acorn Research are mutually _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-8",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Payment to Acorn Research is _____ upon receipt of the certificate.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-8-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "precision-application-p5-8-o1",
+              "text": "condition"
+            },
+            {
+              "id": "precision-application-p5-8-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "precision-application-p5-8-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon diễn tả phụ thuộc việc nhận chứng nhận.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-8-text",
+              "quote": "Payment to Acorn Research is _____ upon receipt of the certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-9",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The assessment by Acorn Research distinguishes initial expenditure _____ recurring costs.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-9-o0",
+              "text": "from"
+            },
+            {
+              "id": "precision-application-p5-9-o1",
+              "text": "with"
+            },
+            {
+              "id": "precision-application-p5-9-o2",
+              "text": "to"
+            },
+            {
+              "id": "precision-application-p5-9-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-9-o0",
+          "skill": "prepositions",
+          "explanationVi": "Distinguish A from B nghĩa là phân biệt hai khoản.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-9-text",
+              "quote": "The assessment by Acorn Research distinguishes initial expenditure _____ recurring costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-10",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The panel advised Acorn Research to refrain _____ making a permanent commitment.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-10-o0",
+              "text": "from"
+            },
+            {
+              "id": "precision-application-p5-10-o1",
+              "text": "to"
+            },
+            {
+              "id": "precision-application-p5-10-o2",
+              "text": "at"
+            },
+            {
+              "id": "precision-application-p5-10-o3",
+              "text": "with"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-10-o0",
+          "skill": "prepositions",
+          "explanationVi": "Refrain from + V-ing nghĩa là tránh thực hiện hành động.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-10-text",
+              "quote": "The panel advised Acorn Research to refrain _____ making a permanent commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-11",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The schedule issued by Acorn Research remains unchanged, _____ the revised inspection order.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-11-o0",
+              "text": "notwithstanding"
+            },
+            {
+              "id": "precision-application-p5-11-o1",
+              "text": "although"
+            },
+            {
+              "id": "precision-application-p5-11-o2",
+              "text": "because"
+            },
+            {
+              "id": "precision-application-p5-11-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-11-o0",
+          "skill": "cohesion",
+          "explanationVi": "Notwithstanding nhận cụm danh từ, nghĩa là mặc dù.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-11-text",
+              "quote": "The schedule issued by Acorn Research remains unchanged, _____ the revised inspection order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p5-12",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "precision-application-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The report from Acorn Research describes the findings as promising rather than _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "precision-application-p5-12-o0",
+              "text": "definitive"
+            },
+            {
+              "id": "precision-application-p5-12-o1",
+              "text": "definitively"
+            },
+            {
+              "id": "precision-application-p5-12-o2",
+              "text": "definition"
+            },
+            {
+              "id": "precision-application-p5-12-o3",
+              "text": "define"
+            }
+          ],
+          "correctOptionId": "precision-application-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Promising và definitive là hai tính từ song song; kết quả tích cực chưa phải kết luận cuối.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p5-12-text",
+              "quote": "The report from Acorn Research describes the findings as promising rather than _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "precision-application-p6",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-contract-wording",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "precision-application-p6-text",
+          "title": "Contract wording review",
+          "body": "The service schedule describes the response time as a target, [[1]] the main agreement calls it a guarantee. That discrepancy must be resolved before signature. The two descriptions imply different levels of [[2]] and are not interchangeable. Reviewers should request [[3]] rather than assume that the more favourable term automatically prevails. [[4]] This will allow both teams to plan on the same basis.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "precision-application-p6-q1-o0",
+              "text": "whereas"
+            },
+            {
+              "id": "precision-application-p6-q1-o1",
+              "text": "despite"
+            },
+            {
+              "id": "precision-application-p6-q1-o2",
+              "text": "because of"
+            },
+            {
+              "id": "precision-application-p6-q1-o3",
+              "text": "regardless"
+            }
+          ],
+          "correctOptionId": "precision-application-p6-q1-o0",
+          "skill": "cohesion",
+          "explanationVi": "Whereas nối hai mệnh đề tương phản về cách mô tả cam kết.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p6-text",
+              "quote": "main agreement calls it a guarantee"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "precision-application-p6-q2-o0",
+              "text": "commitment"
+            },
+            {
+              "id": "precision-application-p6-q2-o1",
+              "text": "commit"
+            },
+            {
+              "id": "precision-application-p6-q2-o2",
+              "text": "committed"
+            },
+            {
+              "id": "precision-application-p6-q2-o3",
+              "text": "committingly"
+            }
+          ],
+          "correctOptionId": "precision-application-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau levels of cần danh từ commitment.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p6-text",
+              "quote": "levels of [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "precision-application-p6-q3-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "precision-application-p6-q3-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "precision-application-p6-q3-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "precision-application-p6-q3-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "precision-application-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Request nhận danh từ clarification trong nghĩa yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p6-text",
+              "quote": "request [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "precision-application-p6-q4-o0",
+              "text": "The final documents should use one consistent description of the obligation."
+            },
+            {
+              "id": "precision-application-p6-q4-o1",
+              "text": "Each team should rely on a different interpretation."
+            },
+            {
+              "id": "precision-application-p6-q4-o2",
+              "text": "The supplier has already refused to provide any service."
+            },
+            {
+              "id": "precision-application-p6-q4-o3",
+              "text": "The target should be removed from every internal record immediately."
+            }
+          ],
+          "correctOptionId": "precision-application-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Cách mô tả thống nhất giúp hai đội có chung cơ sở lập kế hoạch.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-p6-text",
+              "quote": "on the same basis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-reading",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "precision-application-reading-text",
+          "title": "Decision record",
+          "body": "Decision record\nThe panel recommends extending the pilot, not adopting the service permanently. Although response times improved, the sample did not include peak-season demand. A further six-week trial should therefore include the two busiest branches. Procurement may negotiate provisional terms, but no long-term commitment should be signed until the additional data have been reviewed. The recommendation concerns the strength of the evidence rather than dissatisfaction with the supplier.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-reading-q1",
+          "prompt": "What does the panel recommend?",
+          "options": [
+            {
+              "id": "precision-application-reading-q1-o0",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-reading-q1-o1",
+              "text": "Peak-demand conditions were not represented"
+            },
+            {
+              "id": "precision-application-reading-q1-o2",
+              "text": "Negotiate provisional terms"
+            },
+            {
+              "id": "precision-application-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Chưa đề xuất áp dụng lâu dài.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-reading-text",
+              "quote": "extending the pilot"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-reading-q2",
+          "prompt": "Why is more testing needed?",
+          "options": [
+            {
+              "id": "precision-application-reading-q2-o0",
+              "text": "Peak-demand conditions were not represented"
+            },
+            {
+              "id": "precision-application-reading-q2-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-reading-q2-o2",
+              "text": "Negotiate provisional terms"
+            },
+            {
+              "id": "precision-application-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-reading-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Mẫu thử chưa bao gồm giai đoạn cao điểm.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-reading-text",
+              "quote": "did not include peak-season demand"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-reading-q3",
+          "prompt": "What may procurement do now?",
+          "options": [
+            {
+              "id": "precision-application-reading-q3-o0",
+              "text": "Negotiate provisional terms"
+            },
+            {
+              "id": "precision-application-reading-q3-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-reading-q3-o2",
+              "text": "Peak-demand conditions were not represented"
+            },
+            {
+              "id": "precision-application-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Được thương lượng tạm thời, chưa ký cam kết dài hạn.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-reading-text",
+              "quote": "negotiate provisional terms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-multi",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "precision-application-multi-a",
+          "title": "Decision record",
+          "body": "Decision record\nThe panel recommends extending the pilot, not adopting the service permanently. Although response times improved, the sample did not include peak-season demand. A further six-week trial should therefore include the two busiest branches. Procurement may negotiate provisional terms, but no long-term commitment should be signed until the additional data have been reviewed. The recommendation concerns the strength of the evidence rather than dissatisfaction with the supplier.",
+          "kind": "email"
+        },
+        {
+          "id": "precision-application-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-036. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination36@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "precision-application-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-036\nThank you for your enquiry. We will send written confirmation to coordination36@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-036. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-multi-q1",
+          "prompt": "What does the panel recommend?",
+          "options": [
+            {
+              "id": "precision-application-multi-q1-o0",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-multi-q1-o1",
+              "text": "coordination36@example.com"
+            },
+            {
+              "id": "precision-application-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "precision-application-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "precision-application-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Chưa đề xuất áp dụng lâu dài.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-multi-a",
+              "quote": "extending the pilot"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "precision-application-multi-q2-o0",
+              "text": "coordination36@example.com"
+            },
+            {
+              "id": "precision-application-multi-q2-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "precision-application-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "precision-application-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-multi-b",
+              "quote": "coordination36@example.com"
+            },
+            {
+              "sourceId": "precision-application-multi-c",
+              "quote": "coordination36@example.com"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "precision-application-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "precision-application-multi-q3-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-multi-q3-o2",
+              "text": "coordination36@example.com"
+            },
+            {
+              "id": "precision-application-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "precision-application-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "precision-application-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "precision-application-multi-q4-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-multi-q4-o2",
+              "text": "coordination36@example.com"
+            },
+            {
+              "id": "precision-application-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "precision-application-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "precision-application-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "precision-application-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "precision-application-multi-q5-o1",
+              "text": "A longer trial before a permanent decision"
+            },
+            {
+              "id": "precision-application-multi-q5-o2",
+              "text": "coordination36@example.com"
+            },
+            {
+              "id": "precision-application-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "precision-application-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-dialogue",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/precision-application-dialogue.mp3",
+        "transcript": "Speaker 1: The trial results look strong. Shall we announce the rollout at Friday's briefing?\nSpeaker 2: I would hold off. We tested only the smaller branches, and the regional director asked for data from a busy location.\nSpeaker 1: So we can report the results without confirming a rollout date?\nSpeaker 2: Exactly. Explain the next test and make clear that the current findings are encouraging, not conclusive.",
+        "translationVi": "Dữ liệu còn thiếu loại chi nhánh quan trọng. Có thể báo kết quả và bước tiếp theo, chưa chốt triển khai. Cần phân biệt dấu hiệu tích cực với kết luận chắc chắn.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The trial results look strong. Shall we announce the rollout at Friday's briefing?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "I would hold off. We tested only the smaller branches, and the regional director asked for data from a busy location."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "So we can report the results without confirming a rollout date?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Exactly. Explain the next test and make clear that the current findings are encouraging, not conclusive."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "precision-application-dialogue-q1",
+          "prompt": "Why is an announcement of rollout premature?",
+          "options": [
+            {
+              "id": "precision-application-dialogue-q1-o0",
+              "text": "The trial did not cover a busy location"
+            },
+            {
+              "id": "precision-application-dialogue-q1-o1",
+              "text": "Results and plans for further testing"
+            },
+            {
+              "id": "precision-application-dialogue-q1-o2",
+              "text": "Promising but not final"
+            },
+            {
+              "id": "precision-application-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-dialogue-q1-o0",
+          "skill": "purpose",
+          "explanationVi": "Dữ liệu còn thiếu loại chi nhánh quan trọng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "only the smaller branches"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-dialogue-q2",
+          "prompt": "What can be shared at the briefing?",
+          "options": [
+            {
+              "id": "precision-application-dialogue-q2-o0",
+              "text": "Results and plans for further testing"
+            },
+            {
+              "id": "precision-application-dialogue-q2-o1",
+              "text": "The trial did not cover a busy location"
+            },
+            {
+              "id": "precision-application-dialogue-q2-o2",
+              "text": "Promising but not final"
+            },
+            {
+              "id": "precision-application-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Có thể báo kết quả và bước tiếp theo, chưa chốt triển khai.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "report the results without confirming a rollout date"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-dialogue-q3",
+          "prompt": "How should the findings be described?",
+          "options": [
+            {
+              "id": "precision-application-dialogue-q3-o0",
+              "text": "Promising but not final"
+            },
+            {
+              "id": "precision-application-dialogue-q3-o1",
+              "text": "The trial did not cover a busy location"
+            },
+            {
+              "id": "precision-application-dialogue-q3-o2",
+              "text": "Results and plans for further testing"
+            },
+            {
+              "id": "precision-application-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Cần phân biệt dấu hiệu tích cực với kết luận chắc chắn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "encouraging, not conclusive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-response1",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/precision-application-response1.mp3",
+        "transcript": "Shall we announce a permanent rollout on Friday? A. The announcement was very clear. B. The busy branches haven't been included in the trial yet. C. Friday's weather should be fine.",
+        "translationVi": "Dữ liệu còn thiếu loại chi nhánh quan trọng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Shall we announce a permanent rollout on Friday? A. The announcement was very clear. B. The busy branches haven't been included in the trial yet. C. Friday's weather should be fine."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "precision-application-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "precision-application-response1-o2",
+              "text": "The announcement was very clear."
+            },
+            {
+              "id": "precision-application-response1-o0",
+              "text": "The busy branches haven't been included in the trial yet."
+            },
+            {
+              "id": "precision-application-response1-o1",
+              "text": "Friday's weather should be fine."
+            }
+          ],
+          "correctOptionId": "precision-application-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Dữ liệu còn thiếu là lý do gián tiếp để chưa công bố triển khai lâu dài.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The busy branches haven't been included in the trial yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-response2",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Vận dụng nâng cao tổng hợp · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/precision-application-response2.mp3",
+        "transcript": "Are the current findings conclusive? A. They're encouraging, but we need a broader sample. B. The sample box is on the desk. C. The meeting concluded at five.",
+        "translationVi": "Có thể báo kết quả và bước tiếp theo, chưa chốt triển khai.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Are the current findings conclusive? A. They're encouraging, but we need a broader sample. B. The sample box is on the desk. C. The meeting concluded at five."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "precision-application-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "precision-application-response2-o0",
+              "text": "They're encouraging, but we need a broader sample."
+            },
+            {
+              "id": "precision-application-response2-o1",
+              "text": "The sample box is on the desk."
+            },
+            {
+              "id": "precision-application-response2-o2",
+              "text": "The meeting concluded at five."
+            }
+          ],
+          "correctOptionId": "precision-application-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "But nhấn mạnh kết quả tích cực chưa đủ để kết luận chắc chắn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "They're encouraging, but we need a broader sample."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-talk",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Vận dụng nâng cao tổng hợp · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/precision-application-talk.mp3",
+        "transcript": "Attention pilot-project sponsors at Acorn Research. The initial sample excluded the busiest branches. A further trial will include peak-demand locations. Please report the current findings without promising permanent adoption. You should do this at the next project briefing. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: A further trial will include peak-demand locations. Yêu cầu: report the current findings without promising permanent adoption. Thời điểm: at the next project briefing.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention pilot-project sponsors at Acorn Research. The initial sample excluded the busiest branches. A further trial will include peak-demand locations. Please report the current findings without promising permanent adoption. You should do this at the next project briefing. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "precision-application-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "precision-application-talk-q1-o0",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-talk-q1-o1",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-talk-q1-o2",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "pilot-project sponsors"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "precision-application-talk-q2-o0",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-talk-q2-o1",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-talk-q2-o2",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "A further trial will include peak-demand locations"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "precision-application-talk-q3-o0",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-talk-q3-o1",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-talk-q3-o2",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “report the current findings without promising permanent adoption”; mốc thực hiện: at the next project briefing.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "report the current findings without promising permanent adoption"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precision-application-checkpoint-reading",
+      "unitId": "precision-application",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "precision-application-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Vận dụng nâng cao tổng hợp · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "precision-application-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention pilot-project sponsors at Acorn Research. The initial sample excluded the busiest branches. A further trial will include peak-demand locations. Please report the current findings without promising permanent adoption. You should do this at the next project briefing. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "precision-application-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "precision-application-checkpoint-q1-o0",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-checkpoint-q1-o1",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-checkpoint-q1-o2",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-checkpoint-text",
+              "quote": "pilot-project sponsors"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "precision-application-checkpoint-q2-o0",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-checkpoint-q2-o1",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-checkpoint-q2-o2",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-checkpoint-text",
+              "quote": "A further trial will include peak-demand locations"
+            }
+          ]
+        },
+        {
+          "id": "precision-application-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "precision-application-checkpoint-q3-o0",
+              "text": "report the current findings without promising permanent adoption"
+            },
+            {
+              "id": "precision-application-checkpoint-q3-o1",
+              "text": "pilot-project sponsors"
+            },
+            {
+              "id": "precision-application-checkpoint-q3-o2",
+              "text": "A further trial will include peak-demand locations"
+            },
+            {
+              "id": "precision-application-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "precision-application-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “report the current findings without promising permanent adoption”; mốc thực hiện: at the next project briefing.",
+          "evidence": [
+            {
+              "sourceId": "precision-application-checkpoint-text",
+              "quote": "report the current findings without promising permanent adoption"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

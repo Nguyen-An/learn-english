@@ -1,0 +1,1770 @@
+{
+  "unit": {
+    "id": "recruitment-training",
+    "stageId": "developing",
+    "status": "ready",
+    "title": "Tuyển dụng và đào tạo",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: tuyển dụng và đào tạo.",
+    "order": 19,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Tuyển dụng và đào tạo.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "to-infinitive",
+      "gerund-patterns",
+      "relative-who"
+    ],
+    "vocabulary": [
+      {
+        "term": "applicant",
+        "meaningVi": "người ứng tuyển",
+        "example": "Each applicant should submit a CV."
+      },
+      {
+        "term": "vacancy",
+        "meaningVi": "vị trí đang tuyển",
+        "example": "The vacancy is in customer support."
+      },
+      {
+        "term": "qualification",
+        "meaningVi": "bằng cấp, năng lực chuyên môn",
+        "example": "Relevant qualifications are useful."
+      },
+      {
+        "term": "shortlist",
+        "meaningVi": "danh sách ứng viên được chọn",
+        "example": "Five applicants are on the shortlist."
+      },
+      {
+        "term": "reference",
+        "meaningVi": "người hoặc thư giới thiệu",
+        "example": "The employer requested two references."
+      },
+      {
+        "term": "orientation",
+        "meaningVi": "buổi hướng dẫn ban đầu",
+        "example": "New staff attend orientation on Monday."
+      },
+      {
+        "term": "coverage",
+        "meaningVi": "việc bố trí người đảm nhiệm công việc",
+        "example": "The team must maintain service coverage."
+      },
+      {
+        "term": "assessment",
+        "meaningVi": "sự đánh giá",
+        "example": "The assessment includes a practical task."
+      },
+      {
+        "term": "eligible",
+        "meaningVi": "đủ điều kiện",
+        "example": "Part-time staff are eligible to apply."
+      },
+      {
+        "term": "proficiency",
+        "meaningVi": "mức thành thạo",
+        "example": "The role requires proficiency in written English."
+      },
+      {
+        "term": "warm up",
+        "meaningVi": "khởi động",
+        "example": "I want to warm up before a run."
+      },
+      {
+        "term": "cool down",
+        "meaningVi": "thả lỏng sau tập",
+        "example": "I want to cool down after exercise."
+      },
+      {
+        "term": "jog",
+        "meaningVi": "chạy chậm",
+        "example": "I want to jog around the park."
+      },
+      {
+        "term": "jump",
+        "meaningVi": "nhảy",
+        "example": "I want to jump over a low hurdle."
+      },
+      {
+        "term": "throw",
+        "meaningVi": "ném",
+        "example": "I want to throw the ball to a teammate."
+      },
+      {
+        "term": "catch",
+        "meaningVi": "bắt lấy",
+        "example": "I want to catch the ball with both hands."
+      },
+      {
+        "term": "kick",
+        "meaningVi": "đá",
+        "example": "I want to kick the ball towards the goal."
+      },
+      {
+        "term": "raise",
+        "meaningVi": "nâng",
+        "example": "I want to raise weights at the gym."
+      },
+      {
+        "term": "keep my balance",
+        "meaningVi": "giữ thăng bằng",
+        "example": "I want to keep my balance on one leg."
+      },
+      {
+        "term": "work out",
+        "meaningVi": "tập thể dục",
+        "example": "I want to work out at the gym."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "recruitment-training-p5-1",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The proposal from Crescent Recruitment requires further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-1-o0",
+              "text": "consideration"
+            },
+            {
+              "id": "recruitment-training-p5-1-o1",
+              "text": "consider"
+            },
+            {
+              "id": "recruitment-training-p5-1-o2",
+              "text": "considerate"
+            },
+            {
+              "id": "recruitment-training-p5-1-o3",
+              "text": "considerably"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau requires further cần danh từ consideration.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-1-text",
+              "quote": "The proposal from Crescent Recruitment requires further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-2",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The visitors _____ registered at Crescent Recruitment will receive an email.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-2-o0",
+              "text": "who"
+            },
+            {
+              "id": "recruitment-training-p5-2-o1",
+              "text": "which"
+            },
+            {
+              "id": "recruitment-training-p5-2-o2",
+              "text": "where"
+            },
+            {
+              "id": "recruitment-training-p5-2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who chỉ người và làm chủ ngữ của mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-2-text",
+              "quote": "The visitors _____ registered at Crescent Recruitment will receive an email."
+            }
+          ],
+          "grammarLessonId": "relative-who"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-3",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The order from Crescent Recruitment _____ yesterday.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-3-o0",
+              "text": "was dispatched"
+            },
+            {
+              "id": "recruitment-training-p5-3-o1",
+              "text": "dispatches"
+            },
+            {
+              "id": "recruitment-training-p5-3-o2",
+              "text": "is dispatch"
+            },
+            {
+              "id": "recruitment-training-p5-3-o3",
+              "text": "were dispatched"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Order số ít, thời gian yesterday: was dispatched.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-3-text",
+              "quote": "The order from Crescent Recruitment _____ yesterday."
+            }
+          ],
+          "grammarLessonId": "passive-past"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-4",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Crescent Recruitment will confirm the booking if payment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-4-o0",
+              "text": "is received"
+            },
+            {
+              "id": "recruitment-training-p5-4-o1",
+              "text": "will receive"
+            },
+            {
+              "id": "recruitment-training-p5-4-o2",
+              "text": "receive"
+            },
+            {
+              "id": "recruitment-training-p5-4-o3",
+              "text": "receiving"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề if dùng hiện tại; payment nhận hành động nên dùng bị động.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-4-text",
+              "quote": "Crescent Recruitment will confirm the booking if payment _____."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-5",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The coordinator at Crescent Recruitment apologised for _____ the wrong file.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-5-o0",
+              "text": "sending"
+            },
+            {
+              "id": "recruitment-training-p5-5-o1",
+              "text": "to send"
+            },
+            {
+              "id": "recruitment-training-p5-5-o2",
+              "text": "sent"
+            },
+            {
+              "id": "recruitment-training-p5-5-o3",
+              "text": "sends"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau giới từ for dùng V-ing.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-5-text",
+              "quote": "The coordinator at Crescent Recruitment apologised for _____ the wrong file."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-6",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The room at Crescent Recruitment is not large _____ for fifty people.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-6-o0",
+              "text": "enough"
+            },
+            {
+              "id": "recruitment-training-p5-6-o1",
+              "text": "too"
+            },
+            {
+              "id": "recruitment-training-p5-6-o2",
+              "text": "many"
+            },
+            {
+              "id": "recruitment-training-p5-6-o3",
+              "text": "very of"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Enough đứng sau tính từ large.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-6-text",
+              "quote": "The room at Crescent Recruitment is not large _____ for fifty people."
+            }
+          ],
+          "grammarLessonId": "too-enough"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-7",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "_____ the fee at Crescent Recruitment is higher, the service includes delivery.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-7-o0",
+              "text": "Although"
+            },
+            {
+              "id": "recruitment-training-p5-7-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "recruitment-training-p5-7-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "recruitment-training-p5-7-o3",
+              "text": "In spite"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-7-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ; despite nhận cụm danh từ.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-7-text",
+              "quote": "_____ the fee at Crescent Recruitment is higher, the service includes delivery."
+            }
+          ],
+          "grammarLessonId": "although"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-8",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The delivery to Crescent Recruitment arrived _____ than expected.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-8-o0",
+              "text": "earlier"
+            },
+            {
+              "id": "recruitment-training-p5-8-o1",
+              "text": "earliest"
+            },
+            {
+              "id": "recruitment-training-p5-8-o2",
+              "text": "early than"
+            },
+            {
+              "id": "recruitment-training-p5-8-o3",
+              "text": "more earlier"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần dạng so sánh hơn earlier trước than.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-8-text",
+              "quote": "The delivery to Crescent Recruitment arrived _____ than expected."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-9",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The reports for Crescent Recruitment must _____ before publication.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-9-o0",
+              "text": "be reviewed"
+            },
+            {
+              "id": "recruitment-training-p5-9-o1",
+              "text": "reviewed"
+            },
+            {
+              "id": "recruitment-training-p5-9-o2",
+              "text": "reviewing"
+            },
+            {
+              "id": "recruitment-training-p5-9-o3",
+              "text": "be review"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Modal + be + V3 tạo bị động.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-9-text",
+              "quote": "The reports for Crescent Recruitment must _____ before publication."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-10",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The supplier _____ invoice was sent to Crescent Recruitment has called.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-10-o0",
+              "text": "whose"
+            },
+            {
+              "id": "recruitment-training-p5-10-o1",
+              "text": "who"
+            },
+            {
+              "id": "recruitment-training-p5-10-o2",
+              "text": "which"
+            },
+            {
+              "id": "recruitment-training-p5-10-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-10-o0",
+          "skill": "verb-form",
+          "explanationVi": "Whose bổ nghĩa danh từ invoice, chỉ hóa đơn của nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-10-text",
+              "quote": "The supplier _____ invoice was sent to Crescent Recruitment has called."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-11",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Crescent Recruitment remains _____ until December.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-11-o0",
+              "text": "valid"
+            },
+            {
+              "id": "recruitment-training-p5-11-o1",
+              "text": "validly"
+            },
+            {
+              "id": "recruitment-training-p5-11-o2",
+              "text": "validity"
+            },
+            {
+              "id": "recruitment-training-p5-11-o3",
+              "text": "validate"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Remain là động từ nối; sau đó dùng tính từ valid.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-11-text",
+              "quote": "The agreement with Crescent Recruitment remains _____ until December."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p5-12",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "recruitment-training-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The technician had already left when the manager of Crescent Recruitment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "recruitment-training-p5-12-o0",
+              "text": "called"
+            },
+            {
+              "id": "recruitment-training-p5-12-o1",
+              "text": "calls"
+            },
+            {
+              "id": "recruitment-training-p5-12-o2",
+              "text": "call"
+            },
+            {
+              "id": "recruitment-training-p5-12-o3",
+              "text": "calling"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p5-12-o0",
+          "skill": "verb-form",
+          "explanationVi": "Called là sự kiện quá khứ xảy ra sau hành động had left.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p5-12-text",
+              "quote": "The technician had already left when the manager of Crescent Recruitment _____."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-p6",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-system-pilot",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "recruitment-training-p6-text",
+          "title": "Pilot programme",
+          "body": "The new booking tool is being tested [[1]] three departments. The existing system must still be used for official reservations, [[2]] it remains the authorised record. Please log any problem, even if you can resolve it [[3]]. [[4]] That feedback will inform the decision about wider adoption.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "recruitment-training-p6-q1-o0",
+              "text": "by"
+            },
+            {
+              "id": "recruitment-training-p6-q1-o1",
+              "text": "for of"
+            },
+            {
+              "id": "recruitment-training-p6-q1-o2",
+              "text": "to of"
+            },
+            {
+              "id": "recruitment-training-p6-q1-o3",
+              "text": "at of"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p6-q1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Bị động dùng by để chỉ bên thực hiện thử nghiệm.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p6-text",
+              "quote": "tested [[1]] three departments"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "recruitment-training-p6-q2-o0",
+              "text": "because"
+            },
+            {
+              "id": "recruitment-training-p6-q2-o1",
+              "text": "although of"
+            },
+            {
+              "id": "recruitment-training-p6-q2-o2",
+              "text": "despite"
+            },
+            {
+              "id": "recruitment-training-p6-q2-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p6-q2-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because nêu lý do vẫn dùng hệ thống cũ.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p6-text",
+              "quote": "[[2]] it remains the authorised record"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "recruitment-training-p6-q3-o0",
+              "text": "yourself"
+            },
+            {
+              "id": "recruitment-training-p6-q3-o1",
+              "text": "your"
+            },
+            {
+              "id": "recruitment-training-p6-q3-o2",
+              "text": "yours"
+            },
+            {
+              "id": "recruitment-training-p6-q3-o3",
+              "text": "you are"
+            }
+          ],
+          "correctOptionId": "recruitment-training-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Yourself chỉ người tự giải quyết vấn đề; không dùng tính từ sở hữu ở đây.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p6-text",
+              "quote": "resolve it [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "recruitment-training-p6-q4-o0",
+              "text": "A summary of the reported problems will be prepared at the end of the trial."
+            },
+            {
+              "id": "recruitment-training-p6-q4-o1",
+              "text": "No problems will be recorded or considered."
+            },
+            {
+              "id": "recruitment-training-p6-q4-o2",
+              "text": "All existing bookings have already been cancelled."
+            },
+            {
+              "id": "recruitment-training-p6-q4-o3",
+              "text": "The trial has no relationship to future decisions."
+            }
+          ],
+          "correctOptionId": "recruitment-training-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "That feedback nối với bản tổng hợp lỗi ở câu đúng.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-p6-text",
+              "quote": "That feedback will inform the decision"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-reading",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "recruitment-training-reading-text",
+          "title": "Vacancy: Customer support coordinator",
+          "body": "Vacancy: Customer support coordinator\nWe seek an organised colleague to handle booking enquiries and update customer records. Previous experience in hospitality is useful but not essential; training on our reservation system will be provided. Applicants should send a CV and a short letter explaining how they have resolved a customer problem. Interviews will be held online, although the successful applicant will work at our city office. Applications close on 18 August.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-reading-q1",
+          "prompt": "Which experience is optional?",
+          "options": [
+            {
+              "id": "recruitment-training-reading-q1-o0",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-reading-q1-o1",
+              "text": "A customer problem the applicant resolved"
+            },
+            {
+              "id": "recruitment-training-reading-q1-o2",
+              "text": "At the city office"
+            },
+            {
+              "id": "recruitment-training-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Kinh nghiệm khách sạn là lợi thế, không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-reading-text",
+              "quote": "useful but not essential"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-reading-q2",
+          "prompt": "What should the covering letter describe?",
+          "options": [
+            {
+              "id": "recruitment-training-reading-q2-o0",
+              "text": "A customer problem the applicant resolved"
+            },
+            {
+              "id": "recruitment-training-reading-q2-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-reading-q2-o2",
+              "text": "At the city office"
+            },
+            {
+              "id": "recruitment-training-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Thư cần ví dụ giải quyết vấn đề khách hàng.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-reading-text",
+              "quote": "resolved a customer problem"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-reading-q3",
+          "prompt": "Where will the successful applicant work?",
+          "options": [
+            {
+              "id": "recruitment-training-reading-q3-o0",
+              "text": "At the city office"
+            },
+            {
+              "id": "recruitment-training-reading-q3-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-reading-q3-o2",
+              "text": "A customer problem the applicant resolved"
+            },
+            {
+              "id": "recruitment-training-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Phỏng vấn trực tuyến nhưng công việc ở văn phòng.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-reading-text",
+              "quote": "work at our city office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-multi",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "recruitment-training-multi-a",
+          "title": "Vacancy: Customer support coordinator",
+          "body": "Vacancy: Customer support coordinator\nWe seek an organised colleague to handle booking enquiries and update customer records. Previous experience in hospitality is useful but not essential; training on our reservation system will be provided. Applicants should send a CV and a short letter explaining how they have resolved a customer problem. Interviews will be held online, although the successful applicant will work at our city office. Applications close on 18 August.",
+          "kind": "email"
+        },
+        {
+          "id": "recruitment-training-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-020. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination20@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "recruitment-training-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-020\nThank you for your enquiry. We will send written confirmation to coordination20@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-020. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-multi-q1",
+          "prompt": "Which experience is optional?",
+          "options": [
+            {
+              "id": "recruitment-training-multi-q1-o0",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-multi-q1-o1",
+              "text": "coordination20@example.com"
+            },
+            {
+              "id": "recruitment-training-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "recruitment-training-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "recruitment-training-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Kinh nghiệm khách sạn là lợi thế, không bắt buộc.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-multi-a",
+              "quote": "useful but not essential"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "recruitment-training-multi-q2-o0",
+              "text": "coordination20@example.com"
+            },
+            {
+              "id": "recruitment-training-multi-q2-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "recruitment-training-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "recruitment-training-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-multi-b",
+              "quote": "coordination20@example.com"
+            },
+            {
+              "sourceId": "recruitment-training-multi-c",
+              "quote": "coordination20@example.com"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "recruitment-training-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "recruitment-training-multi-q3-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-multi-q3-o2",
+              "text": "coordination20@example.com"
+            },
+            {
+              "id": "recruitment-training-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "recruitment-training-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "recruitment-training-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "recruitment-training-multi-q4-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-multi-q4-o2",
+              "text": "coordination20@example.com"
+            },
+            {
+              "id": "recruitment-training-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "recruitment-training-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "recruitment-training-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "recruitment-training-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "recruitment-training-multi-q5-o1",
+              "text": "Hospitality experience"
+            },
+            {
+              "id": "recruitment-training-multi-q5-o2",
+              "text": "coordination20@example.com"
+            },
+            {
+              "id": "recruitment-training-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "recruitment-training-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-dialogue",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/recruitment-training-dialogue.mp3",
+        "transcript": "Speaker 1: Have all the new assistants completed the safety course?\nSpeaker 2: Everyone except Leo. He was away on a delivery when the session took place.\nSpeaker 1: Can he join next month's class?\nSpeaker 2: He needs the certificate before then. I will ask the trainer to arrange an individual session this week.",
+        "translationVi": "Leo vắng vì công việc giao hàng. Cần chứng nhận trước thời điểm lớp tháng sau. Giải pháp là buổi đào tạo riêng trong tuần.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Have all the new assistants completed the safety course?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Everyone except Leo. He was away on a delivery when the session took place."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Can he join next month's class?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "He needs the certificate before then. I will ask the trainer to arrange an individual session this week."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "recruitment-training-dialogue-q1",
+          "prompt": "Why did Leo miss the course?",
+          "options": [
+            {
+              "id": "recruitment-training-dialogue-q1-o0",
+              "text": "He was making a delivery"
+            },
+            {
+              "id": "recruitment-training-dialogue-q1-o1",
+              "text": "The certificate is needed sooner"
+            },
+            {
+              "id": "recruitment-training-dialogue-q1-o2",
+              "text": "An individual training session"
+            },
+            {
+              "id": "recruitment-training-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-dialogue-q1-o0",
+          "skill": "purpose",
+          "explanationVi": "Leo vắng vì công việc giao hàng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "away on a delivery"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-dialogue-q2",
+          "prompt": "Why is next month's class unsuitable?",
+          "options": [
+            {
+              "id": "recruitment-training-dialogue-q2-o0",
+              "text": "The certificate is needed sooner"
+            },
+            {
+              "id": "recruitment-training-dialogue-q2-o1",
+              "text": "He was making a delivery"
+            },
+            {
+              "id": "recruitment-training-dialogue-q2-o2",
+              "text": "An individual training session"
+            },
+            {
+              "id": "recruitment-training-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-dialogue-q2-o0",
+          "skill": "purpose",
+          "explanationVi": "Cần chứng nhận trước thời điểm lớp tháng sau.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "before then"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-dialogue-q3",
+          "prompt": "What will be requested?",
+          "options": [
+            {
+              "id": "recruitment-training-dialogue-q3-o0",
+              "text": "An individual training session"
+            },
+            {
+              "id": "recruitment-training-dialogue-q3-o1",
+              "text": "He was making a delivery"
+            },
+            {
+              "id": "recruitment-training-dialogue-q3-o2",
+              "text": "The certificate is needed sooner"
+            },
+            {
+              "id": "recruitment-training-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Giải pháp là buổi đào tạo riêng trong tuần.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "an individual session this week"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-response1",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/recruitment-training-response1.mp3",
+        "transcript": "Why did Leo miss the course? A. The office is closed on public holidays. B. Yes, I have already sent it. C. He was making a delivery.",
+        "translationVi": "Leo vắng vì công việc giao hàng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why did Leo miss the course? A. The office is closed on public holidays. B. Yes, I have already sent it. C. He was making a delivery."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "recruitment-training-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "recruitment-training-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "recruitment-training-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "recruitment-training-response1-o0",
+              "text": "He was making a delivery."
+            }
+          ],
+          "correctOptionId": "recruitment-training-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Leo vắng vì công việc giao hàng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "He was making a delivery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-response2",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Tuyển dụng và đào tạo · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/recruitment-training-response2.mp3",
+        "transcript": "Why is next month's class unsuitable? A. I have not ordered lunch yet. B. The certificate is needed sooner. C. Please leave your coat by the door.",
+        "translationVi": "Cần chứng nhận trước thời điểm lớp tháng sau.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Why is next month's class unsuitable? A. I have not ordered lunch yet. B. The certificate is needed sooner. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "recruitment-training-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "recruitment-training-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "recruitment-training-response2-o0",
+              "text": "The certificate is needed sooner."
+            },
+            {
+              "id": "recruitment-training-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "recruitment-training-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Cần chứng nhận trước thời điểm lớp tháng sau.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The certificate is needed sooner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-talk",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Tuyển dụng và đào tạo · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/recruitment-training-talk.mp3",
+        "transcript": "Attention shortlisted applicants at Crescent Recruitment. The original interview room is being renovated. Interviews will take place in the training suite. Please confirm whether you require step-free access. You should do this when replying to your interview invitation. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Interviews will take place in the training suite. Yêu cầu: confirm whether you require step-free access. Thời điểm: when replying to your interview invitation.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention shortlisted applicants at Crescent Recruitment. The original interview room is being renovated. Interviews will take place in the training suite. Please confirm whether you require step-free access. You should do this when replying to your interview invitation. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "recruitment-training-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "recruitment-training-talk-q1-o0",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-talk-q1-o1",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-talk-q1-o2",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "shortlisted applicants"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "recruitment-training-talk-q2-o0",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-talk-q2-o1",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-talk-q2-o2",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Interviews will take place in the training suite"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "recruitment-training-talk-q3-o0",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-talk-q3-o1",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-talk-q3-o2",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “confirm whether you require step-free access”; mốc thực hiện: when replying to your interview invitation.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "confirm whether you require step-free access"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recruitment-training-checkpoint-reading",
+      "unitId": "recruitment-training",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "recruitment-training-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Tuyển dụng và đào tạo · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "recruitment-training-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention shortlisted applicants at Crescent Recruitment. The original interview room is being renovated. Interviews will take place in the training suite. Please confirm whether you require step-free access. You should do this when replying to your interview invitation. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "recruitment-training-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "recruitment-training-checkpoint-q1-o0",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q1-o1",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q1-o2",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-checkpoint-text",
+              "quote": "shortlisted applicants"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "recruitment-training-checkpoint-q2-o0",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q2-o1",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q2-o2",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-checkpoint-text",
+              "quote": "Interviews will take place in the training suite"
+            }
+          ]
+        },
+        {
+          "id": "recruitment-training-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "recruitment-training-checkpoint-q3-o0",
+              "text": "confirm whether you require step-free access"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q3-o1",
+              "text": "shortlisted applicants"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q3-o2",
+              "text": "Interviews will take place in the training suite"
+            },
+            {
+              "id": "recruitment-training-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "recruitment-training-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “confirm whether you require step-free access”; mốc thực hiện: when replying to your interview invitation.",
+          "evidence": [
+            {
+              "sourceId": "recruitment-training-checkpoint-text",
+              "quote": "confirm whether you require step-free access"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-0a69f07675da51c7",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ emails did you send?",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-0a69f07675da51c7",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn gửi bao nhiêu email?",
     "options": [
@@ -60,7 +60,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-0a69f07675da51c7",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn gửi bao nhiêu email?",
@@ -75,14 +75,29 @@
       },
       {
         "id": "much-many-r1-q1-t2",
-        "text": "emails did you send"
+        "text": "emails"
+      },
+      {
+        "id": "much-many-r1-q1-t3",
+        "text": "did"
+      },
+      {
+        "id": "much-many-r1-q1-t4",
+        "text": "you"
+      },
+      {
+        "id": "much-many-r1-q1-t5",
+        "text": "send"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q1-t0",
         "much-many-r1-q1-t1",
-        "much-many-r1-q1-t2"
+        "much-many-r1-q1-t2",
+        "much-many-r1-q1-t3",
+        "much-many-r1-q1-t4",
+        "much-many-r1-q1-t5"
       ]
     ],
     "punctuation": "?"
@@ -94,7 +109,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-0a69f07675da51c7",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much emails did you send?",
     "segments": [
@@ -135,8 +150,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-b43be6a9654f8f24",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ money do we need?",
     "options": [
@@ -162,8 +177,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-b43be6a9654f8f24",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta cần bao nhiêu tiền?",
     "options": [
@@ -189,8 +204,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-b43be6a9654f8f24",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta cần bao nhiêu tiền?",
@@ -205,14 +220,29 @@
       },
       {
         "id": "much-many-r1-q2-t2",
-        "text": "money do we need"
+        "text": "money"
+      },
+      {
+        "id": "much-many-r1-q2-t3",
+        "text": "do"
+      },
+      {
+        "id": "much-many-r1-q2-t4",
+        "text": "we"
+      },
+      {
+        "id": "much-many-r1-q2-t5",
+        "text": "need"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q2-t0",
         "much-many-r1-q2-t1",
-        "much-many-r1-q2-t2"
+        "much-many-r1-q2-t2",
+        "much-many-r1-q2-t3",
+        "much-many-r1-q2-t4",
+        "much-many-r1-q2-t5"
       ]
     ],
     "punctuation": "?"
@@ -223,8 +253,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-b43be6a9654f8f24",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many money do we need?",
     "segments": [
@@ -265,8 +295,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-efcca960d1a07885",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "There aren't _____ buses at night.",
     "options": [
@@ -292,8 +322,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-efcca960d1a07885",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ban đêm không có nhiều xe buýt.",
     "options": [
@@ -319,30 +349,40 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-efcca960d1a07885",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Ban đêm không có nhiều xe buýt.",
     "tokens": [
       {
         "id": "much-many-r1-q3-t0",
-        "text": "There aren't"
+        "text": "There"
       },
       {
         "id": "much-many-r1-q3-t1",
-        "text": "many"
+        "text": "aren't"
       },
       {
         "id": "much-many-r1-q3-t2",
-        "text": "buses at night"
+        "text": "many"
+      },
+      {
+        "id": "much-many-r1-q3-t3",
+        "text": "buses"
+      },
+      {
+        "id": "much-many-r1-q3-t4",
+        "text": "at night"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q3-t0",
         "much-many-r1-q3-t1",
-        "much-many-r1-q3-t2"
+        "much-many-r1-q3-t2",
+        "much-many-r1-q3-t3",
+        "much-many-r1-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -353,8 +393,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-efcca960d1a07885",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There aren't much buses at night.",
     "segments": [
@@ -396,7 +436,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f1f07df833ff9f5c",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "I don't have _____ time.",
     "options": [
@@ -423,7 +463,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f1f07df833ff9f5c",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi không có nhiều thời gian.",
     "options": [
@@ -450,21 +490,29 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f1f07df833ff9f5c",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi không có nhiều thời gian.",
     "tokens": [
       {
         "id": "much-many-r1-q4-t0",
-        "text": "I don't have"
+        "text": "I"
       },
       {
         "id": "much-many-r1-q4-t1",
-        "text": "much"
+        "text": "don't"
       },
       {
         "id": "much-many-r1-q4-t2",
+        "text": "have"
+      },
+      {
+        "id": "much-many-r1-q4-t3",
+        "text": "much"
+      },
+      {
+        "id": "much-many-r1-q4-t4",
         "text": "time"
       }
     ],
@@ -472,7 +520,9 @@
       [
         "much-many-r1-q4-t0",
         "much-many-r1-q4-t1",
-        "much-many-r1-q4-t2"
+        "much-many-r1-q4-t2",
+        "much-many-r1-q4-t3",
+        "much-many-r1-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -484,7 +534,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f1f07df833ff9f5c",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I don't have many time.",
     "segments": [
@@ -525,8 +575,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-9f8de22cd966e6da",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ chairs are missing?",
     "options": [
@@ -552,8 +602,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-9f8de22cd966e6da",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thiếu bao nhiêu chiếc ghế?",
     "options": [
@@ -579,8 +629,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-9f8de22cd966e6da",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Thiếu bao nhiêu chiếc ghế?",
@@ -595,14 +645,24 @@
       },
       {
         "id": "much-many-r1-q5-t2",
-        "text": "chairs are missing"
+        "text": "chairs"
+      },
+      {
+        "id": "much-many-r1-q5-t3",
+        "text": "are"
+      },
+      {
+        "id": "much-many-r1-q5-t4",
+        "text": "missing"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q5-t0",
         "much-many-r1-q5-t1",
-        "much-many-r1-q5-t2"
+        "much-many-r1-q5-t2",
+        "much-many-r1-q5-t3",
+        "much-many-r1-q5-t4"
       ]
     ],
     "punctuation": "?"
@@ -613,8 +673,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-9f8de22cd966e6da",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much chairs are missing?",
     "segments": [
@@ -655,8 +715,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-2190785043736db5",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ sugar do you want?",
     "options": [
@@ -682,8 +742,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-2190785043736db5",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn muốn bao nhiêu đường?",
     "options": [
@@ -709,8 +769,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-2190785043736db5",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn muốn bao nhiêu đường?",
@@ -725,14 +785,29 @@
       },
       {
         "id": "much-many-r1-q6-t2",
-        "text": "sugar do you want"
+        "text": "sugar"
+      },
+      {
+        "id": "much-many-r1-q6-t3",
+        "text": "do"
+      },
+      {
+        "id": "much-many-r1-q6-t4",
+        "text": "you"
+      },
+      {
+        "id": "much-many-r1-q6-t5",
+        "text": "want"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q6-t0",
         "much-many-r1-q6-t1",
-        "much-many-r1-q6-t2"
+        "much-many-r1-q6-t2",
+        "much-many-r1-q6-t3",
+        "much-many-r1-q6-t4",
+        "much-many-r1-q6-t5"
       ]
     ],
     "punctuation": "?"
@@ -743,8 +818,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-2190785043736db5",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many sugar do you want?",
     "segments": [
@@ -786,7 +861,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-4ffad3da7b3e65ce",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "multiple-choice",
     "prompt": "How _____ floors does the building have?",
     "options": [
@@ -813,7 +888,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-4ffad3da7b3e65ce",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tòa nhà có bao nhiêu tầng?",
     "options": [
@@ -840,7 +915,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-4ffad3da7b3e65ce",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tòa nhà có bao nhiêu tầng?",
@@ -855,14 +930,34 @@
       },
       {
         "id": "much-many-r1-q7-t2",
-        "text": "floors does the building have"
+        "text": "floors"
+      },
+      {
+        "id": "much-many-r1-q7-t3",
+        "text": "does"
+      },
+      {
+        "id": "much-many-r1-q7-t4",
+        "text": "the"
+      },
+      {
+        "id": "much-many-r1-q7-t5",
+        "text": "building"
+      },
+      {
+        "id": "much-many-r1-q7-t6",
+        "text": "have"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q7-t0",
         "much-many-r1-q7-t1",
-        "much-many-r1-q7-t2"
+        "much-many-r1-q7-t2",
+        "much-many-r1-q7-t3",
+        "much-many-r1-q7-t4",
+        "much-many-r1-q7-t5",
+        "much-many-r1-q7-t6"
       ]
     ],
     "punctuation": "?"
@@ -874,7 +969,7 @@
     "ruleId": "much-many-r1",
     "variantGroupId": "context-4ffad3da7b3e65ce",
     "difficulty": 1,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “many”. Không dùng many money hoặc much people.",
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “many”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How much floors does the building have?",
     "segments": [
@@ -915,8 +1010,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-7162cbbd95c7c30d",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "There isn't _____ space in the car.",
     "options": [
@@ -942,8 +1037,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-7162cbbd95c7c30d",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trong xe không có nhiều chỗ.",
     "options": [
@@ -969,30 +1064,40 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-7162cbbd95c7c30d",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Trong xe không có nhiều chỗ.",
     "tokens": [
       {
         "id": "much-many-r1-q8-t0",
-        "text": "There isn't"
+        "text": "There"
       },
       {
         "id": "much-many-r1-q8-t1",
-        "text": "much"
+        "text": "isn't"
       },
       {
         "id": "much-many-r1-q8-t2",
-        "text": "space in the car"
+        "text": "much"
+      },
+      {
+        "id": "much-many-r1-q8-t3",
+        "text": "space"
+      },
+      {
+        "id": "much-many-r1-q8-t4",
+        "text": "in the car"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q8-t0",
         "much-many-r1-q8-t1",
-        "much-many-r1-q8-t2"
+        "much-many-r1-q8-t2",
+        "much-many-r1-q8-t3",
+        "much-many-r1-q8-t4"
       ]
     ],
     "punctuation": "."
@@ -1003,8 +1108,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-7162cbbd95c7c30d",
-    "difficulty": 2,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There isn't many space in the car.",
     "segments": [
@@ -1045,8 +1150,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f37cb12cf9eb8c65",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "multiple-choice",
     "prompt": "How _____ petrol is left?",
     "options": [
@@ -1072,8 +1177,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f37cb12cf9eb8c65",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Còn bao nhiêu xăng?",
     "options": [
@@ -1099,8 +1204,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f37cb12cf9eb8c65",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Còn bao nhiêu xăng?",
@@ -1115,14 +1220,24 @@
       },
       {
         "id": "much-many-r1-q9-t2",
-        "text": "petrol is left"
+        "text": "petrol"
+      },
+      {
+        "id": "much-many-r1-q9-t3",
+        "text": "is"
+      },
+      {
+        "id": "much-many-r1-q9-t4",
+        "text": "left"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r1-q9-t0",
         "much-many-r1-q9-t1",
-        "much-many-r1-q9-t2"
+        "much-many-r1-q9-t2",
+        "much-many-r1-q9-t3",
+        "much-many-r1-q9-t4"
       ]
     ],
     "punctuation": "?"
@@ -1133,8 +1248,8 @@
     "skillId": "much-many-r1",
     "ruleId": "much-many-r1",
     "variantGroupId": "context-f37cb12cf9eb8c65",
-    "difficulty": 3,
-    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Trong câu này dùng “much”. Không dùng many money hoặc much people.",
+    "difficulty": 1,
+    "explanationVi": "Many đi với danh từ đếm được số nhiều; much đi với danh từ không đếm được. Cụm cần dùng là “much”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: How many petrol is left?",
     "segments": [
@@ -1175,8 +1290,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-788cda1ac88e6093",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "She has a lot _____ friends.",
     "options": [
@@ -1202,8 +1317,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-788cda1ac88e6093",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có nhiều bạn.",
     "options": [
@@ -1229,22 +1344,34 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-788cda1ac88e6093",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy có nhiều bạn.",
     "tokens": [
       {
         "id": "much-many-r2-q1-t0",
-        "text": "She has a lot"
+        "text": "She"
       },
       {
         "id": "much-many-r2-q1-t1",
-        "text": "of"
+        "text": "has"
       },
       {
         "id": "much-many-r2-q1-t2",
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q1-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q1-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q1-t5",
         "text": "friends"
       }
     ],
@@ -1252,7 +1379,10 @@
       [
         "much-many-r2-q1-t0",
         "much-many-r2-q1-t1",
-        "much-many-r2-q1-t2"
+        "much-many-r2-q1-t2",
+        "much-many-r2-q1-t3",
+        "much-many-r2-q1-t4",
+        "much-many-r2-q1-t5"
       ]
     ],
     "punctuation": "."
@@ -1263,8 +1393,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-788cda1ac88e6093",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She has a lot to friends.",
     "segments": [
@@ -1306,7 +1436,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-bc6484e4b978537f",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "We drank lots _____ water.",
     "options": [
@@ -1333,7 +1463,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-bc6484e4b978537f",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi uống nhiều nước.",
     "options": [
@@ -1360,21 +1490,29 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-bc6484e4b978537f",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi uống nhiều nước.",
     "tokens": [
       {
         "id": "much-many-r2-q2-t0",
-        "text": "We drank lots"
+        "text": "We"
       },
       {
         "id": "much-many-r2-q2-t1",
-        "text": "of"
+        "text": "drank"
       },
       {
         "id": "much-many-r2-q2-t2",
+        "text": "lots"
+      },
+      {
+        "id": "much-many-r2-q2-t3",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q2-t4",
         "text": "water"
       }
     ],
@@ -1382,7 +1520,9 @@
       [
         "much-many-r2-q2-t0",
         "much-many-r2-q2-t1",
-        "much-many-r2-q2-t2"
+        "much-many-r2-q2-t2",
+        "much-many-r2-q2-t3",
+        "much-many-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -1394,7 +1534,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-bc6484e4b978537f",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We drank lots to water.",
     "segments": [
@@ -1435,8 +1575,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-28085ba9e5d8a9b0",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ a lot of cars outside.",
     "options": [
@@ -1462,8 +1602,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-28085ba9e5d8a9b0",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có nhiều xe bên ngoài.",
     "options": [
@@ -1489,8 +1629,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-28085ba9e5d8a9b0",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có nhiều xe bên ngoài.",
@@ -1505,14 +1645,34 @@
       },
       {
         "id": "much-many-r2-q3-t2",
-        "text": "a lot of cars outside"
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q3-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q3-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q3-t5",
+        "text": "cars"
+      },
+      {
+        "id": "much-many-r2-q3-t6",
+        "text": "outside"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r2-q3-t0",
         "much-many-r2-q3-t1",
-        "much-many-r2-q3-t2"
+        "much-many-r2-q3-t2",
+        "much-many-r2-q3-t3",
+        "much-many-r2-q3-t4",
+        "much-many-r2-q3-t5",
+        "much-many-r2-q3-t6"
       ]
     ],
     "punctuation": "."
@@ -1523,8 +1683,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-28085ba9e5d8a9b0",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is a lot of cars outside.",
     "segments": [
@@ -1565,8 +1725,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4e9f4572e44305b3",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ a lot of traffic today.",
     "options": [
@@ -1592,8 +1752,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4e9f4572e44305b3",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hôm nay giao thông đông đúc.",
     "options": [
@@ -1619,8 +1779,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4e9f4572e44305b3",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hôm nay giao thông đông đúc.",
@@ -1635,14 +1795,34 @@
       },
       {
         "id": "much-many-r2-q4-t2",
-        "text": "a lot of traffic today"
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q4-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q4-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q4-t5",
+        "text": "traffic"
+      },
+      {
+        "id": "much-many-r2-q4-t6",
+        "text": "today"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r2-q4-t0",
         "much-many-r2-q4-t1",
-        "much-many-r2-q4-t2"
+        "much-many-r2-q4-t2",
+        "much-many-r2-q4-t3",
+        "much-many-r2-q4-t4",
+        "much-many-r2-q4-t5",
+        "much-many-r2-q4-t6"
       ]
     ],
     "punctuation": "."
@@ -1653,8 +1833,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4e9f4572e44305b3",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a lot of traffic today.",
     "segments": [
@@ -1696,7 +1876,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-b24567cce2d037a4",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "multiple-choice",
     "prompt": "He reads _____ books.",
     "options": [
@@ -1723,7 +1903,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-b24567cce2d037a4",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy đọc nhiều sách.",
     "options": [
@@ -1750,21 +1930,33 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-b24567cce2d037a4",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy đọc nhiều sách.",
     "tokens": [
       {
         "id": "much-many-r2-q5-t0",
-        "text": "He reads"
+        "text": "He"
       },
       {
         "id": "much-many-r2-q5-t1",
-        "text": "a lot of"
+        "text": "reads"
       },
       {
         "id": "much-many-r2-q5-t2",
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q5-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q5-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q5-t5",
         "text": "books"
       }
     ],
@@ -1772,7 +1964,10 @@
       [
         "much-many-r2-q5-t0",
         "much-many-r2-q5-t1",
-        "much-many-r2-q5-t2"
+        "much-many-r2-q5-t2",
+        "much-many-r2-q5-t3",
+        "much-many-r2-q5-t4",
+        "much-many-r2-q5-t5"
       ]
     ],
     "punctuation": "."
@@ -1784,7 +1979,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-b24567cce2d037a4",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He reads much books.",
     "segments": [
@@ -1825,8 +2020,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-f9ca2c40ff56fa70",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "multiple-choice",
     "prompt": "We need _____ patience.",
     "options": [
@@ -1852,8 +2047,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-f9ca2c40ff56fa70",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta cần nhiều kiên nhẫn.",
     "options": [
@@ -1879,22 +2074,34 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-f9ca2c40ff56fa70",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta cần nhiều kiên nhẫn.",
     "tokens": [
       {
         "id": "much-many-r2-q6-t0",
-        "text": "We need"
+        "text": "We"
       },
       {
         "id": "much-many-r2-q6-t1",
-        "text": "a lot of"
+        "text": "need"
       },
       {
         "id": "much-many-r2-q6-t2",
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q6-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q6-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q6-t5",
         "text": "patience"
       }
     ],
@@ -1902,7 +2109,10 @@
       [
         "much-many-r2-q6-t0",
         "much-many-r2-q6-t1",
-        "much-many-r2-q6-t2"
+        "much-many-r2-q6-t2",
+        "much-many-r2-q6-t3",
+        "much-many-r2-q6-t4",
+        "much-many-r2-q6-t5"
       ]
     ],
     "punctuation": "."
@@ -1913,8 +2123,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-f9ca2c40ff56fa70",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “a lot of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “a lot of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We need many patience.",
     "segments": [
@@ -1955,8 +2165,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-0a07747768c0c02a",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "multiple-choice",
     "prompt": "We spent lots _____ money on repairs.",
     "options": [
@@ -1982,8 +2192,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-0a07747768c0c02a",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi tốn nhiều tiền sửa chữa.",
     "options": [
@@ -2009,30 +2219,45 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-0a07747768c0c02a",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi tốn nhiều tiền sửa chữa.",
     "tokens": [
       {
         "id": "much-many-r2-q7-t0",
-        "text": "We spent lots"
+        "text": "We"
       },
       {
         "id": "much-many-r2-q7-t1",
-        "text": "of"
+        "text": "spent"
       },
       {
         "id": "much-many-r2-q7-t2",
-        "text": "money on repairs"
+        "text": "lots"
+      },
+      {
+        "id": "much-many-r2-q7-t3",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q7-t4",
+        "text": "money"
+      },
+      {
+        "id": "much-many-r2-q7-t5",
+        "text": "on repairs"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r2-q7-t0",
         "much-many-r2-q7-t1",
-        "much-many-r2-q7-t2"
+        "much-many-r2-q7-t2",
+        "much-many-r2-q7-t3",
+        "much-many-r2-q7-t4",
+        "much-many-r2-q7-t5"
       ]
     ],
     "punctuation": "."
@@ -2043,8 +2268,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-0a07747768c0c02a",
-    "difficulty": 1,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “of”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “of”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We spent lots to money on repairs.",
     "segments": [
@@ -2086,7 +2311,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4dc3453f1c5aeb9d",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "There _____ lots of stars tonight.",
     "options": [
@@ -2113,7 +2338,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4dc3453f1c5aeb9d",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tối nay có nhiều sao.",
     "options": [
@@ -2140,7 +2365,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4dc3453f1c5aeb9d",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tối nay có nhiều sao.",
@@ -2155,14 +2380,29 @@
       },
       {
         "id": "much-many-r2-q8-t2",
-        "text": "lots of stars tonight"
+        "text": "lots"
+      },
+      {
+        "id": "much-many-r2-q8-t3",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q8-t4",
+        "text": "stars"
+      },
+      {
+        "id": "much-many-r2-q8-t5",
+        "text": "tonight"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r2-q8-t0",
         "much-many-r2-q8-t1",
-        "much-many-r2-q8-t2"
+        "much-many-r2-q8-t2",
+        "much-many-r2-q8-t3",
+        "much-many-r2-q8-t4",
+        "much-many-r2-q8-t5"
       ]
     ],
     "punctuation": "."
@@ -2174,7 +2414,7 @@
     "ruleId": "much-many-r2",
     "variantGroupId": "context-4dc3453f1c5aeb9d",
     "difficulty": 2,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “are”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is lots of stars tonight.",
     "segments": [
@@ -2215,8 +2455,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-31da8c7812a4b1a5",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "There _____ a lot of noise outside.",
     "options": [
@@ -2242,8 +2482,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-31da8c7812a4b1a5",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có nhiều tiếng ồn bên ngoài.",
     "options": [
@@ -2269,8 +2509,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-31da8c7812a4b1a5",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có nhiều tiếng ồn bên ngoài.",
@@ -2285,14 +2525,34 @@
       },
       {
         "id": "much-many-r2-q9-t2",
-        "text": "a lot of noise outside"
+        "text": "a"
+      },
+      {
+        "id": "much-many-r2-q9-t3",
+        "text": "lot"
+      },
+      {
+        "id": "much-many-r2-q9-t4",
+        "text": "of"
+      },
+      {
+        "id": "much-many-r2-q9-t5",
+        "text": "noise"
+      },
+      {
+        "id": "much-many-r2-q9-t6",
+        "text": "outside"
       }
     ],
     "acceptedOrders": [
       [
         "much-many-r2-q9-t0",
         "much-many-r2-q9-t1",
-        "much-many-r2-q9-t2"
+        "much-many-r2-q9-t2",
+        "much-many-r2-q9-t3",
+        "much-many-r2-q9-t4",
+        "much-many-r2-q9-t5",
+        "much-many-r2-q9-t6"
       ]
     ],
     "punctuation": "."
@@ -2303,8 +2563,8 @@
     "skillId": "much-many-r2",
     "ruleId": "much-many-r2",
     "variantGroupId": "context-31da8c7812a4b1a5",
-    "difficulty": 3,
-    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Trong câu này dùng “is”. Không bỏ of khi cụm đứng ngay trước danh từ trong cấu trúc này.",
+    "difficulty": 2,
+    "explanationVi": "A lot of/lots of dùng được với cả số nhiều và không đếm được. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are a lot of noise outside.",
     "segments": [

@@ -1,0 +1,1737 @@
+{
+  "unit": {
+    "id": "advanced-paraphrase",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Paraphrase trong công việc",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: paraphrase trong công việc.",
+    "order": 28,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Paraphrase trong công việc.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "verb-patterns-review",
+      "relative-review",
+      "although"
+    ],
+    "vocabulary": [
+      {
+        "term": "appointment",
+        "meaningVi": "cuộc hẹn",
+        "example": "Your appointment is at ten."
+      },
+      {
+        "term": "reschedule",
+        "meaningVi": "đổi lịch",
+        "example": "Can we reschedule the visit?"
+      },
+      {
+        "term": "enquiry",
+        "meaningVi": "câu hỏi, yêu cầu thông tin",
+        "example": "Send your enquiry to reception."
+      },
+      {
+        "term": "complaint",
+        "meaningVi": "khiếu nại",
+        "example": "We received a complaint about the delay."
+      },
+      {
+        "term": "replacement",
+        "meaningVi": "sản phẩm thay thế",
+        "example": "A replacement will arrive tomorrow."
+      },
+      {
+        "term": "receipt",
+        "meaningVi": "biên lai",
+        "example": "Keep the receipt for your records."
+      },
+      {
+        "term": "assistance",
+        "meaningVi": "sự trợ giúp",
+        "example": "Ask the desk for assistance."
+      },
+      {
+        "term": "available",
+        "meaningVi": "còn chỗ, sẵn có",
+        "example": "A technician is available on Tuesday."
+      },
+      {
+        "term": "waive",
+        "meaningVi": "miễn một khoản phí",
+        "example": "The company agreed to waive the fee."
+      },
+      {
+        "term": "resolve",
+        "meaningVi": "giải quyết",
+        "example": "The team resolved the booking problem."
+      },
+      {
+        "term": "vegetarian",
+        "meaningVi": "chay, không ăn thịt",
+        "example": "I would like to order a vegetarian meal."
+      },
+      {
+        "term": "vegan",
+        "meaningVi": "thuần chay",
+        "example": "I would like to choose a vegan dessert."
+      },
+      {
+        "term": "allergy",
+        "meaningVi": "dị ứng",
+        "example": "I would like to mention my nut allergy."
+      },
+      {
+        "term": "portion",
+        "meaningVi": "khẩu phần",
+        "example": "I would like to order a smaller portion."
+      },
+      {
+        "term": "takeaway",
+        "meaningVi": "đồ ăn mang đi",
+        "example": "I would like to order a takeaway after work."
+      },
+      {
+        "term": "refill",
+        "meaningVi": "lần rót thêm",
+        "example": "I would like to ask for a free refill."
+      },
+      {
+        "term": "napkin",
+        "meaningVi": "khăn ăn",
+        "example": "I would like to ask for an extra napkin."
+      },
+      {
+        "term": "fork",
+        "meaningVi": "nĩa",
+        "example": "I would like to ask for a clean fork."
+      },
+      {
+        "term": "spoon",
+        "meaningVi": "thìa",
+        "example": "I would like to stir soup with a spoon."
+      },
+      {
+        "term": "chopsticks",
+        "meaningVi": "đũa",
+        "example": "I would like to eat noodles with chopsticks."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "advanced-paraphrase-p5-1",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Hawthorn Venue is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "advanced-paraphrase-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "advanced-paraphrase-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "advanced-paraphrase-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-1-text",
+              "quote": "Approval of the proposal from Hawthorn Venue is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-2",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Hawthorn Venue is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "advanced-paraphrase-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "advanced-paraphrase-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "advanced-paraphrase-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-2-text",
+              "quote": "The quotation from Hawthorn Venue is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-3",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Hawthorn Venue will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "advanced-paraphrase-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "advanced-paraphrase-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "advanced-paraphrase-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-3-text",
+              "quote": "Hawthorn Venue will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-4",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Hawthorn Venue.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "advanced-paraphrase-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "advanced-paraphrase-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "advanced-paraphrase-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Hawthorn Venue."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-5",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Hawthorn Venue for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "advanced-paraphrase-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "advanced-paraphrase-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "advanced-paraphrase-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-5-text",
+              "quote": "The board asked Hawthorn Venue for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-6",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Hawthorn Venue is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "advanced-paraphrase-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "advanced-paraphrase-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "advanced-paraphrase-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-6-text",
+              "quote": "The maintenance charge from Hawthorn Venue is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-7",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Hawthorn Venue have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "advanced-paraphrase-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "advanced-paraphrase-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "advanced-paraphrase-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-7-text",
+              "quote": "The terms negotiated with Hawthorn Venue have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-8",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Hawthorn Venue is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "advanced-paraphrase-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "advanced-paraphrase-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "advanced-paraphrase-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-8-text",
+              "quote": "The evidence from Hawthorn Venue is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-9",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Hawthorn Venue cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "advanced-paraphrase-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "advanced-paraphrase-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "advanced-paraphrase-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-9-text",
+              "quote": "The inspection at Hawthorn Venue cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-10",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Hawthorn Venue is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "advanced-paraphrase-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "advanced-paraphrase-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "advanced-paraphrase-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-10-text",
+              "quote": "The replacement proposed by Hawthorn Venue is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-11",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Hawthorn Venue.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "advanced-paraphrase-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "advanced-paraphrase-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "advanced-paraphrase-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Hawthorn Venue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p5-12",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Hawthorn Venue will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "advanced-paraphrase-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "advanced-paraphrase-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "advanced-paraphrase-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p5-12-text",
+              "quote": "The review at Hawthorn Venue will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-p6",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-approval-conditions",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-p6-text",
+          "title": "Conditional approval",
+          "body": "The panel at Hawthorn Venue has endorsed the technical approach but has not yet authorised expenditure. Approval remains [[1]] upon receipt of a detailed cost schedule. The recurring charges should be listed [[2]] from the initial installation fee, [[3]] reviewers can distinguish the two. [[4]] Until then, no purchase order should be issued.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p6-q1-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q1-o1",
+              "text": "condition"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q1-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q1-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon là phụ thuộc vào điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p6-text",
+              "quote": "[[1]] upon receipt"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p6-q2-o0",
+              "text": "separately"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q2-o1",
+              "text": "separate"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q2-o2",
+              "text": "separation"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q2-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p6-text",
+              "quote": "listed [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p6-q3-o0",
+              "text": "so that"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q3-o2",
+              "text": "because of"
+            },
+            {
+              "id": "advanced-paraphrase-p6-q3-o3",
+              "text": "in spite"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "So that dẫn mệnh đề mục đích.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p6-text",
+              "quote": "reviewers can distinguish the two"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-p6-q4-o0",
+              "text": "The finance team will reconsider the request once that information is available."
+            },
+            {
+              "id": "advanced-paraphrase-p6-q4-o1",
+              "text": "All purchases were approved without review."
+            },
+            {
+              "id": "advanced-paraphrase-p6-q4-o2",
+              "text": "The supplier should ignore the request for a cost schedule."
+            },
+            {
+              "id": "advanced-paraphrase-p6-q4-o3",
+              "text": "The schedule need not identify any recurring charges."
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Until then chỉ thời điểm có thông tin và được xem xét lại.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-p6-text",
+              "quote": "Until then, no purchase order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-reading",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-reading-text",
+          "title": "Service update",
+          "body": "Service update\nTo minimise disruption, the booking system upgrade will be carried out overnight. Reservations already confirmed will remain valid, and customers will not be required to submit them again. During the upgrade, staff may view existing bookings but cannot amend them. Any urgent change requests should be recorded on the temporary form and entered into the system once normal service resumes.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-reading-q1",
+          "prompt": "What is intended by carrying out the upgrade overnight?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-reading-q1-o0",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q1-o1",
+              "text": "Nothing; the reservations remain valid"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q1-o2",
+              "text": "Record them temporarily and enter them later"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-reading-q1-o0",
+          "skill": "paraphrase",
+          "explanationVi": "Minimise disruption tương đương giảm ảnh hưởng đến người dùng.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-reading-text",
+              "quote": "minimise disruption"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-reading-q2",
+          "prompt": "What must customers do about confirmed reservations?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-reading-q2-o0",
+              "text": "Nothing; the reservations remain valid"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q2-o1",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q2-o2",
+              "text": "Record them temporarily and enter them later"
+            },
+            {
+              "id": "advanced-paraphrase-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Không phải đặt lại các chỗ đã xác nhận.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-reading-text",
+              "quote": "will not be required to submit them again"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-multi",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-multi-a",
+          "title": "Service update",
+          "body": "Service update\nTo minimise disruption, the booking system upgrade will be carried out overnight. Reservations already confirmed will remain valid, and customers will not be required to submit them again. During the upgrade, staff may view existing bookings but cannot amend them. Any urgent change requests should be recorded on the temporary form and entered into the system once normal service resumes.",
+          "kind": "email"
+        },
+        {
+          "id": "advanced-paraphrase-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-029. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination29@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "advanced-paraphrase-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-029\nThank you for your enquiry. We will send written confirmation to coordination29@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-029. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-multi-q1",
+          "prompt": "What is intended by carrying out the upgrade overnight?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-multi-q1-o0",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q1-o1",
+              "text": "coordination29@example.com"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Minimise disruption tương đương giảm ảnh hưởng đến người dùng.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-multi-a",
+              "quote": "minimise disruption"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-multi-q2-o0",
+              "text": "coordination29@example.com"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q2-o1",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-multi-b",
+              "quote": "coordination29@example.com"
+            },
+            {
+              "sourceId": "advanced-paraphrase-multi-c",
+              "quote": "coordination29@example.com"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q3-o1",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q3-o2",
+              "text": "coordination29@example.com"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q4-o1",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q4-o2",
+              "text": "coordination29@example.com"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "advanced-paraphrase-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q5-o1",
+              "text": "Reducing inconvenience"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q5-o2",
+              "text": "coordination29@example.com"
+            },
+            {
+              "id": "advanced-paraphrase-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-dialogue",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/advanced-paraphrase-dialogue.mp3",
+        "transcript": "Speaker 1: The venue has waived the room-hire charge because we booked catering for fifty people.\nSpeaker 2: So the total is lower, but we still need to pay for equipment, correct?\nSpeaker 1: Exactly. The projector and microphones are itemised separately.\nSpeaker 2: I will make that distinction clear in the budget note so nobody assumes the whole event is free.",
+        "translationVi": "Waived nghĩa là miễn khoản phí đó. Thiết bị vẫn tính phí riêng. Cần tránh hiểu nhầm toàn sự kiện miễn phí.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The venue has waived the room-hire charge because we booked catering for fifty people."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "So the total is lower, but we still need to pay for equipment, correct?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Exactly. The projector and microphones are itemised separately."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "I will make that distinction clear in the budget note so nobody assumes the whole event is free."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "advanced-paraphrase-dialogue-q1",
+          "prompt": "What charge has been removed?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-dialogue-q1-o0",
+              "text": "The room-hire charge"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q1-o1",
+              "text": "Equipment charges"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q1-o2",
+              "text": "To clarify that only one type of fee was waived"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Waived nghĩa là miễn khoản phí đó.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "waived the room-hire charge"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-dialogue-q2",
+          "prompt": "What remains payable?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-dialogue-q2-o0",
+              "text": "Equipment charges"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q2-o1",
+              "text": "The room-hire charge"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q2-o2",
+              "text": "To clarify that only one type of fee was waived"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Thiết bị vẫn tính phí riêng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "itemised separately"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-dialogue-q3",
+          "prompt": "Why will a budget note be added?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-dialogue-q3-o0",
+              "text": "To clarify that only one type of fee was waived"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q3-o1",
+              "text": "The room-hire charge"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q3-o2",
+              "text": "Equipment charges"
+            },
+            {
+              "id": "advanced-paraphrase-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-dialogue-q3-o0",
+          "skill": "purpose",
+          "explanationVi": "Cần tránh hiểu nhầm toàn sự kiện miễn phí.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "nobody assumes the whole event is free"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-response1",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/advanced-paraphrase-response1.mp3",
+        "transcript": "Does the discount mean the whole event is free? A. The event starts at nine. B. I enjoy attending free lectures. C. The equipment charges are still payable.",
+        "translationVi": "Waived nghĩa là miễn khoản phí đó.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Does the discount mean the whole event is free? A. The event starts at nine. B. I enjoy attending free lectures. C. The equipment charges are still payable."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "advanced-paraphrase-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-response1-o1",
+              "text": "The event starts at nine."
+            },
+            {
+              "id": "advanced-paraphrase-response1-o2",
+              "text": "I enjoy attending free lectures."
+            },
+            {
+              "id": "advanced-paraphrase-response1-o0",
+              "text": "The equipment charges are still payable."
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Khoản phí vẫn phải trả cho biết chỉ một phần được miễn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The equipment charges are still payable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-response2",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Paraphrase trong công việc · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/advanced-paraphrase-response2.mp3",
+        "transcript": "Do customers need to enter their bookings again? A. I entered the competition last month. B. Existing reservations will remain valid. C. The entrance is behind the building.",
+        "translationVi": "Thiết bị vẫn tính phí riêng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Do customers need to enter their bookings again? A. I entered the competition last month. B. Existing reservations will remain valid. C. The entrance is behind the building."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "advanced-paraphrase-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "advanced-paraphrase-response2-o2",
+              "text": "I entered the competition last month."
+            },
+            {
+              "id": "advanced-paraphrase-response2-o0",
+              "text": "Existing reservations will remain valid."
+            },
+            {
+              "id": "advanced-paraphrase-response2-o1",
+              "text": "The entrance is behind the building."
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Việc đặt chỗ vẫn hợp lệ cho biết không cần nhập lại.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Existing reservations will remain valid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-talk",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Paraphrase trong công việc · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/advanced-paraphrase-talk.mp3",
+        "transcript": "Attention event budget holders at Hawthorn Venue. A room-hire discount does not cover equipment. Equipment charges remain payable separately. Please check each item on the final quotation. You should do this before authorising the deposit. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Equipment charges remain payable separately. Yêu cầu: check each item on the final quotation. Thời điểm: before authorising the deposit.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention event budget holders at Hawthorn Venue. A room-hire discount does not cover equipment. Equipment charges remain payable separately. Please check each item on the final quotation. You should do this before authorising the deposit. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "advanced-paraphrase-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-talk-q1-o0",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q1-o1",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q1-o2",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "event budget holders"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-talk-q2-o0",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q2-o1",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q2-o2",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Equipment charges remain payable separately"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-talk-q3-o0",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q3-o1",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q3-o2",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “check each item on the final quotation”; mốc thực hiện: before authorising the deposit.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "check each item on the final quotation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-paraphrase-checkpoint-reading",
+      "unitId": "advanced-paraphrase",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "advanced-paraphrase-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Paraphrase trong công việc · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "advanced-paraphrase-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention event budget holders at Hawthorn Venue. A room-hire discount does not cover equipment. Equipment charges remain payable separately. Please check each item on the final quotation. You should do this before authorising the deposit. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-paraphrase-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-checkpoint-q1-o0",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q1-o1",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q1-o2",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-checkpoint-text",
+              "quote": "event budget holders"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-checkpoint-q2-o0",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q2-o1",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q2-o2",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-checkpoint-text",
+              "quote": "Equipment charges remain payable separately"
+            }
+          ]
+        },
+        {
+          "id": "advanced-paraphrase-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "advanced-paraphrase-checkpoint-q3-o0",
+              "text": "check each item on the final quotation"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q3-o1",
+              "text": "event budget holders"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q3-o2",
+              "text": "Equipment charges remain payable separately"
+            },
+            {
+              "id": "advanced-paraphrase-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "advanced-paraphrase-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “check each item on the final quotation”; mốc thực hiện: before authorising the deposit.",
+          "evidence": [
+            {
+              "sourceId": "advanced-paraphrase-checkpoint-text",
+              "quote": "check each item on the final quotation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1727 @@
+{
+  "unit": {
+    "id": "speaker-intention",
+    "stageId": "confident",
+    "status": "ready",
+    "title": "Hàm ý và ý định người nói",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: hàm ý và ý định người nói.",
+    "order": 24,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Hàm ý và ý định người nói.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "although",
+      "relative-joining",
+      "should-advice"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "speaker-intention-p5-1",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "Approval of the proposal from Alder Procurement is contingent _____ a safety review.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-1-o0",
+              "text": "on"
+            },
+            {
+              "id": "speaker-intention-p5-1-o1",
+              "text": "for"
+            },
+            {
+              "id": "speaker-intention-p5-1-o2",
+              "text": "with"
+            },
+            {
+              "id": "speaker-intention-p5-1-o3",
+              "text": "at"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Be contingent on nghĩa là phụ thuộc vào một điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-1-text",
+              "quote": "Approval of the proposal from Alder Procurement is contingent _____ a safety review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-2",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The quotation from Alder Procurement is provisional and therefore _____ to revision.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-2-o0",
+              "text": "subject"
+            },
+            {
+              "id": "speaker-intention-p5-2-o1",
+              "text": "object"
+            },
+            {
+              "id": "speaker-intention-p5-2-o2",
+              "text": "purpose"
+            },
+            {
+              "id": "speaker-intention-p5-2-o3",
+              "text": "effect"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-2-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Subject to revision nghĩa là có thể được sửa đổi.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-2-text",
+              "quote": "The quotation from Alder Procurement is provisional and therefore _____ to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-3",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "Alder Procurement will proceed provided _____ the final checks are complete.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-3-o0",
+              "text": "that"
+            },
+            {
+              "id": "speaker-intention-p5-3-o1",
+              "text": "which"
+            },
+            {
+              "id": "speaker-intention-p5-3-o2",
+              "text": "whose"
+            },
+            {
+              "id": "speaker-intention-p5-3-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that giới thiệu điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-3-text",
+              "quote": "Alder Procurement will proceed provided _____ the final checks are complete."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-4",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The charges were listed _____ in the quotation from Alder Procurement.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-4-o0",
+              "text": "separately"
+            },
+            {
+              "id": "speaker-intention-p5-4-o1",
+              "text": "separate"
+            },
+            {
+              "id": "speaker-intention-p5-4-o2",
+              "text": "separation"
+            },
+            {
+              "id": "speaker-intention-p5-4-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-4-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-4-text",
+              "quote": "The charges were listed _____ in the quotation from Alder Procurement."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-5",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The board asked Alder Procurement for _____ of the recurring fees.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-5-o0",
+              "text": "clarification"
+            },
+            {
+              "id": "speaker-intention-p5-5-o1",
+              "text": "clarify"
+            },
+            {
+              "id": "speaker-intention-p5-5-o2",
+              "text": "clarified"
+            },
+            {
+              "id": "speaker-intention-p5-5-o3",
+              "text": "clearly"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau for cần danh từ clarification trong cụm yêu cầu làm rõ.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-5-text",
+              "quote": "The board asked Alder Procurement for _____ of the recurring fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-6",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The maintenance charge from Alder Procurement is payable _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-6-o0",
+              "text": "annually"
+            },
+            {
+              "id": "speaker-intention-p5-6-o1",
+              "text": "annual"
+            },
+            {
+              "id": "speaker-intention-p5-6-o2",
+              "text": "annualised"
+            },
+            {
+              "id": "speaker-intention-p5-6-o3",
+              "text": "annuity"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Annually diễn tả tần suất trả phí hằng năm.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-6-text",
+              "quote": "The maintenance charge from Alder Procurement is payable _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-7",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The terms negotiated with Alder Procurement have not yet been _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-7-o0",
+              "text": "finalised"
+            },
+            {
+              "id": "speaker-intention-p5-7-o1",
+              "text": "finalise"
+            },
+            {
+              "id": "speaker-intention-p5-7-o2",
+              "text": "finalising"
+            },
+            {
+              "id": "speaker-intention-p5-7-o3",
+              "text": "finalises"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-7-o0",
+          "skill": "verb-form",
+          "explanationVi": "Have been + V3 tạo hiện tại hoàn thành bị động.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-7-text",
+              "quote": "The terms negotiated with Alder Procurement have not yet been _____."
+            }
+          ],
+          "grammarLessonId": "passive-review"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-8",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The evidence from Alder Procurement is encouraging but not _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-8-o0",
+              "text": "conclusive"
+            },
+            {
+              "id": "speaker-intention-p5-8-o1",
+              "text": "conclude"
+            },
+            {
+              "id": "speaker-intention-p5-8-o2",
+              "text": "conclusively"
+            },
+            {
+              "id": "speaker-intention-p5-8-o3",
+              "text": "conclusion"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau be cần tính từ; conclusive nghĩa là đủ để kết luận.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-8-text",
+              "quote": "The evidence from Alder Procurement is encouraging but not _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-9",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The inspection at Alder Procurement cannot begin _____ access is authorised.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-9-o0",
+              "text": "until"
+            },
+            {
+              "id": "speaker-intention-p5-9-o1",
+              "text": "during"
+            },
+            {
+              "id": "speaker-intention-p5-9-o2",
+              "text": "despite"
+            },
+            {
+              "id": "speaker-intention-p5-9-o3",
+              "text": "because of"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-9-o0",
+          "skill": "cohesion",
+          "explanationVi": "Not ... until nghĩa là chưa thể làm trước khi điều kiện xảy ra.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-9-text",
+              "quote": "The inspection at Alder Procurement cannot begin _____ access is authorised."
+            }
+          ],
+          "grammarLessonId": "time-conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-10",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The replacement proposed by Alder Procurement is _____ with the existing system.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-10-o0",
+              "text": "compatible"
+            },
+            {
+              "id": "speaker-intention-p5-10-o1",
+              "text": "compatibility"
+            },
+            {
+              "id": "speaker-intention-p5-10-o2",
+              "text": "compatibly"
+            },
+            {
+              "id": "speaker-intention-p5-10-o3",
+              "text": "complicate"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Compatible with là tương thích với.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-10-text",
+              "quote": "The replacement proposed by Alder Procurement is _____ with the existing system."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-11",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "Only _____ staff may approve amendments at Alder Procurement.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-11-o0",
+              "text": "authorised"
+            },
+            {
+              "id": "speaker-intention-p5-11-o1",
+              "text": "authorise"
+            },
+            {
+              "id": "speaker-intention-p5-11-o2",
+              "text": "authorisingly"
+            },
+            {
+              "id": "speaker-intention-p5-11-o3",
+              "text": "authority"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần tính từ/phân từ chỉ người được ủy quyền.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-11-text",
+              "quote": "Only _____ staff may approve amendments at Alder Procurement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p5-12",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-confident-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "speaker-intention-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The review at Alder Procurement will focus on costs rather _____ appearance.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "speaker-intention-p5-12-o0",
+              "text": "than"
+            },
+            {
+              "id": "speaker-intention-p5-12-o1",
+              "text": "as"
+            },
+            {
+              "id": "speaker-intention-p5-12-o2",
+              "text": "that"
+            },
+            {
+              "id": "speaker-intention-p5-12-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p5-12-o0",
+          "skill": "cohesion",
+          "explanationVi": "Rather than nối lựa chọn được ưu tiên với lựa chọn không được ưu tiên.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p5-12-text",
+              "quote": "The review at Alder Procurement will focus on costs rather _____ appearance."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-p6",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-approval-conditions",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "speaker-intention-p6-text",
+          "title": "Conditional approval",
+          "body": "The panel at Alder Procurement has endorsed the technical approach but has not yet authorised expenditure. Approval remains [[1]] upon receipt of a detailed cost schedule. The recurring charges should be listed [[2]] from the initial installation fee, [[3]] reviewers can distinguish the two. [[4]] Until then, no purchase order should be issued.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "speaker-intention-p6-q1-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "speaker-intention-p6-q1-o1",
+              "text": "condition"
+            },
+            {
+              "id": "speaker-intention-p6-q1-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "speaker-intention-p6-q1-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon là phụ thuộc vào điều kiện.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p6-text",
+              "quote": "[[1]] upon receipt"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "speaker-intention-p6-q2-o0",
+              "text": "separately"
+            },
+            {
+              "id": "speaker-intention-p6-q2-o1",
+              "text": "separate"
+            },
+            {
+              "id": "speaker-intention-p6-q2-o2",
+              "text": "separation"
+            },
+            {
+              "id": "speaker-intention-p6-q2-o3",
+              "text": "separates"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Trạng từ separately bổ nghĩa listed.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p6-text",
+              "quote": "listed [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "speaker-intention-p6-q3-o0",
+              "text": "so that"
+            },
+            {
+              "id": "speaker-intention-p6-q3-o1",
+              "text": "despite"
+            },
+            {
+              "id": "speaker-intention-p6-q3-o2",
+              "text": "because of"
+            },
+            {
+              "id": "speaker-intention-p6-q3-o3",
+              "text": "in spite"
+            }
+          ],
+          "correctOptionId": "speaker-intention-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "So that dẫn mệnh đề mục đích.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p6-text",
+              "quote": "reviewers can distinguish the two"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "speaker-intention-p6-q4-o0",
+              "text": "The finance team will reconsider the request once that information is available."
+            },
+            {
+              "id": "speaker-intention-p6-q4-o1",
+              "text": "All purchases were approved without review."
+            },
+            {
+              "id": "speaker-intention-p6-q4-o2",
+              "text": "The supplier should ignore the request for a cost schedule."
+            },
+            {
+              "id": "speaker-intention-p6-q4-o3",
+              "text": "The schedule need not identify any recurring charges."
+            }
+          ],
+          "correctOptionId": "speaker-intention-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Until then chỉ thời điểm có thông tin và được xem xét lại.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-p6-text",
+              "quote": "Until then, no purchase order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-reading",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "speaker-intention-reading-text",
+          "title": "Email: Revised proposal",
+          "body": "Email: Revised proposal\nThank you for the revised proposal. The additional support hours address our earlier concern, and the implementation schedule now looks realistic. Before I can recommend approval, however, I need a breakdown of the annual maintenance charges. Our finance team must distinguish the initial investment from recurring costs. Please send that breakdown rather than another complete proposal; the other sections do not need further revision at this stage.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-reading-q1",
+          "prompt": "What is preventing a recommendation for approval?",
+          "options": [
+            {
+              "id": "speaker-intention-reading-q1-o0",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-reading-q1-o1",
+              "text": "It has improved sufficiently"
+            },
+            {
+              "id": "speaker-intention-reading-q1-o2",
+              "text": "Rewriting the entire proposal"
+            },
+            {
+              "id": "speaker-intention-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Người viết đã hài lòng phần khác; thiếu phân tách phí định kỳ.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-reading-text",
+              "quote": "a breakdown of the annual maintenance charges"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-reading-q2",
+          "prompt": "What does the writer imply about the implementation schedule?",
+          "options": [
+            {
+              "id": "speaker-intention-reading-q2-o0",
+              "text": "It has improved sufficiently"
+            },
+            {
+              "id": "speaker-intention-reading-q2-o1",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-reading-q2-o2",
+              "text": "Rewriting the entire proposal"
+            },
+            {
+              "id": "speaker-intention-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-reading-q2-o0",
+          "skill": "inference",
+          "explanationVi": "Now cho thấy lịch đã được sửa theo hướng chấp nhận được.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-reading-text",
+              "quote": "now looks realistic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-multi",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "speaker-intention-multi-a",
+          "title": "Email: Revised proposal",
+          "body": "Email: Revised proposal\nThank you for the revised proposal. The additional support hours address our earlier concern, and the implementation schedule now looks realistic. Before I can recommend approval, however, I need a breakdown of the annual maintenance charges. Our finance team must distinguish the initial investment from recurring costs. Please send that breakdown rather than another complete proposal; the other sections do not need further revision at this stage.",
+          "kind": "notice"
+        },
+        {
+          "id": "speaker-intention-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-025. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination25@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "speaker-intention-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-025\nThank you for your enquiry. We will send written confirmation to coordination25@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-025. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-multi-q1",
+          "prompt": "What is preventing a recommendation for approval?",
+          "options": [
+            {
+              "id": "speaker-intention-multi-q1-o0",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-multi-q1-o1",
+              "text": "coordination25@example.com"
+            },
+            {
+              "id": "speaker-intention-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "speaker-intention-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "speaker-intention-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Người viết đã hài lòng phần khác; thiếu phân tách phí định kỳ.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-multi-a",
+              "quote": "a breakdown of the annual maintenance charges"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "speaker-intention-multi-q2-o0",
+              "text": "coordination25@example.com"
+            },
+            {
+              "id": "speaker-intention-multi-q2-o1",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "speaker-intention-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "speaker-intention-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-multi-b",
+              "quote": "coordination25@example.com"
+            },
+            {
+              "sourceId": "speaker-intention-multi-c",
+              "quote": "coordination25@example.com"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "speaker-intention-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "speaker-intention-multi-q3-o1",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-multi-q3-o2",
+              "text": "coordination25@example.com"
+            },
+            {
+              "id": "speaker-intention-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "speaker-intention-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "speaker-intention-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "speaker-intention-multi-q4-o1",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-multi-q4-o2",
+              "text": "coordination25@example.com"
+            },
+            {
+              "id": "speaker-intention-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "speaker-intention-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "speaker-intention-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "speaker-intention-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "speaker-intention-multi-q5-o1",
+              "text": "Missing details about ongoing charges"
+            },
+            {
+              "id": "speaker-intention-multi-q5-o2",
+              "text": "coordination25@example.com"
+            },
+            {
+              "id": "speaker-intention-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "speaker-intention-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-dialogue",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/speaker-intention-dialogue.mp3",
+        "transcript": "Speaker 1: The client says our samples look excellent, but they keep asking about the delivery guarantee.\nSpeaker 2: That probably matters more to them than another design variation. Have we confirmed capacity with production?\nSpeaker 1: Not yet. I was going to send another colour option first.\nSpeaker 2: Let's get a firm production date before we do that. They need confidence that we can deliver on time.",
+        "translationVi": "Khách cần cam kết giao, không cần thêm biến thể thiết kế. Ưu tiên bằng chứng năng lực giao đúng hạn. Thêm màu không giải quyết lo ngại giao hàng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The client says our samples look excellent, but they keep asking about the delivery guarantee."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "That probably matters more to them than another design variation. Have we confirmed capacity with production?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Not yet. I was going to send another colour option first."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Let's get a firm production date before we do that. They need confidence that we can deliver on time."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "speaker-intention-dialogue-q1",
+          "prompt": "What is the client's main concern?",
+          "options": [
+            {
+              "id": "speaker-intention-dialogue-q1-o0",
+              "text": "Whether delivery will be reliable"
+            },
+            {
+              "id": "speaker-intention-dialogue-q1-o1",
+              "text": "Confirming a production date"
+            },
+            {
+              "id": "speaker-intention-dialogue-q1-o2",
+              "text": "It would not address the immediate concern"
+            },
+            {
+              "id": "speaker-intention-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Khách cần cam kết giao, không cần thêm biến thể thiết kế.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "delivery guarantee"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-dialogue-q2",
+          "prompt": "What does the second speaker suggest prioritising?",
+          "options": [
+            {
+              "id": "speaker-intention-dialogue-q2-o0",
+              "text": "Confirming a production date"
+            },
+            {
+              "id": "speaker-intention-dialogue-q2-o1",
+              "text": "Whether delivery will be reliable"
+            },
+            {
+              "id": "speaker-intention-dialogue-q2-o2",
+              "text": "It would not address the immediate concern"
+            },
+            {
+              "id": "speaker-intention-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Ưu tiên bằng chứng năng lực giao đúng hạn.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "a firm production date"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-dialogue-q3",
+          "prompt": "What is implied about sending another colour option?",
+          "options": [
+            {
+              "id": "speaker-intention-dialogue-q3-o0",
+              "text": "It would not address the immediate concern"
+            },
+            {
+              "id": "speaker-intention-dialogue-q3-o1",
+              "text": "Whether delivery will be reliable"
+            },
+            {
+              "id": "speaker-intention-dialogue-q3-o2",
+              "text": "Confirming a production date"
+            },
+            {
+              "id": "speaker-intention-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-dialogue-q3-o0",
+          "skill": "inference",
+          "explanationVi": "Thêm màu không giải quyết lo ngại giao hàng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "They need confidence that we can deliver on time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-response1",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/speaker-intention-response1.mp3",
+        "transcript": "Should I send the client another colour sample? A. Let's confirm a delivery date first. B. The sample was blue, not green. C. Yes, the office has just been painted.",
+        "translationVi": "Khách cần cam kết giao, không cần thêm biến thể thiết kế.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should I send the client another colour sample? A. Let's confirm a delivery date first. B. The sample was blue, not green. C. Yes, the office has just been painted."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "speaker-intention-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "speaker-intention-response1-o0",
+              "text": "Let's confirm a delivery date first."
+            },
+            {
+              "id": "speaker-intention-response1-o1",
+              "text": "The sample was blue, not green."
+            },
+            {
+              "id": "speaker-intention-response1-o2",
+              "text": "Yes, the office has just been painted."
+            }
+          ],
+          "correctOptionId": "speaker-intention-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Câu trả lời gián tiếp đề nghị ưu tiên xác nhận ngày giao trước khi gửi thêm mẫu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Let's confirm a delivery date first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-response2",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Hàm ý và ý định người nói · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/speaker-intention-response2.mp3",
+        "transcript": "Have you approved the proposal yet? A. The old printer was broken. B. No, I don't usually take the train. C. I'm still waiting for the maintenance-cost breakdown.",
+        "translationVi": "Ưu tiên bằng chứng năng lực giao đúng hạn.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Have you approved the proposal yet? A. The old printer was broken. B. No, I don't usually take the train. C. I'm still waiting for the maintenance-cost breakdown."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "speaker-intention-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "speaker-intention-response2-o1",
+              "text": "The old printer was broken."
+            },
+            {
+              "id": "speaker-intention-response2-o2",
+              "text": "No, I don't usually take the train."
+            },
+            {
+              "id": "speaker-intention-response2-o0",
+              "text": "I'm still waiting for the maintenance-cost breakdown."
+            }
+          ],
+          "correctOptionId": "speaker-intention-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Still waiting cho biết chưa thể duyệt vì thiếu thông tin phí.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "I'm still waiting for the maintenance-cost breakdown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-talk",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Hàm ý và ý định người nói · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/speaker-intention-talk.mp3",
+        "transcript": "Attention project suppliers at Alder Procurement. The review panel needs clearer recurring-cost information. The technical proposal does not need rewriting. Please submit a separate maintenance-cost schedule. You should do this by noon on Thursday. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The technical proposal does not need rewriting. Yêu cầu: submit a separate maintenance-cost schedule. Thời điểm: by noon on Thursday.",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention project suppliers at Alder Procurement. The review panel needs clearer recurring-cost information. The technical proposal does not need rewriting. Please submit a separate maintenance-cost schedule. You should do this by noon on Thursday. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "speaker-intention-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "speaker-intention-talk-q1-o0",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-talk-q1-o1",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-talk-q1-o2",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "project suppliers"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "speaker-intention-talk-q2-o0",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-talk-q2-o1",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-talk-q2-o2",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The technical proposal does not need rewriting"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "speaker-intention-talk-q3-o0",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-talk-q3-o1",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-talk-q3-o2",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “submit a separate maintenance-cost schedule”; mốc thực hiện: by noon on Thursday.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "submit a separate maintenance-cost schedule"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaker-intention-checkpoint-reading",
+      "unitId": "speaker-intention",
+      "stageId": "confident",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "speaker-intention-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Hàm ý và ý định người nói · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "speaker-intention-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention project suppliers at Alder Procurement. The review panel needs clearer recurring-cost information. The technical proposal does not need rewriting. Please submit a separate maintenance-cost schedule. You should do this by noon on Thursday. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "speaker-intention-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "speaker-intention-checkpoint-q1-o0",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q1-o1",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q1-o2",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-checkpoint-text",
+              "quote": "project suppliers"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "speaker-intention-checkpoint-q2-o0",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q2-o1",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q2-o2",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-checkpoint-text",
+              "quote": "The technical proposal does not need rewriting"
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "speaker-intention-checkpoint-q3-o0",
+              "text": "submit a separate maintenance-cost schedule"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q3-o1",
+              "text": "project suppliers"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q3-o2",
+              "text": "The technical proposal does not need rewriting"
+            },
+            {
+              "id": "speaker-intention-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "speaker-intention-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “submit a separate maintenance-cost schedule”; mốc thực hiện: by noon on Thursday.",
+          "evidence": [
+            {
+              "sourceId": "speaker-intention-checkpoint-text",
+              "quote": "submit a separate maintenance-cost schedule"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

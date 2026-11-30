@@ -6,7 +6,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-5f4dfb30d887ec1c",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Would you like tea _____ coffee?",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-5f4dfb30d887ec1c",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn muốn trà hay cà phê?",
     "options": [
@@ -60,21 +60,33 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-5f4dfb30d887ec1c",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn muốn trà hay cà phê?",
     "tokens": [
       {
         "id": "choice-questions-r1-q1-t0",
-        "text": "Would you like tea"
+        "text": "Would"
       },
       {
         "id": "choice-questions-r1-q1-t1",
-        "text": "or"
+        "text": "you"
       },
       {
         "id": "choice-questions-r1-q1-t2",
+        "text": "like"
+      },
+      {
+        "id": "choice-questions-r1-q1-t3",
+        "text": "tea"
+      },
+      {
+        "id": "choice-questions-r1-q1-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q1-t5",
         "text": "coffee"
       }
     ],
@@ -82,7 +94,10 @@
       [
         "choice-questions-r1-q1-t0",
         "choice-questions-r1-q1-t1",
-        "choice-questions-r1-q1-t2"
+        "choice-questions-r1-q1-t2",
+        "choice-questions-r1-q1-t3",
+        "choice-questions-r1-q1-t4",
+        "choice-questions-r1-q1-t5"
       ]
     ],
     "punctuation": "?"
@@ -94,7 +109,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-5f4dfb30d887ec1c",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Would you like tea because coffee?",
     "segments": [
@@ -135,8 +150,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-277da5029bb01cbd",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Is your bag black _____ blue?",
     "options": [
@@ -162,8 +177,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-277da5029bb01cbd",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Túi bạn đen hay xanh?",
     "options": [
@@ -189,22 +204,34 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-277da5029bb01cbd",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Túi bạn đen hay xanh?",
     "tokens": [
       {
         "id": "choice-questions-r1-q2-t0",
-        "text": "Is your bag black"
+        "text": "Is"
       },
       {
         "id": "choice-questions-r1-q2-t1",
-        "text": "or"
+        "text": "your"
       },
       {
         "id": "choice-questions-r1-q2-t2",
+        "text": "bag"
+      },
+      {
+        "id": "choice-questions-r1-q2-t3",
+        "text": "black"
+      },
+      {
+        "id": "choice-questions-r1-q2-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q2-t5",
         "text": "blue"
       }
     ],
@@ -212,7 +239,10 @@
       [
         "choice-questions-r1-q2-t0",
         "choice-questions-r1-q2-t1",
-        "choice-questions-r1-q2-t2"
+        "choice-questions-r1-q2-t2",
+        "choice-questions-r1-q2-t3",
+        "choice-questions-r1-q2-t4",
+        "choice-questions-r1-q2-t5"
       ]
     ],
     "punctuation": "?"
@@ -223,8 +253,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-277da5029bb01cbd",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Is your bag black because blue?",
     "segments": [
@@ -265,8 +295,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-4cbfb79134e78cc2",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Do you walk _____ cycle to school?",
     "options": [
@@ -292,8 +322,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-4cbfb79134e78cc2",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn đi bộ hay đạp xe đến trường?",
     "options": [
@@ -319,30 +349,50 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-4cbfb79134e78cc2",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn đi bộ hay đạp xe đến trường?",
     "tokens": [
       {
         "id": "choice-questions-r1-q3-t0",
-        "text": "Do you walk"
+        "text": "Do"
       },
       {
         "id": "choice-questions-r1-q3-t1",
-        "text": "or"
+        "text": "you"
       },
       {
         "id": "choice-questions-r1-q3-t2",
-        "text": "cycle to school"
+        "text": "walk"
+      },
+      {
+        "id": "choice-questions-r1-q3-t3",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q3-t4",
+        "text": "cycle"
+      },
+      {
+        "id": "choice-questions-r1-q3-t5",
+        "text": "to"
+      },
+      {
+        "id": "choice-questions-r1-q3-t6",
+        "text": "school"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r1-q3-t0",
         "choice-questions-r1-q3-t1",
-        "choice-questions-r1-q3-t2"
+        "choice-questions-r1-q3-t2",
+        "choice-questions-r1-q3-t3",
+        "choice-questions-r1-q3-t4",
+        "choice-questions-r1-q3-t5",
+        "choice-questions-r1-q3-t6"
       ]
     ],
     "punctuation": "?"
@@ -353,8 +403,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-4cbfb79134e78cc2",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do you walk because cycle to school?",
     "segments": [
@@ -396,7 +446,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-0b41f71019592971",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Shall we meet today _____ tomorrow?",
     "options": [
@@ -423,7 +473,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-0b41f71019592971",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng ta gặp hôm nay hay mai?",
     "options": [
@@ -450,29 +500,34 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-0b41f71019592971",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng ta gặp hôm nay hay mai?",
     "tokens": [
       {
         "id": "choice-questions-r1-q4-t0",
-        "text": "Shall we meet today"
+        "text": "Shall"
       },
       {
         "id": "choice-questions-r1-q4-t1",
-        "text": "or"
+        "text": "we"
       },
       {
         "id": "choice-questions-r1-q4-t2",
-        "text": "tomorrow"
+        "text": "meet"
+      },
+      {
+        "id": "choice-questions-r1-q4-t3",
+        "text": "today or tomorrow"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r1-q4-t0",
         "choice-questions-r1-q4-t1",
-        "choice-questions-r1-q4-t2"
+        "choice-questions-r1-q4-t2",
+        "choice-questions-r1-q4-t3"
       ]
     ],
     "punctuation": "?"
@@ -484,7 +539,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-0b41f71019592971",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Shall we meet today because tomorrow?",
     "segments": [
@@ -525,8 +580,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-e4aa79c2b2dc4350",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Are they arriving by bus _____ by train?",
     "options": [
@@ -552,8 +607,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-e4aa79c2b2dc4350",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ đến bằng xe buýt hay tàu?",
     "options": [
@@ -579,30 +634,55 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-e4aa79c2b2dc4350",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ đến bằng xe buýt hay tàu?",
     "tokens": [
       {
         "id": "choice-questions-r1-q5-t0",
-        "text": "Are they arriving by bus"
+        "text": "Are"
       },
       {
         "id": "choice-questions-r1-q5-t1",
-        "text": "or"
+        "text": "they"
       },
       {
         "id": "choice-questions-r1-q5-t2",
-        "text": "by train"
+        "text": "arriving"
+      },
+      {
+        "id": "choice-questions-r1-q5-t3",
+        "text": "by"
+      },
+      {
+        "id": "choice-questions-r1-q5-t4",
+        "text": "bus"
+      },
+      {
+        "id": "choice-questions-r1-q5-t5",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q5-t6",
+        "text": "by"
+      },
+      {
+        "id": "choice-questions-r1-q5-t7",
+        "text": "train"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r1-q5-t0",
         "choice-questions-r1-q5-t1",
-        "choice-questions-r1-q5-t2"
+        "choice-questions-r1-q5-t2",
+        "choice-questions-r1-q5-t3",
+        "choice-questions-r1-q5-t4",
+        "choice-questions-r1-q5-t5",
+        "choice-questions-r1-q5-t6",
+        "choice-questions-r1-q5-t7"
       ]
     ],
     "punctuation": "?"
@@ -613,8 +693,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-e4aa79c2b2dc4350",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are they arriving by bus because by train?",
     "segments": [
@@ -655,8 +735,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-b5405f1ed7a0c05c",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Did you order rice _____ noodles?",
     "options": [
@@ -682,8 +762,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-b5405f1ed7a0c05c",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn gọi cơm hay mì?",
     "options": [
@@ -709,22 +789,34 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-b5405f1ed7a0c05c",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn gọi cơm hay mì?",
     "tokens": [
       {
         "id": "choice-questions-r1-q6-t0",
-        "text": "Did you order rice"
+        "text": "Did"
       },
       {
         "id": "choice-questions-r1-q6-t1",
-        "text": "or"
+        "text": "you"
       },
       {
         "id": "choice-questions-r1-q6-t2",
+        "text": "order"
+      },
+      {
+        "id": "choice-questions-r1-q6-t3",
+        "text": "rice"
+      },
+      {
+        "id": "choice-questions-r1-q6-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q6-t5",
         "text": "noodles"
       }
     ],
@@ -732,7 +824,10 @@
       [
         "choice-questions-r1-q6-t0",
         "choice-questions-r1-q6-t1",
-        "choice-questions-r1-q6-t2"
+        "choice-questions-r1-q6-t2",
+        "choice-questions-r1-q6-t3",
+        "choice-questions-r1-q6-t4",
+        "choice-questions-r1-q6-t5"
       ]
     ],
     "punctuation": "?"
@@ -743,8 +838,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-b5405f1ed7a0c05c",
-    "difficulty": 3,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Did you order rice because noodles?",
     "segments": [
@@ -786,7 +881,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-865427681564c46a",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Do you want to stay _____ leave?",
     "options": [
@@ -813,7 +908,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-865427681564c46a",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn muốn ở hay đi?",
     "options": [
@@ -840,21 +935,37 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-865427681564c46a",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn muốn ở hay đi?",
     "tokens": [
       {
         "id": "choice-questions-r1-q7-t0",
-        "text": "Do you want to stay"
+        "text": "Do"
       },
       {
         "id": "choice-questions-r1-q7-t1",
-        "text": "or"
+        "text": "you"
       },
       {
         "id": "choice-questions-r1-q7-t2",
+        "text": "want"
+      },
+      {
+        "id": "choice-questions-r1-q7-t3",
+        "text": "to"
+      },
+      {
+        "id": "choice-questions-r1-q7-t4",
+        "text": "stay"
+      },
+      {
+        "id": "choice-questions-r1-q7-t5",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q7-t6",
         "text": "leave"
       }
     ],
@@ -862,7 +973,11 @@
       [
         "choice-questions-r1-q7-t0",
         "choice-questions-r1-q7-t1",
-        "choice-questions-r1-q7-t2"
+        "choice-questions-r1-q7-t2",
+        "choice-questions-r1-q7-t3",
+        "choice-questions-r1-q7-t4",
+        "choice-questions-r1-q7-t5",
+        "choice-questions-r1-q7-t6"
       ]
     ],
     "punctuation": "?"
@@ -874,7 +989,7 @@
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-865427681564c46a",
     "difficulty": 1,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do you want to stay because leave?",
     "segments": [
@@ -915,8 +1030,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-6f9d54e79740c902",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "multiple-choice",
     "prompt": "Are these gloves yours _____ mine?",
     "options": [
@@ -942,8 +1057,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-6f9d54e79740c902",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Găng này của bạn hay tôi?",
     "options": [
@@ -969,22 +1084,34 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-6f9d54e79740c902",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Găng này của bạn hay tôi?",
     "tokens": [
       {
         "id": "choice-questions-r1-q8-t0",
-        "text": "Are these gloves yours"
+        "text": "Are"
       },
       {
         "id": "choice-questions-r1-q8-t1",
-        "text": "or"
+        "text": "these"
       },
       {
         "id": "choice-questions-r1-q8-t2",
+        "text": "gloves"
+      },
+      {
+        "id": "choice-questions-r1-q8-t3",
+        "text": "yours"
+      },
+      {
+        "id": "choice-questions-r1-q8-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r1-q8-t5",
         "text": "mine"
       }
     ],
@@ -992,7 +1119,10 @@
       [
         "choice-questions-r1-q8-t0",
         "choice-questions-r1-q8-t1",
-        "choice-questions-r1-q8-t2"
+        "choice-questions-r1-q8-t2",
+        "choice-questions-r1-q8-t3",
+        "choice-questions-r1-q8-t4",
+        "choice-questions-r1-q8-t5"
       ]
     ],
     "punctuation": "?"
@@ -1003,8 +1133,8 @@
     "skillId": "choice-questions-r1",
     "ruleId": "choice-questions-r1",
     "variantGroupId": "context-6f9d54e79740c902",
-    "difficulty": 2,
-    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Trong câu này dùng “or”. And nối hai thứ; or yêu cầu chọn giữa các phương án.",
+    "difficulty": 1,
+    "explanationVi": "Dùng or để đưa các lựa chọn trong câu hỏi. Cụm cần dùng là “or”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are these gloves yours because mine?",
     "segments": [
@@ -1045,8 +1175,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-ae6b4b2057399952",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "multiple-choice",
     "prompt": "_____ the room large or small?",
     "options": [
@@ -1072,8 +1202,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-ae6b4b2057399952",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phòng lớn hay nhỏ?",
     "options": [
@@ -1099,8 +1229,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-ae6b4b2057399952",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Phòng lớn hay nhỏ?",
@@ -1111,13 +1241,33 @@
       },
       {
         "id": "choice-questions-r2-q1-t1",
-        "text": "the room large or small"
+        "text": "the"
+      },
+      {
+        "id": "choice-questions-r2-q1-t2",
+        "text": "room"
+      },
+      {
+        "id": "choice-questions-r2-q1-t3",
+        "text": "large"
+      },
+      {
+        "id": "choice-questions-r2-q1-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q1-t5",
+        "text": "small"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q1-t0",
-        "choice-questions-r2-q1-t1"
+        "choice-questions-r2-q1-t1",
+        "choice-questions-r2-q1-t2",
+        "choice-questions-r2-q1-t3",
+        "choice-questions-r2-q1-t4",
+        "choice-questions-r2-q1-t5"
       ]
     ],
     "punctuation": "?"
@@ -1128,8 +1278,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-ae6b4b2057399952",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Does the room large or small?",
     "segments": [
@@ -1167,7 +1317,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-9301039e2ddc41fa",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Do”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Do”.",
     "type": "multiple-choice",
     "prompt": "_____ you prefer summer or winter?",
     "options": [
@@ -1194,7 +1344,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-9301039e2ddc41fa",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Do”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Do”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn thích mùa hè hay đông?",
     "options": [
@@ -1221,7 +1371,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-9301039e2ddc41fa",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Do”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Do”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn thích mùa hè hay đông?",
@@ -1232,13 +1382,33 @@
       },
       {
         "id": "choice-questions-r2-q2-t1",
-        "text": "you prefer summer or winter"
+        "text": "you"
+      },
+      {
+        "id": "choice-questions-r2-q2-t2",
+        "text": "prefer"
+      },
+      {
+        "id": "choice-questions-r2-q2-t3",
+        "text": "summer"
+      },
+      {
+        "id": "choice-questions-r2-q2-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q2-t5",
+        "text": "winter"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q2-t0",
-        "choice-questions-r2-q2-t1"
+        "choice-questions-r2-q2-t1",
+        "choice-questions-r2-q2-t2",
+        "choice-questions-r2-q2-t3",
+        "choice-questions-r2-q2-t4",
+        "choice-questions-r2-q2-t5"
       ]
     ],
     "punctuation": "?"
@@ -1250,7 +1420,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-9301039e2ddc41fa",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Do”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Do”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Are you prefer summer or winter?",
     "segments": [
@@ -1287,8 +1457,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-06f31d4cb7db5238",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "multiple-choice",
     "prompt": "_____ he study French or Spanish?",
     "options": [
@@ -1314,8 +1484,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-06f31d4cb7db5238",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy học tiếng Pháp hay Tây Ban Nha?",
     "options": [
@@ -1341,8 +1511,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-06f31d4cb7db5238",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy học tiếng Pháp hay Tây Ban Nha?",
@@ -1353,13 +1523,33 @@
       },
       {
         "id": "choice-questions-r2-q3-t1",
-        "text": "he study French or Spanish"
+        "text": "he"
+      },
+      {
+        "id": "choice-questions-r2-q3-t2",
+        "text": "study"
+      },
+      {
+        "id": "choice-questions-r2-q3-t3",
+        "text": "French"
+      },
+      {
+        "id": "choice-questions-r2-q3-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q3-t5",
+        "text": "Spanish"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q3-t0",
-        "choice-questions-r2-q3-t1"
+        "choice-questions-r2-q3-t1",
+        "choice-questions-r2-q3-t2",
+        "choice-questions-r2-q3-t3",
+        "choice-questions-r2-q3-t4",
+        "choice-questions-r2-q3-t5"
       ]
     ],
     "punctuation": "?"
@@ -1370,8 +1560,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-06f31d4cb7db5238",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Is he study French or Spanish?",
     "segments": [
@@ -1408,8 +1598,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-a7a68cd50aac511a",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "multiple-choice",
     "prompt": "_____ the doors open or closed?",
     "options": [
@@ -1435,8 +1625,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-a7a68cd50aac511a",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Các cửa mở hay đóng?",
     "options": [
@@ -1462,8 +1652,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-a7a68cd50aac511a",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Các cửa mở hay đóng?",
@@ -1474,13 +1664,33 @@
       },
       {
         "id": "choice-questions-r2-q4-t1",
-        "text": "the doors open or closed"
+        "text": "the"
+      },
+      {
+        "id": "choice-questions-r2-q4-t2",
+        "text": "doors"
+      },
+      {
+        "id": "choice-questions-r2-q4-t3",
+        "text": "open"
+      },
+      {
+        "id": "choice-questions-r2-q4-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q4-t5",
+        "text": "closed"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q4-t0",
-        "choice-questions-r2-q4-t1"
+        "choice-questions-r2-q4-t1",
+        "choice-questions-r2-q4-t2",
+        "choice-questions-r2-q4-t3",
+        "choice-questions-r2-q4-t4",
+        "choice-questions-r2-q4-t5"
       ]
     ],
     "punctuation": "?"
@@ -1491,8 +1701,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-a7a68cd50aac511a",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do the doors open or closed?",
     "segments": [
@@ -1530,7 +1740,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-0a8b03684e3b4f26",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "multiple-choice",
     "prompt": "_____ she buy a coat or a jacket yesterday?",
     "options": [
@@ -1557,7 +1767,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-0a8b03684e3b4f26",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hôm qua cô ấy mua áo khoác dài hay ngắn?",
     "options": [
@@ -1584,7 +1794,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-0a8b03684e3b4f26",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hôm qua cô ấy mua áo khoác dài hay ngắn?",
@@ -1595,13 +1805,48 @@
       },
       {
         "id": "choice-questions-r2-q5-t1",
-        "text": "she buy a coat or a jacket yesterday"
+        "text": "she"
+      },
+      {
+        "id": "choice-questions-r2-q5-t2",
+        "text": "buy"
+      },
+      {
+        "id": "choice-questions-r2-q5-t3",
+        "text": "a"
+      },
+      {
+        "id": "choice-questions-r2-q5-t4",
+        "text": "coat"
+      },
+      {
+        "id": "choice-questions-r2-q5-t5",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q5-t6",
+        "text": "a"
+      },
+      {
+        "id": "choice-questions-r2-q5-t7",
+        "text": "jacket"
+      },
+      {
+        "id": "choice-questions-r2-q5-t8",
+        "text": "yesterday"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q5-t0",
-        "choice-questions-r2-q5-t1"
+        "choice-questions-r2-q5-t1",
+        "choice-questions-r2-q5-t2",
+        "choice-questions-r2-q5-t3",
+        "choice-questions-r2-q5-t4",
+        "choice-questions-r2-q5-t5",
+        "choice-questions-r2-q5-t6",
+        "choice-questions-r2-q5-t7",
+        "choice-questions-r2-q5-t8"
       ]
     ],
     "punctuation": "?"
@@ -1613,7 +1858,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-0a8b03684e3b4f26",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Was she buy a coat or a jacket yesterday?",
     "segments": [
@@ -1650,8 +1895,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-1404814b091af2c9",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Was”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Was”.",
     "type": "multiple-choice",
     "prompt": "_____ the film funny or sad?",
     "options": [
@@ -1677,8 +1922,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-1404814b091af2c9",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Was”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Was”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phim đã xem hài hay buồn?",
     "options": [
@@ -1704,8 +1949,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-1404814b091af2c9",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Was”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Was”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Phim đã xem hài hay buồn?",
@@ -1716,13 +1961,33 @@
       },
       {
         "id": "choice-questions-r2-q6-t1",
-        "text": "the film funny or sad"
+        "text": "the"
+      },
+      {
+        "id": "choice-questions-r2-q6-t2",
+        "text": "film"
+      },
+      {
+        "id": "choice-questions-r2-q6-t3",
+        "text": "funny"
+      },
+      {
+        "id": "choice-questions-r2-q6-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q6-t5",
+        "text": "sad"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q6-t0",
-        "choice-questions-r2-q6-t1"
+        "choice-questions-r2-q6-t1",
+        "choice-questions-r2-q6-t2",
+        "choice-questions-r2-q6-t3",
+        "choice-questions-r2-q6-t4",
+        "choice-questions-r2-q6-t5"
       ]
     ],
     "punctuation": "?"
@@ -1733,8 +1998,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-1404814b091af2c9",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Was”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Was”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Did the film funny or sad?",
     "segments": [
@@ -1771,8 +2036,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-827c5adea8fd9551",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "multiple-choice",
     "prompt": "_____ your birthday in May or June?",
     "options": [
@@ -1798,8 +2063,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-827c5adea8fd9551",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Sinh nhật bạn tháng Năm hay Sáu?",
     "options": [
@@ -1825,8 +2090,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-827c5adea8fd9551",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Sinh nhật bạn tháng Năm hay Sáu?",
@@ -1837,13 +2102,23 @@
       },
       {
         "id": "choice-questions-r2-q7-t1",
-        "text": "your birthday in May or June"
+        "text": "your"
+      },
+      {
+        "id": "choice-questions-r2-q7-t2",
+        "text": "birthday"
+      },
+      {
+        "id": "choice-questions-r2-q7-t3",
+        "text": "in May or June"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q7-t0",
-        "choice-questions-r2-q7-t1"
+        "choice-questions-r2-q7-t1",
+        "choice-questions-r2-q7-t2",
+        "choice-questions-r2-q7-t3"
       ]
     ],
     "punctuation": "?"
@@ -1854,8 +2129,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-827c5adea8fd9551",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Is”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Does your birthday in May or June?",
     "segments": [
@@ -1893,7 +2168,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-8b20de12cd9d0d3e",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "multiple-choice",
     "prompt": "_____ they fly or drive last weekend?",
     "options": [
@@ -1920,7 +2195,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-8b20de12cd9d0d3e",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cuối tuần trước họ bay hay lái xe?",
     "options": [
@@ -1947,7 +2222,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-8b20de12cd9d0d3e",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cuối tuần trước họ bay hay lái xe?",
@@ -1958,13 +2233,38 @@
       },
       {
         "id": "choice-questions-r2-q8-t1",
-        "text": "they fly or drive last weekend"
+        "text": "they"
+      },
+      {
+        "id": "choice-questions-r2-q8-t2",
+        "text": "fly"
+      },
+      {
+        "id": "choice-questions-r2-q8-t3",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q8-t4",
+        "text": "drive"
+      },
+      {
+        "id": "choice-questions-r2-q8-t5",
+        "text": "last"
+      },
+      {
+        "id": "choice-questions-r2-q8-t6",
+        "text": "weekend"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q8-t0",
-        "choice-questions-r2-q8-t1"
+        "choice-questions-r2-q8-t1",
+        "choice-questions-r2-q8-t2",
+        "choice-questions-r2-q8-t3",
+        "choice-questions-r2-q8-t4",
+        "choice-questions-r2-q8-t5",
+        "choice-questions-r2-q8-t6"
       ]
     ],
     "punctuation": "?"
@@ -1976,7 +2276,7 @@
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-8b20de12cd9d0d3e",
     "difficulty": 2,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Did”. Không dùng do/does trước tính từ khi cần be.",
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Did”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Were they fly or drive last weekend?",
     "segments": [
@@ -2013,8 +2313,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-2497e6093642dde6",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "multiple-choice",
     "prompt": "_____ she prefer cats or dogs?",
     "options": [
@@ -2040,8 +2340,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-2497e6093642dde6",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy thích mèo hay chó hơn?",
     "options": [
@@ -2067,8 +2367,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-2497e6093642dde6",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy thích mèo hay chó hơn?",
@@ -2079,13 +2379,33 @@
       },
       {
         "id": "choice-questions-r2-q9-t1",
-        "text": "she prefer cats or dogs"
+        "text": "she"
+      },
+      {
+        "id": "choice-questions-r2-q9-t2",
+        "text": "prefer"
+      },
+      {
+        "id": "choice-questions-r2-q9-t3",
+        "text": "cats"
+      },
+      {
+        "id": "choice-questions-r2-q9-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q9-t5",
+        "text": "dogs"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q9-t0",
-        "choice-questions-r2-q9-t1"
+        "choice-questions-r2-q9-t1",
+        "choice-questions-r2-q9-t2",
+        "choice-questions-r2-q9-t3",
+        "choice-questions-r2-q9-t4",
+        "choice-questions-r2-q9-t5"
       ]
     ],
     "punctuation": "?"
@@ -2096,8 +2416,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-2497e6093642dde6",
-    "difficulty": 3,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Does”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Does”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do she prefer cats or dogs?",
     "segments": [
@@ -2134,8 +2454,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-5409806e9d55de07",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "multiple-choice",
     "prompt": "_____ you staying here or going home?",
     "options": [
@@ -2161,8 +2481,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-5409806e9d55de07",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn đang ở đây hay về nhà?",
     "options": [
@@ -2188,8 +2508,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-5409806e9d55de07",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn đang ở đây hay về nhà?",
@@ -2200,13 +2520,38 @@
       },
       {
         "id": "choice-questions-r2-q10-t1",
-        "text": "you staying here or going home"
+        "text": "you"
+      },
+      {
+        "id": "choice-questions-r2-q10-t2",
+        "text": "staying"
+      },
+      {
+        "id": "choice-questions-r2-q10-t3",
+        "text": "here"
+      },
+      {
+        "id": "choice-questions-r2-q10-t4",
+        "text": "or"
+      },
+      {
+        "id": "choice-questions-r2-q10-t5",
+        "text": "going"
+      },
+      {
+        "id": "choice-questions-r2-q10-t6",
+        "text": "home"
       }
     ],
     "acceptedOrders": [
       [
         "choice-questions-r2-q10-t0",
-        "choice-questions-r2-q10-t1"
+        "choice-questions-r2-q10-t1",
+        "choice-questions-r2-q10-t2",
+        "choice-questions-r2-q10-t3",
+        "choice-questions-r2-q10-t4",
+        "choice-questions-r2-q10-t5",
+        "choice-questions-r2-q10-t6"
       ]
     ],
     "punctuation": "?"
@@ -2217,8 +2562,8 @@
     "skillId": "choice-questions-r2",
     "ruleId": "choice-questions-r2",
     "variantGroupId": "context-5409806e9d55de07",
-    "difficulty": 1,
-    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Trong câu này dùng “Are”. Không dùng do/does trước tính từ khi cần be.",
+    "difficulty": 2,
+    "explanationVi": "Câu lựa chọn vẫn dùng cấu trúc câu hỏi phù hợp với be hoặc động từ thường. Cụm cần dùng là “Are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Do you staying here or going home?",
     "segments": [

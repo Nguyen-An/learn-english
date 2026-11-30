@@ -5,8 +5,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-ed4ba89fff3d28ac",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ cup here in my hand is hot.",
     "options": [
@@ -16,10 +17,14 @@
       },
       {
         "id": "demonstratives-r1-q1-o1",
-        "text": "These"
+        "text": "That"
       },
       {
         "id": "demonstratives-r1-q1-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q1-o3",
         "text": "Those"
       }
     ],
@@ -32,8 +37,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-ed4ba89fff3d28ac",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cốc này trong tay tôi đang nóng.",
     "options": [
@@ -43,81 +49,18 @@
       },
       {
         "id": "demonstratives-r1-q1-s1",
-        "text": "These cup here in my hand is hot."
+        "text": "That cup here in my hand is hot."
       },
       {
         "id": "demonstratives-r1-q1-s2",
+        "text": "These cup here in my hand is hot."
+      },
+      {
+        "id": "demonstratives-r1-q1-s3",
         "text": "Those cup here in my hand is hot."
       }
     ],
     "correctOptionId": "demonstratives-r1-q1-s0",
-    "completedSentence": "This cup here in my hand is hot."
-  },
-  {
-    "id": "demonstratives-r1-q1-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-ed4ba89fff3d28ac",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cốc này trong tay tôi đang nóng.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q1-t0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q1-t1",
-        "text": "cup here in my hand is hot"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q1-t0",
-        "demonstratives-r1-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q1-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-ed4ba89fff3d28ac",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: These cup here in my hand is hot.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q1-error",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q1-after",
-        "text": " cup here in my hand is hot."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q1-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q1-o0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q1-o1",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q1-o2",
-        "text": "Those"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q1-o0",
     "completedSentence": "This cup here in my hand is hot."
   },
   {
@@ -126,8 +69,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-ff9afca4765eaba1",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ tower over there is very tall.",
     "options": [
@@ -137,11 +81,15 @@
       },
       {
         "id": "demonstratives-r1-q2-o1",
-        "text": "Those"
+        "text": "This"
       },
       {
         "id": "demonstratives-r1-q2-o2",
         "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q2-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r1-q2-o0",
@@ -153,8 +101,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-ff9afca4765eaba1",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tòa tháp kia rất cao.",
     "options": [
@@ -164,81 +113,18 @@
       },
       {
         "id": "demonstratives-r1-q2-s1",
-        "text": "Those tower over there is very tall."
+        "text": "This tower over there is very tall."
       },
       {
         "id": "demonstratives-r1-q2-s2",
         "text": "These tower over there is very tall."
+      },
+      {
+        "id": "demonstratives-r1-q2-s3",
+        "text": "Those tower over there is very tall."
       }
     ],
     "correctOptionId": "demonstratives-r1-q2-s0",
-    "completedSentence": "That tower over there is very tall."
-  },
-  {
-    "id": "demonstratives-r1-q2-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-ff9afca4765eaba1",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tòa tháp kia rất cao.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q2-t0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q2-t1",
-        "text": "tower over there is very tall"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q2-t0",
-        "demonstratives-r1-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q2-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-ff9afca4765eaba1",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Those tower over there is very tall.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q2-error",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q2-after",
-        "text": " tower over there is very tall."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q2-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q2-o0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q2-o1",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q2-o2",
-        "text": "These"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q2-o0",
     "completedSentence": "That tower over there is very tall."
   },
   {
@@ -247,8 +133,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-11bf68cfff088dd9",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “this”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "Is _____ your phone here on my desk?",
     "options": [
@@ -258,10 +145,14 @@
       },
       {
         "id": "demonstratives-r1-q3-o1",
-        "text": "these"
+        "text": "that"
       },
       {
         "id": "demonstratives-r1-q3-o2",
+        "text": "these"
+      },
+      {
+        "id": "demonstratives-r1-q3-o3",
         "text": "those"
       }
     ],
@@ -274,8 +165,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-11bf68cfff088dd9",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “this”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Điện thoại này trên bàn tôi là của bạn à?",
     "options": [
@@ -285,90 +177,18 @@
       },
       {
         "id": "demonstratives-r1-q3-s1",
-        "text": "Is these your phone here on my desk?"
+        "text": "Is that your phone here on my desk?"
       },
       {
         "id": "demonstratives-r1-q3-s2",
+        "text": "Is these your phone here on my desk?"
+      },
+      {
+        "id": "demonstratives-r1-q3-s3",
         "text": "Is those your phone here on my desk?"
       }
     ],
     "correctOptionId": "demonstratives-r1-q3-s0",
-    "completedSentence": "Is this your phone here on my desk?"
-  },
-  {
-    "id": "demonstratives-r1-q3-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-11bf68cfff088dd9",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “this”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Điện thoại này trên bàn tôi là của bạn à?",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q3-t0",
-        "text": "Is"
-      },
-      {
-        "id": "demonstratives-r1-q3-t1",
-        "text": "this"
-      },
-      {
-        "id": "demonstratives-r1-q3-t2",
-        "text": "your phone here on my desk"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q3-t0",
-        "demonstratives-r1-q3-t1",
-        "demonstratives-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "demonstratives-r1-q3-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-11bf68cfff088dd9",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “this”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Is these your phone here on my desk?",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q3-before",
-        "text": "Is "
-      },
-      {
-        "id": "demonstratives-r1-q3-error",
-        "text": "these"
-      },
-      {
-        "id": "demonstratives-r1-q3-after",
-        "text": " your phone here on my desk?"
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q3-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q3-o0",
-        "text": "this"
-      },
-      {
-        "id": "demonstratives-r1-q3-o1",
-        "text": "these"
-      },
-      {
-        "id": "demonstratives-r1-q3-o2",
-        "text": "those"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q3-o0",
     "completedSentence": "Is this your phone here on my desk?"
   },
   {
@@ -377,8 +197,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-af3782595e8853ea",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “that”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "Look at _____ bird over there.",
     "options": [
@@ -388,11 +209,15 @@
       },
       {
         "id": "demonstratives-r1-q4-o1",
-        "text": "those"
+        "text": "this"
       },
       {
         "id": "demonstratives-r1-q4-o2",
         "text": "these"
+      },
+      {
+        "id": "demonstratives-r1-q4-o3",
+        "text": "those"
       }
     ],
     "correctOptionId": "demonstratives-r1-q4-o0",
@@ -404,8 +229,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-af3782595e8853ea",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “that”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nhìn con chim kia kìa.",
     "options": [
@@ -415,90 +241,18 @@
       },
       {
         "id": "demonstratives-r1-q4-s1",
-        "text": "Look at those bird over there."
+        "text": "Look at this bird over there."
       },
       {
         "id": "demonstratives-r1-q4-s2",
         "text": "Look at these bird over there."
+      },
+      {
+        "id": "demonstratives-r1-q4-s3",
+        "text": "Look at those bird over there."
       }
     ],
     "correctOptionId": "demonstratives-r1-q4-s0",
-    "completedSentence": "Look at that bird over there."
-  },
-  {
-    "id": "demonstratives-r1-q4-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-af3782595e8853ea",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “that”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Nhìn con chim kia kìa.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q4-t0",
-        "text": "Look at"
-      },
-      {
-        "id": "demonstratives-r1-q4-t1",
-        "text": "that"
-      },
-      {
-        "id": "demonstratives-r1-q4-t2",
-        "text": "bird over there"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q4-t0",
-        "demonstratives-r1-q4-t1",
-        "demonstratives-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q4-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-af3782595e8853ea",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “that”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Look at those bird over there.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q4-before",
-        "text": "Look at "
-      },
-      {
-        "id": "demonstratives-r1-q4-error",
-        "text": "those"
-      },
-      {
-        "id": "demonstratives-r1-q4-after",
-        "text": " bird over there."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q4-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q4-o0",
-        "text": "that"
-      },
-      {
-        "id": "demonstratives-r1-q4-o1",
-        "text": "those"
-      },
-      {
-        "id": "demonstratives-r1-q4-o2",
-        "text": "these"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q4-o0",
     "completedSentence": "Look at that bird over there."
   },
   {
@@ -507,8 +261,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-dc1b5fad26f09843",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ chair beside me is free.",
     "options": [
@@ -518,10 +273,14 @@
       },
       {
         "id": "demonstratives-r1-q5-o1",
-        "text": "These"
+        "text": "That"
       },
       {
         "id": "demonstratives-r1-q5-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q5-o3",
         "text": "Those"
       }
     ],
@@ -534,8 +293,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-dc1b5fad26f09843",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ghế này cạnh tôi còn trống.",
     "options": [
@@ -545,81 +305,18 @@
       },
       {
         "id": "demonstratives-r1-q5-s1",
-        "text": "These chair beside me is free."
+        "text": "That chair beside me is free."
       },
       {
         "id": "demonstratives-r1-q5-s2",
+        "text": "These chair beside me is free."
+      },
+      {
+        "id": "demonstratives-r1-q5-s3",
         "text": "Those chair beside me is free."
       }
     ],
     "correctOptionId": "demonstratives-r1-q5-s0",
-    "completedSentence": "This chair beside me is free."
-  },
-  {
-    "id": "demonstratives-r1-q5-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-dc1b5fad26f09843",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Ghế này cạnh tôi còn trống.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q5-t0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q5-t1",
-        "text": "chair beside me is free"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q5-t0",
-        "demonstratives-r1-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q5-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-dc1b5fad26f09843",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: These chair beside me is free.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q5-error",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q5-after",
-        "text": " chair beside me is free."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q5-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q5-o0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q5-o1",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q5-o2",
-        "text": "Those"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q5-o0",
     "completedSentence": "This chair beside me is free."
   },
   {
@@ -628,8 +325,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-51a252f459fbc7b6",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ boat far away looks tiny.",
     "options": [
@@ -639,11 +337,15 @@
       },
       {
         "id": "demonstratives-r1-q6-o1",
-        "text": "Those"
+        "text": "This"
       },
       {
         "id": "demonstratives-r1-q6-o2",
         "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q6-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r1-q6-o0",
@@ -655,8 +357,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-51a252f459fbc7b6",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Con thuyền xa kia trông nhỏ xíu.",
     "options": [
@@ -666,81 +369,18 @@
       },
       {
         "id": "demonstratives-r1-q6-s1",
-        "text": "Those boat far away looks tiny."
+        "text": "This boat far away looks tiny."
       },
       {
         "id": "demonstratives-r1-q6-s2",
         "text": "These boat far away looks tiny."
+      },
+      {
+        "id": "demonstratives-r1-q6-s3",
+        "text": "Those boat far away looks tiny."
       }
     ],
     "correctOptionId": "demonstratives-r1-q6-s0",
-    "completedSentence": "That boat far away looks tiny."
-  },
-  {
-    "id": "demonstratives-r1-q6-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-51a252f459fbc7b6",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Con thuyền xa kia trông nhỏ xíu.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q6-t0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q6-t1",
-        "text": "boat far away looks tiny"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q6-t0",
-        "demonstratives-r1-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q6-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-51a252f459fbc7b6",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Those boat far away looks tiny.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q6-error",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q6-after",
-        "text": " boat far away looks tiny."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q6-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q6-o0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q6-o1",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q6-o2",
-        "text": "These"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q6-o0",
     "completedSentence": "That boat far away looks tiny."
   },
   {
@@ -749,8 +389,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-29387d6f6c747dda",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ ring here on my finger is silver.",
     "options": [
@@ -760,10 +401,14 @@
       },
       {
         "id": "demonstratives-r1-q7-o1",
-        "text": "These"
+        "text": "That"
       },
       {
         "id": "demonstratives-r1-q7-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q7-o3",
         "text": "Those"
       }
     ],
@@ -776,8 +421,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-29387d6f6c747dda",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nhẫn trên ngón tay tôi bằng bạc.",
     "options": [
@@ -787,81 +433,18 @@
       },
       {
         "id": "demonstratives-r1-q7-s1",
-        "text": "These ring here on my finger is silver."
+        "text": "That ring here on my finger is silver."
       },
       {
         "id": "demonstratives-r1-q7-s2",
+        "text": "These ring here on my finger is silver."
+      },
+      {
+        "id": "demonstratives-r1-q7-s3",
         "text": "Those ring here on my finger is silver."
       }
     ],
     "correctOptionId": "demonstratives-r1-q7-s0",
-    "completedSentence": "This ring here on my finger is silver."
-  },
-  {
-    "id": "demonstratives-r1-q7-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-29387d6f6c747dda",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Nhẫn trên ngón tay tôi bằng bạc.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q7-t0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q7-t1",
-        "text": "ring here on my finger is silver"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q7-t0",
-        "demonstratives-r1-q7-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q7-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-29387d6f6c747dda",
-    "difficulty": 1,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: These ring here on my finger is silver.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q7-error",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q7-after",
-        "text": " ring here on my finger is silver."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q7-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q7-o0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q7-o1",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q7-o2",
-        "text": "Those"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q7-o0",
     "completedSentence": "This ring here on my finger is silver."
   },
   {
@@ -870,8 +453,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-19424a63a0184993",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ hill far away is green.",
     "options": [
@@ -881,11 +465,15 @@
       },
       {
         "id": "demonstratives-r1-q8-o1",
-        "text": "Those"
+        "text": "This"
       },
       {
         "id": "demonstratives-r1-q8-o2",
         "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q8-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r1-q8-o0",
@@ -897,8 +485,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-19424a63a0184993",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đồi xa kia xanh.",
     "options": [
@@ -908,81 +497,18 @@
       },
       {
         "id": "demonstratives-r1-q8-s1",
-        "text": "Those hill far away is green."
+        "text": "This hill far away is green."
       },
       {
         "id": "demonstratives-r1-q8-s2",
         "text": "These hill far away is green."
+      },
+      {
+        "id": "demonstratives-r1-q8-s3",
+        "text": "Those hill far away is green."
       }
     ],
     "correctOptionId": "demonstratives-r1-q8-s0",
-    "completedSentence": "That hill far away is green."
-  },
-  {
-    "id": "demonstratives-r1-q8-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-19424a63a0184993",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Đồi xa kia xanh.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q8-t0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q8-t1",
-        "text": "hill far away is green"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q8-t0",
-        "demonstratives-r1-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q8-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-19424a63a0184993",
-    "difficulty": 2,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “That”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Those hill far away is green.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q8-error",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q8-after",
-        "text": " hill far away is green."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q8-error",
-    "options": [
-      {
-        "id": "demonstratives-r1-q8-o0",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r1-q8-o1",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r1-q8-o2",
-        "text": "These"
-      }
-    ],
-    "correctOptionId": "demonstratives-r1-q8-o0",
     "completedSentence": "That hill far away is green."
   },
   {
@@ -991,8 +517,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-07383255fdde38bf",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ cake beside me smells good.",
     "options": [
@@ -1002,10 +529,14 @@
       },
       {
         "id": "demonstratives-r1-q9-o1",
-        "text": "These"
+        "text": "That"
       },
       {
         "id": "demonstratives-r1-q9-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-r1-q9-o3",
         "text": "Those"
       }
     ],
@@ -1018,8 +549,9 @@
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
     "variantGroupId": "context-07383255fdde38bf",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 1,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bánh cạnh tôi thơm.",
     "options": [
@@ -1029,10 +561,14 @@
       },
       {
         "id": "demonstratives-r1-q9-s1",
-        "text": "These cake beside me smells good."
+        "text": "That cake beside me smells good."
       },
       {
         "id": "demonstratives-r1-q9-s2",
+        "text": "These cake beside me smells good."
+      },
+      {
+        "id": "demonstratives-r1-q9-s3",
         "text": "Those cake beside me smells good."
       }
     ],
@@ -1040,71 +576,644 @@
     "completedSentence": "This cake beside me smells good."
   },
   {
-    "id": "demonstratives-r1-q9-order",
+    "id": "demonstratives-review-1-mc",
     "lessonId": "demonstratives",
     "skillId": "demonstratives-r1",
     "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-07383255fdde38bf",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bánh cạnh tôi thơm.",
-    "tokens": [
-      {
-        "id": "demonstratives-r1-q9-t0",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r1-q9-t1",
-        "text": "cake beside me smells good"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r1-q9-t0",
-        "demonstratives-r1-q9-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r1-q9-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
-    "variantGroupId": "context-07383255fdde38bf",
-    "difficulty": 3,
-    "explanationVi": "This chỉ một vật gần; that chỉ một vật xa. Trong câu này dùng “This”. This và that đi với danh từ số ít.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: These cake beside me smells good.",
-    "segments": [
-      {
-        "id": "demonstratives-r1-q9-error",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r1-q9-after",
-        "text": " cake beside me smells good."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r1-q9-error",
+    "variantGroupId": "context-01884a595a2a0220",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ form here on my clipboard needs signing.",
     "options": [
       {
-        "id": "demonstratives-r1-q9-o0",
+        "id": "demonstratives-review-1-o0",
         "text": "This"
       },
       {
-        "id": "demonstratives-r1-q9-o1",
+        "id": "demonstratives-review-1-o1",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-1-o2",
         "text": "These"
       },
       {
-        "id": "demonstratives-r1-q9-o2",
+        "id": "demonstratives-review-1-o3",
         "text": "Those"
       }
     ],
-    "correctOptionId": "demonstratives-r1-q9-o0",
-    "completedSentence": "This cake beside me smells good."
+    "correctOptionId": "demonstratives-review-1-o0",
+    "completedSentence": "This form here on my clipboard needs signing."
+  },
+  {
+    "id": "demonstratives-review-1-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-01884a595a2a0220",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tờ mẫu này trên bảng kẹp của tôi cần ký.",
+    "options": [
+      {
+        "id": "demonstratives-review-1-s0",
+        "text": "This form here on my clipboard needs signing."
+      },
+      {
+        "id": "demonstratives-review-1-s1",
+        "text": "That form here on my clipboard needs signing."
+      },
+      {
+        "id": "demonstratives-review-1-s2",
+        "text": "These form here on my clipboard needs signing."
+      },
+      {
+        "id": "demonstratives-review-1-s3",
+        "text": "Those form here on my clipboard needs signing."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-1-s0",
+    "completedSentence": "This form here on my clipboard needs signing."
+  },
+  {
+    "id": "demonstratives-review-2-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-e559320e2338bca0",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ crane on the far side of the harbour is moving.",
+    "options": [
+      {
+        "id": "demonstratives-review-2-o0",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-2-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-2-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-2-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-2-o0",
+    "completedSentence": "That crane on the far side of the harbour is moving."
+  },
+  {
+    "id": "demonstratives-review-2-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-e559320e2338bca0",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cần cẩu ở bờ xa kia đang hoạt động.",
+    "options": [
+      {
+        "id": "demonstratives-review-2-s0",
+        "text": "That crane on the far side of the harbour is moving."
+      },
+      {
+        "id": "demonstratives-review-2-s1",
+        "text": "This crane on the far side of the harbour is moving."
+      },
+      {
+        "id": "demonstratives-review-2-s2",
+        "text": "These crane on the far side of the harbour is moving."
+      },
+      {
+        "id": "demonstratives-review-2-s3",
+        "text": "Those crane on the far side of the harbour is moving."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-2-s0",
+    "completedSentence": "That crane on the far side of the harbour is moving."
+  },
+  {
+    "id": "demonstratives-review-5-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-6c2bd8b21f1c1e9e",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ device beside the keyboard is a scanner.",
+    "options": [
+      {
+        "id": "demonstratives-review-5-o0",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-5-o1",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-5-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-5-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-5-o0",
+    "completedSentence": "This device beside the keyboard is a scanner."
+  },
+  {
+    "id": "demonstratives-review-5-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-6c2bd8b21f1c1e9e",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Thiết bị cạnh bàn phím này là máy quét.",
+    "options": [
+      {
+        "id": "demonstratives-review-5-s0",
+        "text": "This device beside the keyboard is a scanner."
+      },
+      {
+        "id": "demonstratives-review-5-s1",
+        "text": "That device beside the keyboard is a scanner."
+      },
+      {
+        "id": "demonstratives-review-5-s2",
+        "text": "These device beside the keyboard is a scanner."
+      },
+      {
+        "id": "demonstratives-review-5-s3",
+        "text": "Those device beside the keyboard is a scanner."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-5-s0",
+    "completedSentence": "This device beside the keyboard is a scanner."
+  },
+  {
+    "id": "demonstratives-review-6-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-9a374d51d93d68fa",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ sign at the far end of the corridor says Exit.",
+    "options": [
+      {
+        "id": "demonstratives-review-6-o0",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-6-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-6-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-6-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-6-o0",
+    "completedSentence": "That sign at the far end of the corridor says Exit."
+  },
+  {
+    "id": "demonstratives-review-6-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-9a374d51d93d68fa",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Biển cuối hành lang xa kia ghi Lối ra.",
+    "options": [
+      {
+        "id": "demonstratives-review-6-s0",
+        "text": "That sign at the far end of the corridor says Exit."
+      },
+      {
+        "id": "demonstratives-review-6-s1",
+        "text": "This sign at the far end of the corridor says Exit."
+      },
+      {
+        "id": "demonstratives-review-6-s2",
+        "text": "These sign at the far end of the corridor says Exit."
+      },
+      {
+        "id": "demonstratives-review-6-s3",
+        "text": "Those sign at the far end of the corridor says Exit."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-6-s0",
+    "completedSentence": "That sign at the far end of the corridor says Exit."
+  },
+  {
+    "id": "demonstratives-review-9-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-21c262b04721ae6a",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "Is _____ card here in my hand yours?",
+    "options": [
+      {
+        "id": "demonstratives-review-9-o0",
+        "text": "this"
+      },
+      {
+        "id": "demonstratives-review-9-o1",
+        "text": "that"
+      },
+      {
+        "id": "demonstratives-review-9-o2",
+        "text": "these"
+      },
+      {
+        "id": "demonstratives-review-9-o3",
+        "text": "those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-9-o0",
+    "completedSentence": "Is this card here in my hand yours?"
+  },
+  {
+    "id": "demonstratives-review-9-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-21c262b04721ae6a",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Thẻ trong tay tôi là của bạn à?",
+    "options": [
+      {
+        "id": "demonstratives-review-9-s0",
+        "text": "Is this card here in my hand yours?"
+      },
+      {
+        "id": "demonstratives-review-9-s1",
+        "text": "Is that card here in my hand yours?"
+      },
+      {
+        "id": "demonstratives-review-9-s2",
+        "text": "Is these card here in my hand yours?"
+      },
+      {
+        "id": "demonstratives-review-9-s3",
+        "text": "Is those card here in my hand yours?"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-9-s0",
+    "completedSentence": "Is this card here in my hand yours?"
+  },
+  {
+    "id": "demonstratives-review-10-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-7587e5076acac882",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ balcony on the opposite building is empty.",
+    "options": [
+      {
+        "id": "demonstratives-review-10-o0",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-10-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-10-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-10-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-10-o0",
+    "completedSentence": "That balcony on the opposite building is empty."
+  },
+  {
+    "id": "demonstratives-review-10-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-7587e5076acac882",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Ban công tòa đối diện kia trống.",
+    "options": [
+      {
+        "id": "demonstratives-review-10-s0",
+        "text": "That balcony on the opposite building is empty."
+      },
+      {
+        "id": "demonstratives-review-10-s1",
+        "text": "This balcony on the opposite building is empty."
+      },
+      {
+        "id": "demonstratives-review-10-s2",
+        "text": "These balcony on the opposite building is empty."
+      },
+      {
+        "id": "demonstratives-review-10-s3",
+        "text": "Those balcony on the opposite building is empty."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-10-s0",
+    "completedSentence": "That balcony on the opposite building is empty."
+  },
+  {
+    "id": "demonstratives-review-13-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-5957dbe2f398fdbf",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "Please take _____ leaflet I am handing you.",
+    "options": [
+      {
+        "id": "demonstratives-review-13-o0",
+        "text": "this"
+      },
+      {
+        "id": "demonstratives-review-13-o1",
+        "text": "that"
+      },
+      {
+        "id": "demonstratives-review-13-o2",
+        "text": "these"
+      },
+      {
+        "id": "demonstratives-review-13-o3",
+        "text": "those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-13-o0",
+    "completedSentence": "Please take this leaflet I am handing you."
+  },
+  {
+    "id": "demonstratives-review-13-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-5957dbe2f398fdbf",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hãy nhận tờ rơi tôi đang đưa bạn.",
+    "options": [
+      {
+        "id": "demonstratives-review-13-s0",
+        "text": "Please take this leaflet I am handing you."
+      },
+      {
+        "id": "demonstratives-review-13-s1",
+        "text": "Please take that leaflet I am handing you."
+      },
+      {
+        "id": "demonstratives-review-13-s2",
+        "text": "Please take these leaflet I am handing you."
+      },
+      {
+        "id": "demonstratives-review-13-s3",
+        "text": "Please take those leaflet I am handing you."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-13-s0",
+    "completedSentence": "Please take this leaflet I am handing you."
+  },
+  {
+    "id": "demonstratives-review-14-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-b0cdc126c1dd0044",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ ship far out at sea is a ferry.",
+    "options": [
+      {
+        "id": "demonstratives-review-14-o0",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-14-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-14-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-14-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-14-o0",
+    "completedSentence": "That ship far out at sea is a ferry."
+  },
+  {
+    "id": "demonstratives-review-14-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-b0cdc126c1dd0044",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tàu xa ngoài biển kia là phà.",
+    "options": [
+      {
+        "id": "demonstratives-review-14-s0",
+        "text": "That ship far out at sea is a ferry."
+      },
+      {
+        "id": "demonstratives-review-14-s1",
+        "text": "This ship far out at sea is a ferry."
+      },
+      {
+        "id": "demonstratives-review-14-s2",
+        "text": "These ship far out at sea is a ferry."
+      },
+      {
+        "id": "demonstratives-review-14-s3",
+        "text": "Those ship far out at sea is a ferry."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-14-s0",
+    "completedSentence": "That ship far out at sea is a ferry."
+  },
+  {
+    "id": "demonstratives-review-17-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-4054ac4920bf766d",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ parcel beside my chair is for reception.",
+    "options": [
+      {
+        "id": "demonstratives-review-17-o0",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-17-o1",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-17-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-17-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-17-o0",
+    "completedSentence": "This parcel beside my chair is for reception."
+  },
+  {
+    "id": "demonstratives-review-17-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-4054ac4920bf766d",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bưu kiện cạnh ghế tôi dành cho lễ tân.",
+    "options": [
+      {
+        "id": "demonstratives-review-17-s0",
+        "text": "This parcel beside my chair is for reception."
+      },
+      {
+        "id": "demonstratives-review-17-s1",
+        "text": "That parcel beside my chair is for reception."
+      },
+      {
+        "id": "demonstratives-review-17-s2",
+        "text": "These parcel beside my chair is for reception."
+      },
+      {
+        "id": "demonstratives-review-17-s3",
+        "text": "Those parcel beside my chair is for reception."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-17-s0",
+    "completedSentence": "This parcel beside my chair is for reception."
+  },
+  {
+    "id": "demonstratives-review-18-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-acadc1c04486931b",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ statue at the far end of the garden is new.",
+    "options": [
+      {
+        "id": "demonstratives-review-18-o0",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-18-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-18-o2",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-18-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-18-o0",
+    "completedSentence": "That statue at the far end of the garden is new."
+  },
+  {
+    "id": "demonstratives-review-18-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r1",
+    "ruleId": "demonstratives-r1",
+    "variantGroupId": "context-acadc1c04486931b",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tượng ở cuối vườn xa kia mới.",
+    "options": [
+      {
+        "id": "demonstratives-review-18-s0",
+        "text": "That statue at the far end of the garden is new."
+      },
+      {
+        "id": "demonstratives-review-18-s1",
+        "text": "This statue at the far end of the garden is new."
+      },
+      {
+        "id": "demonstratives-review-18-s2",
+        "text": "These statue at the far end of the garden is new."
+      },
+      {
+        "id": "demonstratives-review-18-s3",
+        "text": "Those statue at the far end of the garden is new."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-18-s0",
+    "completedSentence": "That statue at the far end of the garden is new."
   },
   {
     "id": "demonstratives-r2-q1-mc",
@@ -1112,8 +1221,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-eb11e163284741b1",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ shoes here are mine.",
     "options": [
@@ -1128,6 +1238,10 @@
       {
         "id": "demonstratives-r2-q1-o2",
         "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q1-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r2-q1-o0",
@@ -1139,8 +1253,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-eb11e163284741b1",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những đôi giày này ở đây là của tôi.",
     "options": [
@@ -1155,76 +1270,13 @@
       {
         "id": "demonstratives-r2-q1-s2",
         "text": "That shoes here are mine."
+      },
+      {
+        "id": "demonstratives-r2-q1-s3",
+        "text": "Those shoes here are mine."
       }
     ],
     "correctOptionId": "demonstratives-r2-q1-s0",
-    "completedSentence": "These shoes here are mine."
-  },
-  {
-    "id": "demonstratives-r2-q1-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-eb11e163284741b1",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những đôi giày này ở đây là của tôi.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q1-t0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q1-t1",
-        "text": "shoes here are mine"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q1-t0",
-        "demonstratives-r2-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q1-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-eb11e163284741b1",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: This shoes here are mine.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q1-error",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q1-after",
-        "text": " shoes here are mine."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q1-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q1-o0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q1-o1",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q1-o2",
-        "text": "That"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q1-o0",
     "completedSentence": "These shoes here are mine."
   },
   {
@@ -1233,8 +1285,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-839b7f0b4ae3511f",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ mountains in the distance are snowy.",
     "options": [
@@ -1244,11 +1297,15 @@
       },
       {
         "id": "demonstratives-r2-q2-o1",
-        "text": "That"
+        "text": "This"
       },
       {
         "id": "demonstratives-r2-q2-o2",
-        "text": "This"
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q2-o3",
+        "text": "These"
       }
     ],
     "correctOptionId": "demonstratives-r2-q2-o0",
@@ -1260,8 +1317,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-839b7f0b4ae3511f",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những ngọn núi xa kia có tuyết.",
     "options": [
@@ -1271,81 +1329,18 @@
       },
       {
         "id": "demonstratives-r2-q2-s1",
-        "text": "That mountains in the distance are snowy."
+        "text": "This mountains in the distance are snowy."
       },
       {
         "id": "demonstratives-r2-q2-s2",
-        "text": "This mountains in the distance are snowy."
+        "text": "That mountains in the distance are snowy."
+      },
+      {
+        "id": "demonstratives-r2-q2-s3",
+        "text": "These mountains in the distance are snowy."
       }
     ],
     "correctOptionId": "demonstratives-r2-q2-s0",
-    "completedSentence": "Those mountains in the distance are snowy."
-  },
-  {
-    "id": "demonstratives-r2-q2-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-839b7f0b4ae3511f",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những ngọn núi xa kia có tuyết.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q2-t0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q2-t1",
-        "text": "mountains in the distance are snowy"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q2-t0",
-        "demonstratives-r2-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q2-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-839b7f0b4ae3511f",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: That mountains in the distance are snowy.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q2-error",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q2-after",
-        "text": " mountains in the distance are snowy."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q2-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q2-o0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q2-o1",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q2-o2",
-        "text": "This"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q2-o0",
     "completedSentence": "Those mountains in the distance are snowy."
   },
   {
@@ -1354,8 +1349,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-22cd2c71bbc9e8f0",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “these”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "Are _____ keys in my hand yours?",
     "options": [
@@ -1370,6 +1366,10 @@
       {
         "id": "demonstratives-r2-q3-o2",
         "text": "that"
+      },
+      {
+        "id": "demonstratives-r2-q3-o3",
+        "text": "those"
       }
     ],
     "correctOptionId": "demonstratives-r2-q3-o0",
@@ -1381,8 +1381,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-22cd2c71bbc9e8f0",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “these”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những chìa khóa trong tay tôi là của bạn à?",
     "options": [
@@ -1397,85 +1398,13 @@
       {
         "id": "demonstratives-r2-q3-s2",
         "text": "Are that keys in my hand yours?"
+      },
+      {
+        "id": "demonstratives-r2-q3-s3",
+        "text": "Are those keys in my hand yours?"
       }
     ],
     "correctOptionId": "demonstratives-r2-q3-s0",
-    "completedSentence": "Are these keys in my hand yours?"
-  },
-  {
-    "id": "demonstratives-r2-q3-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-22cd2c71bbc9e8f0",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “these”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những chìa khóa trong tay tôi là của bạn à?",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q3-t0",
-        "text": "Are"
-      },
-      {
-        "id": "demonstratives-r2-q3-t1",
-        "text": "these"
-      },
-      {
-        "id": "demonstratives-r2-q3-t2",
-        "text": "keys in my hand yours"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q3-t0",
-        "demonstratives-r2-q3-t1",
-        "demonstratives-r2-q3-t2"
-      ]
-    ],
-    "punctuation": "?"
-  },
-  {
-    "id": "demonstratives-r2-q3-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-22cd2c71bbc9e8f0",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “these”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Are this keys in my hand yours?",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q3-before",
-        "text": "Are "
-      },
-      {
-        "id": "demonstratives-r2-q3-error",
-        "text": "this"
-      },
-      {
-        "id": "demonstratives-r2-q3-after",
-        "text": " keys in my hand yours?"
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q3-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q3-o0",
-        "text": "these"
-      },
-      {
-        "id": "demonstratives-r2-q3-o1",
-        "text": "this"
-      },
-      {
-        "id": "demonstratives-r2-q3-o2",
-        "text": "that"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q3-o0",
     "completedSentence": "Are these keys in my hand yours?"
   },
   {
@@ -1484,8 +1413,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-f425b7f32a864ee3",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ people across the street are waiting.",
     "options": [
@@ -1495,11 +1425,15 @@
       },
       {
         "id": "demonstratives-r2-q4-o1",
-        "text": "That"
+        "text": "This"
       },
       {
         "id": "demonstratives-r2-q4-o2",
-        "text": "This"
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q4-o3",
+        "text": "These"
       }
     ],
     "correctOptionId": "demonstratives-r2-q4-o0",
@@ -1511,8 +1445,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-f425b7f32a864ee3",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những người bên kia đường đang đợi.",
     "options": [
@@ -1522,81 +1457,18 @@
       },
       {
         "id": "demonstratives-r2-q4-s1",
-        "text": "That people across the street are waiting."
+        "text": "This people across the street are waiting."
       },
       {
         "id": "demonstratives-r2-q4-s2",
-        "text": "This people across the street are waiting."
+        "text": "That people across the street are waiting."
+      },
+      {
+        "id": "demonstratives-r2-q4-s3",
+        "text": "These people across the street are waiting."
       }
     ],
     "correctOptionId": "demonstratives-r2-q4-s0",
-    "completedSentence": "Those people across the street are waiting."
-  },
-  {
-    "id": "demonstratives-r2-q4-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-f425b7f32a864ee3",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những người bên kia đường đang đợi.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q4-t0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q4-t1",
-        "text": "people across the street are waiting"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q4-t0",
-        "demonstratives-r2-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q4-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-f425b7f32a864ee3",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: That people across the street are waiting.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q4-error",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q4-after",
-        "text": " people across the street are waiting."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q4-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q4-o0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q4-o1",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q4-o2",
-        "text": "This"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q4-o0",
     "completedSentence": "Those people across the street are waiting."
   },
   {
@@ -1605,8 +1477,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-03a2ec42fd8efb54",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ flowers beside you smell lovely.",
     "options": [
@@ -1621,6 +1494,10 @@
       {
         "id": "demonstratives-r2-q5-o2",
         "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q5-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r2-q5-o0",
@@ -1632,8 +1509,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-03a2ec42fd8efb54",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những bông hoa cạnh bạn thơm quá.",
     "options": [
@@ -1648,76 +1526,13 @@
       {
         "id": "demonstratives-r2-q5-s2",
         "text": "That flowers beside you smell lovely."
+      },
+      {
+        "id": "demonstratives-r2-q5-s3",
+        "text": "Those flowers beside you smell lovely."
       }
     ],
     "correctOptionId": "demonstratives-r2-q5-s0",
-    "completedSentence": "These flowers beside you smell lovely."
-  },
-  {
-    "id": "demonstratives-r2-q5-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-03a2ec42fd8efb54",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những bông hoa cạnh bạn thơm quá.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q5-t0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q5-t1",
-        "text": "flowers beside you smell lovely"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q5-t0",
-        "demonstratives-r2-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q5-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-03a2ec42fd8efb54",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: This flowers beside you smell lovely.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q5-error",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q5-after",
-        "text": " flowers beside you smell lovely."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q5-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q5-o0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q5-o1",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q5-o2",
-        "text": "That"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q5-o0",
     "completedSentence": "These flowers beside you smell lovely."
   },
   {
@@ -1726,8 +1541,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-f1bc12e5a5ffe5d9",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ stars far above us are bright.",
     "options": [
@@ -1737,11 +1553,15 @@
       },
       {
         "id": "demonstratives-r2-q6-o1",
-        "text": "That"
+        "text": "This"
       },
       {
         "id": "demonstratives-r2-q6-o2",
-        "text": "This"
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q6-o3",
+        "text": "These"
       }
     ],
     "correctOptionId": "demonstratives-r2-q6-o0",
@@ -1753,8 +1573,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-f1bc12e5a5ffe5d9",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những ngôi sao xa phía trên rất sáng.",
     "options": [
@@ -1764,81 +1585,18 @@
       },
       {
         "id": "demonstratives-r2-q6-s1",
-        "text": "That stars far above us are bright."
+        "text": "This stars far above us are bright."
       },
       {
         "id": "demonstratives-r2-q6-s2",
-        "text": "This stars far above us are bright."
+        "text": "That stars far above us are bright."
+      },
+      {
+        "id": "demonstratives-r2-q6-s3",
+        "text": "These stars far above us are bright."
       }
     ],
     "correctOptionId": "demonstratives-r2-q6-s0",
-    "completedSentence": "Those stars far above us are bright."
-  },
-  {
-    "id": "demonstratives-r2-q6-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-f1bc12e5a5ffe5d9",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những ngôi sao xa phía trên rất sáng.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q6-t0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q6-t1",
-        "text": "stars far above us are bright"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q6-t0",
-        "demonstratives-r2-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q6-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-f1bc12e5a5ffe5d9",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: That stars far above us are bright.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q6-error",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q6-after",
-        "text": " stars far above us are bright."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q6-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q6-o0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q6-o1",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q6-o2",
-        "text": "This"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q6-o0",
     "completedSentence": "Those stars far above us are bright."
   },
   {
@@ -1847,8 +1605,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-565c2fae5afa994a",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ boats across the bay are fishing boats.",
     "options": [
@@ -1858,11 +1617,15 @@
       },
       {
         "id": "demonstratives-r2-q7-o1",
-        "text": "That"
+        "text": "This"
       },
       {
         "id": "demonstratives-r2-q7-o2",
-        "text": "This"
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q7-o3",
+        "text": "These"
       }
     ],
     "correctOptionId": "demonstratives-r2-q7-o0",
@@ -1874,8 +1637,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-565c2fae5afa994a",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thuyền phía bên kia vịnh là thuyền cá.",
     "options": [
@@ -1885,81 +1649,18 @@
       },
       {
         "id": "demonstratives-r2-q7-s1",
-        "text": "That boats across the bay are fishing boats."
+        "text": "This boats across the bay are fishing boats."
       },
       {
         "id": "demonstratives-r2-q7-s2",
-        "text": "This boats across the bay are fishing boats."
+        "text": "That boats across the bay are fishing boats."
+      },
+      {
+        "id": "demonstratives-r2-q7-s3",
+        "text": "These boats across the bay are fishing boats."
       }
     ],
     "correctOptionId": "demonstratives-r2-q7-s0",
-    "completedSentence": "Those boats across the bay are fishing boats."
-  },
-  {
-    "id": "demonstratives-r2-q7-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-565c2fae5afa994a",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Thuyền phía bên kia vịnh là thuyền cá.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q7-t0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q7-t1",
-        "text": "boats across the bay are fishing boats"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q7-t0",
-        "demonstratives-r2-q7-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q7-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-565c2fae5afa994a",
-    "difficulty": 1,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: That boats across the bay are fishing boats.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q7-error",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q7-after",
-        "text": " boats across the bay are fishing boats."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q7-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q7-o0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q7-o1",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q7-o2",
-        "text": "This"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q7-o0",
     "completedSentence": "Those boats across the bay are fishing boats."
   },
   {
@@ -1968,8 +1669,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-ccdf5b67c6e1edf5",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ plates in front of us are clean.",
     "options": [
@@ -1984,6 +1686,10 @@
       {
         "id": "demonstratives-r2-q8-o2",
         "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q8-o3",
+        "text": "Those"
       }
     ],
     "correctOptionId": "demonstratives-r2-q8-o0",
@@ -1995,8 +1701,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-ccdf5b67c6e1edf5",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
     "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đĩa trước mặt chúng tôi sạch.",
     "options": [
@@ -2011,76 +1718,13 @@
       {
         "id": "demonstratives-r2-q8-s2",
         "text": "That plates in front of us are clean."
+      },
+      {
+        "id": "demonstratives-r2-q8-s3",
+        "text": "Those plates in front of us are clean."
       }
     ],
     "correctOptionId": "demonstratives-r2-q8-s0",
-    "completedSentence": "These plates in front of us are clean."
-  },
-  {
-    "id": "demonstratives-r2-q8-order",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-ccdf5b67c6e1edf5",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Đĩa trước mặt chúng tôi sạch.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q8-t0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q8-t1",
-        "text": "plates in front of us are clean"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q8-t0",
-        "demonstratives-r2-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q8-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-ccdf5b67c6e1edf5",
-    "difficulty": 2,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “These”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: This plates in front of us are clean.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q8-error",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q8-after",
-        "text": " plates in front of us are clean."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q8-error",
-    "options": [
-      {
-        "id": "demonstratives-r2-q8-o0",
-        "text": "These"
-      },
-      {
-        "id": "demonstratives-r2-q8-o1",
-        "text": "This"
-      },
-      {
-        "id": "demonstratives-r2-q8-o2",
-        "text": "That"
-      }
-    ],
-    "correctOptionId": "demonstratives-r2-q8-o0",
     "completedSentence": "These plates in front of us are clean."
   },
   {
@@ -2089,8 +1733,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-a080fc1a510fd7bf",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "multiple-choice",
     "prompt": "_____ birds on the distant roof are pigeons.",
     "options": [
@@ -2100,11 +1745,15 @@
       },
       {
         "id": "demonstratives-r2-q9-o1",
-        "text": "That"
+        "text": "This"
       },
       {
         "id": "demonstratives-r2-q9-o2",
-        "text": "This"
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-r2-q9-o3",
+        "text": "These"
       }
     ],
     "correctOptionId": "demonstratives-r2-q9-o0",
@@ -2116,8 +1765,9 @@
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
     "variantGroupId": "context-a080fc1a510fd7bf",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Chọn đồng thời theo số lượng và khoảng cách: this/these cho gần; that/those cho xa. Dấu hiệu nằm ngay trong câu.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chim trên mái xa kia là bồ câu.",
     "options": [
@@ -2127,88 +1777,537 @@
       },
       {
         "id": "demonstratives-r2-q9-s1",
-        "text": "That birds on the distant roof are pigeons."
+        "text": "This birds on the distant roof are pigeons."
       },
       {
         "id": "demonstratives-r2-q9-s2",
-        "text": "This birds on the distant roof are pigeons."
+        "text": "That birds on the distant roof are pigeons."
+      },
+      {
+        "id": "demonstratives-r2-q9-s3",
+        "text": "These birds on the distant roof are pigeons."
       }
     ],
     "correctOptionId": "demonstratives-r2-q9-s0",
     "completedSentence": "Those birds on the distant roof are pigeons."
   },
   {
-    "id": "demonstratives-r2-q9-order",
+    "id": "demonstratives-review-3-mc",
     "lessonId": "demonstratives",
     "skillId": "demonstratives-r2",
     "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-a080fc1a510fd7bf",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chim trên mái xa kia là bồ câu.",
-    "tokens": [
-      {
-        "id": "demonstratives-r2-q9-t0",
-        "text": "Those"
-      },
-      {
-        "id": "demonstratives-r2-q9-t1",
-        "text": "birds on the distant roof are pigeons"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "demonstratives-r2-q9-t0",
-        "demonstratives-r2-q9-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "demonstratives-r2-q9-error",
-    "lessonId": "demonstratives",
-    "skillId": "demonstratives-r2",
-    "ruleId": "demonstratives-r2",
-    "variantGroupId": "context-a080fc1a510fd7bf",
-    "difficulty": 3,
-    "explanationVi": "These chỉ nhiều vật gần; those chỉ nhiều vật xa. Trong câu này dùng “Those”. These/those thường đi với are thay vì is.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: That birds on the distant roof are pigeons.",
-    "segments": [
-      {
-        "id": "demonstratives-r2-q9-error",
-        "text": "That"
-      },
-      {
-        "id": "demonstratives-r2-q9-after",
-        "text": " birds on the distant roof are pigeons."
-      }
-    ],
-    "errorSegmentId": "demonstratives-r2-q9-error",
+    "variantGroupId": "context-96babb64fac0917e",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "Please scan _____ receipts here in my hand.",
     "options": [
       {
-        "id": "demonstratives-r2-q9-o0",
-        "text": "Those"
+        "id": "demonstratives-review-3-o0",
+        "text": "these"
       },
       {
-        "id": "demonstratives-r2-q9-o1",
+        "id": "demonstratives-review-3-o1",
+        "text": "this"
+      },
+      {
+        "id": "demonstratives-review-3-o2",
+        "text": "that"
+      },
+      {
+        "id": "demonstratives-review-3-o3",
+        "text": "those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-3-o0",
+    "completedSentence": "Please scan these receipts here in my hand."
+  },
+  {
+    "id": "demonstratives-review-3-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-96babb64fac0917e",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hãy quét các biên lai trong tay tôi.",
+    "options": [
+      {
+        "id": "demonstratives-review-3-s0",
+        "text": "Please scan these receipts here in my hand."
+      },
+      {
+        "id": "demonstratives-review-3-s1",
+        "text": "Please scan this receipts here in my hand."
+      },
+      {
+        "id": "demonstratives-review-3-s2",
+        "text": "Please scan that receipts here in my hand."
+      },
+      {
+        "id": "demonstratives-review-3-s3",
+        "text": "Please scan those receipts here in my hand."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-3-s0",
+    "completedSentence": "Please scan these receipts here in my hand."
+  },
+  {
+    "id": "demonstratives-review-4-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-534fcc2b1afbfae1",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "Can you see _____ flags across the field?",
+    "options": [
+      {
+        "id": "demonstratives-review-4-o0",
+        "text": "those"
+      },
+      {
+        "id": "demonstratives-review-4-o1",
+        "text": "this"
+      },
+      {
+        "id": "demonstratives-review-4-o2",
+        "text": "that"
+      },
+      {
+        "id": "demonstratives-review-4-o3",
+        "text": "these"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-4-o0",
+    "completedSentence": "Can you see those flags across the field?"
+  },
+  {
+    "id": "demonstratives-review-4-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-534fcc2b1afbfae1",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Bạn thấy những lá cờ bên kia sân không?",
+    "options": [
+      {
+        "id": "demonstratives-review-4-s0",
+        "text": "Can you see those flags across the field?"
+      },
+      {
+        "id": "demonstratives-review-4-s1",
+        "text": "Can you see this flags across the field?"
+      },
+      {
+        "id": "demonstratives-review-4-s2",
+        "text": "Can you see that flags across the field?"
+      },
+      {
+        "id": "demonstratives-review-4-s3",
+        "text": "Can you see these flags across the field?"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-4-s0",
+    "completedSentence": "Can you see those flags across the field?"
+  },
+  {
+    "id": "demonstratives-review-7-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-7a03c22a9065fc55",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ samples in front of us are free.",
+    "options": [
+      {
+        "id": "demonstratives-review-7-o0",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-7-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-7-o2",
         "text": "That"
       },
       {
-        "id": "demonstratives-r2-q9-o2",
-        "text": "This"
+        "id": "demonstratives-review-7-o3",
+        "text": "Those"
       }
     ],
-    "correctOptionId": "demonstratives-r2-q9-o0",
-    "completedSentence": "Those birds on the distant roof are pigeons."
+    "correctOptionId": "demonstratives-review-7-o0",
+    "completedSentence": "These samples in front of us are free."
+  },
+  {
+    "id": "demonstratives-review-7-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-7a03c22a9065fc55",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Mẫu ngay trước chúng ta miễn phí.",
+    "options": [
+      {
+        "id": "demonstratives-review-7-s0",
+        "text": "These samples in front of us are free."
+      },
+      {
+        "id": "demonstratives-review-7-s1",
+        "text": "This samples in front of us are free."
+      },
+      {
+        "id": "demonstratives-review-7-s2",
+        "text": "That samples in front of us are free."
+      },
+      {
+        "id": "demonstratives-review-7-s3",
+        "text": "Those samples in front of us are free."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-7-s0",
+    "completedSentence": "These samples in front of us are free."
+  },
+  {
+    "id": "demonstratives-review-8-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-44c2b9552951f4cb",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ boxes across the warehouse belong to dispatch.",
+    "options": [
+      {
+        "id": "demonstratives-review-8-o0",
+        "text": "Those"
+      },
+      {
+        "id": "demonstratives-review-8-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-8-o2",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-8-o3",
+        "text": "These"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-8-o0",
+    "completedSentence": "Those boxes across the warehouse belong to dispatch."
+  },
+  {
+    "id": "demonstratives-review-8-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-44c2b9552951f4cb",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hộp bên kia nhà kho thuộc bộ phận gửi hàng.",
+    "options": [
+      {
+        "id": "demonstratives-review-8-s0",
+        "text": "Those boxes across the warehouse belong to dispatch."
+      },
+      {
+        "id": "demonstratives-review-8-s1",
+        "text": "This boxes across the warehouse belong to dispatch."
+      },
+      {
+        "id": "demonstratives-review-8-s2",
+        "text": "That boxes across the warehouse belong to dispatch."
+      },
+      {
+        "id": "demonstratives-review-8-s3",
+        "text": "These boxes across the warehouse belong to dispatch."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-8-s0",
+    "completedSentence": "Those boxes across the warehouse belong to dispatch."
+  },
+  {
+    "id": "demonstratives-review-11-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-dc96595bb0f6febf",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ cups next to my elbow are clean.",
+    "options": [
+      {
+        "id": "demonstratives-review-11-o0",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-11-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-11-o2",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-11-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-11-o0",
+    "completedSentence": "These cups next to my elbow are clean."
+  },
+  {
+    "id": "demonstratives-review-11-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-dc96595bb0f6febf",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cốc sát khuỷu tay tôi sạch.",
+    "options": [
+      {
+        "id": "demonstratives-review-11-s0",
+        "text": "These cups next to my elbow are clean."
+      },
+      {
+        "id": "demonstratives-review-11-s1",
+        "text": "This cups next to my elbow are clean."
+      },
+      {
+        "id": "demonstratives-review-11-s2",
+        "text": "That cups next to my elbow are clean."
+      },
+      {
+        "id": "demonstratives-review-11-s3",
+        "text": "Those cups next to my elbow are clean."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-11-s0",
+    "completedSentence": "These cups next to my elbow are clean."
+  },
+  {
+    "id": "demonstratives-review-12-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-bf41d98bea35d095",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ windows on the distant tower are open.",
+    "options": [
+      {
+        "id": "demonstratives-review-12-o0",
+        "text": "Those"
+      },
+      {
+        "id": "demonstratives-review-12-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-12-o2",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-12-o3",
+        "text": "These"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-12-o0",
+    "completedSentence": "Those windows on the distant tower are open."
+  },
+  {
+    "id": "demonstratives-review-12-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-bf41d98bea35d095",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cửa sổ trên tháp xa kia mở.",
+    "options": [
+      {
+        "id": "demonstratives-review-12-s0",
+        "text": "Those windows on the distant tower are open."
+      },
+      {
+        "id": "demonstratives-review-12-s1",
+        "text": "This windows on the distant tower are open."
+      },
+      {
+        "id": "demonstratives-review-12-s2",
+        "text": "That windows on the distant tower are open."
+      },
+      {
+        "id": "demonstratives-review-12-s3",
+        "text": "These windows on the distant tower are open."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-12-s0",
+    "completedSentence": "Those windows on the distant tower are open."
+  },
+  {
+    "id": "demonstratives-review-15-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-7ae65c02ff6514dd",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ documents here on my lap are confidential.",
+    "options": [
+      {
+        "id": "demonstratives-review-15-o0",
+        "text": "These"
+      },
+      {
+        "id": "demonstratives-review-15-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-15-o2",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-15-o3",
+        "text": "Those"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-15-o0",
+    "completedSentence": "These documents here on my lap are confidential."
+  },
+  {
+    "id": "demonstratives-review-15-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-7ae65c02ff6514dd",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tài liệu trên đùi tôi là bảo mật.",
+    "options": [
+      {
+        "id": "demonstratives-review-15-s0",
+        "text": "These documents here on my lap are confidential."
+      },
+      {
+        "id": "demonstratives-review-15-s1",
+        "text": "This documents here on my lap are confidential."
+      },
+      {
+        "id": "demonstratives-review-15-s2",
+        "text": "That documents here on my lap are confidential."
+      },
+      {
+        "id": "demonstratives-review-15-s3",
+        "text": "Those documents here on my lap are confidential."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-15-s0",
+    "completedSentence": "These documents here on my lap are confidential."
+  },
+  {
+    "id": "demonstratives-review-16-mc",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-d0573a537753731a",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "multiple-choice",
+    "prompt": "_____ buses across the square go to the airport.",
+    "options": [
+      {
+        "id": "demonstratives-review-16-o0",
+        "text": "Those"
+      },
+      {
+        "id": "demonstratives-review-16-o1",
+        "text": "This"
+      },
+      {
+        "id": "demonstratives-review-16-o2",
+        "text": "That"
+      },
+      {
+        "id": "demonstratives-review-16-o3",
+        "text": "These"
+      }
+    ],
+    "correctOptionId": "demonstratives-review-16-o0",
+    "completedSentence": "Those buses across the square go to the airport."
+  },
+  {
+    "id": "demonstratives-review-16-choice",
+    "lessonId": "demonstratives",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
+    "variantGroupId": "context-d0573a537753731a",
+    "contextVi": "Trong bài này, chọn theo khoảng cách vật lý. Người nói và người nghe đang đứng cùng nhau; here, in my hand, beside you là gần; over there, across, in the distance là xa.",
+    "difficulty": 2,
+    "explanationVi": "Từ chỉ định phải phù hợp cả số lượng và gần/xa, không chỉ một trong hai.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Xe buýt bên kia quảng trường đi sân bay.",
+    "options": [
+      {
+        "id": "demonstratives-review-16-s0",
+        "text": "Those buses across the square go to the airport."
+      },
+      {
+        "id": "demonstratives-review-16-s1",
+        "text": "This buses across the square go to the airport."
+      },
+      {
+        "id": "demonstratives-review-16-s2",
+        "text": "That buses across the square go to the airport."
+      },
+      {
+        "id": "demonstratives-review-16-s3",
+        "text": "These buses across the square go to the airport."
+      }
+    ],
+    "correctOptionId": "demonstratives-review-16-s0",
+    "completedSentence": "Those buses across the square go to the airport."
   },
   {
     "id": "demonstratives-extra1",
     "lessonId": "demonstratives",
-    "skillId": "demonstratives-r1",
-    "ruleId": "demonstratives-r1",
+    "skillId": "demonstratives-r2",
+    "ruleId": "demonstratives-r2",
     "variantGroupId": "demonstratives-extra1",
     "difficulty": 2,
     "explanationVi": "This → these; apple → apples; is → are.",

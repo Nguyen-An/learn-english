@@ -6,7 +6,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-8f049f54c4a28c2d",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "He is _____ teacher.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-8f049f54c4a28c2d",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy là giáo viên.",
     "options": [
@@ -54,47 +54,13 @@
     "completedSentence": "He is a teacher."
   },
   {
-    "id": "articles-a-an-r1-q1-order",
-    "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r1",
-    "ruleId": "articles-a-an-r1",
-    "variantGroupId": "context-8f049f54c4a28c2d",
-    "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy là giáo viên.",
-    "tokens": [
-      {
-        "id": "articles-a-an-r1-q1-t0",
-        "text": "He is"
-      },
-      {
-        "id": "articles-a-an-r1-q1-t1",
-        "text": "a"
-      },
-      {
-        "id": "articles-a-an-r1-q1-t2",
-        "text": "teacher"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-a-an-r1-q1-t0",
-        "articles-a-an-r1-q1-t1",
-        "articles-a-an-r1-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "articles-a-an-r1-q1-error",
     "lessonId": "articles-a-an",
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-8f049f54c4a28c2d",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He is an teacher.",
     "segments": [
@@ -135,8 +101,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7b1ab268cdb5d5c",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "She studies at _____ university.",
     "options": [
@@ -162,8 +128,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7b1ab268cdb5d5c",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy học ở một trường đại học.",
     "options": [
@@ -189,22 +155,30 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7b1ab268cdb5d5c",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy học ở một trường đại học.",
     "tokens": [
       {
         "id": "articles-a-an-r1-q2-t0",
-        "text": "She studies at"
+        "text": "She"
       },
       {
         "id": "articles-a-an-r1-q2-t1",
-        "text": "a"
+        "text": "studies"
       },
       {
         "id": "articles-a-an-r1-q2-t2",
+        "text": "at"
+      },
+      {
+        "id": "articles-a-an-r1-q2-t3",
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r1-q2-t4",
         "text": "university"
       }
     ],
@@ -212,7 +186,9 @@
       [
         "articles-a-an-r1-q2-t0",
         "articles-a-an-r1-q2-t1",
-        "articles-a-an-r1-q2-t2"
+        "articles-a-an-r1-q2-t2",
+        "articles-a-an-r1-q2-t3",
+        "articles-a-an-r1-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -223,8 +199,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7b1ab268cdb5d5c",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She studies at an university.",
     "segments": [
@@ -265,8 +241,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-565da820b9fa3788",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "We saw _____ one-eyed cat.",
     "options": [
@@ -292,8 +268,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-565da820b9fa3788",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi thấy một con mèo chột.",
     "options": [
@@ -319,30 +295,40 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-565da820b9fa3788",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi thấy một con mèo chột.",
     "tokens": [
       {
         "id": "articles-a-an-r1-q3-t0",
-        "text": "We saw"
+        "text": "We"
       },
       {
         "id": "articles-a-an-r1-q3-t1",
-        "text": "a"
+        "text": "saw"
       },
       {
         "id": "articles-a-an-r1-q3-t2",
-        "text": "one-eyed cat"
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r1-q3-t3",
+        "text": "one-eyed"
+      },
+      {
+        "id": "articles-a-an-r1-q3-t4",
+        "text": "cat"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r1-q3-t0",
         "articles-a-an-r1-q3-t1",
-        "articles-a-an-r1-q3-t2"
+        "articles-a-an-r1-q3-t2",
+        "articles-a-an-r1-q3-t3",
+        "articles-a-an-r1-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -353,8 +339,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-565da820b9fa3788",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We saw an one-eyed cat.",
     "segments": [
@@ -396,7 +382,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-7e87464e4a3a654c",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "I need _____ useful tool.",
     "options": [
@@ -423,7 +409,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-7e87464e4a3a654c",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi cần một dụng cụ hữu ích.",
     "options": [
@@ -450,29 +436,39 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-7e87464e4a3a654c",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi cần một dụng cụ hữu ích.",
     "tokens": [
       {
         "id": "articles-a-an-r1-q4-t0",
-        "text": "I need"
+        "text": "I"
       },
       {
         "id": "articles-a-an-r1-q4-t1",
-        "text": "a"
+        "text": "need"
       },
       {
         "id": "articles-a-an-r1-q4-t2",
-        "text": "useful tool"
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r1-q4-t3",
+        "text": "useful"
+      },
+      {
+        "id": "articles-a-an-r1-q4-t4",
+        "text": "tool"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r1-q4-t0",
         "articles-a-an-r1-q4-t1",
-        "articles-a-an-r1-q4-t2"
+        "articles-a-an-r1-q4-t2",
+        "articles-a-an-r1-q4-t3",
+        "articles-a-an-r1-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -484,7 +480,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-7e87464e4a3a654c",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I need an useful tool.",
     "segments": [
@@ -525,8 +521,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7c5aa43ecff13ed",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "She is _____ nurse.",
     "options": [
@@ -552,8 +548,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7c5aa43ecff13ed",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy là y tá.",
     "options": [
@@ -574,47 +570,13 @@
     "completedSentence": "She is a nurse."
   },
   {
-    "id": "articles-a-an-r1-q5-order",
-    "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r1",
-    "ruleId": "articles-a-an-r1",
-    "variantGroupId": "context-d7c5aa43ecff13ed",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy là y tá.",
-    "tokens": [
-      {
-        "id": "articles-a-an-r1-q5-t0",
-        "text": "She is"
-      },
-      {
-        "id": "articles-a-an-r1-q5-t1",
-        "text": "a"
-      },
-      {
-        "id": "articles-a-an-r1-q5-t2",
-        "text": "nurse"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-a-an-r1-q5-t0",
-        "articles-a-an-r1-q5-t1",
-        "articles-a-an-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "articles-a-an-r1-q5-error",
     "lessonId": "articles-a-an",
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-d7c5aa43ecff13ed",
-    "difficulty": 2,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She is an nurse.",
     "segments": [
@@ -655,8 +617,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-ab719858547b2111",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "I waited for _____ bus.",
     "options": [
@@ -682,8 +644,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-ab719858547b2111",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi đợi một xe buýt.",
     "options": [
@@ -709,22 +671,30 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-ab719858547b2111",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi đợi một xe buýt.",
     "tokens": [
       {
         "id": "articles-a-an-r1-q6-t0",
-        "text": "I waited for"
+        "text": "I"
       },
       {
         "id": "articles-a-an-r1-q6-t1",
-        "text": "a"
+        "text": "waited"
       },
       {
         "id": "articles-a-an-r1-q6-t2",
+        "text": "for"
+      },
+      {
+        "id": "articles-a-an-r1-q6-t3",
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r1-q6-t4",
         "text": "bus"
       }
     ],
@@ -732,7 +702,9 @@
       [
         "articles-a-an-r1-q6-t0",
         "articles-a-an-r1-q6-t1",
-        "articles-a-an-r1-q6-t2"
+        "articles-a-an-r1-q6-t2",
+        "articles-a-an-r1-q6-t3",
+        "articles-a-an-r1-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -743,8 +715,8 @@
     "skillId": "articles-a-an-r1",
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-ab719858547b2111",
-    "difficulty": 3,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "difficulty": 1,
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I waited for an bus.",
     "segments": [
@@ -786,7 +758,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-0769bc236d2a56d1",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "This is _____ historic building.",
     "options": [
@@ -813,7 +785,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-0769bc236d2a56d1",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đây là một tòa nhà có tính lịch sử.",
     "options": [
@@ -840,29 +812,39 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-0769bc236d2a56d1",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đây là một tòa nhà có tính lịch sử.",
     "tokens": [
       {
         "id": "articles-a-an-r1-q7-t0",
-        "text": "This is"
+        "text": "This"
       },
       {
         "id": "articles-a-an-r1-q7-t1",
-        "text": "a"
+        "text": "is"
       },
       {
         "id": "articles-a-an-r1-q7-t2",
-        "text": "historic building"
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r1-q7-t3",
+        "text": "historic"
+      },
+      {
+        "id": "articles-a-an-r1-q7-t4",
+        "text": "building"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r1-q7-t0",
         "articles-a-an-r1-q7-t1",
-        "articles-a-an-r1-q7-t2"
+        "articles-a-an-r1-q7-t2",
+        "articles-a-an-r1-q7-t3",
+        "articles-a-an-r1-q7-t4"
       ]
     ],
     "punctuation": "."
@@ -874,7 +856,7 @@
     "ruleId": "articles-a-an-r1",
     "variantGroupId": "context-0769bc236d2a56d1",
     "difficulty": 1,
-    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Trong câu này dùng “a”. Chọn theo âm, không chỉ theo chữ cái.",
+    "explanationVi": "Dùng a trước âm phụ âm, kể cả khi chữ đầu là nguyên âm nhưng phát âm /j/ hoặc /w/. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This is many historic building.",
     "segments": [
@@ -915,8 +897,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8e242f31e33fea2d",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "Wait for _____ hour.",
     "options": [
@@ -942,8 +924,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8e242f31e33fea2d",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy đợi một giờ.",
     "options": [
@@ -964,47 +946,13 @@
     "completedSentence": "Wait for an hour."
   },
   {
-    "id": "articles-a-an-r2-q1-order",
-    "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r2",
-    "ruleId": "articles-a-an-r2",
-    "variantGroupId": "context-8e242f31e33fea2d",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hãy đợi một giờ.",
-    "tokens": [
-      {
-        "id": "articles-a-an-r2-q1-t0",
-        "text": "Wait for"
-      },
-      {
-        "id": "articles-a-an-r2-q1-t1",
-        "text": "an"
-      },
-      {
-        "id": "articles-a-an-r2-q1-t2",
-        "text": "hour"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-a-an-r2-q1-t0",
-        "articles-a-an-r2-q1-t1",
-        "articles-a-an-r2-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "articles-a-an-r2-q1-error",
     "lessonId": "articles-a-an",
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8e242f31e33fea2d",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Wait for a hour.",
     "segments": [
@@ -1046,7 +994,7 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-11fd16012bff542e",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "She ate _____ orange.",
     "options": [
@@ -1073,7 +1021,7 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-11fd16012bff542e",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy ăn một quả cam.",
     "options": [
@@ -1094,47 +1042,13 @@
     "completedSentence": "She ate an orange."
   },
   {
-    "id": "articles-a-an-r2-q2-order",
-    "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r2",
-    "ruleId": "articles-a-an-r2",
-    "variantGroupId": "context-11fd16012bff542e",
-    "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy ăn một quả cam.",
-    "tokens": [
-      {
-        "id": "articles-a-an-r2-q2-t0",
-        "text": "She ate"
-      },
-      {
-        "id": "articles-a-an-r2-q2-t1",
-        "text": "an"
-      },
-      {
-        "id": "articles-a-an-r2-q2-t2",
-        "text": "orange"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-a-an-r2-q2-t0",
-        "articles-a-an-r2-q2-t1",
-        "articles-a-an-r2-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "articles-a-an-r2-q2-error",
     "lessonId": "articles-a-an",
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-11fd16012bff542e",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She ate a orange.",
     "segments": [
@@ -1175,8 +1089,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-fc8040803f7f9c55",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "He is _____ honest person.",
     "options": [
@@ -1202,8 +1116,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-fc8040803f7f9c55",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy là người trung thực.",
     "options": [
@@ -1229,30 +1143,40 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-fc8040803f7f9c55",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy là người trung thực.",
     "tokens": [
       {
         "id": "articles-a-an-r2-q3-t0",
-        "text": "He is"
+        "text": "He"
       },
       {
         "id": "articles-a-an-r2-q3-t1",
-        "text": "an"
+        "text": "is"
       },
       {
         "id": "articles-a-an-r2-q3-t2",
-        "text": "honest person"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r2-q3-t3",
+        "text": "honest"
+      },
+      {
+        "id": "articles-a-an-r2-q3-t4",
+        "text": "person"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r2-q3-t0",
         "articles-a-an-r2-q3-t1",
-        "articles-a-an-r2-q3-t2"
+        "articles-a-an-r2-q3-t2",
+        "articles-a-an-r2-q3-t3",
+        "articles-a-an-r2-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -1263,8 +1187,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-fc8040803f7f9c55",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He is a honest person.",
     "segments": [
@@ -1305,8 +1229,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8112052799817317",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "It was _____ unusual day.",
     "options": [
@@ -1332,8 +1256,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8112052799817317",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đó là một ngày khác thường.",
     "options": [
@@ -1359,30 +1283,40 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8112052799817317",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đó là một ngày khác thường.",
     "tokens": [
       {
         "id": "articles-a-an-r2-q4-t0",
-        "text": "It was"
+        "text": "It"
       },
       {
         "id": "articles-a-an-r2-q4-t1",
-        "text": "an"
+        "text": "was"
       },
       {
         "id": "articles-a-an-r2-q4-t2",
-        "text": "unusual day"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r2-q4-t3",
+        "text": "unusual"
+      },
+      {
+        "id": "articles-a-an-r2-q4-t4",
+        "text": "day"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r2-q4-t0",
         "articles-a-an-r2-q4-t1",
-        "articles-a-an-r2-q4-t2"
+        "articles-a-an-r2-q4-t2",
+        "articles-a-an-r2-q4-t3",
+        "articles-a-an-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1393,8 +1327,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8112052799817317",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: It was a unusual day.",
     "segments": [
@@ -1436,7 +1370,7 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8ea4698a6e410906",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "He bought _____ electric car.",
     "options": [
@@ -1463,7 +1397,7 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8ea4698a6e410906",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy mua một xe điện.",
     "options": [
@@ -1490,29 +1424,39 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8ea4698a6e410906",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy mua một xe điện.",
     "tokens": [
       {
         "id": "articles-a-an-r2-q5-t0",
-        "text": "He bought"
+        "text": "He"
       },
       {
         "id": "articles-a-an-r2-q5-t1",
-        "text": "an"
+        "text": "bought"
       },
       {
         "id": "articles-a-an-r2-q5-t2",
-        "text": "electric car"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r2-q5-t3",
+        "text": "electric"
+      },
+      {
+        "id": "articles-a-an-r2-q5-t4",
+        "text": "car"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r2-q5-t0",
         "articles-a-an-r2-q5-t1",
-        "articles-a-an-r2-q5-t2"
+        "articles-a-an-r2-q5-t2",
+        "articles-a-an-r2-q5-t3",
+        "articles-a-an-r2-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -1524,7 +1468,7 @@
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-8ea4698a6e410906",
     "difficulty": 2,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He bought a electric car.",
     "segments": [
@@ -1565,8 +1509,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-313c4b1ac4d96283",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "It was _____ exciting journey.",
     "options": [
@@ -1592,8 +1536,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-313c4b1ac4d96283",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đó là một hành trình thú vị.",
     "options": [
@@ -1619,30 +1563,40 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-313c4b1ac4d96283",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đó là một hành trình thú vị.",
     "tokens": [
       {
         "id": "articles-a-an-r2-q6-t0",
-        "text": "It was"
+        "text": "It"
       },
       {
         "id": "articles-a-an-r2-q6-t1",
-        "text": "an"
+        "text": "was"
       },
       {
         "id": "articles-a-an-r2-q6-t2",
-        "text": "exciting journey"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r2-q6-t3",
+        "text": "exciting"
+      },
+      {
+        "id": "articles-a-an-r2-q6-t4",
+        "text": "journey"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r2-q6-t0",
         "articles-a-an-r2-q6-t1",
-        "articles-a-an-r2-q6-t2"
+        "articles-a-an-r2-q6-t2",
+        "articles-a-an-r2-q6-t3",
+        "articles-a-an-r2-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -1653,8 +1607,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-313c4b1ac4d96283",
-    "difficulty": 3,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: It was a exciting journey.",
     "segments": [
@@ -1695,8 +1649,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-5f69a894957e1bcc",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "He sent _____ email.",
     "options": [
@@ -1722,8 +1676,8 @@
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-5f69a894957e1bcc",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy gửi một email.",
     "options": [
@@ -1744,47 +1698,13 @@
     "completedSentence": "He sent an email."
   },
   {
-    "id": "articles-a-an-r2-q7-order",
-    "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r2",
-    "ruleId": "articles-a-an-r2",
-    "variantGroupId": "context-5f69a894957e1bcc",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Anh ấy gửi một email.",
-    "tokens": [
-      {
-        "id": "articles-a-an-r2-q7-t0",
-        "text": "He sent"
-      },
-      {
-        "id": "articles-a-an-r2-q7-t1",
-        "text": "an"
-      },
-      {
-        "id": "articles-a-an-r2-q7-t2",
-        "text": "email"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-a-an-r2-q7-t0",
-        "articles-a-an-r2-q7-t1",
-        "articles-a-an-r2-q7-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "articles-a-an-r2-q7-error",
     "lessonId": "articles-a-an",
     "skillId": "articles-a-an-r2",
     "ruleId": "articles-a-an-r2",
     "variantGroupId": "context-5f69a894957e1bcc",
-    "difficulty": 1,
-    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Trong câu này dùng “an”. Không dùng a trước hour trong cách phát âm thông thường.",
+    "difficulty": 2,
+    "explanationVi": "Dùng an trước âm nguyên âm; h câm không tạo âm phụ âm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He sent a email.",
     "segments": [
@@ -1825,8 +1745,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-3001b03ef97ea0f0",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "I bought _____ red umbrella.",
     "options": [
@@ -1852,8 +1772,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-3001b03ef97ea0f0",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi mua một chiếc ô đỏ.",
     "options": [
@@ -1879,30 +1799,40 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-3001b03ef97ea0f0",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi mua một chiếc ô đỏ.",
     "tokens": [
       {
         "id": "articles-a-an-r3-q1-t0",
-        "text": "I bought"
+        "text": "I"
       },
       {
         "id": "articles-a-an-r3-q1-t1",
-        "text": "a"
+        "text": "bought"
       },
       {
         "id": "articles-a-an-r3-q1-t2",
-        "text": "red umbrella"
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r3-q1-t3",
+        "text": "red"
+      },
+      {
+        "id": "articles-a-an-r3-q1-t4",
+        "text": "umbrella"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r3-q1-t0",
         "articles-a-an-r3-q1-t1",
-        "articles-a-an-r3-q1-t2"
+        "articles-a-an-r3-q1-t2",
+        "articles-a-an-r3-q1-t3",
+        "articles-a-an-r3-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -1913,8 +1843,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-3001b03ef97ea0f0",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I bought an red umbrella.",
     "segments": [
@@ -1956,7 +1886,7 @@
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-52e533c60e92927e",
     "difficulty": 2,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "She has _____ old bicycle.",
     "options": [
@@ -1983,7 +1913,7 @@
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-52e533c60e92927e",
     "difficulty": 2,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có một chiếc xe đạp cũ.",
     "options": [
@@ -2010,29 +1940,39 @@
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-52e533c60e92927e",
     "difficulty": 2,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy có một chiếc xe đạp cũ.",
     "tokens": [
       {
         "id": "articles-a-an-r3-q2-t0",
-        "text": "She has"
+        "text": "She"
       },
       {
         "id": "articles-a-an-r3-q2-t1",
-        "text": "an"
+        "text": "has"
       },
       {
         "id": "articles-a-an-r3-q2-t2",
-        "text": "old bicycle"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r3-q2-t3",
+        "text": "old"
+      },
+      {
+        "id": "articles-a-an-r3-q2-t4",
+        "text": "bicycle"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r3-q2-t0",
         "articles-a-an-r3-q2-t1",
-        "articles-a-an-r3-q2-t2"
+        "articles-a-an-r3-q2-t2",
+        "articles-a-an-r3-q2-t3",
+        "articles-a-an-r3-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -2044,7 +1984,7 @@
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-52e533c60e92927e",
     "difficulty": 2,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She has a old bicycle.",
     "segments": [
@@ -2085,8 +2025,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-e74049c3b8a7133a",
-    "difficulty": 3,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "We need _____ new idea.",
     "options": [
@@ -2112,8 +2052,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-e74049c3b8a7133a",
-    "difficulty": 3,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần một ý tưởng mới.",
     "options": [
@@ -2139,30 +2079,40 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-e74049c3b8a7133a",
-    "difficulty": 3,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi cần một ý tưởng mới.",
     "tokens": [
       {
         "id": "articles-a-an-r3-q3-t0",
-        "text": "We need"
+        "text": "We"
       },
       {
         "id": "articles-a-an-r3-q3-t1",
-        "text": "a"
+        "text": "need"
       },
       {
         "id": "articles-a-an-r3-q3-t2",
-        "text": "new idea"
+        "text": "a"
+      },
+      {
+        "id": "articles-a-an-r3-q3-t3",
+        "text": "new"
+      },
+      {
+        "id": "articles-a-an-r3-q3-t4",
+        "text": "idea"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r3-q3-t0",
         "articles-a-an-r3-q3-t1",
-        "articles-a-an-r3-q3-t2"
+        "articles-a-an-r3-q3-t2",
+        "articles-a-an-r3-q3-t3",
+        "articles-a-an-r3-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -2173,8 +2123,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-e74049c3b8a7133a",
-    "difficulty": 3,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “a”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We need an new idea.",
     "segments": [
@@ -2215,8 +2165,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-08d367e0e0426180",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "He found _____ empty seat.",
     "options": [
@@ -2242,8 +2192,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-08d367e0e0426180",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy tìm thấy một chỗ trống.",
     "options": [
@@ -2269,30 +2219,40 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-08d367e0e0426180",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy tìm thấy một chỗ trống.",
     "tokens": [
       {
         "id": "articles-a-an-r3-q4-t0",
-        "text": "He found"
+        "text": "He"
       },
       {
         "id": "articles-a-an-r3-q4-t1",
-        "text": "an"
+        "text": "found"
       },
       {
         "id": "articles-a-an-r3-q4-t2",
-        "text": "empty seat"
+        "text": "an"
+      },
+      {
+        "id": "articles-a-an-r3-q4-t3",
+        "text": "empty"
+      },
+      {
+        "id": "articles-a-an-r3-q4-t4",
+        "text": "seat"
       }
     ],
     "acceptedOrders": [
       [
         "articles-a-an-r3-q4-t0",
         "articles-a-an-r3-q4-t1",
-        "articles-a-an-r3-q4-t2"
+        "articles-a-an-r3-q4-t2",
+        "articles-a-an-r3-q4-t3",
+        "articles-a-an-r3-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -2303,8 +2263,8 @@
     "skillId": "articles-a-an-r3",
     "ruleId": "articles-a-an-r3",
     "variantGroupId": "context-08d367e0e0426180",
-    "difficulty": 1,
-    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Trong câu này dùng “an”. Mạo từ phụ thuộc âm ngay sau nó, có thể là tính từ.",
+    "difficulty": 2,
+    "explanationVi": "A/an giới thiệu một người hoặc vật đếm được số ít chưa xác định. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He found a empty seat.",
     "segments": [
@@ -2342,8 +2302,8 @@
   {
     "id": "articles-a-an-extra1",
     "lessonId": "articles-a-an",
-    "skillId": "articles-a-an-r1",
-    "ruleId": "articles-a-an-r1",
+    "skillId": "articles-a-an-r2",
+    "ruleId": "articles-a-an-r2",
     "variantGroupId": "articles-a-an-extra1",
     "difficulty": 2,
     "explanationVi": "An đứng trước engineer vì âm đầu là nguyên âm.",

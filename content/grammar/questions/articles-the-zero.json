@@ -5,22 +5,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-9cf2c70f28ce1c7b",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
     "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "I bought a lamp. _____ lamp is blue.",
+    "prompt": "I bought a lamp. _____ is blue.",
     "options": [
       {
         "id": "articles-the-zero-r1-q1-o0",
-        "text": "The"
+        "text": "The lamp"
       },
       {
         "id": "articles-the-zero-r1-q1-o1",
-        "text": "A"
+        "text": "A lamp"
       },
       {
         "id": "articles-the-zero-r1-q1-o2",
-        "text": "An"
+        "text": "Lamp"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q1-o0",
@@ -32,8 +33,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-9cf2c70f28ce1c7b",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
     "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh.",
     "options": [
@@ -47,86 +49,10 @@
       },
       {
         "id": "articles-the-zero-r1-q1-s2",
-        "text": "I bought a lamp. An lamp is blue."
+        "text": "I bought a lamp. Lamp is blue."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q1-s0",
-    "completedSentence": "I bought a lamp. The lamp is blue."
-  },
-  {
-    "id": "articles-the-zero-r1-q1-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-9cf2c70f28ce1c7b",
-    "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi mua một chiếc đèn. Chiếc đèn đó màu xanh.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q1-t0",
-        "text": "I bought a lamp."
-      },
-      {
-        "id": "articles-the-zero-r1-q1-t1",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q1-t2",
-        "text": "lamp is blue"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q1-t0",
-        "articles-the-zero-r1-q1-t1",
-        "articles-the-zero-r1-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q1-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-9cf2c70f28ce1c7b",
-    "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: I bought a lamp. A lamp is blue.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q1-before",
-        "text": "I bought a lamp. "
-      },
-      {
-        "id": "articles-the-zero-r1-q1-error",
-        "text": "A"
-      },
-      {
-        "id": "articles-the-zero-r1-q1-after",
-        "text": " lamp is blue."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q1-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r1-q1-o0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q1-o1",
-        "text": "A"
-      },
-      {
-        "id": "articles-the-zero-r1-q1-o2",
-        "text": "An"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r1-q1-o0",
     "completedSentence": "I bought a lamp. The lamp is blue."
   },
   {
@@ -135,22 +61,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-f8e32dd1082f6706",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “the”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "Please close _____ door behind you.",
+    "prompt": "Please close _____ behind you.",
     "options": [
       {
         "id": "articles-the-zero-r1-q2-o0",
-        "text": "the"
+        "text": "the door"
       },
       {
         "id": "articles-the-zero-r1-q2-o1",
-        "text": "an"
+        "text": "a door"
       },
       {
         "id": "articles-the-zero-r1-q2-o2",
-        "text": "many"
+        "text": "door"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q2-o0",
@@ -162,8 +89,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-f8e32dd1082f6706",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “the”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy đóng cánh cửa phía sau bạn.",
     "options": [
@@ -173,90 +101,14 @@
       },
       {
         "id": "articles-the-zero-r1-q2-s1",
-        "text": "Please close an door behind you."
+        "text": "Please close a door behind you."
       },
       {
         "id": "articles-the-zero-r1-q2-s2",
-        "text": "Please close many door behind you."
+        "text": "Please close door behind you."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q2-s0",
-    "completedSentence": "Please close the door behind you."
-  },
-  {
-    "id": "articles-the-zero-r1-q2-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-f8e32dd1082f6706",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “the”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Hãy đóng cánh cửa phía sau bạn.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q2-t0",
-        "text": "Please close"
-      },
-      {
-        "id": "articles-the-zero-r1-q2-t1",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r1-q2-t2",
-        "text": "door behind you"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q2-t0",
-        "articles-the-zero-r1-q2-t1",
-        "articles-the-zero-r1-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q2-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-f8e32dd1082f6706",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “the”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Please close an door behind you.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q2-before",
-        "text": "Please close "
-      },
-      {
-        "id": "articles-the-zero-r1-q2-error",
-        "text": "an"
-      },
-      {
-        "id": "articles-the-zero-r1-q2-after",
-        "text": " door behind you."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q2-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r1-q2-o0",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r1-q2-o1",
-        "text": "an"
-      },
-      {
-        "id": "articles-the-zero-r1-q2-o2",
-        "text": "many"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r1-q2-o0",
     "completedSentence": "Please close the door behind you."
   },
   {
@@ -265,22 +117,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-f8a49440e83a40fd",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "We stayed at a hotel. _____ hotel had a pool.",
+    "prompt": "We stayed at a hotel. _____ had a pool.",
     "options": [
       {
         "id": "articles-the-zero-r1-q3-o0",
-        "text": "The"
+        "text": "The hotel"
       },
       {
         "id": "articles-the-zero-r1-q3-o1",
-        "text": "An"
+        "text": "A hotel"
       },
       {
         "id": "articles-the-zero-r1-q3-o2",
-        "text": "Some"
+        "text": "Hotel"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q3-o0",
@@ -292,8 +145,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-f8a49440e83a40fd",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi ở một khách sạn. Khách sạn ấy có hồ bơi.",
     "options": [
@@ -303,90 +157,14 @@
       },
       {
         "id": "articles-the-zero-r1-q3-s1",
-        "text": "We stayed at a hotel. An hotel had a pool."
+        "text": "We stayed at a hotel. A hotel had a pool."
       },
       {
         "id": "articles-the-zero-r1-q3-s2",
-        "text": "We stayed at a hotel. Some hotel had a pool."
+        "text": "We stayed at a hotel. Hotel had a pool."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q3-s0",
-    "completedSentence": "We stayed at a hotel. The hotel had a pool."
-  },
-  {
-    "id": "articles-the-zero-r1-q3-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-f8a49440e83a40fd",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi ở một khách sạn. Khách sạn ấy có hồ bơi.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q3-t0",
-        "text": "We stayed at a hotel."
-      },
-      {
-        "id": "articles-the-zero-r1-q3-t1",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q3-t2",
-        "text": "hotel had a pool"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q3-t0",
-        "articles-the-zero-r1-q3-t1",
-        "articles-the-zero-r1-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q3-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-f8a49440e83a40fd",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We stayed at a hotel. An hotel had a pool.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q3-before",
-        "text": "We stayed at a hotel. "
-      },
-      {
-        "id": "articles-the-zero-r1-q3-error",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q3-after",
-        "text": " hotel had a pool."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q3-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r1-q3-o0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q3-o1",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q3-o2",
-        "text": "Some"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r1-q3-o0",
     "completedSentence": "We stayed at a hotel. The hotel had a pool."
   },
   {
@@ -395,22 +173,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-9a0dd5c08515ddbb",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
     "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "She found a wallet. _____ wallet was empty.",
+    "prompt": "She found a wallet. _____ was empty.",
     "options": [
       {
         "id": "articles-the-zero-r1-q4-o0",
-        "text": "The"
+        "text": "The wallet"
       },
       {
         "id": "articles-the-zero-r1-q4-o1",
-        "text": "An"
+        "text": "A wallet"
       },
       {
         "id": "articles-the-zero-r1-q4-o2",
-        "text": "Many"
+        "text": "Wallet"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q4-o0",
@@ -422,8 +201,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-9a0dd5c08515ddbb",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
     "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy tìm thấy ví. Chiếc ví đó rỗng.",
     "options": [
@@ -433,90 +213,14 @@
       },
       {
         "id": "articles-the-zero-r1-q4-s1",
-        "text": "She found a wallet. An wallet was empty."
+        "text": "She found a wallet. A wallet was empty."
       },
       {
         "id": "articles-the-zero-r1-q4-s2",
-        "text": "She found a wallet. Many wallet was empty."
+        "text": "She found a wallet. Wallet was empty."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q4-s0",
-    "completedSentence": "She found a wallet. The wallet was empty."
-  },
-  {
-    "id": "articles-the-zero-r1-q4-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-9a0dd5c08515ddbb",
-    "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy tìm thấy ví. Chiếc ví đó rỗng.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q4-t0",
-        "text": "She found a wallet."
-      },
-      {
-        "id": "articles-the-zero-r1-q4-t1",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q4-t2",
-        "text": "wallet was empty"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q4-t0",
-        "articles-the-zero-r1-q4-t1",
-        "articles-the-zero-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q4-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-9a0dd5c08515ddbb",
-    "difficulty": 1,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She found a wallet. An wallet was empty.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q4-before",
-        "text": "She found a wallet. "
-      },
-      {
-        "id": "articles-the-zero-r1-q4-error",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q4-after",
-        "text": " wallet was empty."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q4-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r1-q4-o0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q4-o1",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q4-o2",
-        "text": "Many"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r1-q4-o0",
     "completedSentence": "She found a wallet. The wallet was empty."
   },
   {
@@ -525,22 +229,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-5558795a7a315c74",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "We saw a fox. _____ fox ran away.",
+    "prompt": "We saw a fox. _____ ran away.",
     "options": [
       {
         "id": "articles-the-zero-r1-q5-o0",
-        "text": "The"
+        "text": "The fox"
       },
       {
         "id": "articles-the-zero-r1-q5-o1",
-        "text": "An"
+        "text": "A fox"
       },
       {
         "id": "articles-the-zero-r1-q5-o2",
-        "text": "Many"
+        "text": "Fox"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q5-o0",
@@ -552,8 +257,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-5558795a7a315c74",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi thấy cáo. Con cáo ấy chạy đi.",
     "options": [
@@ -563,90 +269,14 @@
       },
       {
         "id": "articles-the-zero-r1-q5-s1",
-        "text": "We saw a fox. An fox ran away."
+        "text": "We saw a fox. A fox ran away."
       },
       {
         "id": "articles-the-zero-r1-q5-s2",
-        "text": "We saw a fox. Many fox ran away."
+        "text": "We saw a fox. Fox ran away."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q5-s0",
-    "completedSentence": "We saw a fox. The fox ran away."
-  },
-  {
-    "id": "articles-the-zero-r1-q5-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-5558795a7a315c74",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi thấy cáo. Con cáo ấy chạy đi.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q5-t0",
-        "text": "We saw a fox."
-      },
-      {
-        "id": "articles-the-zero-r1-q5-t1",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q5-t2",
-        "text": "fox ran away"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q5-t0",
-        "articles-the-zero-r1-q5-t1",
-        "articles-the-zero-r1-q5-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q5-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-5558795a7a315c74",
-    "difficulty": 2,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We saw a fox. An fox ran away.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q5-before",
-        "text": "We saw a fox. "
-      },
-      {
-        "id": "articles-the-zero-r1-q5-error",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q5-after",
-        "text": " fox ran away."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q5-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r1-q5-o0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q5-o1",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q5-o2",
-        "text": "Many"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r1-q5-o0",
     "completedSentence": "We saw a fox. The fox ran away."
   },
   {
@@ -655,22 +285,23 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-221fbaf1b4bd18c0",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "She bought a necklace. _____ necklace was silver.",
+    "prompt": "She bought a necklace. _____ was silver.",
     "options": [
       {
         "id": "articles-the-zero-r1-q6-o0",
-        "text": "The"
+        "text": "The necklace"
       },
       {
         "id": "articles-the-zero-r1-q6-o1",
-        "text": "An"
+        "text": "A necklace"
       },
       {
         "id": "articles-the-zero-r1-q6-o2",
-        "text": "Many"
+        "text": "Necklace"
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q6-o0",
@@ -682,8 +313,9 @@
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
     "variantGroupId": "context-221fbaf1b4bd18c0",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
+    "contextVi": "Chọn theo đối tượng đã được nhắc hoặc được xác định trong tình huống.",
+    "difficulty": 1,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy mua dây chuyền. Dây ấy bằng bạc.",
     "options": [
@@ -693,91 +325,351 @@
       },
       {
         "id": "articles-the-zero-r1-q6-s1",
-        "text": "She bought a necklace. An necklace was silver."
+        "text": "She bought a necklace. A necklace was silver."
       },
       {
         "id": "articles-the-zero-r1-q6-s2",
-        "text": "She bought a necklace. Many necklace was silver."
+        "text": "She bought a necklace. Necklace was silver."
       }
     ],
     "correctOptionId": "articles-the-zero-r1-q6-s0",
     "completedSentence": "She bought a necklace. The necklace was silver."
   },
   {
-    "id": "articles-the-zero-r1-q6-order",
+    "id": "articles-the-zero-review-1-mc",
     "lessonId": "articles-the-zero",
     "skillId": "articles-the-zero-r1",
     "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-221fbaf1b4bd18c0",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy mua dây chuyền. Dây ấy bằng bạc.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r1-q6-t0",
-        "text": "She bought a necklace."
-      },
-      {
-        "id": "articles-the-zero-r1-q6-t1",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r1-q6-t2",
-        "text": "necklace was silver"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r1-q6-t0",
-        "articles-the-zero-r1-q6-t1",
-        "articles-the-zero-r1-q6-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r1-q6-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r1",
-    "ruleId": "articles-the-zero-r1",
-    "variantGroupId": "context-221fbaf1b4bd18c0",
-    "difficulty": 3,
-    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng. Trong câu này dùng “The”. Không dùng a để chỉ lại chính vật vừa được giới thiệu.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She bought a necklace. An necklace was silver.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r1-q6-before",
-        "text": "She bought a necklace. "
-      },
-      {
-        "id": "articles-the-zero-r1-q6-error",
-        "text": "An"
-      },
-      {
-        "id": "articles-the-zero-r1-q6-after",
-        "text": " necklace was silver."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r1-q6-error",
+    "variantGroupId": "context-09855fee4dfec79c",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "I borrowed a camera. _____ belongs to the library.",
     "options": [
       {
-        "id": "articles-the-zero-r1-q6-o0",
-        "text": "The"
+        "id": "articles-the-zero-review-1-o0",
+        "text": "The camera"
       },
       {
-        "id": "articles-the-zero-r1-q6-o1",
-        "text": "An"
+        "id": "articles-the-zero-review-1-o1",
+        "text": "A camera"
       },
       {
-        "id": "articles-the-zero-r1-q6-o2",
-        "text": "Many"
+        "id": "articles-the-zero-review-1-o2",
+        "text": "Camera"
       }
     ],
-    "correctOptionId": "articles-the-zero-r1-q6-o0",
-    "completedSentence": "She bought a necklace. The necklace was silver."
+    "correctOptionId": "articles-the-zero-review-1-o0",
+    "completedSentence": "I borrowed a camera. The camera belongs to the library."
+  },
+  {
+    "id": "articles-the-zero-review-1-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-09855fee4dfec79c",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi mượn máy ảnh. Chiếc máy đó thuộc thư viện.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-1-s0",
+        "text": "I borrowed a camera. The camera belongs to the library."
+      },
+      {
+        "id": "articles-the-zero-review-1-s1",
+        "text": "I borrowed a camera. A camera belongs to the library."
+      },
+      {
+        "id": "articles-the-zero-review-1-s2",
+        "text": "I borrowed a camera. Camera belongs to the library."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-1-s0",
+    "completedSentence": "I borrowed a camera. The camera belongs to the library."
+  },
+  {
+    "id": "articles-the-zero-review-2-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-86e90e3063ae4ccb",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "We ordered a salad. _____ arrived first.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-2-o0",
+        "text": "The salad"
+      },
+      {
+        "id": "articles-the-zero-review-2-o1",
+        "text": "A salad"
+      },
+      {
+        "id": "articles-the-zero-review-2-o2",
+        "text": "Salad"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-2-o0",
+    "completedSentence": "We ordered a salad. The salad arrived first."
+  },
+  {
+    "id": "articles-the-zero-review-2-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-86e90e3063ae4ccb",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi gọi sa lát. Món sa lát ấy đến trước.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-2-s0",
+        "text": "We ordered a salad. The salad arrived first."
+      },
+      {
+        "id": "articles-the-zero-review-2-s1",
+        "text": "We ordered a salad. A salad arrived first."
+      },
+      {
+        "id": "articles-the-zero-review-2-s2",
+        "text": "We ordered a salad. Salad arrived first."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-2-s0",
+    "completedSentence": "We ordered a salad. The salad arrived first."
+  },
+  {
+    "id": "articles-the-zero-review-3-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-2b6072d711a78d0a",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "There is only one main entrance. Please use _____.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-3-o0",
+        "text": "the main entrance"
+      },
+      {
+        "id": "articles-the-zero-review-3-o1",
+        "text": "a main entrance"
+      },
+      {
+        "id": "articles-the-zero-review-3-o2",
+        "text": "main entrance"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-3-o0",
+    "completedSentence": "There is only one main entrance. Please use the main entrance."
+  },
+  {
+    "id": "articles-the-zero-review-3-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-2b6072d711a78d0a",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chỉ có một lối chính. Hãy dùng lối chính đó.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-3-s0",
+        "text": "There is only one main entrance. Please use the main entrance."
+      },
+      {
+        "id": "articles-the-zero-review-3-s1",
+        "text": "There is only one main entrance. Please use a main entrance."
+      },
+      {
+        "id": "articles-the-zero-review-3-s2",
+        "text": "There is only one main entrance. Please use main entrance."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-3-s0",
+    "completedSentence": "There is only one main entrance. Please use the main entrance."
+  },
+  {
+    "id": "articles-the-zero-review-4-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-8b5e608f38ecf8db",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "I booked a meeting room. _____ has a projector.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-4-o0",
+        "text": "The room"
+      },
+      {
+        "id": "articles-the-zero-review-4-o1",
+        "text": "A room"
+      },
+      {
+        "id": "articles-the-zero-review-4-o2",
+        "text": "Room"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-4-o0",
+    "completedSentence": "I booked a meeting room. The room has a projector."
+  },
+  {
+    "id": "articles-the-zero-review-4-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-8b5e608f38ecf8db",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tôi đặt phòng họp. Phòng ấy có máy chiếu.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-4-s0",
+        "text": "I booked a meeting room. The room has a projector."
+      },
+      {
+        "id": "articles-the-zero-review-4-s1",
+        "text": "I booked a meeting room. A room has a projector."
+      },
+      {
+        "id": "articles-the-zero-review-4-s2",
+        "text": "I booked a meeting room. Room has a projector."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-4-s0",
+    "completedSentence": "I booked a meeting room. The room has a projector."
+  },
+  {
+    "id": "articles-the-zero-review-5-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-6456c538488cfc1f",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "We hired a van. _____ broke down on the way.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-5-o0",
+        "text": "The van"
+      },
+      {
+        "id": "articles-the-zero-review-5-o1",
+        "text": "A van"
+      },
+      {
+        "id": "articles-the-zero-review-5-o2",
+        "text": "Van"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-5-o0",
+    "completedSentence": "We hired a van. The van broke down on the way."
+  },
+  {
+    "id": "articles-the-zero-review-5-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-6456c538488cfc1f",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi thuê xe tải nhỏ. Xe đó hỏng trên đường.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-5-s0",
+        "text": "We hired a van. The van broke down on the way."
+      },
+      {
+        "id": "articles-the-zero-review-5-s1",
+        "text": "We hired a van. A van broke down on the way."
+      },
+      {
+        "id": "articles-the-zero-review-5-s2",
+        "text": "We hired a van. Van broke down on the way."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-5-s0",
+    "completedSentence": "We hired a van. The van broke down on the way."
+  },
+  {
+    "id": "articles-the-zero-review-6-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-ccd64dc1aa4bd20c",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "multiple-choice",
+    "prompt": "She received a parcel. _____ contained samples.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-6-o0",
+        "text": "The parcel"
+      },
+      {
+        "id": "articles-the-zero-review-6-o1",
+        "text": "A parcel"
+      },
+      {
+        "id": "articles-the-zero-review-6-o2",
+        "text": "Parcel"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-6-o0",
+    "completedSentence": "She received a parcel. The parcel contained samples."
+  },
+  {
+    "id": "articles-the-zero-review-6-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r1",
+    "ruleId": "articles-the-zero-r1",
+    "variantGroupId": "context-ccd64dc1aa4bd20c",
+    "contextVi": "Diễn đạt đối tượng đã xác định.",
+    "difficulty": 2,
+    "explanationVi": "Dùng the khi người nói và người nghe xác định được đối tượng.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy nhận bưu kiện. Bưu kiện đó chứa mẫu.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-6-s0",
+        "text": "She received a parcel. The parcel contained samples."
+      },
+      {
+        "id": "articles-the-zero-review-6-s1",
+        "text": "She received a parcel. A parcel contained samples."
+      },
+      {
+        "id": "articles-the-zero-review-6-s2",
+        "text": "She received a parcel. Parcel contained samples."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-6-s0",
+    "completedSentence": "She received a parcel. The parcel contained samples."
   },
   {
     "id": "articles-the-zero-r2-q1-mc",
@@ -785,8 +677,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-e7aa9bfd86f9d95b",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Water”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ is essential for life.",
     "options": [
@@ -796,11 +689,11 @@
       },
       {
         "id": "articles-the-zero-r2-q1-o1",
-        "text": "A water"
+        "text": "The water"
       },
       {
         "id": "articles-the-zero-r2-q1-o2",
-        "text": "An water"
+        "text": "A water"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q1-o0",
@@ -812,8 +705,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-e7aa9bfd86f9d95b",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Water”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nước cần thiết cho sự sống.",
     "options": [
@@ -823,81 +717,14 @@
       },
       {
         "id": "articles-the-zero-r2-q1-s1",
-        "text": "A water is essential for life."
+        "text": "The water is essential for life."
       },
       {
         "id": "articles-the-zero-r2-q1-s2",
-        "text": "An water is essential for life."
+        "text": "A water is essential for life."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q1-s0",
-    "completedSentence": "Water is essential for life."
-  },
-  {
-    "id": "articles-the-zero-r2-q1-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-e7aa9bfd86f9d95b",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Water”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Nước cần thiết cho sự sống.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q1-t0",
-        "text": "Water"
-      },
-      {
-        "id": "articles-the-zero-r2-q1-t1",
-        "text": "is essential for life"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q1-t0",
-        "articles-the-zero-r2-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q1-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-e7aa9bfd86f9d95b",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Water”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A water is essential for life.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q1-error",
-        "text": "A water"
-      },
-      {
-        "id": "articles-the-zero-r2-q1-after",
-        "text": " is essential for life."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q1-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q1-o0",
-        "text": "Water"
-      },
-      {
-        "id": "articles-the-zero-r2-q1-o1",
-        "text": "A water"
-      },
-      {
-        "id": "articles-the-zero-r2-q1-o2",
-        "text": "An water"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q1-o0",
     "completedSentence": "Water is essential for life."
   },
   {
@@ -906,8 +733,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-c5ba777d5ccb82c5",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
     "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Cats”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ are popular pets.",
     "options": [
@@ -917,11 +745,11 @@
       },
       {
         "id": "articles-the-zero-r2-q2-o1",
-        "text": "A cats"
+        "text": "The cats"
       },
       {
         "id": "articles-the-zero-r2-q2-o2",
-        "text": "An cats"
+        "text": "A cats"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q2-o0",
@@ -933,8 +761,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-c5ba777d5ccb82c5",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
     "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Cats”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mèo là vật nuôi phổ biến.",
     "options": [
@@ -944,81 +773,14 @@
       },
       {
         "id": "articles-the-zero-r2-q2-s1",
-        "text": "A cats are popular pets."
+        "text": "The cats are popular pets."
       },
       {
         "id": "articles-the-zero-r2-q2-s2",
-        "text": "An cats are popular pets."
+        "text": "A cats are popular pets."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q2-s0",
-    "completedSentence": "Cats are popular pets."
-  },
-  {
-    "id": "articles-the-zero-r2-q2-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-c5ba777d5ccb82c5",
-    "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Cats”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Mèo là vật nuôi phổ biến.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q2-t0",
-        "text": "Cats"
-      },
-      {
-        "id": "articles-the-zero-r2-q2-t1",
-        "text": "are popular pets"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q2-t0",
-        "articles-the-zero-r2-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q2-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-c5ba777d5ccb82c5",
-    "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Cats”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A cats are popular pets.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q2-error",
-        "text": "A cats"
-      },
-      {
-        "id": "articles-the-zero-r2-q2-after",
-        "text": " are popular pets."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q2-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q2-o0",
-        "text": "Cats"
-      },
-      {
-        "id": "articles-the-zero-r2-q2-o1",
-        "text": "A cats"
-      },
-      {
-        "id": "articles-the-zero-r2-q2-o2",
-        "text": "An cats"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q2-o0",
     "completedSentence": "Cats are popular pets."
   },
   {
@@ -1027,8 +789,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-abb47d3d9e633ce2",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Music”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ helps me relax.",
     "options": [
@@ -1038,11 +801,11 @@
       },
       {
         "id": "articles-the-zero-r2-q3-o1",
-        "text": "A music"
+        "text": "The music"
       },
       {
         "id": "articles-the-zero-r2-q3-o2",
-        "text": "An music"
+        "text": "A music"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q3-o0",
@@ -1054,8 +817,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-abb47d3d9e633ce2",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Music”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Âm nhạc giúp tôi thư giãn.",
     "options": [
@@ -1065,81 +829,14 @@
       },
       {
         "id": "articles-the-zero-r2-q3-s1",
-        "text": "A music helps me relax."
+        "text": "The music helps me relax."
       },
       {
         "id": "articles-the-zero-r2-q3-s2",
-        "text": "An music helps me relax."
+        "text": "A music helps me relax."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q3-s0",
-    "completedSentence": "Music helps me relax."
-  },
-  {
-    "id": "articles-the-zero-r2-q3-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-abb47d3d9e633ce2",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Music”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Âm nhạc giúp tôi thư giãn.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q3-t0",
-        "text": "Music"
-      },
-      {
-        "id": "articles-the-zero-r2-q3-t1",
-        "text": "helps me relax"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q3-t0",
-        "articles-the-zero-r2-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q3-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-abb47d3d9e633ce2",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Music”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A music helps me relax.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q3-error",
-        "text": "A music"
-      },
-      {
-        "id": "articles-the-zero-r2-q3-after",
-        "text": " helps me relax."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q3-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q3-o0",
-        "text": "Music"
-      },
-      {
-        "id": "articles-the-zero-r2-q3-o1",
-        "text": "A music"
-      },
-      {
-        "id": "articles-the-zero-r2-q3-o2",
-        "text": "An music"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q3-o0",
     "completedSentence": "Music helps me relax."
   },
   {
@@ -1148,8 +845,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-7db912c5aff3d885",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Teachers”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ work hard.",
     "options": [
@@ -1159,11 +857,11 @@
       },
       {
         "id": "articles-the-zero-r2-q4-o1",
-        "text": "A teachers"
+        "text": "The teachers"
       },
       {
         "id": "articles-the-zero-r2-q4-o2",
-        "text": "An teachers"
+        "text": "A teachers"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q4-o0",
@@ -1175,8 +873,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-7db912c5aff3d885",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Teachers”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Giáo viên làm việc chăm chỉ.",
     "options": [
@@ -1186,81 +885,14 @@
       },
       {
         "id": "articles-the-zero-r2-q4-s1",
-        "text": "A teachers work hard."
+        "text": "The teachers work hard."
       },
       {
         "id": "articles-the-zero-r2-q4-s2",
-        "text": "An teachers work hard."
+        "text": "A teachers work hard."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q4-s0",
-    "completedSentence": "Teachers work hard."
-  },
-  {
-    "id": "articles-the-zero-r2-q4-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-7db912c5aff3d885",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Teachers”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Giáo viên làm việc chăm chỉ.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q4-t0",
-        "text": "Teachers"
-      },
-      {
-        "id": "articles-the-zero-r2-q4-t1",
-        "text": "work hard"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q4-t0",
-        "articles-the-zero-r2-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q4-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-7db912c5aff3d885",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Teachers”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A teachers work hard.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q4-error",
-        "text": "A teachers"
-      },
-      {
-        "id": "articles-the-zero-r2-q4-after",
-        "text": " work hard."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q4-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q4-o0",
-        "text": "Teachers"
-      },
-      {
-        "id": "articles-the-zero-r2-q4-o1",
-        "text": "A teachers"
-      },
-      {
-        "id": "articles-the-zero-r2-q4-o2",
-        "text": "An teachers"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q4-o0",
     "completedSentence": "Teachers work hard."
   },
   {
@@ -1269,8 +901,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-d8911f136c5ad183",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
     "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Children”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ need enough sleep.",
     "options": [
@@ -1280,11 +913,11 @@
       },
       {
         "id": "articles-the-zero-r2-q5-o1",
-        "text": "A children"
+        "text": "The children"
       },
       {
         "id": "articles-the-zero-r2-q5-o2",
-        "text": "An children"
+        "text": "A children"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q5-o0",
@@ -1296,8 +929,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-d8911f136c5ad183",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
     "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Children”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trẻ em cần ngủ đủ.",
     "options": [
@@ -1307,81 +941,14 @@
       },
       {
         "id": "articles-the-zero-r2-q5-s1",
-        "text": "A children need enough sleep."
+        "text": "The children need enough sleep."
       },
       {
         "id": "articles-the-zero-r2-q5-s2",
-        "text": "An children need enough sleep."
+        "text": "A children need enough sleep."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q5-s0",
-    "completedSentence": "Children need enough sleep."
-  },
-  {
-    "id": "articles-the-zero-r2-q5-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-d8911f136c5ad183",
-    "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Children”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Trẻ em cần ngủ đủ.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q5-t0",
-        "text": "Children"
-      },
-      {
-        "id": "articles-the-zero-r2-q5-t1",
-        "text": "need enough sleep"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q5-t0",
-        "articles-the-zero-r2-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q5-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-d8911f136c5ad183",
-    "difficulty": 2,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Children”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A children need enough sleep.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q5-error",
-        "text": "A children"
-      },
-      {
-        "id": "articles-the-zero-r2-q5-after",
-        "text": " need enough sleep."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q5-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q5-o0",
-        "text": "Children"
-      },
-      {
-        "id": "articles-the-zero-r2-q5-o1",
-        "text": "A children"
-      },
-      {
-        "id": "articles-the-zero-r2-q5-o2",
-        "text": "An children"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q5-o0",
     "completedSentence": "Children need enough sleep."
   },
   {
@@ -1390,8 +957,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-3ce43653f178540c",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Air”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ is necessary for life.",
     "options": [
@@ -1401,7 +969,7 @@
       },
       {
         "id": "articles-the-zero-r2-q6-o1",
-        "text": "An air"
+        "text": "The air"
       },
       {
         "id": "articles-the-zero-r2-q6-o2",
@@ -1417,8 +985,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-3ce43653f178540c",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Air”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Không khí cần cho sự sống.",
     "options": [
@@ -1428,7 +997,7 @@
       },
       {
         "id": "articles-the-zero-r2-q6-s1",
-        "text": "An air is necessary for life."
+        "text": "The air is necessary for life."
       },
       {
         "id": "articles-the-zero-r2-q6-s2",
@@ -1439,80 +1008,14 @@
     "completedSentence": "Air is necessary for life."
   },
   {
-    "id": "articles-the-zero-r2-q6-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-3ce43653f178540c",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Air”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Không khí cần cho sự sống.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q6-t0",
-        "text": "Air"
-      },
-      {
-        "id": "articles-the-zero-r2-q6-t1",
-        "text": "is necessary for life"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q6-t0",
-        "articles-the-zero-r2-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q6-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-3ce43653f178540c",
-    "difficulty": 3,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Air”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: An air is necessary for life.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q6-error",
-        "text": "An air"
-      },
-      {
-        "id": "articles-the-zero-r2-q6-after",
-        "text": " is necessary for life."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q6-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r2-q6-o0",
-        "text": "Air"
-      },
-      {
-        "id": "articles-the-zero-r2-q6-o1",
-        "text": "An air"
-      },
-      {
-        "id": "articles-the-zero-r2-q6-o2",
-        "text": "A air"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r2-q6-o0",
-    "completedSentence": "Air is necessary for life."
-  },
-  {
     "id": "articles-the-zero-r2-q7-mc",
     "lessonId": "articles-the-zero",
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-e1a3a0196159618a",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Books”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ can be expensive.",
     "options": [
@@ -1522,11 +1025,11 @@
       },
       {
         "id": "articles-the-zero-r2-q7-o1",
-        "text": "A books"
+        "text": "The books"
       },
       {
         "id": "articles-the-zero-r2-q7-o2",
-        "text": "An books"
+        "text": "A books"
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q7-o0",
@@ -1538,8 +1041,9 @@
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
     "variantGroupId": "context-e1a3a0196159618a",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Books”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
+    "contextVi": "Chọn theo nghĩa khái quát của danh từ, không phải một nhóm cụ thể.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Sách có thể đắt.",
     "options": [
@@ -1549,82 +1053,351 @@
       },
       {
         "id": "articles-the-zero-r2-q7-s1",
-        "text": "A books can be expensive."
+        "text": "The books can be expensive."
       },
       {
         "id": "articles-the-zero-r2-q7-s2",
-        "text": "An books can be expensive."
+        "text": "A books can be expensive."
       }
     ],
     "correctOptionId": "articles-the-zero-r2-q7-s0",
     "completedSentence": "Books can be expensive."
   },
   {
-    "id": "articles-the-zero-r2-q7-order",
+    "id": "articles-the-zero-review-7-mc",
     "lessonId": "articles-the-zero",
     "skillId": "articles-the-zero-r2",
     "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-e1a3a0196159618a",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Books”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Sách có thể đắt.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r2-q7-t0",
-        "text": "Books"
-      },
-      {
-        "id": "articles-the-zero-r2-q7-t1",
-        "text": "can be expensive"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r2-q7-t0",
-        "articles-the-zero-r2-q7-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r2-q7-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r2",
-    "ruleId": "articles-the-zero-r2",
-    "variantGroupId": "context-e1a3a0196159618a",
-    "difficulty": 1,
-    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung. Trong câu này dùng “Books”. Ký hiệu ∅ trong câu hỏi nghĩa là không thêm từ.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A books can be expensive.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r2-q7-error",
-        "text": "A books"
-      },
-      {
-        "id": "articles-the-zero-r2-q7-after",
-        "text": " can be expensive."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r2-q7-error",
+    "variantGroupId": "context-42c2f5e2fca1b49e",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ helps people stay healthy.",
     "options": [
       {
-        "id": "articles-the-zero-r2-q7-o0",
-        "text": "Books"
+        "id": "articles-the-zero-review-7-o0",
+        "text": "Exercise"
       },
       {
-        "id": "articles-the-zero-r2-q7-o1",
-        "text": "A books"
+        "id": "articles-the-zero-review-7-o1",
+        "text": "The exercise"
       },
       {
-        "id": "articles-the-zero-r2-q7-o2",
-        "text": "An books"
+        "id": "articles-the-zero-review-7-o2",
+        "text": "An exercise"
       }
     ],
-    "correctOptionId": "articles-the-zero-r2-q7-o0",
-    "completedSentence": "Books can be expensive."
+    "correctOptionId": "articles-the-zero-review-7-o0",
+    "completedSentence": "Exercise helps people stay healthy."
+  },
+  {
+    "id": "articles-the-zero-review-7-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-42c2f5e2fca1b49e",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tập thể dục nói chung giúp con người khỏe.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-7-s0",
+        "text": "Exercise helps people stay healthy."
+      },
+      {
+        "id": "articles-the-zero-review-7-s1",
+        "text": "The exercise helps people stay healthy."
+      },
+      {
+        "id": "articles-the-zero-review-7-s2",
+        "text": "An exercise helps people stay healthy."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-7-s0",
+    "completedSentence": "Exercise helps people stay healthy."
+  },
+  {
+    "id": "articles-the-zero-review-8-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-51bd85cb8f515f96",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ reduces traffic in cities.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-8-o0",
+        "text": "Public transport"
+      },
+      {
+        "id": "articles-the-zero-review-8-o1",
+        "text": "The public transport"
+      },
+      {
+        "id": "articles-the-zero-review-8-o2",
+        "text": "A public transport"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-8-o0",
+    "completedSentence": "Public transport reduces traffic in cities."
+  },
+  {
+    "id": "articles-the-zero-review-8-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-51bd85cb8f515f96",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Giao thông công cộng nói chung giúp giảm xe cộ.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-8-s0",
+        "text": "Public transport reduces traffic in cities."
+      },
+      {
+        "id": "articles-the-zero-review-8-s1",
+        "text": "The public transport reduces traffic in cities."
+      },
+      {
+        "id": "articles-the-zero-review-8-s2",
+        "text": "A public transport reduces traffic in cities."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-8-s0",
+    "completedSentence": "Public transport reduces traffic in cities."
+  },
+  {
+    "id": "articles-the-zero-review-9-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-15fb3bbf64b1ec3f",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ expect clear information.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-9-o0",
+        "text": "Customers"
+      },
+      {
+        "id": "articles-the-zero-review-9-o1",
+        "text": "The customers"
+      },
+      {
+        "id": "articles-the-zero-review-9-o2",
+        "text": "A customers"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-9-o0",
+    "completedSentence": "Customers expect clear information."
+  },
+  {
+    "id": "articles-the-zero-review-9-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-15fb3bbf64b1ec3f",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Khách hàng nói chung mong thông tin rõ.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-9-s0",
+        "text": "Customers expect clear information."
+      },
+      {
+        "id": "articles-the-zero-review-9-s1",
+        "text": "The customers expect clear information."
+      },
+      {
+        "id": "articles-the-zero-review-9-s2",
+        "text": "A customers expect clear information."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-9-s0",
+    "completedSentence": "Customers expect clear information."
+  },
+  {
+    "id": "articles-the-zero-review-10-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-051880167c2ab0ee",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ improves workplace skills.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-10-o0",
+        "text": "Training"
+      },
+      {
+        "id": "articles-the-zero-review-10-o1",
+        "text": "The training"
+      },
+      {
+        "id": "articles-the-zero-review-10-o2",
+        "text": "A training"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-10-o0",
+    "completedSentence": "Training improves workplace skills."
+  },
+  {
+    "id": "articles-the-zero-review-10-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-051880167c2ab0ee",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Đào tạo nói chung cải thiện kỹ năng làm việc.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-10-s0",
+        "text": "Training improves workplace skills."
+      },
+      {
+        "id": "articles-the-zero-review-10-s1",
+        "text": "The training improves workplace skills."
+      },
+      {
+        "id": "articles-the-zero-review-10-s2",
+        "text": "A training improves workplace skills."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-10-s0",
+    "completedSentence": "Training improves workplace skills."
+  },
+  {
+    "id": "articles-the-zero-review-11-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-4a64cbd693a8bab4",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ need regular exercise.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-11-o0",
+        "text": "Dogs"
+      },
+      {
+        "id": "articles-the-zero-review-11-o1",
+        "text": "The dogs"
+      },
+      {
+        "id": "articles-the-zero-review-11-o2",
+        "text": "A dogs"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-11-o0",
+    "completedSentence": "Dogs need regular exercise."
+  },
+  {
+    "id": "articles-the-zero-review-11-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-4a64cbd693a8bab4",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chó nói chung cần vận động thường xuyên.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-11-s0",
+        "text": "Dogs need regular exercise."
+      },
+      {
+        "id": "articles-the-zero-review-11-s1",
+        "text": "The dogs need regular exercise."
+      },
+      {
+        "id": "articles-the-zero-review-11-s2",
+        "text": "A dogs need regular exercise."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-11-s0",
+    "completedSentence": "Dogs need regular exercise."
+  },
+  {
+    "id": "articles-the-zero-review-12-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-6c9d8eba39a589fc",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "multiple-choice",
+    "prompt": "_____ is important in every workplace.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-12-o0",
+        "text": "Safety"
+      },
+      {
+        "id": "articles-the-zero-review-12-o1",
+        "text": "The safety"
+      },
+      {
+        "id": "articles-the-zero-review-12-o2",
+        "text": "A safety"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-12-o0",
+    "completedSentence": "Safety is important in every workplace."
+  },
+  {
+    "id": "articles-the-zero-review-12-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r2",
+    "ruleId": "articles-the-zero-r2",
+    "variantGroupId": "context-6c9d8eba39a589fc",
+    "contextVi": "Diễn đạt một nhận định nói chung.",
+    "difficulty": 2,
+    "explanationVi": "Không dùng a/an với danh từ không đếm được hoặc danh từ số nhiều mang nghĩa chung.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: An toàn nói chung quan trọng ở mọi nơi làm việc.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-12-s0",
+        "text": "Safety is important in every workplace."
+      },
+      {
+        "id": "articles-the-zero-review-12-s1",
+        "text": "The safety is important in every workplace."
+      },
+      {
+        "id": "articles-the-zero-review-12-s2",
+        "text": "A safety is important in every workplace."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-12-s0",
+    "completedSentence": "Safety is important in every workplace."
   },
   {
     "id": "articles-the-zero-r3-q1-mc",
@@ -1632,22 +1405,23 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-afcecba887f13415",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “The”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "_____ sun rises in the east.",
+    "prompt": "_____ rises in the east.",
     "options": [
       {
         "id": "articles-the-zero-r3-q1-o0",
-        "text": "The"
+        "text": "The sun"
       },
       {
         "id": "articles-the-zero-r3-q1-o1",
-        "text": "A"
+        "text": "A sun"
       },
       {
         "id": "articles-the-zero-r3-q1-o2",
-        "text": "An"
+        "text": "Sun"
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q1-o0",
@@ -1659,8 +1433,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-afcecba887f13415",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “The”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mặt trời mọc ở phía đông.",
     "options": [
@@ -1674,77 +1449,10 @@
       },
       {
         "id": "articles-the-zero-r3-q1-s2",
-        "text": "An sun rises in the east."
+        "text": "Sun rises in the east."
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q1-s0",
-    "completedSentence": "The sun rises in the east."
-  },
-  {
-    "id": "articles-the-zero-r3-q1-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-afcecba887f13415",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “The”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Mặt trời mọc ở phía đông.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r3-q1-t0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r3-q1-t1",
-        "text": "sun rises in the east"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r3-q1-t0",
-        "articles-the-zero-r3-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r3-q1-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-afcecba887f13415",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “The”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A sun rises in the east.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r3-q1-error",
-        "text": "A"
-      },
-      {
-        "id": "articles-the-zero-r3-q1-after",
-        "text": " sun rises in the east."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r3-q1-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r3-q1-o0",
-        "text": "The"
-      },
-      {
-        "id": "articles-the-zero-r3-q1-o1",
-        "text": "A"
-      },
-      {
-        "id": "articles-the-zero-r3-q1-o2",
-        "text": "An"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r3-q1-o0",
     "completedSentence": "The sun rises in the east."
   },
   {
@@ -1753,22 +1461,23 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-3daae32223db5daa",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
     "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "We can see _____ moon tonight.",
+    "prompt": "We can see _____ tonight.",
     "options": [
       {
         "id": "articles-the-zero-r3-q2-o0",
-        "text": "the"
+        "text": "the moon"
       },
       {
         "id": "articles-the-zero-r3-q2-o1",
-        "text": "a"
+        "text": "a moon"
       },
       {
         "id": "articles-the-zero-r3-q2-o2",
-        "text": "an"
+        "text": "moon"
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q2-o0",
@@ -1780,8 +1489,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-3daae32223db5daa",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
     "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tối nay chúng ta có thể thấy mặt trăng.",
     "options": [
@@ -1795,86 +1505,10 @@
       },
       {
         "id": "articles-the-zero-r3-q2-s2",
-        "text": "We can see an moon tonight."
+        "text": "We can see moon tonight."
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q2-s0",
-    "completedSentence": "We can see the moon tonight."
-  },
-  {
-    "id": "articles-the-zero-r3-q2-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-3daae32223db5daa",
-    "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tối nay chúng ta có thể thấy mặt trăng.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r3-q2-t0",
-        "text": "We can see"
-      },
-      {
-        "id": "articles-the-zero-r3-q2-t1",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r3-q2-t2",
-        "text": "moon tonight"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r3-q2-t0",
-        "articles-the-zero-r3-q2-t1",
-        "articles-the-zero-r3-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r3-q2-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-3daae32223db5daa",
-    "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: We can see a moon tonight.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r3-q2-before",
-        "text": "We can see "
-      },
-      {
-        "id": "articles-the-zero-r3-q2-error",
-        "text": "a"
-      },
-      {
-        "id": "articles-the-zero-r3-q2-after",
-        "text": " moon tonight."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r3-q2-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r3-q2-o0",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r3-q2-o1",
-        "text": "a"
-      },
-      {
-        "id": "articles-the-zero-r3-q2-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r3-q2-o0",
     "completedSentence": "We can see the moon tonight."
   },
   {
@@ -1883,8 +1517,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-91420a43c57a2777",
-    "difficulty": 3,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Vietnam”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ is in Asia.",
     "options": [
@@ -1894,11 +1529,11 @@
       },
       {
         "id": "articles-the-zero-r3-q3-o1",
-        "text": "A vietnam"
+        "text": "The vietnam"
       },
       {
         "id": "articles-the-zero-r3-q3-o2",
-        "text": "An vietnam"
+        "text": "A vietnam"
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q3-o0",
@@ -1910,8 +1545,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-91420a43c57a2777",
-    "difficulty": 3,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Vietnam”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Việt Nam ở châu Á.",
     "options": [
@@ -1921,81 +1557,14 @@
       },
       {
         "id": "articles-the-zero-r3-q3-s1",
-        "text": "A vietnam is in Asia."
+        "text": "The vietnam is in Asia."
       },
       {
         "id": "articles-the-zero-r3-q3-s2",
-        "text": "An vietnam is in Asia."
+        "text": "A vietnam is in Asia."
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q3-s0",
-    "completedSentence": "Vietnam is in Asia."
-  },
-  {
-    "id": "articles-the-zero-r3-q3-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-91420a43c57a2777",
-    "difficulty": 3,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Vietnam”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Việt Nam ở châu Á.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r3-q3-t0",
-        "text": "Vietnam"
-      },
-      {
-        "id": "articles-the-zero-r3-q3-t1",
-        "text": "is in Asia"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r3-q3-t0",
-        "articles-the-zero-r3-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r3-q3-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-91420a43c57a2777",
-    "difficulty": 3,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Vietnam”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A vietnam is in Asia.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r3-q3-error",
-        "text": "A vietnam"
-      },
-      {
-        "id": "articles-the-zero-r3-q3-after",
-        "text": " is in Asia."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r3-q3-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r3-q3-o0",
-        "text": "Vietnam"
-      },
-      {
-        "id": "articles-the-zero-r3-q3-o1",
-        "text": "A vietnam"
-      },
-      {
-        "id": "articles-the-zero-r3-q3-o2",
-        "text": "An vietnam"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r3-q3-o0",
     "completedSentence": "Vietnam is in Asia."
   },
   {
@@ -2004,22 +1573,23 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-5b73d8e464a99ee4",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
-    "prompt": "She lives in _____ United States.",
+    "prompt": "She lives in _____ States.",
     "options": [
       {
         "id": "articles-the-zero-r3-q4-o0",
-        "text": "the"
+        "text": "the United"
       },
       {
         "id": "articles-the-zero-r3-q4-o1",
-        "text": "a"
+        "text": "a United"
       },
       {
         "id": "articles-the-zero-r3-q4-o2",
-        "text": "an"
+        "text": "United"
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q4-o0",
@@ -2031,8 +1601,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-5b73d8e464a99ee4",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy sống ở Hoa Kỳ.",
     "options": [
@@ -2046,86 +1617,10 @@
       },
       {
         "id": "articles-the-zero-r3-q4-s2",
-        "text": "She lives in an United States."
+        "text": "She lives in United States."
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q4-s0",
-    "completedSentence": "She lives in the United States."
-  },
-  {
-    "id": "articles-the-zero-r3-q4-order",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-5b73d8e464a99ee4",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy sống ở Hoa Kỳ.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r3-q4-t0",
-        "text": "She lives in"
-      },
-      {
-        "id": "articles-the-zero-r3-q4-t1",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r3-q4-t2",
-        "text": "United States"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r3-q4-t0",
-        "articles-the-zero-r3-q4-t1",
-        "articles-the-zero-r3-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r3-q4-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-5b73d8e464a99ee4",
-    "difficulty": 1,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “the”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: She lives in a United States.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r3-q4-before",
-        "text": "She lives in "
-      },
-      {
-        "id": "articles-the-zero-r3-q4-error",
-        "text": "a"
-      },
-      {
-        "id": "articles-the-zero-r3-q4-after",
-        "text": " United States."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r3-q4-error",
-    "options": [
-      {
-        "id": "articles-the-zero-r3-q4-o0",
-        "text": "the"
-      },
-      {
-        "id": "articles-the-zero-r3-q4-o1",
-        "text": "a"
-      },
-      {
-        "id": "articles-the-zero-r3-q4-o2",
-        "text": "an"
-      }
-    ],
-    "correctOptionId": "articles-the-zero-r3-q4-o0",
     "completedSentence": "She lives in the United States."
   },
   {
@@ -2134,8 +1629,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-40912864086222b7",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
     "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Japan”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "multiple-choice",
     "prompt": "_____ is an island country.",
     "options": [
@@ -2145,11 +1641,11 @@
       },
       {
         "id": "articles-the-zero-r3-q5-o1",
-        "text": "A Japan"
+        "text": "The japan"
       },
       {
         "id": "articles-the-zero-r3-q5-o2",
-        "text": "An Japan"
+        "text": "A japan"
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q5-o0",
@@ -2161,8 +1657,9 @@
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
     "variantGroupId": "context-40912864086222b7",
+    "contextVi": "Chọn theo tên quốc gia thông thường hoặc vật duy nhất được nói đến trong bài.",
     "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Japan”. Có ngoại lệ về tên quốc gia, như the United States.",
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Phân biệt the, a và không có mạo từ theo ngữ cảnh, không chỉ loại bỏ a/an sai hình thức.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nhật Bản là quốc đảo.",
     "options": [
@@ -2172,81 +1669,350 @@
       },
       {
         "id": "articles-the-zero-r3-q5-s1",
-        "text": "A Japan is an island country."
+        "text": "The japan is an island country."
       },
       {
         "id": "articles-the-zero-r3-q5-s2",
-        "text": "An Japan is an island country."
+        "text": "A japan is an island country."
       }
     ],
     "correctOptionId": "articles-the-zero-r3-q5-s0",
     "completedSentence": "Japan is an island country."
   },
   {
-    "id": "articles-the-zero-r3-q5-order",
+    "id": "articles-the-zero-review-13-mc",
     "lessonId": "articles-the-zero",
     "skillId": "articles-the-zero-r3",
     "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-40912864086222b7",
+    "variantGroupId": "context-ae57f30b4ff019b3",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
     "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Japan”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Nhật Bản là quốc đảo.",
-    "tokens": [
-      {
-        "id": "articles-the-zero-r3-q5-t0",
-        "text": "Japan"
-      },
-      {
-        "id": "articles-the-zero-r3-q5-t1",
-        "text": "is an island country"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "articles-the-zero-r3-q5-t0",
-        "articles-the-zero-r3-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
-    "id": "articles-the-zero-r3-q5-error",
-    "lessonId": "articles-the-zero",
-    "skillId": "articles-the-zero-r3",
-    "ruleId": "articles-the-zero-r3",
-    "variantGroupId": "context-40912864086222b7",
-    "difficulty": 2,
-    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ. Trong câu này dùng “Japan”. Có ngoại lệ về tên quốc gia, như the United States.",
-    "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: A Japan is an island country.",
-    "segments": [
-      {
-        "id": "articles-the-zero-r3-q5-error",
-        "text": "A Japan"
-      },
-      {
-        "id": "articles-the-zero-r3-q5-after",
-        "text": " is an island country."
-      }
-    ],
-    "errorSegmentId": "articles-the-zero-r3-q5-error",
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "_____ has two official languages.",
     "options": [
       {
-        "id": "articles-the-zero-r3-q5-o0",
-        "text": "Japan"
+        "id": "articles-the-zero-review-13-o0",
+        "text": "Canada"
       },
       {
-        "id": "articles-the-zero-r3-q5-o1",
-        "text": "A Japan"
+        "id": "articles-the-zero-review-13-o1",
+        "text": "The Canada"
       },
       {
-        "id": "articles-the-zero-r3-q5-o2",
-        "text": "An Japan"
+        "id": "articles-the-zero-review-13-o2",
+        "text": "A Canada"
       }
     ],
-    "correctOptionId": "articles-the-zero-r3-q5-o0",
-    "completedSentence": "Japan is an island country."
+    "correctOptionId": "articles-the-zero-review-13-o0",
+    "completedSentence": "Canada has two official languages."
+  },
+  {
+    "id": "articles-the-zero-review-13-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-ae57f30b4ff019b3",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Canada có hai ngôn ngữ chính thức.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-13-s0",
+        "text": "Canada has two official languages."
+      },
+      {
+        "id": "articles-the-zero-review-13-s1",
+        "text": "The Canada has two official languages."
+      },
+      {
+        "id": "articles-the-zero-review-13-s2",
+        "text": "A Canada has two official languages."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-13-s0",
+    "completedSentence": "Canada has two official languages."
+  },
+  {
+    "id": "articles-the-zero-review-14-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-d1aadb82ff4201ad",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "They travelled to _____.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-14-o0",
+        "text": "the Netherlands"
+      },
+      {
+        "id": "articles-the-zero-review-14-o1",
+        "text": "Netherlands"
+      },
+      {
+        "id": "articles-the-zero-review-14-o2",
+        "text": "a Netherlands"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-14-o0",
+    "completedSentence": "They travelled to the Netherlands."
+  },
+  {
+    "id": "articles-the-zero-review-14-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-d1aadb82ff4201ad",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Họ đi đến Hà Lan.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-14-s0",
+        "text": "They travelled to the Netherlands."
+      },
+      {
+        "id": "articles-the-zero-review-14-s1",
+        "text": "They travelled to Netherlands."
+      },
+      {
+        "id": "articles-the-zero-review-14-s2",
+        "text": "They travelled to a Netherlands."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-14-s0",
+    "completedSentence": "They travelled to the Netherlands."
+  },
+  {
+    "id": "articles-the-zero-review-15-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-347734e140434214",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "_____ orbits the Earth.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-15-o0",
+        "text": "The moon"
+      },
+      {
+        "id": "articles-the-zero-review-15-o1",
+        "text": "A moon"
+      },
+      {
+        "id": "articles-the-zero-review-15-o2",
+        "text": "Moon"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-15-o0",
+    "completedSentence": "The moon orbits the Earth."
+  },
+  {
+    "id": "articles-the-zero-review-15-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-347734e140434214",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Mặt trăng quay quanh Trái Đất.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-15-s0",
+        "text": "The moon orbits the Earth."
+      },
+      {
+        "id": "articles-the-zero-review-15-s1",
+        "text": "A moon orbits the Earth."
+      },
+      {
+        "id": "articles-the-zero-review-15-s2",
+        "text": "Moon orbits the Earth."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-15-s0",
+    "completedSentence": "The moon orbits the Earth."
+  },
+  {
+    "id": "articles-the-zero-review-16-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-569a5e9d6564cbaf",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "_____ is in Southeast Asia.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-16-o0",
+        "text": "Thailand"
+      },
+      {
+        "id": "articles-the-zero-review-16-o1",
+        "text": "The Thailand"
+      },
+      {
+        "id": "articles-the-zero-review-16-o2",
+        "text": "A Thailand"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-16-o0",
+    "completedSentence": "Thailand is in Southeast Asia."
+  },
+  {
+    "id": "articles-the-zero-review-16-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-569a5e9d6564cbaf",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Thái Lan ở Đông Nam Á.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-16-s0",
+        "text": "Thailand is in Southeast Asia."
+      },
+      {
+        "id": "articles-the-zero-review-16-s1",
+        "text": "The Thailand is in Southeast Asia."
+      },
+      {
+        "id": "articles-the-zero-review-16-s2",
+        "text": "A Thailand is in Southeast Asia."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-16-s0",
+    "completedSentence": "Thailand is in Southeast Asia."
+  },
+  {
+    "id": "articles-the-zero-review-17-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-00613dd45c696b1e",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "We studied _____ in geography class.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-17-o0",
+        "text": "the United Kingdom"
+      },
+      {
+        "id": "articles-the-zero-review-17-o1",
+        "text": "United Kingdom"
+      },
+      {
+        "id": "articles-the-zero-review-17-o2",
+        "text": "a United Kingdom"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-17-o0",
+    "completedSentence": "We studied the United Kingdom in geography class."
+  },
+  {
+    "id": "articles-the-zero-review-17-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-00613dd45c696b1e",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi học về Vương quốc Anh trong giờ địa lý.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-17-s0",
+        "text": "We studied the United Kingdom in geography class."
+      },
+      {
+        "id": "articles-the-zero-review-17-s1",
+        "text": "We studied United Kingdom in geography class."
+      },
+      {
+        "id": "articles-the-zero-review-17-s2",
+        "text": "We studied a United Kingdom in geography class."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-17-s0",
+    "completedSentence": "We studied the United Kingdom in geography class."
+  },
+  {
+    "id": "articles-the-zero-review-18-mc",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-dfa160cf73379981",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "multiple-choice",
+    "prompt": "_____ provides energy for life on Earth.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-18-o0",
+        "text": "The sun"
+      },
+      {
+        "id": "articles-the-zero-review-18-o1",
+        "text": "A sun"
+      },
+      {
+        "id": "articles-the-zero-review-18-o2",
+        "text": "Sun"
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-18-o0",
+    "completedSentence": "The sun provides energy for life on Earth."
+  },
+  {
+    "id": "articles-the-zero-review-18-choice",
+    "lessonId": "articles-the-zero",
+    "skillId": "articles-the-zero-r3",
+    "ruleId": "articles-the-zero-r3",
+    "variantGroupId": "context-dfa160cf73379981",
+    "contextVi": "Diễn đạt tên địa lý hoặc vật thể được nêu theo cách dùng thông thường.",
+    "difficulty": 2,
+    "explanationVi": "The dùng với sun/moon; tên quốc gia đơn giản thường không có mạo từ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Mặt trời cung cấp năng lượng cho sự sống trên Trái Đất.",
+    "options": [
+      {
+        "id": "articles-the-zero-review-18-s0",
+        "text": "The sun provides energy for life on Earth."
+      },
+      {
+        "id": "articles-the-zero-review-18-s1",
+        "text": "A sun provides energy for life on Earth."
+      },
+      {
+        "id": "articles-the-zero-review-18-s2",
+        "text": "Sun provides energy for life on Earth."
+      }
+    ],
+    "correctOptionId": "articles-the-zero-review-18-s0",
+    "completedSentence": "The sun provides energy for life on Earth."
   }
 ]

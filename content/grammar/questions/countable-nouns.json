@@ -6,7 +6,7 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e393e776d7db615f",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “eggs”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “eggs”.",
     "type": "multiple-choice",
     "prompt": "There are three _____ in the bowl.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e393e776d7db615f",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “eggs”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “eggs”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ba quả trứng trong bát.",
     "options": [
@@ -60,21 +60,29 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e393e776d7db615f",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “eggs”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “eggs”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có ba quả trứng trong bát.",
     "tokens": [
       {
         "id": "countable-nouns-r1-q1-t0",
-        "text": "There are three"
+        "text": "There"
       },
       {
         "id": "countable-nouns-r1-q1-t1",
-        "text": "eggs"
+        "text": "are"
       },
       {
         "id": "countable-nouns-r1-q1-t2",
+        "text": "three"
+      },
+      {
+        "id": "countable-nouns-r1-q1-t3",
+        "text": "eggs"
+      },
+      {
+        "id": "countable-nouns-r1-q1-t4",
         "text": "in the bowl"
       }
     ],
@@ -82,7 +90,9 @@
       [
         "countable-nouns-r1-q1-t0",
         "countable-nouns-r1-q1-t1",
-        "countable-nouns-r1-q1-t2"
+        "countable-nouns-r1-q1-t2",
+        "countable-nouns-r1-q1-t3",
+        "countable-nouns-r1-q1-t4"
       ]
     ],
     "punctuation": "."
@@ -94,7 +104,7 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e393e776d7db615f",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “eggs”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “eggs”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are three egg in the bowl.",
     "segments": [
@@ -135,8 +145,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-17f4dffc48478060",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “a”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “a”.",
     "type": "multiple-choice",
     "prompt": "I need _____ spoon.",
     "options": [
@@ -162,8 +172,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-17f4dffc48478060",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “a”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “a”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi cần một chiếc thìa.",
     "options": [
@@ -184,47 +194,13 @@
     "completedSentence": "I need a spoon."
   },
   {
-    "id": "countable-nouns-r1-q2-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r1",
-    "ruleId": "countable-nouns-r1",
-    "variantGroupId": "context-17f4dffc48478060",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “a”. Không bỏ danh từ về số ít sau số lớn hơn một.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi cần một chiếc thìa.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r1-q2-t0",
-        "text": "I need"
-      },
-      {
-        "id": "countable-nouns-r1-q2-t1",
-        "text": "a"
-      },
-      {
-        "id": "countable-nouns-r1-q2-t2",
-        "text": "spoon"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r1-q2-t0",
-        "countable-nouns-r1-q2-t1",
-        "countable-nouns-r1-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r1-q2-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-17f4dffc48478060",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “a”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “a”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I need some spoon.",
     "segments": [
@@ -265,8 +241,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-1610016db64530a1",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “tickets”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “tickets”.",
     "type": "multiple-choice",
     "prompt": "We have two _____.",
     "options": [
@@ -292,8 +268,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-1610016db64530a1",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “tickets”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “tickets”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi có hai vé.",
     "options": [
@@ -314,42 +290,13 @@
     "completedSentence": "We have two tickets."
   },
   {
-    "id": "countable-nouns-r1-q3-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r1",
-    "ruleId": "countable-nouns-r1",
-    "variantGroupId": "context-1610016db64530a1",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “tickets”. Không bỏ danh từ về số ít sau số lớn hơn một.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi có hai vé.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r1-q3-t0",
-        "text": "We have two"
-      },
-      {
-        "id": "countable-nouns-r1-q3-t1",
-        "text": "tickets"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r1-q3-t0",
-        "countable-nouns-r1-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r1-q3-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-1610016db64530a1",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “tickets”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “tickets”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We have two ticket.",
     "segments": [
@@ -391,7 +338,7 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-626d1a9f96a15314",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “an”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “an”.",
     "type": "multiple-choice",
     "prompt": "She packed _____ apple.",
     "options": [
@@ -418,7 +365,7 @@
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-626d1a9f96a15314",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “an”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “an”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy gói một quả táo.",
     "options": [
@@ -439,47 +386,13 @@
     "completedSentence": "She packed an apple."
   },
   {
-    "id": "countable-nouns-r1-q4-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r1",
-    "ruleId": "countable-nouns-r1",
-    "variantGroupId": "context-626d1a9f96a15314",
-    "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “an”. Không bỏ danh từ về số ít sau số lớn hơn một.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy gói một quả táo.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r1-q4-t0",
-        "text": "She packed"
-      },
-      {
-        "id": "countable-nouns-r1-q4-t1",
-        "text": "an"
-      },
-      {
-        "id": "countable-nouns-r1-q4-t2",
-        "text": "apple"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r1-q4-t0",
-        "countable-nouns-r1-q4-t1",
-        "countable-nouns-r1-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r1-q4-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-626d1a9f96a15314",
     "difficulty": 1,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “an”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “an”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She packed a apple.",
     "segments": [
@@ -520,8 +433,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-23296191e3e8cbb1",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “bananas”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “bananas”.",
     "type": "multiple-choice",
     "prompt": "We bought six _____.",
     "options": [
@@ -547,8 +460,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-23296191e3e8cbb1",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “bananas”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “bananas”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi mua sáu quả chuối.",
     "options": [
@@ -569,42 +482,13 @@
     "completedSentence": "We bought six bananas."
   },
   {
-    "id": "countable-nouns-r1-q5-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r1",
-    "ruleId": "countable-nouns-r1",
-    "variantGroupId": "context-23296191e3e8cbb1",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “bananas”. Không bỏ danh từ về số ít sau số lớn hơn một.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi mua sáu quả chuối.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r1-q5-t0",
-        "text": "We bought six"
-      },
-      {
-        "id": "countable-nouns-r1-q5-t1",
-        "text": "bananas"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r1-q5-t0",
-        "countable-nouns-r1-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r1-q5-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-23296191e3e8cbb1",
-    "difficulty": 2,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “bananas”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “bananas”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We bought six banana.",
     "segments": [
@@ -645,8 +529,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e1787e7f1db570a0",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “sandwiches”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “sandwiches”.",
     "type": "multiple-choice",
     "prompt": "There are three _____ in the bag.",
     "options": [
@@ -672,8 +556,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e1787e7f1db570a0",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “sandwiches”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “sandwiches”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có ba bánh kẹp trong túi.",
     "options": [
@@ -699,22 +583,30 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e1787e7f1db570a0",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “sandwiches”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “sandwiches”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có ba bánh kẹp trong túi.",
     "tokens": [
       {
         "id": "countable-nouns-r1-q6-t0",
-        "text": "There are three"
+        "text": "There"
       },
       {
         "id": "countable-nouns-r1-q6-t1",
-        "text": "sandwiches"
+        "text": "are"
       },
       {
         "id": "countable-nouns-r1-q6-t2",
+        "text": "three"
+      },
+      {
+        "id": "countable-nouns-r1-q6-t3",
+        "text": "sandwiches"
+      },
+      {
+        "id": "countable-nouns-r1-q6-t4",
         "text": "in the bag"
       }
     ],
@@ -722,7 +614,9 @@
       [
         "countable-nouns-r1-q6-t0",
         "countable-nouns-r1-q6-t1",
-        "countable-nouns-r1-q6-t2"
+        "countable-nouns-r1-q6-t2",
+        "countable-nouns-r1-q6-t3",
+        "countable-nouns-r1-q6-t4"
       ]
     ],
     "punctuation": "."
@@ -733,8 +627,8 @@
     "skillId": "countable-nouns-r1",
     "ruleId": "countable-nouns-r1",
     "variantGroupId": "context-e1787e7f1db570a0",
-    "difficulty": 3,
-    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Trong câu này dùng “sandwiches”. Không bỏ danh từ về số ít sau số lớn hơn một.",
+    "difficulty": 1,
+    "explanationVi": "Danh từ đếm được có thể đi với a/an hoặc số đếm. Cụm cần dùng là “sandwiches”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are three sandwich in the bag.",
     "segments": [
@@ -775,8 +669,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-0f01bcbd03efa712",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “water”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “water”.",
     "type": "multiple-choice",
     "prompt": "Could I have some _____?",
     "options": [
@@ -802,8 +696,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-0f01bcbd03efa712",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “water”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “water”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cho tôi xin ít nước được không?",
     "options": [
@@ -829,25 +723,40 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-0f01bcbd03efa712",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “water”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “water”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cho tôi xin ít nước được không?",
     "tokens": [
       {
         "id": "countable-nouns-r2-q1-t0",
-        "text": "Could I have some"
+        "text": "Could"
       },
       {
         "id": "countable-nouns-r2-q1-t1",
+        "text": "I"
+      },
+      {
+        "id": "countable-nouns-r2-q1-t2",
+        "text": "have"
+      },
+      {
+        "id": "countable-nouns-r2-q1-t3",
+        "text": "some"
+      },
+      {
+        "id": "countable-nouns-r2-q1-t4",
         "text": "water"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r2-q1-t0",
-        "countable-nouns-r2-q1-t1"
+        "countable-nouns-r2-q1-t1",
+        "countable-nouns-r2-q1-t2",
+        "countable-nouns-r2-q1-t3",
+        "countable-nouns-r2-q1-t4"
       ]
     ],
     "punctuation": "?"
@@ -858,8 +767,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-0f01bcbd03efa712",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “water”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “water”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Could I have some waters?",
     "segments": [
@@ -901,7 +810,7 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-e462423351c4adb1",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “information”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “information”.",
     "type": "multiple-choice",
     "prompt": "This _____ is useful.",
     "options": [
@@ -928,7 +837,7 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-e462423351c4adb1",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “information”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “information”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thông tin này hữu ích.",
     "options": [
@@ -949,47 +858,13 @@
     "completedSentence": "This information is useful."
   },
   {
-    "id": "countable-nouns-r2-q2-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r2",
-    "ruleId": "countable-nouns-r2",
-    "variantGroupId": "context-e462423351c4adb1",
-    "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “information”. Không nói an advice hoặc informations.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Thông tin này hữu ích.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r2-q2-t0",
-        "text": "This"
-      },
-      {
-        "id": "countable-nouns-r2-q2-t1",
-        "text": "information"
-      },
-      {
-        "id": "countable-nouns-r2-q2-t2",
-        "text": "is useful"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r2-q2-t0",
-        "countable-nouns-r2-q2-t1",
-        "countable-nouns-r2-q2-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r2-q2-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-e462423351c4adb1",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “information”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “information”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This informations is useful.",
     "segments": [
@@ -1030,8 +905,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-3cab72166033419a",
-    "difficulty": 3,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “rice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “rice”.",
     "type": "multiple-choice",
     "prompt": "We need some _____.",
     "options": [
@@ -1057,8 +932,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-3cab72166033419a",
-    "difficulty": 3,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “rice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “rice”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần ít gạo.",
     "options": [
@@ -1079,42 +954,13 @@
     "completedSentence": "We need some rice."
   },
   {
-    "id": "countable-nouns-r2-q3-order",
-    "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r2",
-    "ruleId": "countable-nouns-r2",
-    "variantGroupId": "context-3cab72166033419a",
-    "difficulty": 3,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “rice”. Không nói an advice hoặc informations.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi cần ít gạo.",
-    "tokens": [
-      {
-        "id": "countable-nouns-r2-q3-t0",
-        "text": "We need some"
-      },
-      {
-        "id": "countable-nouns-r2-q3-t1",
-        "text": "rice"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "countable-nouns-r2-q3-t0",
-        "countable-nouns-r2-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "countable-nouns-r2-q3-error",
     "lessonId": "countable-nouns",
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-3cab72166033419a",
-    "difficulty": 3,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “rice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “rice”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We need some rices.",
     "segments": [
@@ -1155,8 +1001,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-a9956d5459c74243",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “advice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “advice”.",
     "type": "multiple-choice",
     "prompt": "She gave me some _____.",
     "options": [
@@ -1182,8 +1028,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-a9956d5459c74243",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “advice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “advice”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy cho tôi vài lời khuyên.",
     "options": [
@@ -1209,25 +1055,40 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-a9956d5459c74243",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “advice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “advice”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy cho tôi vài lời khuyên.",
     "tokens": [
       {
         "id": "countable-nouns-r2-q4-t0",
-        "text": "She gave me some"
+        "text": "She"
       },
       {
         "id": "countable-nouns-r2-q4-t1",
+        "text": "gave"
+      },
+      {
+        "id": "countable-nouns-r2-q4-t2",
+        "text": "me"
+      },
+      {
+        "id": "countable-nouns-r2-q4-t3",
+        "text": "some"
+      },
+      {
+        "id": "countable-nouns-r2-q4-t4",
         "text": "advice"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r2-q4-t0",
-        "countable-nouns-r2-q4-t1"
+        "countable-nouns-r2-q4-t1",
+        "countable-nouns-r2-q4-t2",
+        "countable-nouns-r2-q4-t3",
+        "countable-nouns-r2-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -1238,8 +1099,8 @@
     "skillId": "countable-nouns-r2",
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-a9956d5459c74243",
-    "difficulty": 1,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “advice”. Không nói an advice hoặc informations.",
+    "difficulty": 2,
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “advice”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She gave me some advices.",
     "segments": [
@@ -1281,7 +1142,7 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-bd1ba0503e1fed98",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “butter”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “butter”.",
     "type": "multiple-choice",
     "prompt": "Could you bring some _____?",
     "options": [
@@ -1308,7 +1169,7 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-bd1ba0503e1fed98",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “butter”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “butter”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn mang ít bơ được không?",
     "options": [
@@ -1335,24 +1196,39 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-bd1ba0503e1fed98",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “butter”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “butter”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bạn mang ít bơ được không?",
     "tokens": [
       {
         "id": "countable-nouns-r2-q5-t0",
-        "text": "Could you bring some"
+        "text": "Could"
       },
       {
         "id": "countable-nouns-r2-q5-t1",
+        "text": "you"
+      },
+      {
+        "id": "countable-nouns-r2-q5-t2",
+        "text": "bring"
+      },
+      {
+        "id": "countable-nouns-r2-q5-t3",
+        "text": "some"
+      },
+      {
+        "id": "countable-nouns-r2-q5-t4",
         "text": "butter"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r2-q5-t0",
-        "countable-nouns-r2-q5-t1"
+        "countable-nouns-r2-q5-t1",
+        "countable-nouns-r2-q5-t2",
+        "countable-nouns-r2-q5-t3",
+        "countable-nouns-r2-q5-t4"
       ]
     ],
     "punctuation": "?"
@@ -1364,7 +1240,7 @@
     "ruleId": "countable-nouns-r2",
     "variantGroupId": "context-bd1ba0503e1fed98",
     "difficulty": 2,
-    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Trong câu này dùng “butter”. Không nói an advice hoặc informations.",
+    "explanationVi": "Water, rice, information và advice thường không có số nhiều trong các nghĩa này. Cụm cần dùng là “butter”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Could you bring some butters?",
     "segments": [
@@ -1405,8 +1281,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-de96545dd9c149c0",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bottles”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bottles”.",
     "type": "multiple-choice",
     "prompt": "I bought two _____ of milk.",
     "options": [
@@ -1432,8 +1308,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-de96545dd9c149c0",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bottles”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bottles”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi mua hai chai sữa.",
     "options": [
@@ -1459,30 +1335,45 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-de96545dd9c149c0",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bottles”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bottles”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi mua hai chai sữa.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q1-t0",
-        "text": "I bought two"
+        "text": "I"
       },
       {
         "id": "countable-nouns-r3-q1-t1",
-        "text": "bottles"
+        "text": "bought"
       },
       {
         "id": "countable-nouns-r3-q1-t2",
-        "text": "of milk"
+        "text": "two"
+      },
+      {
+        "id": "countable-nouns-r3-q1-t3",
+        "text": "bottles"
+      },
+      {
+        "id": "countable-nouns-r3-q1-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q1-t5",
+        "text": "milk"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q1-t0",
         "countable-nouns-r3-q1-t1",
-        "countable-nouns-r3-q1-t2"
+        "countable-nouns-r3-q1-t2",
+        "countable-nouns-r3-q1-t3",
+        "countable-nouns-r3-q1-t4",
+        "countable-nouns-r3-q1-t5"
       ]
     ],
     "punctuation": "."
@@ -1493,8 +1384,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-de96545dd9c149c0",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bottles”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bottles”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I bought two bottle of milk.",
     "segments": [
@@ -1536,7 +1427,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-aff5410b4319fc71",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “piece”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “piece”.",
     "type": "multiple-choice",
     "prompt": "Please bring a _____ of paper.",
     "options": [
@@ -1563,7 +1454,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-aff5410b4319fc71",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “piece”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “piece”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hãy mang một tờ giấy.",
     "options": [
@@ -1590,29 +1481,44 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-aff5410b4319fc71",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “piece”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “piece”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hãy mang một tờ giấy.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q2-t0",
-        "text": "Please bring a"
+        "text": "Please"
       },
       {
         "id": "countable-nouns-r3-q2-t1",
-        "text": "piece"
+        "text": "bring"
       },
       {
         "id": "countable-nouns-r3-q2-t2",
-        "text": "of paper"
+        "text": "a"
+      },
+      {
+        "id": "countable-nouns-r3-q2-t3",
+        "text": "piece"
+      },
+      {
+        "id": "countable-nouns-r3-q2-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q2-t5",
+        "text": "paper"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q2-t0",
         "countable-nouns-r3-q2-t1",
-        "countable-nouns-r3-q2-t2"
+        "countable-nouns-r3-q2-t2",
+        "countable-nouns-r3-q2-t3",
+        "countable-nouns-r3-q2-t4",
+        "countable-nouns-r3-q2-t5"
       ]
     ],
     "punctuation": "."
@@ -1624,7 +1530,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-aff5410b4319fc71",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “piece”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “piece”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Please bring a papers of paper.",
     "segments": [
@@ -1665,8 +1571,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-81fd91586136acbf",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “tea”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “tea”.",
     "type": "multiple-choice",
     "prompt": "We ordered three cups of _____.",
     "options": [
@@ -1692,8 +1598,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-81fd91586136acbf",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “tea”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “tea”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi gọi ba tách trà.",
     "options": [
@@ -1719,25 +1625,45 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-81fd91586136acbf",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “tea”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “tea”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi gọi ba tách trà.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q3-t0",
-        "text": "We ordered three cups of"
+        "text": "We"
       },
       {
         "id": "countable-nouns-r3-q3-t1",
+        "text": "ordered"
+      },
+      {
+        "id": "countable-nouns-r3-q3-t2",
+        "text": "three"
+      },
+      {
+        "id": "countable-nouns-r3-q3-t3",
+        "text": "cups"
+      },
+      {
+        "id": "countable-nouns-r3-q3-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q3-t5",
         "text": "tea"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q3-t0",
-        "countable-nouns-r3-q3-t1"
+        "countable-nouns-r3-q3-t1",
+        "countable-nouns-r3-q3-t2",
+        "countable-nouns-r3-q3-t3",
+        "countable-nouns-r3-q3-t4",
+        "countable-nouns-r3-q3-t5"
       ]
     ],
     "punctuation": "."
@@ -1748,8 +1674,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-81fd91586136acbf",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “tea”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “tea”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We ordered three cups of teas.",
     "segments": [
@@ -1790,8 +1716,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-61218d47074c1df5",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “loaf”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “loaf”.",
     "type": "multiple-choice",
     "prompt": "There is a _____ of bread on the table.",
     "options": [
@@ -1817,8 +1743,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-61218d47074c1df5",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “loaf”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “loaf”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có một ổ bánh mì trên bàn.",
     "options": [
@@ -1844,30 +1770,50 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-61218d47074c1df5",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “loaf”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “loaf”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có một ổ bánh mì trên bàn.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q4-t0",
-        "text": "There is a"
+        "text": "There"
       },
       {
         "id": "countable-nouns-r3-q4-t1",
-        "text": "loaf"
+        "text": "is"
       },
       {
         "id": "countable-nouns-r3-q4-t2",
-        "text": "of bread on the table"
+        "text": "a"
+      },
+      {
+        "id": "countable-nouns-r3-q4-t3",
+        "text": "loaf"
+      },
+      {
+        "id": "countable-nouns-r3-q4-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q4-t5",
+        "text": "bread"
+      },
+      {
+        "id": "countable-nouns-r3-q4-t6",
+        "text": "on the table"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q4-t0",
         "countable-nouns-r3-q4-t1",
-        "countable-nouns-r3-q4-t2"
+        "countable-nouns-r3-q4-t2",
+        "countable-nouns-r3-q4-t3",
+        "countable-nouns-r3-q4-t4",
+        "countable-nouns-r3-q4-t5",
+        "countable-nouns-r3-q4-t6"
       ]
     ],
     "punctuation": "."
@@ -1878,8 +1824,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-61218d47074c1df5",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “loaf”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “loaf”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There is a breads of bread on the table.",
     "segments": [
@@ -1921,7 +1867,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-f3d864c9125aecb3",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “advice”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “advice”.",
     "type": "multiple-choice",
     "prompt": "He gave me two pieces of _____.",
     "options": [
@@ -1948,7 +1894,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-f3d864c9125aecb3",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “advice”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “advice”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy cho tôi hai lời khuyên.",
     "options": [
@@ -1975,24 +1921,49 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-f3d864c9125aecb3",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “advice”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “advice”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy cho tôi hai lời khuyên.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q5-t0",
-        "text": "He gave me two pieces of"
+        "text": "He"
       },
       {
         "id": "countable-nouns-r3-q5-t1",
+        "text": "gave"
+      },
+      {
+        "id": "countable-nouns-r3-q5-t2",
+        "text": "me"
+      },
+      {
+        "id": "countable-nouns-r3-q5-t3",
+        "text": "two"
+      },
+      {
+        "id": "countable-nouns-r3-q5-t4",
+        "text": "pieces"
+      },
+      {
+        "id": "countable-nouns-r3-q5-t5",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q5-t6",
         "text": "advice"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q5-t0",
-        "countable-nouns-r3-q5-t1"
+        "countable-nouns-r3-q5-t1",
+        "countable-nouns-r3-q5-t2",
+        "countable-nouns-r3-q5-t3",
+        "countable-nouns-r3-q5-t4",
+        "countable-nouns-r3-q5-t5",
+        "countable-nouns-r3-q5-t6"
       ]
     ],
     "punctuation": "."
@@ -2004,7 +1975,7 @@
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-f3d864c9125aecb3",
     "difficulty": 2,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “advice”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “advice”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He gave me two pieces of advices.",
     "segments": [
@@ -2045,8 +2016,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-0ab9da95194e50bb",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “sheet”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “sheet”.",
     "type": "multiple-choice",
     "prompt": "I need a _____ of paper.",
     "options": [
@@ -2072,8 +2043,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-0ab9da95194e50bb",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “sheet”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “sheet”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi cần một tờ giấy.",
     "options": [
@@ -2099,30 +2070,45 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-0ab9da95194e50bb",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “sheet”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “sheet”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi cần một tờ giấy.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q6-t0",
-        "text": "I need a"
+        "text": "I"
       },
       {
         "id": "countable-nouns-r3-q6-t1",
-        "text": "sheet"
+        "text": "need"
       },
       {
         "id": "countable-nouns-r3-q6-t2",
-        "text": "of paper"
+        "text": "a"
+      },
+      {
+        "id": "countable-nouns-r3-q6-t3",
+        "text": "sheet"
+      },
+      {
+        "id": "countable-nouns-r3-q6-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q6-t5",
+        "text": "paper"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q6-t0",
         "countable-nouns-r3-q6-t1",
-        "countable-nouns-r3-q6-t2"
+        "countable-nouns-r3-q6-t2",
+        "countable-nouns-r3-q6-t3",
+        "countable-nouns-r3-q6-t4",
+        "countable-nouns-r3-q6-t5"
       ]
     ],
     "punctuation": "."
@@ -2133,8 +2119,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-0ab9da95194e50bb",
-    "difficulty": 3,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “sheet”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “sheet”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I need a papers of paper.",
     "segments": [
@@ -2175,8 +2161,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-a3b09d90d720443d",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bags”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bags”.",
     "type": "multiple-choice",
     "prompt": "We bought two _____ of rice.",
     "options": [
@@ -2202,8 +2188,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-a3b09d90d720443d",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bags”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bags”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi mua hai túi gạo.",
     "options": [
@@ -2229,30 +2215,45 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-a3b09d90d720443d",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bags”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bags”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi mua hai túi gạo.",
     "tokens": [
       {
         "id": "countable-nouns-r3-q7-t0",
-        "text": "We bought two"
+        "text": "We"
       },
       {
         "id": "countable-nouns-r3-q7-t1",
-        "text": "bags"
+        "text": "bought"
       },
       {
         "id": "countable-nouns-r3-q7-t2",
-        "text": "of rice"
+        "text": "two"
+      },
+      {
+        "id": "countable-nouns-r3-q7-t3",
+        "text": "bags"
+      },
+      {
+        "id": "countable-nouns-r3-q7-t4",
+        "text": "of"
+      },
+      {
+        "id": "countable-nouns-r3-q7-t5",
+        "text": "rice"
       }
     ],
     "acceptedOrders": [
       [
         "countable-nouns-r3-q7-t0",
         "countable-nouns-r3-q7-t1",
-        "countable-nouns-r3-q7-t2"
+        "countable-nouns-r3-q7-t2",
+        "countable-nouns-r3-q7-t3",
+        "countable-nouns-r3-q7-t4",
+        "countable-nouns-r3-q7-t5"
       ]
     ],
     "punctuation": "."
@@ -2263,8 +2264,8 @@
     "skillId": "countable-nouns-r3",
     "ruleId": "countable-nouns-r3",
     "variantGroupId": "context-a3b09d90d720443d",
-    "difficulty": 1,
-    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Trong câu này dùng “bags”. Danh từ chỉ đơn vị thay đổi số lượng; tên chất giữ nguyên.",
+    "difficulty": 2,
+    "explanationVi": "Dùng danh từ chỉ đơn vị để đếm các chất hoặc lượng. Cụm cần dùng là “bags”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We bought two bag of rice.",
     "segments": [
@@ -2302,8 +2303,8 @@
   {
     "id": "countable-nouns-extra1",
     "lessonId": "countable-nouns",
-    "skillId": "countable-nouns-r1",
-    "ruleId": "countable-nouns-r1",
+    "skillId": "countable-nouns-r3",
+    "ruleId": "countable-nouns-r3",
     "variantGroupId": "countable-nouns-extra1",
     "difficulty": 2,
     "explanationVi": "Water không đếm được trong nghĩa nước uống; dùng a glass of water để chỉ một phần.",

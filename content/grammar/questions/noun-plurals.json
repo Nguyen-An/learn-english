@@ -6,7 +6,7 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-cec587ec4cc780fe",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “books”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “books”.",
     "type": "multiple-choice",
     "prompt": "I bought three _____.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-cec587ec4cc780fe",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “books”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “books”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi mua ba quyển sách.",
     "options": [
@@ -54,42 +54,13 @@
     "completedSentence": "I bought three books."
   },
   {
-    "id": "noun-plurals-r1-q1-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r1",
-    "ruleId": "noun-plurals-r1",
-    "variantGroupId": "context-cec587ec4cc780fe",
-    "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “books”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tôi mua ba quyển sách.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r1-q1-t0",
-        "text": "I bought three"
-      },
-      {
-        "id": "noun-plurals-r1-q1-t1",
-        "text": "books"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r1-q1-t0",
-        "noun-plurals-r1-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r1-q1-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-cec587ec4cc780fe",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “books”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “books”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: I bought three book.",
     "segments": [
@@ -130,8 +101,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-965b79f292211178",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “boxes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “boxes”.",
     "type": "multiple-choice",
     "prompt": "There are two _____ by the door.",
     "options": [
@@ -157,8 +128,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-965b79f292211178",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “boxes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “boxes”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có hai chiếc hộp cạnh cửa.",
     "options": [
@@ -184,30 +155,50 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-965b79f292211178",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “boxes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “boxes”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có hai chiếc hộp cạnh cửa.",
     "tokens": [
       {
         "id": "noun-plurals-r1-q2-t0",
-        "text": "There are two"
+        "text": "There"
       },
       {
         "id": "noun-plurals-r1-q2-t1",
-        "text": "boxes"
+        "text": "are"
       },
       {
         "id": "noun-plurals-r1-q2-t2",
-        "text": "by the door"
+        "text": "two"
+      },
+      {
+        "id": "noun-plurals-r1-q2-t3",
+        "text": "boxes"
+      },
+      {
+        "id": "noun-plurals-r1-q2-t4",
+        "text": "by"
+      },
+      {
+        "id": "noun-plurals-r1-q2-t5",
+        "text": "the"
+      },
+      {
+        "id": "noun-plurals-r1-q2-t6",
+        "text": "door"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r1-q2-t0",
         "noun-plurals-r1-q2-t1",
-        "noun-plurals-r1-q2-t2"
+        "noun-plurals-r1-q2-t2",
+        "noun-plurals-r1-q2-t3",
+        "noun-plurals-r1-q2-t4",
+        "noun-plurals-r1-q2-t5",
+        "noun-plurals-r1-q2-t6"
       ]
     ],
     "punctuation": "."
@@ -218,8 +209,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-965b79f292211178",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “boxes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “boxes”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are two box by the door.",
     "segments": [
@@ -260,8 +251,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-21d0dcb95ce1b6be",
-    "difficulty": 3,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “chairs”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “chairs”.",
     "type": "multiple-choice",
     "prompt": "We need four _____.",
     "options": [
@@ -287,8 +278,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-21d0dcb95ce1b6be",
-    "difficulty": 3,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “chairs”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “chairs”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần bốn chiếc ghế.",
     "options": [
@@ -309,42 +300,13 @@
     "completedSentence": "We need four chairs."
   },
   {
-    "id": "noun-plurals-r1-q3-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r1",
-    "ruleId": "noun-plurals-r1",
-    "variantGroupId": "context-21d0dcb95ce1b6be",
-    "difficulty": 3,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “chairs”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi cần bốn chiếc ghế.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r1-q3-t0",
-        "text": "We need four"
-      },
-      {
-        "id": "noun-plurals-r1-q3-t1",
-        "text": "chairs"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r1-q3-t0",
-        "noun-plurals-r1-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r1-q3-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-21d0dcb95ce1b6be",
-    "difficulty": 3,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “chairs”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “chairs”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We need four chair.",
     "segments": [
@@ -386,7 +348,7 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-bc219d94f9d0860f",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “dishes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “dishes”.",
     "type": "multiple-choice",
     "prompt": "She washes the _____ after dinner.",
     "options": [
@@ -413,7 +375,7 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-bc219d94f9d0860f",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “dishes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “dishes”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy rửa bát sau bữa tối.",
     "options": [
@@ -440,21 +402,29 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-bc219d94f9d0860f",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “dishes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “dishes”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy rửa bát sau bữa tối.",
     "tokens": [
       {
         "id": "noun-plurals-r1-q4-t0",
-        "text": "She washes the"
+        "text": "She"
       },
       {
         "id": "noun-plurals-r1-q4-t1",
-        "text": "dishes"
+        "text": "washes"
       },
       {
         "id": "noun-plurals-r1-q4-t2",
+        "text": "the"
+      },
+      {
+        "id": "noun-plurals-r1-q4-t3",
+        "text": "dishes"
+      },
+      {
+        "id": "noun-plurals-r1-q4-t4",
         "text": "after dinner"
       }
     ],
@@ -462,7 +432,9 @@
       [
         "noun-plurals-r1-q4-t0",
         "noun-plurals-r1-q4-t1",
-        "noun-plurals-r1-q4-t2"
+        "noun-plurals-r1-q4-t2",
+        "noun-plurals-r1-q4-t3",
+        "noun-plurals-r1-q4-t4"
       ]
     ],
     "punctuation": "."
@@ -474,7 +446,7 @@
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-bc219d94f9d0860f",
     "difficulty": 1,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “dishes”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “dishes”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She washes the dish after dinner.",
     "segments": [
@@ -515,8 +487,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-33773c08306dd082",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “watches”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “watches”.",
     "type": "multiple-choice",
     "prompt": "There are six _____ in the display.",
     "options": [
@@ -542,8 +514,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-33773c08306dd082",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “watches”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “watches”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Có sáu đồng hồ trong tủ trưng bày.",
     "options": [
@@ -569,22 +541,30 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-33773c08306dd082",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “watches”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “watches”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Có sáu đồng hồ trong tủ trưng bày.",
     "tokens": [
       {
         "id": "noun-plurals-r1-q5-t0",
-        "text": "There are six"
+        "text": "There"
       },
       {
         "id": "noun-plurals-r1-q5-t1",
-        "text": "watches"
+        "text": "are"
       },
       {
         "id": "noun-plurals-r1-q5-t2",
+        "text": "six"
+      },
+      {
+        "id": "noun-plurals-r1-q5-t3",
+        "text": "watches"
+      },
+      {
+        "id": "noun-plurals-r1-q5-t4",
         "text": "in the display"
       }
     ],
@@ -592,7 +572,9 @@
       [
         "noun-plurals-r1-q5-t0",
         "noun-plurals-r1-q5-t1",
-        "noun-plurals-r1-q5-t2"
+        "noun-plurals-r1-q5-t2",
+        "noun-plurals-r1-q5-t3",
+        "noun-plurals-r1-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -603,8 +585,8 @@
     "skillId": "noun-plurals-r1",
     "ruleId": "noun-plurals-r1",
     "variantGroupId": "context-33773c08306dd082",
-    "difficulty": 2,
-    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Trong câu này dùng “watches”. Không thêm s vào động từ chỉ vì danh từ chủ ngữ số nhiều.",
+    "difficulty": 1,
+    "explanationVi": "Thông thường thêm s; các từ tận cùng s, sh, ch, x thường thêm es. Cụm cần dùng là “watches”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: There are six watch in the display.",
     "segments": [
@@ -645,8 +627,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-114870dcdb51b4f4",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “cities”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “cities”.",
     "type": "multiple-choice",
     "prompt": "The two _____ are far apart.",
     "options": [
@@ -672,8 +654,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-114870dcdb51b4f4",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “cities”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “cities”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai thành phố cách xa nhau.",
     "options": [
@@ -699,30 +681,45 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-114870dcdb51b4f4",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “cities”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “cities”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hai thành phố cách xa nhau.",
     "tokens": [
       {
         "id": "noun-plurals-r2-q1-t0",
-        "text": "The two"
+        "text": "The"
       },
       {
         "id": "noun-plurals-r2-q1-t1",
-        "text": "cities"
+        "text": "two"
       },
       {
         "id": "noun-plurals-r2-q1-t2",
-        "text": "are far apart"
+        "text": "cities"
+      },
+      {
+        "id": "noun-plurals-r2-q1-t3",
+        "text": "are"
+      },
+      {
+        "id": "noun-plurals-r2-q1-t4",
+        "text": "far"
+      },
+      {
+        "id": "noun-plurals-r2-q1-t5",
+        "text": "apart"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r2-q1-t0",
         "noun-plurals-r2-q1-t1",
-        "noun-plurals-r2-q1-t2"
+        "noun-plurals-r2-q1-t2",
+        "noun-plurals-r2-q1-t3",
+        "noun-plurals-r2-q1-t4",
+        "noun-plurals-r2-q1-t5"
       ]
     ],
     "punctuation": "."
@@ -733,8 +730,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-114870dcdb51b4f4",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “cities”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “cities”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The two citys are far apart.",
     "segments": [
@@ -776,7 +773,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-06aee1de22379f49",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “children”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “children”.",
     "type": "multiple-choice",
     "prompt": "The _____ are playing outside.",
     "options": [
@@ -803,7 +800,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-06aee1de22379f49",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “children”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “children”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bọn trẻ đang chơi bên ngoài.",
     "options": [
@@ -830,7 +827,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-06aee1de22379f49",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “children”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “children”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Bọn trẻ đang chơi bên ngoài.",
@@ -845,14 +842,24 @@
       },
       {
         "id": "noun-plurals-r2-q2-t2",
-        "text": "are playing outside"
+        "text": "are"
+      },
+      {
+        "id": "noun-plurals-r2-q2-t3",
+        "text": "playing"
+      },
+      {
+        "id": "noun-plurals-r2-q2-t4",
+        "text": "outside"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r2-q2-t0",
         "noun-plurals-r2-q2-t1",
-        "noun-plurals-r2-q2-t2"
+        "noun-plurals-r2-q2-t2",
+        "noun-plurals-r2-q2-t3",
+        "noun-plurals-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -864,7 +871,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-06aee1de22379f49",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “children”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “children”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The childs are playing outside.",
     "segments": [
@@ -905,8 +912,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-593c02f79eb814fc",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “feet”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “feet”.",
     "type": "multiple-choice",
     "prompt": "My _____ are cold.",
     "options": [
@@ -932,8 +939,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-593c02f79eb814fc",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “feet”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “feet”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bàn chân tôi lạnh.",
     "options": [
@@ -954,47 +961,13 @@
     "completedSentence": "My feet are cold."
   },
   {
-    "id": "noun-plurals-r2-q3-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r2",
-    "ruleId": "noun-plurals-r2",
-    "variantGroupId": "context-593c02f79eb814fc",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “feet”. Không viết childs hoặc citys.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bàn chân tôi lạnh.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r2-q3-t0",
-        "text": "My"
-      },
-      {
-        "id": "noun-plurals-r2-q3-t1",
-        "text": "feet"
-      },
-      {
-        "id": "noun-plurals-r2-q3-t2",
-        "text": "are cold"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r2-q3-t0",
-        "noun-plurals-r2-q3-t1",
-        "noun-plurals-r2-q3-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r2-q3-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-593c02f79eb814fc",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “feet”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “feet”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: My foots are cold.",
     "segments": [
@@ -1035,8 +1008,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-63dfe664d87bce5a",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “people”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “people”.",
     "type": "multiple-choice",
     "prompt": "Several _____ are waiting.",
     "options": [
@@ -1062,8 +1035,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-63dfe664d87bce5a",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “people”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “people”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Một vài người đang đợi.",
     "options": [
@@ -1084,47 +1057,13 @@
     "completedSentence": "Several people are waiting."
   },
   {
-    "id": "noun-plurals-r2-q4-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r2",
-    "ruleId": "noun-plurals-r2",
-    "variantGroupId": "context-63dfe664d87bce5a",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “people”. Không viết childs hoặc citys.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Một vài người đang đợi.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r2-q4-t0",
-        "text": "Several"
-      },
-      {
-        "id": "noun-plurals-r2-q4-t1",
-        "text": "people"
-      },
-      {
-        "id": "noun-plurals-r2-q4-t2",
-        "text": "are waiting"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r2-q4-t0",
-        "noun-plurals-r2-q4-t1",
-        "noun-plurals-r2-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r2-q4-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-63dfe664d87bce5a",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “people”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “people”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Several person are waiting.",
     "segments": [
@@ -1166,7 +1105,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-2adf6085aa4a0aa3",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “sheep”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “sheep”.",
     "type": "multiple-choice",
     "prompt": "The farmer keeps ten _____.",
     "options": [
@@ -1193,7 +1132,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-2adf6085aa4a0aa3",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “sheep”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “sheep”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Nông dân nuôi mười con cừu.",
     "options": [
@@ -1220,24 +1159,39 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-2adf6085aa4a0aa3",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “sheep”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “sheep”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Nông dân nuôi mười con cừu.",
     "tokens": [
       {
         "id": "noun-plurals-r2-q5-t0",
-        "text": "The farmer keeps ten"
+        "text": "The"
       },
       {
         "id": "noun-plurals-r2-q5-t1",
+        "text": "farmer"
+      },
+      {
+        "id": "noun-plurals-r2-q5-t2",
+        "text": "keeps"
+      },
+      {
+        "id": "noun-plurals-r2-q5-t3",
+        "text": "ten"
+      },
+      {
+        "id": "noun-plurals-r2-q5-t4",
         "text": "sheep"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r2-q5-t0",
-        "noun-plurals-r2-q5-t1"
+        "noun-plurals-r2-q5-t1",
+        "noun-plurals-r2-q5-t2",
+        "noun-plurals-r2-q5-t3",
+        "noun-plurals-r2-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -1249,7 +1203,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-2adf6085aa4a0aa3",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “sheep”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “sheep”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The farmer keeps ten sheeps.",
     "segments": [
@@ -1290,8 +1244,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-fe33cc36d4fd9cc9",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “men”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “men”.",
     "type": "multiple-choice",
     "prompt": "Two _____ are fixing the fence.",
     "options": [
@@ -1317,8 +1271,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-fe33cc36d4fd9cc9",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “men”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “men”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Hai người đàn ông đang sửa hàng rào.",
     "options": [
@@ -1344,8 +1298,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-fe33cc36d4fd9cc9",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “men”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “men”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Hai người đàn ông đang sửa hàng rào.",
@@ -1360,14 +1314,29 @@
       },
       {
         "id": "noun-plurals-r2-q6-t2",
-        "text": "are fixing the fence"
+        "text": "are"
+      },
+      {
+        "id": "noun-plurals-r2-q6-t3",
+        "text": "fixing"
+      },
+      {
+        "id": "noun-plurals-r2-q6-t4",
+        "text": "the"
+      },
+      {
+        "id": "noun-plurals-r2-q6-t5",
+        "text": "fence"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r2-q6-t0",
         "noun-plurals-r2-q6-t1",
-        "noun-plurals-r2-q6-t2"
+        "noun-plurals-r2-q6-t2",
+        "noun-plurals-r2-q6-t3",
+        "noun-plurals-r2-q6-t4",
+        "noun-plurals-r2-q6-t5"
       ]
     ],
     "punctuation": "."
@@ -1378,8 +1347,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-fe33cc36d4fd9cc9",
-    "difficulty": 3,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “men”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “men”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Two mans are fixing the fence.",
     "segments": [
@@ -1420,8 +1389,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-d968058db99970ec",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “babies”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “babies”.",
     "type": "multiple-choice",
     "prompt": "The _____ are asleep.",
     "options": [
@@ -1447,8 +1416,8 @@
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-d968058db99970ec",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “babies”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “babies”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những em bé đang ngủ.",
     "options": [
@@ -1469,47 +1438,13 @@
     "completedSentence": "The babies are asleep."
   },
   {
-    "id": "noun-plurals-r2-q7-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r2",
-    "ruleId": "noun-plurals-r2",
-    "variantGroupId": "context-d968058db99970ec",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “babies”. Không viết childs hoặc citys.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những em bé đang ngủ.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r2-q7-t0",
-        "text": "The"
-      },
-      {
-        "id": "noun-plurals-r2-q7-t1",
-        "text": "babies"
-      },
-      {
-        "id": "noun-plurals-r2-q7-t2",
-        "text": "are asleep"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r2-q7-t0",
-        "noun-plurals-r2-q7-t1",
-        "noun-plurals-r2-q7-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r2-q7-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-d968058db99970ec",
-    "difficulty": 1,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “babies”. Không viết childs hoặc citys.",
+    "difficulty": 2,
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “babies”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The babys are asleep.",
     "segments": [
@@ -1551,7 +1486,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-f351a53c80a09f5d",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “teeth”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “teeth”.",
     "type": "multiple-choice",
     "prompt": "Those _____ look healthy.",
     "options": [
@@ -1578,7 +1513,7 @@
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-f351a53c80a09f5d",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “teeth”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “teeth”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những chiếc răng ấy trông khỏe.",
     "options": [
@@ -1599,47 +1534,13 @@
     "completedSentence": "Those teeth look healthy."
   },
   {
-    "id": "noun-plurals-r2-q8-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r2",
-    "ruleId": "noun-plurals-r2",
-    "variantGroupId": "context-f351a53c80a09f5d",
-    "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “teeth”. Không viết childs hoặc citys.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những chiếc răng ấy trông khỏe.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r2-q8-t0",
-        "text": "Those"
-      },
-      {
-        "id": "noun-plurals-r2-q8-t1",
-        "text": "teeth"
-      },
-      {
-        "id": "noun-plurals-r2-q8-t2",
-        "text": "look healthy"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r2-q8-t0",
-        "noun-plurals-r2-q8-t1",
-        "noun-plurals-r2-q8-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r2-q8-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r2",
     "ruleId": "noun-plurals-r2",
     "variantGroupId": "context-f351a53c80a09f5d",
     "difficulty": 2,
-    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Trong câu này dùng “teeth”. Không viết childs hoặc citys.",
+    "explanationVi": "Phụ âm + y thường đổi thành ies. Một số danh từ có dạng riêng: child → children, foot → feet. Cụm cần dùng là “teeth”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Those tooths look healthy.",
     "segments": [
@@ -1680,8 +1581,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-281a6744d5efcae8",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "The windows _____ open.",
     "options": [
@@ -1707,8 +1608,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-281a6744d5efcae8",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những cửa sổ đang mở.",
     "options": [
@@ -1729,47 +1630,13 @@
     "completedSentence": "The windows are open."
   },
   {
-    "id": "noun-plurals-r3-q1-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r3",
-    "ruleId": "noun-plurals-r3",
-    "variantGroupId": "context-281a6744d5efcae8",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Những cửa sổ đang mở.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r3-q1-t0",
-        "text": "The windows"
-      },
-      {
-        "id": "noun-plurals-r3-q1-t1",
-        "text": "are"
-      },
-      {
-        "id": "noun-plurals-r3-q1-t2",
-        "text": "open"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r3-q1-t0",
-        "noun-plurals-r3-q1-t1",
-        "noun-plurals-r3-q1-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r3-q1-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-281a6744d5efcae8",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The windows is open.",
     "segments": [
@@ -1811,7 +1678,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-782b2e23730df857",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "This child _____ six years old.",
     "options": [
@@ -1838,7 +1705,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-782b2e23730df857",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Đứa trẻ này sáu tuổi.",
     "options": [
@@ -1865,29 +1732,44 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-782b2e23730df857",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Đứa trẻ này sáu tuổi.",
     "tokens": [
       {
         "id": "noun-plurals-r3-q2-t0",
-        "text": "This child"
+        "text": "This"
       },
       {
         "id": "noun-plurals-r3-q2-t1",
-        "text": "is"
+        "text": "child"
       },
       {
         "id": "noun-plurals-r3-q2-t2",
-        "text": "six years old"
+        "text": "is"
+      },
+      {
+        "id": "noun-plurals-r3-q2-t3",
+        "text": "six"
+      },
+      {
+        "id": "noun-plurals-r3-q2-t4",
+        "text": "years"
+      },
+      {
+        "id": "noun-plurals-r3-q2-t5",
+        "text": "old"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r3-q2-t0",
         "noun-plurals-r3-q2-t1",
-        "noun-plurals-r3-q2-t2"
+        "noun-plurals-r3-q2-t2",
+        "noun-plurals-r3-q2-t3",
+        "noun-plurals-r3-q2-t4",
+        "noun-plurals-r3-q2-t5"
       ]
     ],
     "punctuation": "."
@@ -1899,7 +1781,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-782b2e23730df857",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: This child are six years old.",
     "segments": [
@@ -1940,8 +1822,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-7eccc18ae00215c8",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "The buses _____ late today.",
     "options": [
@@ -1967,8 +1849,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-7eccc18ae00215c8",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những xe buýt hôm nay bị muộn.",
     "options": [
@@ -1994,30 +1876,40 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-7eccc18ae00215c8",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những xe buýt hôm nay bị muộn.",
     "tokens": [
       {
         "id": "noun-plurals-r3-q3-t0",
-        "text": "The buses"
+        "text": "The"
       },
       {
         "id": "noun-plurals-r3-q3-t1",
-        "text": "are"
+        "text": "buses"
       },
       {
         "id": "noun-plurals-r3-q3-t2",
-        "text": "late today"
+        "text": "are"
+      },
+      {
+        "id": "noun-plurals-r3-q3-t3",
+        "text": "late"
+      },
+      {
+        "id": "noun-plurals-r3-q3-t4",
+        "text": "today"
       }
     ],
     "acceptedOrders": [
       [
         "noun-plurals-r3-q3-t0",
         "noun-plurals-r3-q3-t1",
-        "noun-plurals-r3-q3-t2"
+        "noun-plurals-r3-q3-t2",
+        "noun-plurals-r3-q3-t3",
+        "noun-plurals-r3-q3-t4"
       ]
     ],
     "punctuation": "."
@@ -2028,8 +1920,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-7eccc18ae00215c8",
-    "difficulty": 3,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The buses is late today.",
     "segments": [
@@ -2070,8 +1962,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2eb0d417e180346f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "multiple-choice",
     "prompt": "The news _____ surprising.",
     "options": [
@@ -2097,8 +1989,8 @@
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2eb0d417e180346f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tin tức thật bất ngờ.",
     "options": [
@@ -2119,47 +2011,13 @@
     "completedSentence": "The news is surprising."
   },
   {
-    "id": "noun-plurals-r3-q4-order",
-    "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r3",
-    "ruleId": "noun-plurals-r3",
-    "variantGroupId": "context-2eb0d417e180346f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tin tức thật bất ngờ.",
-    "tokens": [
-      {
-        "id": "noun-plurals-r3-q4-t0",
-        "text": "The news"
-      },
-      {
-        "id": "noun-plurals-r3-q4-t1",
-        "text": "is"
-      },
-      {
-        "id": "noun-plurals-r3-q4-t2",
-        "text": "surprising"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "noun-plurals-r3-q4-t0",
-        "noun-plurals-r3-q4-t1",
-        "noun-plurals-r3-q4-t2"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "noun-plurals-r3-q4-error",
     "lessonId": "noun-plurals",
     "skillId": "noun-plurals-r3",
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2eb0d417e180346f",
-    "difficulty": 1,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “is”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "difficulty": 2,
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “is”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The news are surprising.",
     "segments": [
@@ -2201,7 +2059,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2306cb88ae853c6d",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "multiple-choice",
     "prompt": "The police officers _____ outside.",
     "options": [
@@ -2228,7 +2086,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2306cb88ae853c6d",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Những cảnh sát ở bên ngoài.",
     "options": [
@@ -2255,21 +2113,29 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2306cb88ae853c6d",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Những cảnh sát ở bên ngoài.",
     "tokens": [
       {
         "id": "noun-plurals-r3-q5-t0",
-        "text": "The police officers"
+        "text": "The"
       },
       {
         "id": "noun-plurals-r3-q5-t1",
-        "text": "are"
+        "text": "police"
       },
       {
         "id": "noun-plurals-r3-q5-t2",
+        "text": "officers"
+      },
+      {
+        "id": "noun-plurals-r3-q5-t3",
+        "text": "are"
+      },
+      {
+        "id": "noun-plurals-r3-q5-t4",
         "text": "outside"
       }
     ],
@@ -2277,7 +2143,9 @@
       [
         "noun-plurals-r3-q5-t0",
         "noun-plurals-r3-q5-t1",
-        "noun-plurals-r3-q5-t2"
+        "noun-plurals-r3-q5-t2",
+        "noun-plurals-r3-q5-t3",
+        "noun-plurals-r3-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -2289,7 +2157,7 @@
     "ruleId": "noun-plurals-r3",
     "variantGroupId": "context-2306cb88ae853c6d",
     "difficulty": 2,
-    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Trong câu này dùng “are”. News là danh từ không đếm được trong nghĩa tin tức.",
+    "explanationVi": "Danh từ số ít dùng is; số nhiều dùng are trong các câu này. Cụm cần dùng là “are”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The police officers is outside.",
     "segments": [
@@ -2327,8 +2195,8 @@
   {
     "id": "noun-plurals-extra1",
     "lessonId": "noun-plurals",
-    "skillId": "noun-plurals-r1",
-    "ruleId": "noun-plurals-r1",
+    "skillId": "noun-plurals-r2",
+    "ruleId": "noun-plurals-r2",
     "variantGroupId": "noun-plurals-extra1",
     "difficulty": 2,
     "explanationVi": "Child có số nhiều bất quy tắc children; chủ ngữ số nhiều dùng are.",

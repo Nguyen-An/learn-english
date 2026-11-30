@@ -1,0 +1,1770 @@
+{
+  "unit": {
+    "id": "maintenance-solutions",
+    "stageId": "developing",
+    "status": "ready",
+    "title": "Bảo trì và xử lý vấn đề",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: bảo trì và xử lý vấn đề.",
+    "order": 21,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Bảo trì và xử lý vấn đề.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "prohibition-no-obligation",
+      "passive-review",
+      "because-so"
+    ],
+    "vocabulary": [
+      {
+        "term": "maintenance",
+        "meaningVi": "bảo trì",
+        "example": "Regular maintenance prevents breakdowns."
+      },
+      {
+        "term": "inspection",
+        "meaningVi": "kiểm tra",
+        "example": "The inspection will take an hour."
+      },
+      {
+        "term": "capacity",
+        "meaningVi": "sức chứa, công suất",
+        "example": "The room has a capacity of thirty people."
+      },
+      {
+        "term": "authorisation",
+        "meaningVi": "sự cho phép chính thức",
+        "example": "Written authorisation is required."
+      },
+      {
+        "term": "sensor",
+        "meaningVi": "cảm biến",
+        "example": "A worn sensor caused the fault."
+      },
+      {
+        "term": "manual",
+        "meaningVi": "thủ công, bằng tay",
+        "example": "The door has a manual control."
+      },
+      {
+        "term": "disruption",
+        "meaningVi": "sự gián đoạn",
+        "example": "The work will cause minimal disruption."
+      },
+      {
+        "term": "contingency",
+        "meaningVi": "phương án dự phòng",
+        "example": "We need a contingency plan for late delivery."
+      },
+      {
+        "term": "compatible",
+        "meaningVi": "tương thích",
+        "example": "The new device is compatible with the system."
+      },
+      {
+        "term": "implementation",
+        "meaningVi": "việc triển khai",
+        "example": "Implementation will begin after approval."
+      },
+      {
+        "term": "printer",
+        "meaningVi": "máy in",
+        "example": "I need to load paper into the printer."
+      },
+      {
+        "term": "scanner",
+        "meaningVi": "máy quét",
+        "example": "I need to scan a document with the scanner."
+      },
+      {
+        "term": "keyboard",
+        "meaningVi": "bàn phím",
+        "example": "I need to type on a wireless keyboard."
+      },
+      {
+        "term": "mouse",
+        "meaningVi": "chuột máy tính",
+        "example": "I need to connect the mouse to my laptop."
+      },
+      {
+        "term": "monitor",
+        "meaningVi": "màn hình máy tính",
+        "example": "I need to adjust the height of the monitor."
+      },
+      {
+        "term": "stapler",
+        "meaningVi": "dập ghim",
+        "example": "I need to use a stapler to join the pages."
+      },
+      {
+        "term": "folder",
+        "meaningVi": "bìa hồ sơ",
+        "example": "I need to put documents in a folder."
+      },
+      {
+        "term": "whiteboard",
+        "meaningVi": "bảng trắng",
+        "example": "I need to write ideas on the whiteboard."
+      },
+      {
+        "term": "photocopier",
+        "meaningVi": "máy photocopy",
+        "example": "I need to copy a form on the photocopier."
+      },
+      {
+        "term": "stationery",
+        "meaningVi": "văn phòng phẩm",
+        "example": "I need to order stationery for the office."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "maintenance-solutions-p5-1",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-0",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The proposal from Redwood Distribution requires further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-1-o0",
+              "text": "consideration"
+            },
+            {
+              "id": "maintenance-solutions-p5-1-o1",
+              "text": "consider"
+            },
+            {
+              "id": "maintenance-solutions-p5-1-o2",
+              "text": "considerate"
+            },
+            {
+              "id": "maintenance-solutions-p5-1-o3",
+              "text": "considerably"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau requires further cần danh từ consideration.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-1-text",
+              "quote": "The proposal from Redwood Distribution requires further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-2",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-1",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The visitors _____ registered at Redwood Distribution will receive an email.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-2-o0",
+              "text": "who"
+            },
+            {
+              "id": "maintenance-solutions-p5-2-o1",
+              "text": "which"
+            },
+            {
+              "id": "maintenance-solutions-p5-2-o2",
+              "text": "where"
+            },
+            {
+              "id": "maintenance-solutions-p5-2-o3",
+              "text": "whose they"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Who chỉ người và làm chủ ngữ của mệnh đề quan hệ.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-2-text",
+              "quote": "The visitors _____ registered at Redwood Distribution will receive an email."
+            }
+          ],
+          "grammarLessonId": "relative-who"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-3",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-2",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The order from Redwood Distribution _____ yesterday.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-3-o0",
+              "text": "was dispatched"
+            },
+            {
+              "id": "maintenance-solutions-p5-3-o1",
+              "text": "dispatches"
+            },
+            {
+              "id": "maintenance-solutions-p5-3-o2",
+              "text": "is dispatch"
+            },
+            {
+              "id": "maintenance-solutions-p5-3-o3",
+              "text": "were dispatched"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "Order số ít, thời gian yesterday: was dispatched.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-3-text",
+              "quote": "The order from Redwood Distribution _____ yesterday."
+            }
+          ],
+          "grammarLessonId": "passive-past"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-4",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-3",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Redwood Distribution will confirm the booking if payment _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-4-o0",
+              "text": "is received"
+            },
+            {
+              "id": "maintenance-solutions-p5-4-o1",
+              "text": "will receive"
+            },
+            {
+              "id": "maintenance-solutions-p5-4-o2",
+              "text": "receive"
+            },
+            {
+              "id": "maintenance-solutions-p5-4-o3",
+              "text": "receiving"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh đề if dùng hiện tại; payment nhận hành động nên dùng bị động.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-4-text",
+              "quote": "Redwood Distribution will confirm the booking if payment _____."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-5",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-4",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The coordinator at Redwood Distribution apologised for _____ the wrong file.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-5-o0",
+              "text": "sending"
+            },
+            {
+              "id": "maintenance-solutions-p5-5-o1",
+              "text": "to send"
+            },
+            {
+              "id": "maintenance-solutions-p5-5-o2",
+              "text": "sent"
+            },
+            {
+              "id": "maintenance-solutions-p5-5-o3",
+              "text": "sends"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-5-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau giới từ for dùng V-ing.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-5-text",
+              "quote": "The coordinator at Redwood Distribution apologised for _____ the wrong file."
+            }
+          ],
+          "grammarLessonId": "gerund-patterns"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-6",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-5",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The room at Redwood Distribution is not large _____ for fifty people.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-6-o0",
+              "text": "enough"
+            },
+            {
+              "id": "maintenance-solutions-p5-6-o1",
+              "text": "too"
+            },
+            {
+              "id": "maintenance-solutions-p5-6-o2",
+              "text": "many"
+            },
+            {
+              "id": "maintenance-solutions-p5-6-o3",
+              "text": "very of"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Enough đứng sau tính từ large.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-6-text",
+              "quote": "The room at Redwood Distribution is not large _____ for fifty people."
+            }
+          ],
+          "grammarLessonId": "too-enough"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-7",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-6",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "_____ the fee at Redwood Distribution is higher, the service includes delivery.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-7-o0",
+              "text": "Although"
+            },
+            {
+              "id": "maintenance-solutions-p5-7-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "maintenance-solutions-p5-7-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "maintenance-solutions-p5-7-o3",
+              "text": "In spite"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-7-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ; despite nhận cụm danh từ.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-7-text",
+              "quote": "_____ the fee at Redwood Distribution is higher, the service includes delivery."
+            }
+          ],
+          "grammarLessonId": "although"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-8",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-7",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The delivery to Redwood Distribution arrived _____ than expected.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-8-o0",
+              "text": "earlier"
+            },
+            {
+              "id": "maintenance-solutions-p5-8-o1",
+              "text": "earliest"
+            },
+            {
+              "id": "maintenance-solutions-p5-8-o2",
+              "text": "early than"
+            },
+            {
+              "id": "maintenance-solutions-p5-8-o3",
+              "text": "more earlier"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần dạng so sánh hơn earlier trước than.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-8-text",
+              "quote": "The delivery to Redwood Distribution arrived _____ than expected."
+            }
+          ],
+          "grammarLessonId": "comparatives"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-9",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-8",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The reports for Redwood Distribution must _____ before publication.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-9-o0",
+              "text": "be reviewed"
+            },
+            {
+              "id": "maintenance-solutions-p5-9-o1",
+              "text": "reviewed"
+            },
+            {
+              "id": "maintenance-solutions-p5-9-o2",
+              "text": "reviewing"
+            },
+            {
+              "id": "maintenance-solutions-p5-9-o3",
+              "text": "be review"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Modal + be + V3 tạo bị động.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-9-text",
+              "quote": "The reports for Redwood Distribution must _____ before publication."
+            }
+          ],
+          "grammarLessonId": "passive-present"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-10",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-9",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The supplier _____ invoice was sent to Redwood Distribution has called.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-10-o0",
+              "text": "whose"
+            },
+            {
+              "id": "maintenance-solutions-p5-10-o1",
+              "text": "who"
+            },
+            {
+              "id": "maintenance-solutions-p5-10-o2",
+              "text": "which"
+            },
+            {
+              "id": "maintenance-solutions-p5-10-o3",
+              "text": "where"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-10-o0",
+          "skill": "verb-form",
+          "explanationVi": "Whose bổ nghĩa danh từ invoice, chỉ hóa đơn của nhà cung cấp.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-10-text",
+              "quote": "The supplier _____ invoice was sent to Redwood Distribution has called."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-11",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-10",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Redwood Distribution remains _____ until December.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-11-o0",
+              "text": "valid"
+            },
+            {
+              "id": "maintenance-solutions-p5-11-o1",
+              "text": "validly"
+            },
+            {
+              "id": "maintenance-solutions-p5-11-o2",
+              "text": "validity"
+            },
+            {
+              "id": "maintenance-solutions-p5-11-o3",
+              "text": "validate"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-11-o0",
+          "skill": "word-class",
+          "explanationVi": "Remain là động từ nối; sau đó dùng tính từ valid.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-11-text",
+              "quote": "The agreement with Redwood Distribution remains _____ until December."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p5-12",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-developing-11",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The technician had already left when the manager of Redwood Distribution _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p5-12-o0",
+              "text": "called"
+            },
+            {
+              "id": "maintenance-solutions-p5-12-o1",
+              "text": "calls"
+            },
+            {
+              "id": "maintenance-solutions-p5-12-o2",
+              "text": "call"
+            },
+            {
+              "id": "maintenance-solutions-p5-12-o3",
+              "text": "calling"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p5-12-o0",
+          "skill": "verb-form",
+          "explanationVi": "Called là sự kiện quá khứ xảy ra sau hành động had left.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p5-12-text",
+              "quote": "The technician had already left when the manager of Redwood Distribution _____."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-p6",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-system-pilot",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "maintenance-solutions-p6-text",
+          "title": "Pilot programme",
+          "body": "The new booking tool is being tested [[1]] three departments. The existing system must still be used for official reservations, [[2]] it remains the authorised record. Please log any problem, even if you can resolve it [[3]]. [[4]] That feedback will inform the decision about wider adoption.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p6-q1-o0",
+              "text": "by"
+            },
+            {
+              "id": "maintenance-solutions-p6-q1-o1",
+              "text": "for of"
+            },
+            {
+              "id": "maintenance-solutions-p6-q1-o2",
+              "text": "to of"
+            },
+            {
+              "id": "maintenance-solutions-p6-q1-o3",
+              "text": "at of"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p6-q1-o0",
+          "skill": "prepositions",
+          "explanationVi": "Bị động dùng by để chỉ bên thực hiện thử nghiệm.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p6-text",
+              "quote": "tested [[1]] three departments"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p6-q2-o0",
+              "text": "because"
+            },
+            {
+              "id": "maintenance-solutions-p6-q2-o1",
+              "text": "although of"
+            },
+            {
+              "id": "maintenance-solutions-p6-q2-o2",
+              "text": "despite"
+            },
+            {
+              "id": "maintenance-solutions-p6-q2-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p6-q2-o0",
+          "skill": "cohesion",
+          "explanationVi": "Because nêu lý do vẫn dùng hệ thống cũ.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p6-text",
+              "quote": "[[2]] it remains the authorised record"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p6-q3-o0",
+              "text": "yourself"
+            },
+            {
+              "id": "maintenance-solutions-p6-q3-o1",
+              "text": "your"
+            },
+            {
+              "id": "maintenance-solutions-p6-q3-o2",
+              "text": "yours"
+            },
+            {
+              "id": "maintenance-solutions-p6-q3-o3",
+              "text": "you are"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p6-q3-o0",
+          "skill": "word-class",
+          "explanationVi": "Yourself chỉ người tự giải quyết vấn đề; không dùng tính từ sở hữu ở đây.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p6-text",
+              "quote": "resolve it [[3]]"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "maintenance-solutions-p6-q4-o0",
+              "text": "A summary of the reported problems will be prepared at the end of the trial."
+            },
+            {
+              "id": "maintenance-solutions-p6-q4-o1",
+              "text": "No problems will be recorded or considered."
+            },
+            {
+              "id": "maintenance-solutions-p6-q4-o2",
+              "text": "All existing bookings have already been cancelled."
+            },
+            {
+              "id": "maintenance-solutions-p6-q4-o3",
+              "text": "The trial has no relationship to future decisions."
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "That feedback nối với bản tổng hợp lỗi ở câu đúng.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-p6-text",
+              "quote": "That feedback will inform the decision"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-reading",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-reading",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "maintenance-solutions-reading-text",
+          "title": "Maintenance report",
+          "body": "Maintenance report\nThe loading-bay door was inspected yesterday after several drivers reported that it closed unexpectedly. A worn sensor was identified as the cause. The door may be used manually until the replacement sensor arrives on Thursday. Only trained warehouse staff should operate it. Drivers should wait at the marked line and ask a staff member for assistance rather than attempting to open the door themselves.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-reading-q1",
+          "prompt": "What caused the problem?",
+          "options": [
+            {
+              "id": "maintenance-solutions-reading-q1-o0",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-reading-q1-o1",
+              "text": "It can be operated manually"
+            },
+            {
+              "id": "maintenance-solutions-reading-q1-o2",
+              "text": "Ask trained staff for assistance"
+            },
+            {
+              "id": "maintenance-solutions-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Bộ cảm biến bị mòn gây lỗi cửa.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-reading-text",
+              "quote": "A worn sensor"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-reading-q2",
+          "prompt": "How can the door be used temporarily?",
+          "options": [
+            {
+              "id": "maintenance-solutions-reading-q2-o0",
+              "text": "It can be operated manually"
+            },
+            {
+              "id": "maintenance-solutions-reading-q2-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-reading-q2-o2",
+              "text": "Ask trained staff for assistance"
+            },
+            {
+              "id": "maintenance-solutions-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Có thể vận hành bằng tay trong thời gian chờ linh kiện.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-reading-text",
+              "quote": "used manually"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-reading-q3",
+          "prompt": "What should drivers do?",
+          "options": [
+            {
+              "id": "maintenance-solutions-reading-q3-o0",
+              "text": "Ask trained staff for assistance"
+            },
+            {
+              "id": "maintenance-solutions-reading-q3-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-reading-q3-o2",
+              "text": "It can be operated manually"
+            },
+            {
+              "id": "maintenance-solutions-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-reading-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Tài xế không được tự vận hành cửa.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-reading-text",
+              "quote": "ask a staff member for assistance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-multi",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "maintenance-solutions-multi-a",
+          "title": "Maintenance report",
+          "body": "Maintenance report\nThe loading-bay door was inspected yesterday after several drivers reported that it closed unexpectedly. A worn sensor was identified as the cause. The door may be used manually until the replacement sensor arrives on Thursday. Only trained warehouse staff should operate it. Drivers should wait at the marked line and ask a staff member for assistance rather than attempting to open the door themselves.",
+          "kind": "notice"
+        },
+        {
+          "id": "maintenance-solutions-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-022. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination22@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "maintenance-solutions-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-022\nThank you for your enquiry. We will send written confirmation to coordination22@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-022. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-multi-q1",
+          "prompt": "What caused the problem?",
+          "options": [
+            {
+              "id": "maintenance-solutions-multi-q1-o0",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-multi-q1-o1",
+              "text": "coordination22@example.com"
+            },
+            {
+              "id": "maintenance-solutions-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "maintenance-solutions-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Bộ cảm biến bị mòn gây lỗi cửa.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-multi-a",
+              "quote": "A worn sensor"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "maintenance-solutions-multi-q2-o0",
+              "text": "coordination22@example.com"
+            },
+            {
+              "id": "maintenance-solutions-multi-q2-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "maintenance-solutions-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-multi-b",
+              "quote": "coordination22@example.com"
+            },
+            {
+              "sourceId": "maintenance-solutions-multi-c",
+              "quote": "coordination22@example.com"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "maintenance-solutions-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "maintenance-solutions-multi-q3-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-multi-q3-o2",
+              "text": "coordination22@example.com"
+            },
+            {
+              "id": "maintenance-solutions-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "maintenance-solutions-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "maintenance-solutions-multi-q4-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-multi-q4-o2",
+              "text": "coordination22@example.com"
+            },
+            {
+              "id": "maintenance-solutions-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "maintenance-solutions-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "maintenance-solutions-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "maintenance-solutions-multi-q5-o1",
+              "text": "A worn sensor"
+            },
+            {
+              "id": "maintenance-solutions-multi-q5-o2",
+              "text": "coordination22@example.com"
+            },
+            {
+              "id": "maintenance-solutions-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-dialogue",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/maintenance-solutions-dialogue.mp3",
+        "transcript": "Speaker 1: The air conditioning is working again, but the technician noticed a blocked filter.\nSpeaker 2: Will we have to close the office to replace it?\nSpeaker 1: No. It takes about twenty minutes, and she can do it before staff arrive tomorrow.\nSpeaker 2: Then please arrange that. Also add filter checks to our monthly maintenance list.",
+        "translationVi": "Ngoài lỗi đã sửa, còn bộ lọc bị tắc. Thời gian đề xuất tránh ảnh hưởng làm việc. Kiểm tra lọc sẽ được thêm vào danh sách hằng tháng.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The air conditioning is working again, but the technician noticed a blocked filter."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Will we have to close the office to replace it?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "No. It takes about twenty minutes, and she can do it before staff arrive tomorrow."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Then please arrange that. Also add filter checks to our monthly maintenance list."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "maintenance-solutions-dialogue-q1",
+          "prompt": "What additional issue was discovered?",
+          "options": [
+            {
+              "id": "maintenance-solutions-dialogue-q1-o0",
+              "text": "A blocked filter"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q1-o1",
+              "text": "Before staff arrive tomorrow"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q1-o2",
+              "text": "Monthly filter checks"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Ngoài lỗi đã sửa, còn bộ lọc bị tắc.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "a blocked filter"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-dialogue-q2",
+          "prompt": "When can the filter be replaced?",
+          "options": [
+            {
+              "id": "maintenance-solutions-dialogue-q2-o0",
+              "text": "Before staff arrive tomorrow"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q2-o1",
+              "text": "A blocked filter"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q2-o2",
+              "text": "Monthly filter checks"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Thời gian đề xuất tránh ảnh hưởng làm việc.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "before staff arrive tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-dialogue-q3",
+          "prompt": "What change is requested for the future?",
+          "options": [
+            {
+              "id": "maintenance-solutions-dialogue-q3-o0",
+              "text": "Monthly filter checks"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q3-o1",
+              "text": "A blocked filter"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q3-o2",
+              "text": "Before staff arrive tomorrow"
+            },
+            {
+              "id": "maintenance-solutions-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Kiểm tra lọc sẽ được thêm vào danh sách hằng tháng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "monthly maintenance list"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-response1",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/maintenance-solutions-response1.mp3",
+        "transcript": "What additional issue was discovered? A. A blocked filter. B. The office is closed on public holidays. C. Yes, I have already sent it.",
+        "translationVi": "Ngoài lỗi đã sửa, còn bộ lọc bị tắc.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What additional issue was discovered? A. A blocked filter. B. The office is closed on public holidays. C. Yes, I have already sent it."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "maintenance-solutions-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "maintenance-solutions-response1-o0",
+              "text": "A blocked filter."
+            },
+            {
+              "id": "maintenance-solutions-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "maintenance-solutions-response1-o2",
+              "text": "Yes, I have already sent it."
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Ngoài lỗi đã sửa, còn bộ lọc bị tắc.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "A blocked filter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-response2",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "lesson",
+      "title": "Bảo trì và xử lý vấn đề · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/maintenance-solutions-response2.mp3",
+        "transcript": "When can the filter be replaced? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Before staff arrive tomorrow.",
+        "translationVi": "Thời gian đề xuất tránh ảnh hưởng làm việc.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "When can the filter be replaced? A. Please leave your coat by the door. B. I have not ordered lunch yet. C. Before staff arrive tomorrow."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "maintenance-solutions-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "maintenance-solutions-response2-o1",
+              "text": "Please leave your coat by the door."
+            },
+            {
+              "id": "maintenance-solutions-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "maintenance-solutions-response2-o0",
+              "text": "Before staff arrive tomorrow."
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Thời gian đề xuất tránh ảnh hưởng làm việc.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Before staff arrive tomorrow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-talk",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Bảo trì và xử lý vấn đề · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/maintenance-solutions-talk.mp3",
+        "transcript": "Attention delivery drivers at Redwood Distribution. The automatic gate sensor is being replaced. Use the staffed side entrance. Please wait for a warehouse employee to guide you. You should do this during the repair period this afternoon. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Use the staffed side entrance. Yêu cầu: wait for a warehouse employee to guide you. Thời điểm: during the repair period this afternoon.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention delivery drivers at Redwood Distribution. The automatic gate sensor is being replaced. Use the staffed side entrance. Please wait for a warehouse employee to guide you. You should do this during the repair period this afternoon. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "maintenance-solutions-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "maintenance-solutions-talk-q1-o0",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-talk-q1-o1",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-talk-q1-o2",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "delivery drivers"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "maintenance-solutions-talk-q2-o0",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-talk-q2-o1",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-talk-q2-o2",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Use the staffed side entrance"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "maintenance-solutions-talk-q3-o0",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-talk-q3-o1",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-talk-q3-o2",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “wait for a warehouse employee to guide you”; mốc thực hiện: during the repair period this afternoon.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "wait for a warehouse employee to guide you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance-solutions-checkpoint-reading",
+      "unitId": "maintenance-solutions",
+      "stageId": "developing",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "maintenance-solutions-talk",
+      "patternFamilies": [],
+      "difficulty": 2,
+      "role": "checkpoint",
+      "title": "Bảo trì và xử lý vấn đề · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "maintenance-solutions-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention delivery drivers at Redwood Distribution. The automatic gate sensor is being replaced. Use the staffed side entrance. Please wait for a warehouse employee to guide you. You should do this during the repair period this afternoon. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "maintenance-solutions-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "maintenance-solutions-checkpoint-q1-o0",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q1-o1",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q1-o2",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-checkpoint-text",
+              "quote": "delivery drivers"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "maintenance-solutions-checkpoint-q2-o0",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q2-o1",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q2-o2",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-checkpoint-text",
+              "quote": "Use the staffed side entrance"
+            }
+          ]
+        },
+        {
+          "id": "maintenance-solutions-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "maintenance-solutions-checkpoint-q3-o0",
+              "text": "wait for a warehouse employee to guide you"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q3-o1",
+              "text": "delivery drivers"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q3-o2",
+              "text": "Use the staffed side entrance"
+            },
+            {
+              "id": "maintenance-solutions-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "maintenance-solutions-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “wait for a warehouse employee to guide you”; mốc thực hiện: during the repair period this afternoon.",
+          "evidence": [
+            {
+              "sourceId": "maintenance-solutions-checkpoint-text",
+              "quote": "wait for a warehouse employee to guide you"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

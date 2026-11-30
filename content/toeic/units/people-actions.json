@@ -1,0 +1,1814 @@
+{
+  "unit": {
+    "id": "people-actions",
+    "stageId": "foundation",
+    "status": "ready",
+    "title": "Người, đồ vật và hành động",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: người, đồ vật và hành động.",
+    "order": 1,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Người, đồ vật và hành động.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "present-continuous",
+      "there-is-are",
+      "noun-plurals"
+    ],
+    "vocabulary": [
+      {
+        "term": "agenda",
+        "meaningVi": "chương trình họp",
+        "example": "The agenda lists three topics."
+      },
+      {
+        "term": "minutes",
+        "meaningVi": "biên bản họp",
+        "example": "Please send the minutes after the meeting."
+      },
+      {
+        "term": "deadline",
+        "meaningVi": "hạn chót",
+        "example": "The deadline for comments is Friday."
+      },
+      {
+        "term": "colleague",
+        "meaningVi": "đồng nghiệp",
+        "example": "A colleague will cover my shift."
+      },
+      {
+        "term": "attachment",
+        "meaningVi": "tệp đính kèm",
+        "example": "The attachment contains the timetable."
+      },
+      {
+        "term": "approve",
+        "meaningVi": "phê duyệt",
+        "example": "A manager must approve the request."
+      },
+      {
+        "term": "revise",
+        "meaningVi": "chỉnh sửa",
+        "example": "We need to revise the final paragraph."
+      },
+      {
+        "term": "confirm",
+        "meaningVi": "xác nhận",
+        "example": "Please confirm your attendance."
+      },
+      {
+        "term": "provisional",
+        "meaningVi": "tạm thời, chưa chốt",
+        "example": "The provisional date may change."
+      },
+      {
+        "term": "recurring",
+        "meaningVi": "định kỳ, lặp lại",
+        "example": "Maintenance is a recurring cost."
+      },
+      {
+        "term": "email",
+        "meaningVi": "thư điện tử",
+        "example": "I need to write a polite email."
+      },
+      {
+        "term": "subject line",
+        "meaningVi": "dòng tiêu đề",
+        "example": "I need to write a clear subject line."
+      },
+      {
+        "term": "reply",
+        "meaningVi": "trả lời",
+        "example": "I need to reply to a customer's email."
+      },
+      {
+        "term": "forward",
+        "meaningVi": "chuyển tiếp",
+        "example": "I need to forward the email to my manager."
+      },
+      {
+        "term": "request",
+        "meaningVi": "yêu cầu",
+        "example": "I need to send a request for information."
+      },
+      {
+        "term": "available",
+        "meaningVi": "có thể tham gia, còn trống",
+        "example": "I need to check who is available tomorrow."
+      },
+      {
+        "term": "out of office",
+        "meaningVi": "vắng mặt ở văn phòng",
+        "example": "I need to set an out of office reply."
+      },
+      {
+        "term": "work from home",
+        "meaningVi": "làm việc tại nhà",
+        "example": "I need to work from home on Fridays."
+      }
+    ],
+    "strategies": [
+      "Xác định câu hỏi đang hỏi người, nơi, thời gian hay lý do.",
+      "Đọc hoặc nghe cả ý; không chọn chỉ vì gặp lại một từ.",
+      "Sau khi trả lời, đối chiếu bằng chứng và mở lại bài nền tảng liên quan."
+    ]
+  },
+  "groups": [
+    {
+      "id": "people-actions-picture",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 1,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-picture",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 1",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/people-actions-picture.mp3",
+        "transcript": "A. A person is climbing a ladder. B. A bicycle is leaning against a wall. C. Several boxes are stacked outside. D. A person is sitting at a desk.",
+        "translationVi": "Đáp án mô tả đúng chi tiết có thể quan sát trong hình.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "A. A person is climbing a ladder. B. A bicycle is leaning against a wall. C. Several boxes are stacked outside. D. A person is sitting at a desk."
+          }
+        ]
+      },
+      "image": {
+        "src": "/toeic/images/desk-reader.svg",
+        "alt": "Hình minh họa cho bài luyện mô tả",
+        "description": "A person is sitting at a desk."
+      },
+      "questions": [
+        {
+          "id": "people-actions-picture-q",
+          "prompt": "Choose the description that matches the illustration.",
+          "options": [
+            {
+              "id": "people-actions-picture-o1",
+              "text": "A person is climbing a ladder."
+            },
+            {
+              "id": "people-actions-picture-o2",
+              "text": "A bicycle is leaning against a wall."
+            },
+            {
+              "id": "people-actions-picture-o3",
+              "text": "Several boxes are stacked outside."
+            },
+            {
+              "id": "people-actions-picture-o0",
+              "text": "A person is sitting at a desk."
+            }
+          ],
+          "correctOptionId": "people-actions-picture-o0",
+          "skill": "visual-detail",
+          "explanationVi": "Đối chiếu người, đồ vật và vị trí nhìn thấy trong hình; không tự suy đoán hành động ngoài hình.",
+          "evidence": [
+            {
+              "sourceId": "image",
+              "quote": "A person is sitting at a desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-1",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-0",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The staff members at Westside Workshop _____ ready to help.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-1-o0",
+              "text": "are"
+            },
+            {
+              "id": "people-actions-p5-1-o1",
+              "text": "is"
+            },
+            {
+              "id": "people-actions-p5-1-o2",
+              "text": "am"
+            },
+            {
+              "id": "people-actions-p5-1-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Staff members là chủ ngữ số nhiều; dùng are.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-1-text",
+              "quote": "The staff members at Westside Workshop _____ ready to help."
+            }
+          ],
+          "grammarLessonId": "present-be"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-2",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-1",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "Please _____ your identification to Westside Workshop.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-2-o0",
+              "text": "bring"
+            },
+            {
+              "id": "people-actions-p5-2-o1",
+              "text": "brings"
+            },
+            {
+              "id": "people-actions-p5-2-o2",
+              "text": "bringing"
+            },
+            {
+              "id": "people-actions-p5-2-o3",
+              "text": "to bring"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-2-o0",
+          "skill": "verb-form",
+          "explanationVi": "Mệnh lệnh dùng động từ nguyên mẫu không to.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-2-text",
+              "quote": "Please _____ your identification to Westside Workshop."
+            }
+          ],
+          "grammarLessonId": "imperatives-lets"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-3",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-2",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "There _____ a reception desk at Westside Workshop.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-3-o0",
+              "text": "is"
+            },
+            {
+              "id": "people-actions-p5-3-o1",
+              "text": "are"
+            },
+            {
+              "id": "people-actions-p5-3-o2",
+              "text": "am"
+            },
+            {
+              "id": "people-actions-p5-3-o3",
+              "text": "be"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-3-o0",
+          "skill": "verb-form",
+          "explanationVi": "A reception desk là danh từ số ít nên dùng there is.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-3-text",
+              "quote": "There _____ a reception desk at Westside Workshop."
+            }
+          ],
+          "grammarLessonId": "there-is-are"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-4",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-3",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "The manager at Westside Workshop _____ the schedule every morning.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-4-o0",
+              "text": "checks"
+            },
+            {
+              "id": "people-actions-p5-4-o1",
+              "text": "check"
+            },
+            {
+              "id": "people-actions-p5-4-o2",
+              "text": "checking"
+            },
+            {
+              "id": "people-actions-p5-4-o3",
+              "text": "to check"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-4-o0",
+          "skill": "verb-form",
+          "explanationVi": "Hiện tại đơn, chủ ngữ the manager số ít nên thêm s.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-4-text",
+              "quote": "The manager at Westside Workshop _____ the schedule every morning."
+            }
+          ],
+          "grammarLessonId": "present-simple-verbs"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-5",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-4",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "Visitors must show _____ passes at Westside Workshop.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-5-o0",
+              "text": "their"
+            },
+            {
+              "id": "people-actions-p5-5-o1",
+              "text": "theirs"
+            },
+            {
+              "id": "people-actions-p5-5-o2",
+              "text": "them"
+            },
+            {
+              "id": "people-actions-p5-5-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Trước danh từ passes cần tính từ sở hữu their.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-5-text",
+              "quote": "Visitors must show _____ passes at Westside Workshop."
+            }
+          ],
+          "grammarLessonId": "possessive-adjectives"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-6",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-5",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The team at Westside Workshop needs two _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-6-o0",
+              "text": "assistants"
+            },
+            {
+              "id": "people-actions-p5-6-o1",
+              "text": "assistant"
+            },
+            {
+              "id": "people-actions-p5-6-o2",
+              "text": "an assistant"
+            },
+            {
+              "id": "people-actions-p5-6-o3",
+              "text": "assisting"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau two cần danh từ số nhiều assistants.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-6-text",
+              "quote": "The team at Westside Workshop needs two _____."
+            }
+          ],
+          "grammarLessonId": "noun-plurals"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-7",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-6",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "Please arrive at Westside Workshop _____ nine o'clock.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-7-o0",
+              "text": "at"
+            },
+            {
+              "id": "people-actions-p5-7-o1",
+              "text": "on"
+            },
+            {
+              "id": "people-actions-p5-7-o2",
+              "text": "in"
+            },
+            {
+              "id": "people-actions-p5-7-o3",
+              "text": "by the"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-7-o0",
+          "skill": "prepositions",
+          "explanationVi": "Trước giờ cụ thể dùng at.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-7-text",
+              "quote": "Please arrive at Westside Workshop _____ nine o'clock."
+            }
+          ],
+          "grammarLessonId": "time-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-8",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-7",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "The keys for Westside Workshop are _____ the drawer, inside a small box.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-8-o0",
+              "text": "in"
+            },
+            {
+              "id": "people-actions-p5-8-o1",
+              "text": "on"
+            },
+            {
+              "id": "people-actions-p5-8-o2",
+              "text": "above"
+            },
+            {
+              "id": "people-actions-p5-8-o3",
+              "text": "towards"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-8-o0",
+          "skill": "prepositions",
+          "explanationVi": "Inside xác định vị trí bên trong ngăn kéo.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-8-text",
+              "quote": "The keys for Westside Workshop are _____ the drawer, inside a small box."
+            }
+          ],
+          "grammarLessonId": "place-prepositions"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-9",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-8",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "Does Westside Workshop _____ a visitor car park?",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-9-o0",
+              "text": "have"
+            },
+            {
+              "id": "people-actions-p5-9-o1",
+              "text": "has"
+            },
+            {
+              "id": "people-actions-p5-9-o2",
+              "text": "having"
+            },
+            {
+              "id": "people-actions-p5-9-o3",
+              "text": "had"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-9-o0",
+          "skill": "verb-form",
+          "explanationVi": "Sau does dùng nguyên mẫu have.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-9-text",
+              "quote": "Does Westside Workshop _____ a visitor car park?"
+            }
+          ],
+          "grammarLessonId": "have-has"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-10",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-9",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The guide at Westside Workshop will help _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-10-o0",
+              "text": "you"
+            },
+            {
+              "id": "people-actions-p5-10-o1",
+              "text": "your"
+            },
+            {
+              "id": "people-actions-p5-10-o2",
+              "text": "yours"
+            },
+            {
+              "id": "people-actions-p5-10-o3",
+              "text": "they"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-10-o0",
+          "skill": "word-class",
+          "explanationVi": "Help cần tân ngữ you trong mẫu này.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-10-text",
+              "quote": "The guide at Westside Workshop will help _____."
+            }
+          ],
+          "grammarLessonId": "subject-object-pronouns"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-11",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-10",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The doors at Westside Workshop _____ locked at eight last night.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-11-o0",
+              "text": "were"
+            },
+            {
+              "id": "people-actions-p5-11-o1",
+              "text": "was"
+            },
+            {
+              "id": "people-actions-p5-11-o2",
+              "text": "are being"
+            },
+            {
+              "id": "people-actions-p5-11-o3",
+              "text": "is"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-11-o0",
+          "skill": "verb-form",
+          "explanationVi": "Doors số nhiều và mốc tối qua yêu cầu were.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-11-text",
+              "quote": "The doors at Westside Workshop _____ locked at eight last night."
+            }
+          ],
+          "grammarLessonId": "past-simple"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p5-12",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-foundation-11",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 50,
+      "documents": [
+        {
+          "id": "people-actions-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "Please keep the entrance to Westside Workshop _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "people-actions-p5-12-o0",
+              "text": "clear"
+            },
+            {
+              "id": "people-actions-p5-12-o1",
+              "text": "clearly"
+            },
+            {
+              "id": "people-actions-p5-12-o2",
+              "text": "clearness"
+            },
+            {
+              "id": "people-actions-p5-12-o3",
+              "text": "clearingly"
+            }
+          ],
+          "correctOptionId": "people-actions-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Keep + tân ngữ + tính từ: giữ lối vào thông thoáng.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p5-12-text",
+              "quote": "Please keep the entrance to Westside Workshop _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "people-actions-p6",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-class-booking",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "people-actions-p6-text",
+          "title": "Class booking",
+          "body": "Our evening class [[1]] at six. There are twelve [[2]] available. Please book [[3]] Friday so we can prepare enough materials. [[4]] Bring this email with you to the first lesson.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "people-actions-p6-q1-o0",
+              "text": "starts"
+            },
+            {
+              "id": "people-actions-p6-q1-o1",
+              "text": "start"
+            },
+            {
+              "id": "people-actions-p6-q1-o2",
+              "text": "starting"
+            },
+            {
+              "id": "people-actions-p6-q1-o3",
+              "text": "to start"
+            }
+          ],
+          "correctOptionId": "people-actions-p6-q1-o0",
+          "skill": "verb-form",
+          "explanationVi": "Class số ít dùng starts.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p6-text",
+              "quote": "class [[1]] at six"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "people-actions-p6-q2-o0",
+              "text": "places"
+            },
+            {
+              "id": "people-actions-p6-q2-o1",
+              "text": "place"
+            },
+            {
+              "id": "people-actions-p6-q2-o2",
+              "text": "a place"
+            },
+            {
+              "id": "people-actions-p6-q2-o3",
+              "text": "placing"
+            }
+          ],
+          "correctOptionId": "people-actions-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau twelve dùng danh từ số nhiều places.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p6-text",
+              "quote": "twelve [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "people-actions-p6-q3-o0",
+              "text": "by"
+            },
+            {
+              "id": "people-actions-p6-q3-o1",
+              "text": "during"
+            },
+            {
+              "id": "people-actions-p6-q3-o2",
+              "text": "since"
+            },
+            {
+              "id": "people-actions-p6-q3-o3",
+              "text": "between"
+            }
+          ],
+          "correctOptionId": "people-actions-p6-q3-o0",
+          "skill": "prepositions",
+          "explanationVi": "By đặt hạn cuối trước hoặc vào thứ Sáu.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p6-text",
+              "quote": "Please book [[3]] Friday"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "people-actions-p6-q4-o0",
+              "text": "We will send a confirmation email after you book."
+            },
+            {
+              "id": "people-actions-p6-q4-o1",
+              "text": "We never send emails to students."
+            },
+            {
+              "id": "people-actions-p6-q4-o2",
+              "text": "No booking is necessary for this class."
+            },
+            {
+              "id": "people-actions-p6-q4-o3",
+              "text": "All lessons ended last year."
+            }
+          ],
+          "correctOptionId": "people-actions-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Câu này giới thiệu email được nhắc lại bằng this email ở câu sau.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-p6-text",
+              "quote": "Bring this email with you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-reading",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-reading",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "people-actions-reading-text",
+          "title": "Equipment room",
+          "body": "Equipment room\nThere are six laptops in the equipment room. Two are on the charging shelf and four are in the cupboard. Staff may borrow a laptop for one day. Write your name on the sheet beside the door and return the device before leaving work.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-reading-q1",
+          "prompt": "How many laptops are in the room?",
+          "options": [
+            {
+              "id": "people-actions-reading-q1-o0",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-reading-q1-o1",
+              "text": "In the cupboard"
+            },
+            {
+              "id": "people-actions-reading-q1-o2",
+              "text": "Before leaving work"
+            },
+            {
+              "id": "people-actions-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tổng số là sáu; hai và bốn chỉ các vị trí khác nhau.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-reading-text",
+              "quote": "six laptops"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-reading-q2",
+          "prompt": "Where are four of the laptops?",
+          "options": [
+            {
+              "id": "people-actions-reading-q2-o0",
+              "text": "In the cupboard"
+            },
+            {
+              "id": "people-actions-reading-q2-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-reading-q2-o2",
+              "text": "Before leaving work"
+            },
+            {
+              "id": "people-actions-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Văn bản phân biệt ngăn tủ với giá sạc.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-reading-text",
+              "quote": "four are in the cupboard"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-reading-q3",
+          "prompt": "When should a borrowed laptop be returned?",
+          "options": [
+            {
+              "id": "people-actions-reading-q3-o0",
+              "text": "Before leaving work"
+            },
+            {
+              "id": "people-actions-reading-q3-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-reading-q3-o2",
+              "text": "In the cupboard"
+            },
+            {
+              "id": "people-actions-reading-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-reading-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Thiết bị cần được trả trong ngày.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-reading-text",
+              "quote": "before leaving work"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-multi",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 360,
+      "documents": [
+        {
+          "id": "people-actions-multi-a",
+          "title": "Equipment room",
+          "body": "Equipment room\nThere are six laptops in the equipment room. Two are on the charging shelf and four are in the cupboard. Staff may borrow a laptop for one day. Write your name on the sheet beside the door and return the device before leaving work.",
+          "kind": "email"
+        },
+        {
+          "id": "people-actions-multi-b",
+          "title": "Follow-up request",
+          "body": "Reply about the notice above. Reference: REF-002. Please send written confirmation to coordination2@example.com by 4 p.m. tomorrow. Do not use our old email address. Thank you.",
+          "kind": "message"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-multi-q1",
+          "prompt": "How many laptops are in the room?",
+          "options": [
+            {
+              "id": "people-actions-multi-q1-o0",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-multi-q1-o1",
+              "text": "coordination2@example.com"
+            },
+            {
+              "id": "people-actions-multi-q1-o2",
+              "text": "REF-002"
+            },
+            {
+              "id": "people-actions-multi-q1-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "people-actions-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Tổng số là sáu; hai và bốn chỉ các vị trí khác nhau.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-multi-a",
+              "quote": "six laptops"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-multi-q2",
+          "prompt": "Where should confirmation be sent?",
+          "options": [
+            {
+              "id": "people-actions-multi-q2-o0",
+              "text": "coordination2@example.com"
+            },
+            {
+              "id": "people-actions-multi-q2-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-multi-q2-o2",
+              "text": "REF-002"
+            },
+            {
+              "id": "people-actions-multi-q2-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "people-actions-multi-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Địa chỉ nhận mới được ghi rõ trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-multi-b",
+              "quote": "coordination2@example.com"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-multi-q3",
+          "prompt": "What is the reference number?",
+          "options": [
+            {
+              "id": "people-actions-multi-q3-o0",
+              "text": "REF-002"
+            },
+            {
+              "id": "people-actions-multi-q3-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-multi-q3-o2",
+              "text": "coordination2@example.com"
+            },
+            {
+              "id": "people-actions-multi-q3-o3",
+              "text": "By 4 p.m. tomorrow"
+            }
+          ],
+          "correctOptionId": "people-actions-multi-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Mã tham chiếu nằm trong thư trả lời.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-multi-b",
+              "quote": "REF-002"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-multi-q4",
+          "prompt": "When is confirmation requested?",
+          "options": [
+            {
+              "id": "people-actions-multi-q4-o0",
+              "text": "By 4 p.m. tomorrow"
+            },
+            {
+              "id": "people-actions-multi-q4-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-multi-q4-o2",
+              "text": "coordination2@example.com"
+            },
+            {
+              "id": "people-actions-multi-q4-o3",
+              "text": "REF-002"
+            }
+          ],
+          "correctOptionId": "people-actions-multi-q4-o0",
+          "skill": "detail",
+          "explanationVi": "Thư trả lời yêu cầu xác nhận trước 4 giờ chiều ngày mai.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-multi-b",
+              "quote": "by 4 p.m. tomorrow"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-multi-q5",
+          "prompt": "What should not be used?",
+          "options": [
+            {
+              "id": "people-actions-multi-q5-o0",
+              "text": "The old email address"
+            },
+            {
+              "id": "people-actions-multi-q5-o1",
+              "text": "Six"
+            },
+            {
+              "id": "people-actions-multi-q5-o2",
+              "text": "coordination2@example.com"
+            },
+            {
+              "id": "people-actions-multi-q5-o3",
+              "text": "REF-002"
+            }
+          ],
+          "correctOptionId": "people-actions-multi-q5-o0",
+          "skill": "detail",
+          "explanationVi": "Không sử dụng địa chỉ email cũ.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-multi-b",
+              "quote": "Do not use our old email address"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-dialogue",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/people-actions-dialogue.mp3",
+        "transcript": "Speaker 1: What is the man near the window doing?\nSpeaker 2: He is checking the printer. It stopped working this morning.\nSpeaker 1: Should I bring more paper?\nSpeaker 2: No, there is enough paper. Please call the repair team.",
+        "translationVi": "Người đàn ông đang kiểm tra máy in. Sự cố bắt đầu sáng nay. Không cần thêm giấy; cần gọi đội sửa chữa.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What is the man near the window doing?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "He is checking the printer. It stopped working this morning."
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Should I bring more paper?"
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "No, there is enough paper. Please call the repair team."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "people-actions-dialogue-q1",
+          "prompt": "What is the man checking?",
+          "options": [
+            {
+              "id": "people-actions-dialogue-q1-o0",
+              "text": "A printer"
+            },
+            {
+              "id": "people-actions-dialogue-q1-o1",
+              "text": "This morning"
+            },
+            {
+              "id": "people-actions-dialogue-q1-o2",
+              "text": "Call the repair team"
+            },
+            {
+              "id": "people-actions-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Người đàn ông đang kiểm tra máy in.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "checking the printer"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-dialogue-q2",
+          "prompt": "When did the problem begin?",
+          "options": [
+            {
+              "id": "people-actions-dialogue-q2-o0",
+              "text": "This morning"
+            },
+            {
+              "id": "people-actions-dialogue-q2-o1",
+              "text": "A printer"
+            },
+            {
+              "id": "people-actions-dialogue-q2-o2",
+              "text": "Call the repair team"
+            },
+            {
+              "id": "people-actions-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Sự cố bắt đầu sáng nay.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "this morning"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-dialogue-q3",
+          "prompt": "What is the listener asked to do?",
+          "options": [
+            {
+              "id": "people-actions-dialogue-q3-o0",
+              "text": "Call the repair team"
+            },
+            {
+              "id": "people-actions-dialogue-q3-o1",
+              "text": "A printer"
+            },
+            {
+              "id": "people-actions-dialogue-q3-o2",
+              "text": "This morning"
+            },
+            {
+              "id": "people-actions-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Không cần thêm giấy; cần gọi đội sửa chữa.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "call the repair team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-response1",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/people-actions-response1.mp3",
+        "transcript": "What is the man checking? A. The office is closed on public holidays. B. Yes, I have already sent it. C. A printer.",
+        "translationVi": "Người đàn ông đang kiểm tra máy in.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "What is the man checking? A. The office is closed on public holidays. B. Yes, I have already sent it. C. A printer."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "people-actions-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "people-actions-response1-o1",
+              "text": "The office is closed on public holidays."
+            },
+            {
+              "id": "people-actions-response1-o2",
+              "text": "Yes, I have already sent it."
+            },
+            {
+              "id": "people-actions-response1-o0",
+              "text": "A printer."
+            }
+          ],
+          "correctOptionId": "people-actions-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Người đàn ông đang kiểm tra máy in.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "A printer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-response2",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-dialogue",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "lesson",
+      "title": "Người, đồ vật và hành động · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/people-actions-response2.mp3",
+        "transcript": "When did the problem begin? A. I have not ordered lunch yet. B. This morning. C. Please leave your coat by the door.",
+        "translationVi": "Sự cố bắt đầu sáng nay.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "When did the problem begin? A. I have not ordered lunch yet. B. This morning. C. Please leave your coat by the door."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "people-actions-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "people-actions-response2-o2",
+              "text": "I have not ordered lunch yet."
+            },
+            {
+              "id": "people-actions-response2-o0",
+              "text": "This morning."
+            },
+            {
+              "id": "people-actions-response2-o1",
+              "text": "Please leave your coat by the door."
+            }
+          ],
+          "correctOptionId": "people-actions-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Sự cố bắt đầu sáng nay.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "This morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-talk",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Người, đồ vật và hành động · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/people-actions-talk.mp3",
+        "transcript": "Attention visitors at Westside Workshop. Two machines are being tested. Wait behind the yellow line. Please wear the safety glasses provided. You should do this before entering the work area. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: Wait behind the yellow line. Yêu cầu: wear the safety glasses provided. Thời điểm: before entering the work area.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Attention visitors at Westside Workshop. Two machines are being tested. Wait behind the yellow line. Please wear the safety glasses provided. You should do this before entering the work area. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "people-actions-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "people-actions-talk-q1-o0",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-talk-q1-o1",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-talk-q1-o2",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "visitors"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "people-actions-talk-q2-o0",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-talk-q2-o1",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-talk-q2-o2",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Wait behind the yellow line"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "people-actions-talk-q3-o0",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-talk-q3-o1",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-talk-q3-o2",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “wear the safety glasses provided”; mốc thực hiện: before entering the work area.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "wear the safety glasses provided"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-actions-checkpoint-reading",
+      "unitId": "people-actions",
+      "stageId": "foundation",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "people-actions-talk",
+      "patternFamilies": [],
+      "difficulty": 1,
+      "role": "checkpoint",
+      "title": "Người, đồ vật và hành động · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "people-actions-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention visitors at Westside Workshop. Two machines are being tested. Wait behind the yellow line. Please wear the safety glasses provided. You should do this before entering the work area. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "people-actions-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "people-actions-checkpoint-q1-o0",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-checkpoint-q1-o1",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-checkpoint-q1-o2",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-checkpoint-text",
+              "quote": "visitors"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "people-actions-checkpoint-q2-o0",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-checkpoint-q2-o1",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-checkpoint-q2-o2",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-checkpoint-text",
+              "quote": "Wait behind the yellow line"
+            }
+          ]
+        },
+        {
+          "id": "people-actions-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "people-actions-checkpoint-q3-o0",
+              "text": "wear the safety glasses provided"
+            },
+            {
+              "id": "people-actions-checkpoint-q3-o1",
+              "text": "visitors"
+            },
+            {
+              "id": "people-actions-checkpoint-q3-o2",
+              "text": "Wait behind the yellow line"
+            },
+            {
+              "id": "people-actions-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "people-actions-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “wear the safety glasses provided”; mốc thực hiện: before entering the work area.",
+          "evidence": [
+            {
+              "sourceId": "people-actions-checkpoint-text",
+              "quote": "wear the safety glasses provided"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

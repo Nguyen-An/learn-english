@@ -4,11 +4,12 @@
     "lessonId": "word-order",
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
-    "variantGroupId": "context-76c7fee7490b4561",
+    "variantGroupId": "context-e0655e0f99bdcb71",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “She reads”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “She reads”.",
     "type": "multiple-choice",
-    "prompt": "_____ the newspaper every morning.",
+    "prompt": "_____ the newspaper every morning, as part of her current routine.",
     "options": [
       {
         "id": "word-order-r1-q1-o0",
@@ -20,78 +21,51 @@
       },
       {
         "id": "word-order-r1-q1-o2",
-        "text": "She read"
+        "text": "She reading"
       }
     ],
     "correctOptionId": "word-order-r1-q1-o0",
-    "completedSentence": "She reads the newspaper every morning."
+    "completedSentence": "She reads the newspaper every morning, as part of her current routine."
   },
   {
     "id": "word-order-r1-q1-choice",
     "lessonId": "word-order",
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
-    "variantGroupId": "context-76c7fee7490b4561",
+    "variantGroupId": "context-e0655e0f99bdcb71",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “She reads”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “She reads”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy đọc báo mỗi sáng.",
     "options": [
       {
         "id": "word-order-r1-q1-s0",
-        "text": "She reads the newspaper every morning."
+        "text": "She reads the newspaper every morning, as part of her current routine."
       },
       {
         "id": "word-order-r1-q1-s1",
-        "text": "Reads she the newspaper every morning."
+        "text": "Reads she the newspaper every morning, as part of her current routine."
       },
       {
         "id": "word-order-r1-q1-s2",
-        "text": "She read the newspaper every morning."
+        "text": "She reading the newspaper every morning, as part of her current routine."
       }
     ],
     "correctOptionId": "word-order-r1-q1-s0",
-    "completedSentence": "She reads the newspaper every morning."
-  },
-  {
-    "id": "word-order-r1-q1-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r1",
-    "ruleId": "word-order-r1",
-    "variantGroupId": "context-76c7fee7490b4561",
-    "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “She reads”. Không dùng trật tự câu hỏi trong câu khẳng định.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy đọc báo mỗi sáng.",
-    "tokens": [
-      {
-        "id": "word-order-r1-q1-t0",
-        "text": "She reads"
-      },
-      {
-        "id": "word-order-r1-q1-t1",
-        "text": "the newspaper every morning"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r1-q1-t0",
-        "word-order-r1-q1-t1"
-      ]
-    ],
-    "punctuation": "."
+    "completedSentence": "She reads the newspaper every morning, as part of her current routine."
   },
   {
     "id": "word-order-r1-q1-error",
     "lessonId": "word-order",
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
-    "variantGroupId": "context-76c7fee7490b4561",
+    "variantGroupId": "context-e0655e0f99bdcb71",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “She reads”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “She reads”.",
     "type": "error-correction",
-    "prompt": "Tìm và sửa một phần sai: Reads she the newspaper every morning.",
+    "prompt": "Tìm và sửa một phần sai: Reads she the newspaper every morning, as part of her current routine.",
     "segments": [
       {
         "id": "word-order-r1-q1-error",
@@ -99,7 +73,7 @@
       },
       {
         "id": "word-order-r1-q1-after",
-        "text": " the newspaper every morning."
+        "text": " the newspaper every morning, as part of her current routine."
       }
     ],
     "errorSegmentId": "word-order-r1-q1-error",
@@ -114,11 +88,11 @@
       },
       {
         "id": "word-order-r1-q1-o2",
-        "text": "She read"
+        "text": "She reading"
       }
     ],
     "correctOptionId": "word-order-r1-q1-o0",
-    "completedSentence": "She reads the newspaper every morning."
+    "completedSentence": "She reads the newspaper every morning, as part of her current routine."
   },
   {
     "id": "word-order-r1-q2-mc",
@@ -126,8 +100,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-232a71af43401f09",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “They play”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “They play”.",
     "type": "multiple-choice",
     "prompt": "_____ football after school.",
     "options": [
@@ -153,8 +128,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-232a71af43401f09",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “They play”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “They play”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ chơi bóng sau giờ học.",
     "options": [
@@ -180,25 +156,42 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-232a71af43401f09",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “They play”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “They play”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ chơi bóng sau giờ học.",
     "tokens": [
       {
         "id": "word-order-r1-q2-t0",
-        "text": "They play"
+        "text": "They"
       },
       {
         "id": "word-order-r1-q2-t1",
-        "text": "football after school"
+        "text": "play"
+      },
+      {
+        "id": "word-order-r1-q2-t2",
+        "text": "football"
+      },
+      {
+        "id": "word-order-r1-q2-t3",
+        "text": "after school"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q2-t0",
-        "word-order-r1-q2-t1"
+        "word-order-r1-q2-t1",
+        "word-order-r1-q2-t2",
+        "word-order-r1-q2-t3"
+      ],
+      [
+        "word-order-r1-q2-t3",
+        "word-order-r1-q2-t0",
+        "word-order-r1-q2-t1",
+        "word-order-r1-q2-t2"
       ]
     ],
     "punctuation": "."
@@ -209,8 +202,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-232a71af43401f09",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “They play”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “They play”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Play they football after school.",
     "segments": [
@@ -247,8 +241,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-5fd814b94a3e334b",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He drinks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He drinks”.",
     "type": "multiple-choice",
     "prompt": "_____ tea at breakfast.",
     "options": [
@@ -274,8 +269,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-5fd814b94a3e334b",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He drinks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He drinks”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy uống trà lúc ăn sáng.",
     "options": [
@@ -301,25 +297,42 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-5fd814b94a3e334b",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He drinks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He drinks”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy uống trà lúc ăn sáng.",
     "tokens": [
       {
         "id": "word-order-r1-q3-t0",
-        "text": "He drinks"
+        "text": "He"
       },
       {
         "id": "word-order-r1-q3-t1",
-        "text": "tea at breakfast"
+        "text": "drinks"
+      },
+      {
+        "id": "word-order-r1-q3-t2",
+        "text": "tea"
+      },
+      {
+        "id": "word-order-r1-q3-t3",
+        "text": "at breakfast"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q3-t0",
-        "word-order-r1-q3-t1"
+        "word-order-r1-q3-t1",
+        "word-order-r1-q3-t2",
+        "word-order-r1-q3-t3"
+      ],
+      [
+        "word-order-r1-q3-t3",
+        "word-order-r1-q3-t0",
+        "word-order-r1-q3-t1",
+        "word-order-r1-q3-t2"
       ]
     ],
     "punctuation": "."
@@ -330,8 +343,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-5fd814b94a3e334b",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He drinks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He drinks”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Drinks he tea at breakfast.",
     "segments": [
@@ -368,8 +382,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-42ff0102d3311f63",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We watch”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We watch”.",
     "type": "multiple-choice",
     "prompt": "_____ films on Fridays.",
     "options": [
@@ -395,8 +410,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-42ff0102d3311f63",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We watch”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We watch”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi xem phim vào thứ Sáu.",
     "options": [
@@ -422,25 +438,42 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-42ff0102d3311f63",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We watch”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We watch”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi xem phim vào thứ Sáu.",
     "tokens": [
       {
         "id": "word-order-r1-q4-t0",
-        "text": "We watch"
+        "text": "We"
       },
       {
         "id": "word-order-r1-q4-t1",
-        "text": "films on Fridays"
+        "text": "watch"
+      },
+      {
+        "id": "word-order-r1-q4-t2",
+        "text": "films"
+      },
+      {
+        "id": "word-order-r1-q4-t3",
+        "text": "on Fridays"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q4-t0",
-        "word-order-r1-q4-t1"
+        "word-order-r1-q4-t1",
+        "word-order-r1-q4-t2",
+        "word-order-r1-q4-t3"
+      ],
+      [
+        "word-order-r1-q4-t3",
+        "word-order-r1-q4-t0",
+        "word-order-r1-q4-t1",
+        "word-order-r1-q4-t2"
       ]
     ],
     "punctuation": "."
@@ -451,8 +484,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-42ff0102d3311f63",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We watch”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We watch”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Watch we films on Fridays.",
     "segments": [
@@ -489,8 +523,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-314cdbfb66932a8f",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “I study”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “I study”.",
     "type": "multiple-choice",
     "prompt": "_____ English at home.",
     "options": [
@@ -516,8 +551,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-314cdbfb66932a8f",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “I study”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “I study”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tôi học tiếng Anh ở nhà.",
     "options": [
@@ -543,25 +579,42 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-314cdbfb66932a8f",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “I study”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “I study”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Tôi học tiếng Anh ở nhà.",
     "tokens": [
       {
         "id": "word-order-r1-q5-t0",
-        "text": "I study"
+        "text": "I"
       },
       {
         "id": "word-order-r1-q5-t1",
-        "text": "English at home"
+        "text": "study"
+      },
+      {
+        "id": "word-order-r1-q5-t2",
+        "text": "English"
+      },
+      {
+        "id": "word-order-r1-q5-t3",
+        "text": "at home"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q5-t0",
-        "word-order-r1-q5-t1"
+        "word-order-r1-q5-t1",
+        "word-order-r1-q5-t2",
+        "word-order-r1-q5-t3"
+      ],
+      [
+        "word-order-r1-q5-t3",
+        "word-order-r1-q5-t0",
+        "word-order-r1-q5-t1",
+        "word-order-r1-q5-t2"
       ]
     ],
     "punctuation": "."
@@ -572,8 +625,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-314cdbfb66932a8f",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “I study”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “I study”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Study I English at home.",
     "segments": [
@@ -610,8 +664,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-4baed7540ec209c1",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “My mother cooks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “My mother cooks”.",
     "type": "multiple-choice",
     "prompt": "_____ dinner at six.",
     "options": [
@@ -637,8 +692,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-4baed7540ec209c1",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “My mother cooks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “My mother cooks”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Mẹ tôi nấu bữa tối lúc sáu giờ.",
     "options": [
@@ -664,25 +720,48 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-4baed7540ec209c1",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “My mother cooks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “My mother cooks”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Mẹ tôi nấu bữa tối lúc sáu giờ.",
     "tokens": [
       {
         "id": "word-order-r1-q6-t0",
-        "text": "My mother cooks"
+        "text": "My"
       },
       {
         "id": "word-order-r1-q6-t1",
-        "text": "dinner at six"
+        "text": "mother"
+      },
+      {
+        "id": "word-order-r1-q6-t2",
+        "text": "cooks"
+      },
+      {
+        "id": "word-order-r1-q6-t3",
+        "text": "dinner"
+      },
+      {
+        "id": "word-order-r1-q6-t4",
+        "text": "at six"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q6-t0",
-        "word-order-r1-q6-t1"
+        "word-order-r1-q6-t1",
+        "word-order-r1-q6-t2",
+        "word-order-r1-q6-t3",
+        "word-order-r1-q6-t4"
+      ],
+      [
+        "word-order-r1-q6-t4",
+        "word-order-r1-q6-t0",
+        "word-order-r1-q6-t1",
+        "word-order-r1-q6-t2",
+        "word-order-r1-q6-t3"
       ]
     ],
     "punctuation": "."
@@ -693,8 +772,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-4baed7540ec209c1",
-    "difficulty": 3,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “My mother cooks”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “My mother cooks”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Cooks my mother dinner at six.",
     "segments": [
@@ -731,8 +811,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-51ff2d0a78da4cb2",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He teaches”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He teaches”.",
     "type": "multiple-choice",
     "prompt": "_____ history at this school.",
     "options": [
@@ -758,8 +839,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-51ff2d0a78da4cb2",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He teaches”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He teaches”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy dạy sử ở trường này.",
     "options": [
@@ -785,25 +867,42 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-51ff2d0a78da4cb2",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He teaches”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He teaches”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy dạy sử ở trường này.",
     "tokens": [
       {
         "id": "word-order-r1-q7-t0",
-        "text": "He teaches"
+        "text": "He"
       },
       {
         "id": "word-order-r1-q7-t1",
-        "text": "history at this school"
+        "text": "teaches"
+      },
+      {
+        "id": "word-order-r1-q7-t2",
+        "text": "history"
+      },
+      {
+        "id": "word-order-r1-q7-t3",
+        "text": "at this school"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r1-q7-t0",
-        "word-order-r1-q7-t1"
+        "word-order-r1-q7-t1",
+        "word-order-r1-q7-t2",
+        "word-order-r1-q7-t3"
+      ],
+      [
+        "word-order-r1-q7-t3",
+        "word-order-r1-q7-t0",
+        "word-order-r1-q7-t1",
+        "word-order-r1-q7-t2"
       ]
     ],
     "punctuation": "."
@@ -814,8 +913,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-51ff2d0a78da4cb2",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
     "difficulty": 1,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “He teaches”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “He teaches”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Teaches he history at this school.",
     "segments": [
@@ -852,8 +952,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-d8e9efb901e3e924",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We need”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We need”.",
     "type": "multiple-choice",
     "prompt": "_____ more information.",
     "options": [
@@ -879,8 +980,9 @@
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-d8e9efb901e3e924",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We need”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We need”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần thêm thông tin.",
     "options": [
@@ -901,42 +1003,14 @@
     "completedSentence": "We need more information."
   },
   {
-    "id": "word-order-r1-q8-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r1",
-    "ruleId": "word-order-r1",
-    "variantGroupId": "context-d8e9efb901e3e924",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We need”. Không dùng trật tự câu hỏi trong câu khẳng định.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Chúng tôi cần thêm thông tin.",
-    "tokens": [
-      {
-        "id": "word-order-r1-q8-t0",
-        "text": "We need"
-      },
-      {
-        "id": "word-order-r1-q8-t1",
-        "text": "more information"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r1-q8-t0",
-        "word-order-r1-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r1-q8-error",
     "lessonId": "word-order",
     "skillId": "word-order-r1",
     "ruleId": "word-order-r1",
     "variantGroupId": "context-d8e9efb901e3e924",
-    "difficulty": 2,
-    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Trong câu này dùng “We need”. Không dùng trật tự câu hỏi trong câu khẳng định.",
+    "contextVi": "Diễn đạt thói quen hiện tại bằng câu khẳng định theo trật tự thông thường.",
+    "difficulty": 1,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ. Cụm cần dùng là “We need”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Need we more information.",
     "segments": [
@@ -968,13 +1042,913 @@
     "completedSentence": "We need more information."
   },
   {
+    "id": "word-order-review-1-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-810ecfe67588ca88",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ the bookings every morning.",
+    "options": [
+      {
+        "id": "word-order-review-1-o0",
+        "text": "The receptionist checks"
+      },
+      {
+        "id": "word-order-review-1-o1",
+        "text": "Checks the receptionist"
+      },
+      {
+        "id": "word-order-review-1-o2",
+        "text": "The receptionist checking"
+      }
+    ],
+    "correctOptionId": "word-order-review-1-o0",
+    "completedSentence": "The receptionist checks the bookings every morning."
+  },
+  {
+    "id": "word-order-review-1-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-810ecfe67588ca88",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Lễ tân kiểm đặt chỗ mỗi sáng.",
+    "options": [
+      {
+        "id": "word-order-review-1-s0",
+        "text": "The receptionist checks the bookings every morning."
+      },
+      {
+        "id": "word-order-review-1-s1",
+        "text": "Checks the receptionist the bookings every morning."
+      },
+      {
+        "id": "word-order-review-1-s2",
+        "text": "The receptionist checking the bookings every morning."
+      }
+    ],
+    "correctOptionId": "word-order-review-1-s0",
+    "completedSentence": "The receptionist checks the bookings every morning."
+  },
+  {
+    "id": "word-order-review-1-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-810ecfe67588ca88",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Lễ tân kiểm đặt chỗ mỗi sáng.",
+    "tokens": [
+      {
+        "id": "word-order-review-1-t0",
+        "text": "The receptionist"
+      },
+      {
+        "id": "word-order-review-1-t1",
+        "text": "checks"
+      },
+      {
+        "id": "word-order-review-1-t2",
+        "text": "the bookings"
+      },
+      {
+        "id": "word-order-review-1-t3",
+        "text": "every morning"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-1-t0",
+        "word-order-review-1-t1",
+        "word-order-review-1-t2",
+        "word-order-review-1-t3"
+      ],
+      [
+        "word-order-review-1-t3",
+        "word-order-review-1-t0",
+        "word-order-review-1-t1",
+        "word-order-review-1-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-2-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-6e782f1b139b46b8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ a larger meeting room.",
+    "options": [
+      {
+        "id": "word-order-review-2-o0",
+        "text": "Our team needs"
+      },
+      {
+        "id": "word-order-review-2-o1",
+        "text": "Needs our team"
+      },
+      {
+        "id": "word-order-review-2-o2",
+        "text": "Our team needing"
+      }
+    ],
+    "correctOptionId": "word-order-review-2-o0",
+    "completedSentence": "Our team needs a larger meeting room."
+  },
+  {
+    "id": "word-order-review-2-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-6e782f1b139b46b8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Đội chúng tôi cần phòng họp lớn hơn.",
+    "options": [
+      {
+        "id": "word-order-review-2-s0",
+        "text": "Our team needs a larger meeting room."
+      },
+      {
+        "id": "word-order-review-2-s1",
+        "text": "Needs our team a larger meeting room."
+      },
+      {
+        "id": "word-order-review-2-s2",
+        "text": "Our team needing a larger meeting room."
+      }
+    ],
+    "correctOptionId": "word-order-review-2-s0",
+    "completedSentence": "Our team needs a larger meeting room."
+  },
+  {
+    "id": "word-order-review-2-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-6e782f1b139b46b8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Đội chúng tôi cần phòng họp lớn hơn.",
+    "tokens": [
+      {
+        "id": "word-order-review-2-t0",
+        "text": "Our team"
+      },
+      {
+        "id": "word-order-review-2-t1",
+        "text": "needs"
+      },
+      {
+        "id": "word-order-review-2-t2",
+        "text": "a larger"
+      },
+      {
+        "id": "word-order-review-2-t3",
+        "text": "meeting room"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-2-t0",
+        "word-order-review-2-t1",
+        "word-order-review-2-t2",
+        "word-order-review-2-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-3-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-eb63598dba5cb99c",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ parcels before lunch.",
+    "options": [
+      {
+        "id": "word-order-review-3-o0",
+        "text": "The courier delivers"
+      },
+      {
+        "id": "word-order-review-3-o1",
+        "text": "Delivers the courier"
+      },
+      {
+        "id": "word-order-review-3-o2",
+        "text": "The courier delivering"
+      }
+    ],
+    "correctOptionId": "word-order-review-3-o0",
+    "completedSentence": "The courier delivers parcels before lunch."
+  },
+  {
+    "id": "word-order-review-3-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-eb63598dba5cb99c",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Người giao hàng giao bưu kiện trước trưa.",
+    "options": [
+      {
+        "id": "word-order-review-3-s0",
+        "text": "The courier delivers parcels before lunch."
+      },
+      {
+        "id": "word-order-review-3-s1",
+        "text": "Delivers the courier parcels before lunch."
+      },
+      {
+        "id": "word-order-review-3-s2",
+        "text": "The courier delivering parcels before lunch."
+      }
+    ],
+    "correctOptionId": "word-order-review-3-s0",
+    "completedSentence": "The courier delivers parcels before lunch."
+  },
+  {
+    "id": "word-order-review-3-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-eb63598dba5cb99c",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Người giao hàng giao bưu kiện trước trưa.",
+    "tokens": [
+      {
+        "id": "word-order-review-3-t0",
+        "text": "The courier"
+      },
+      {
+        "id": "word-order-review-3-t1",
+        "text": "delivers"
+      },
+      {
+        "id": "word-order-review-3-t2",
+        "text": "parcels"
+      },
+      {
+        "id": "word-order-review-3-t3",
+        "text": "before lunch"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-3-t0",
+        "word-order-review-3-t1",
+        "word-order-review-3-t2",
+        "word-order-review-3-t3"
+      ],
+      [
+        "word-order-review-3-t3",
+        "word-order-review-3-t0",
+        "word-order-review-3-t1",
+        "word-order-review-3-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-4-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-c2b941960b01c888",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ customer feedback at meetings.",
+    "options": [
+      {
+        "id": "word-order-review-4-o0",
+        "text": "We discuss"
+      },
+      {
+        "id": "word-order-review-4-o1",
+        "text": "Discuss we"
+      },
+      {
+        "id": "word-order-review-4-o2",
+        "text": "We discusses"
+      }
+    ],
+    "correctOptionId": "word-order-review-4-o0",
+    "completedSentence": "We discuss customer feedback at meetings."
+  },
+  {
+    "id": "word-order-review-4-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-c2b941960b01c888",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi thảo luận phản hồi khách hàng trong cuộc họp.",
+    "options": [
+      {
+        "id": "word-order-review-4-s0",
+        "text": "We discuss customer feedback at meetings."
+      },
+      {
+        "id": "word-order-review-4-s1",
+        "text": "Discuss we customer feedback at meetings."
+      },
+      {
+        "id": "word-order-review-4-s2",
+        "text": "We discusses customer feedback at meetings."
+      }
+    ],
+    "correctOptionId": "word-order-review-4-s0",
+    "completedSentence": "We discuss customer feedback at meetings."
+  },
+  {
+    "id": "word-order-review-4-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-c2b941960b01c888",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Chúng tôi thảo luận phản hồi khách hàng trong cuộc họp.",
+    "tokens": [
+      {
+        "id": "word-order-review-4-t0",
+        "text": "We"
+      },
+      {
+        "id": "word-order-review-4-t1",
+        "text": "discuss"
+      },
+      {
+        "id": "word-order-review-4-t2",
+        "text": "customer feedback"
+      },
+      {
+        "id": "word-order-review-4-t3",
+        "text": "at meetings"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-4-t0",
+        "word-order-review-4-t1",
+        "word-order-review-4-t2",
+        "word-order-review-4-t3"
+      ],
+      [
+        "word-order-review-4-t3",
+        "word-order-review-4-t0",
+        "word-order-review-4-t1",
+        "word-order-review-4-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-5-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-a5dddfc4b15eedf2",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ the forms after checking them.",
+    "options": [
+      {
+        "id": "word-order-review-5-o0",
+        "text": "The manager signs"
+      },
+      {
+        "id": "word-order-review-5-o1",
+        "text": "Signs the manager"
+      },
+      {
+        "id": "word-order-review-5-o2",
+        "text": "The manager signing"
+      }
+    ],
+    "correctOptionId": "word-order-review-5-o0",
+    "completedSentence": "The manager signs the forms after checking them."
+  },
+  {
+    "id": "word-order-review-5-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-a5dddfc4b15eedf2",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Quản lý ký mẫu sau khi kiểm tra.",
+    "options": [
+      {
+        "id": "word-order-review-5-s0",
+        "text": "The manager signs the forms after checking them."
+      },
+      {
+        "id": "word-order-review-5-s1",
+        "text": "Signs the manager the forms after checking them."
+      },
+      {
+        "id": "word-order-review-5-s2",
+        "text": "The manager signing the forms after checking them."
+      }
+    ],
+    "correctOptionId": "word-order-review-5-s0",
+    "completedSentence": "The manager signs the forms after checking them."
+  },
+  {
+    "id": "word-order-review-5-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-a5dddfc4b15eedf2",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Quản lý ký mẫu sau khi kiểm tra.",
+    "tokens": [
+      {
+        "id": "word-order-review-5-t0",
+        "text": "The manager"
+      },
+      {
+        "id": "word-order-review-5-t1",
+        "text": "signs"
+      },
+      {
+        "id": "word-order-review-5-t2",
+        "text": "the forms"
+      },
+      {
+        "id": "word-order-review-5-t3",
+        "text": "after checking them"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-5-t0",
+        "word-order-review-5-t1",
+        "word-order-review-5-t2",
+        "word-order-review-5-t3"
+      ],
+      [
+        "word-order-review-5-t3",
+        "word-order-review-5-t0",
+        "word-order-review-5-t1",
+        "word-order-review-5-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-6-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-4a1c294623841a49",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ supplies to the hall.",
+    "options": [
+      {
+        "id": "word-order-review-6-o0",
+        "text": "The volunteers carry"
+      },
+      {
+        "id": "word-order-review-6-o1",
+        "text": "Carry the volunteers"
+      },
+      {
+        "id": "word-order-review-6-o2",
+        "text": "The volunteers carries"
+      }
+    ],
+    "correctOptionId": "word-order-review-6-o0",
+    "completedSentence": "The volunteers carry supplies to the hall."
+  },
+  {
+    "id": "word-order-review-6-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-4a1c294623841a49",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Tình nguyện viên mang đồ đến hội trường.",
+    "options": [
+      {
+        "id": "word-order-review-6-s0",
+        "text": "The volunteers carry supplies to the hall."
+      },
+      {
+        "id": "word-order-review-6-s1",
+        "text": "Carry the volunteers supplies to the hall."
+      },
+      {
+        "id": "word-order-review-6-s2",
+        "text": "The volunteers carries supplies to the hall."
+      }
+    ],
+    "correctOptionId": "word-order-review-6-s0",
+    "completedSentence": "The volunteers carry supplies to the hall."
+  },
+  {
+    "id": "word-order-review-6-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-4a1c294623841a49",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Tình nguyện viên mang đồ đến hội trường.",
+    "tokens": [
+      {
+        "id": "word-order-review-6-t0",
+        "text": "The volunteers"
+      },
+      {
+        "id": "word-order-review-6-t1",
+        "text": "carry"
+      },
+      {
+        "id": "word-order-review-6-t2",
+        "text": "supplies"
+      },
+      {
+        "id": "word-order-review-6-t3",
+        "text": "to the hall"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-6-t0",
+        "word-order-review-6-t1",
+        "word-order-review-6-t2",
+        "word-order-review-6-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-7-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-8f55631cf7d75d60",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ a reminder before each appointment.",
+    "options": [
+      {
+        "id": "word-order-review-7-o0",
+        "text": "She sends"
+      },
+      {
+        "id": "word-order-review-7-o1",
+        "text": "Sends she"
+      },
+      {
+        "id": "word-order-review-7-o2",
+        "text": "She sending"
+      }
+    ],
+    "correctOptionId": "word-order-review-7-o0",
+    "completedSentence": "She sends a reminder before each appointment."
+  },
+  {
+    "id": "word-order-review-7-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-8f55631cf7d75d60",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cô ấy gửi nhắc nhở trước mỗi cuộc hẹn.",
+    "options": [
+      {
+        "id": "word-order-review-7-s0",
+        "text": "She sends a reminder before each appointment."
+      },
+      {
+        "id": "word-order-review-7-s1",
+        "text": "Sends she a reminder before each appointment."
+      },
+      {
+        "id": "word-order-review-7-s2",
+        "text": "She sending a reminder before each appointment."
+      }
+    ],
+    "correctOptionId": "word-order-review-7-s0",
+    "completedSentence": "She sends a reminder before each appointment."
+  },
+  {
+    "id": "word-order-review-7-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-8f55631cf7d75d60",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Cô ấy gửi nhắc nhở trước mỗi cuộc hẹn.",
+    "tokens": [
+      {
+        "id": "word-order-review-7-t0",
+        "text": "She"
+      },
+      {
+        "id": "word-order-review-7-t1",
+        "text": "sends"
+      },
+      {
+        "id": "word-order-review-7-t2",
+        "text": "a reminder"
+      },
+      {
+        "id": "word-order-review-7-t3",
+        "text": "before each appointment"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-7-t0",
+        "word-order-review-7-t1",
+        "word-order-review-7-t2",
+        "word-order-review-7-t3"
+      ],
+      [
+        "word-order-review-7-t3",
+        "word-order-review-7-t0",
+        "word-order-review-7-t1",
+        "word-order-review-7-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-8-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-d9d453e78fce48e3",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ the equipment before opening.",
+    "options": [
+      {
+        "id": "word-order-review-8-o0",
+        "text": "They prepare"
+      },
+      {
+        "id": "word-order-review-8-o1",
+        "text": "Prepare they"
+      },
+      {
+        "id": "word-order-review-8-o2",
+        "text": "They prepares"
+      }
+    ],
+    "correctOptionId": "word-order-review-8-o0",
+    "completedSentence": "They prepare the equipment before opening."
+  },
+  {
+    "id": "word-order-review-8-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-d9d453e78fce48e3",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Họ chuẩn bị thiết bị trước giờ mở.",
+    "options": [
+      {
+        "id": "word-order-review-8-s0",
+        "text": "They prepare the equipment before opening."
+      },
+      {
+        "id": "word-order-review-8-s1",
+        "text": "Prepare they the equipment before opening."
+      },
+      {
+        "id": "word-order-review-8-s2",
+        "text": "They prepares the equipment before opening."
+      }
+    ],
+    "correctOptionId": "word-order-review-8-s0",
+    "completedSentence": "They prepare the equipment before opening."
+  },
+  {
+    "id": "word-order-review-8-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-d9d453e78fce48e3",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Họ chuẩn bị thiết bị trước giờ mở.",
+    "tokens": [
+      {
+        "id": "word-order-review-8-t0",
+        "text": "They"
+      },
+      {
+        "id": "word-order-review-8-t1",
+        "text": "prepare"
+      },
+      {
+        "id": "word-order-review-8-t2",
+        "text": "the equipment"
+      },
+      {
+        "id": "word-order-review-8-t3",
+        "text": "before opening"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-8-t0",
+        "word-order-review-8-t1",
+        "word-order-review-8-t2",
+        "word-order-review-8-t3"
+      ],
+      [
+        "word-order-review-8-t3",
+        "word-order-review-8-t0",
+        "word-order-review-8-t1",
+        "word-order-review-8-t2"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-9-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-be82f5b465fc2ce8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "multiple-choice",
+    "prompt": "_____ faulty printers.",
+    "options": [
+      {
+        "id": "word-order-review-9-o0",
+        "text": "The technician repairs"
+      },
+      {
+        "id": "word-order-review-9-o1",
+        "text": "Repairs the technician"
+      },
+      {
+        "id": "word-order-review-9-o2",
+        "text": "The technician repairing"
+      }
+    ],
+    "correctOptionId": "word-order-review-9-o0",
+    "completedSentence": "The technician repairs faulty printers."
+  },
+  {
+    "id": "word-order-review-9-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-be82f5b465fc2ce8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Kỹ thuật viên sửa máy in lỗi.",
+    "options": [
+      {
+        "id": "word-order-review-9-s0",
+        "text": "The technician repairs faulty printers."
+      },
+      {
+        "id": "word-order-review-9-s1",
+        "text": "Repairs the technician faulty printers."
+      },
+      {
+        "id": "word-order-review-9-s2",
+        "text": "The technician repairing faulty printers."
+      }
+    ],
+    "correctOptionId": "word-order-review-9-s0",
+    "completedSentence": "The technician repairs faulty printers."
+  },
+  {
+    "id": "word-order-review-9-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r1",
+    "ruleId": "word-order-r1",
+    "variantGroupId": "context-be82f5b465fc2ce8",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Câu khẳng định cơ bản thường theo thứ tự chủ ngữ, động từ, tân ngữ.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Kỹ thuật viên sửa máy in lỗi.",
+    "tokens": [
+      {
+        "id": "word-order-review-9-t0",
+        "text": "The technician"
+      },
+      {
+        "id": "word-order-review-9-t1",
+        "text": "repairs"
+      },
+      {
+        "id": "word-order-review-9-t2",
+        "text": "faulty"
+      },
+      {
+        "id": "word-order-review-9-t3",
+        "text": "printers"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-9-t0",
+        "word-order-review-9-t1",
+        "word-order-review-9-t2",
+        "word-order-review-9-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
     "id": "word-order-r2-q1-mc",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-b81a4b9da752381e",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “happy”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “happy”.",
     "type": "multiple-choice",
     "prompt": "She is _____.",
     "options": [
@@ -1000,8 +1974,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-b81a4b9da752381e",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “happy”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “happy”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy vui.",
     "options": [
@@ -1022,42 +1996,13 @@
     "completedSentence": "She is happy."
   },
   {
-    "id": "word-order-r2-q1-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r2",
-    "ruleId": "word-order-r2",
-    "variantGroupId": "context-b81a4b9da752381e",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “happy”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cô ấy vui.",
-    "tokens": [
-      {
-        "id": "word-order-r2-q1-t0",
-        "text": "She is"
-      },
-      {
-        "id": "word-order-r2-q1-t1",
-        "text": "happy"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r2-q1-t0",
-        "word-order-r2-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r2-q1-error",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-b81a4b9da752381e",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “happy”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “happy”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She is happily.",
     "segments": [
@@ -1099,7 +2044,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-bf84e146e14e2f09",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “red car”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “red car”.",
     "type": "multiple-choice",
     "prompt": "He bought a _____.",
     "options": [
@@ -1126,7 +2071,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-bf84e146e14e2f09",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “red car”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “red car”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Anh ấy mua xe đỏ.",
     "options": [
@@ -1153,24 +2098,39 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-bf84e146e14e2f09",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “red car”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “red car”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Anh ấy mua xe đỏ.",
     "tokens": [
       {
         "id": "word-order-r2-q2-t0",
-        "text": "He bought a"
+        "text": "He"
       },
       {
         "id": "word-order-r2-q2-t1",
-        "text": "red car"
+        "text": "bought"
+      },
+      {
+        "id": "word-order-r2-q2-t2",
+        "text": "a"
+      },
+      {
+        "id": "word-order-r2-q2-t3",
+        "text": "red"
+      },
+      {
+        "id": "word-order-r2-q2-t4",
+        "text": "car"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r2-q2-t0",
-        "word-order-r2-q2-t1"
+        "word-order-r2-q2-t1",
+        "word-order-r2-q2-t2",
+        "word-order-r2-q2-t3",
+        "word-order-r2-q2-t4"
       ]
     ],
     "punctuation": "."
@@ -1182,7 +2142,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-bf84e146e14e2f09",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “red car”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “red car”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: He bought a car red.",
     "segments": [
@@ -1223,8 +2183,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-1bbfc3f172fb7f69",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “small house”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “small house”.",
     "type": "multiple-choice",
     "prompt": "They live in a _____.",
     "options": [
@@ -1250,8 +2210,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-1bbfc3f172fb7f69",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “small house”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “small house”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ sống trong nhà nhỏ.",
     "options": [
@@ -1277,25 +2237,45 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-1bbfc3f172fb7f69",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “small house”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “small house”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ sống trong nhà nhỏ.",
     "tokens": [
       {
         "id": "word-order-r2-q3-t0",
-        "text": "They live in a"
+        "text": "They"
       },
       {
         "id": "word-order-r2-q3-t1",
-        "text": "small house"
+        "text": "live"
+      },
+      {
+        "id": "word-order-r2-q3-t2",
+        "text": "in"
+      },
+      {
+        "id": "word-order-r2-q3-t3",
+        "text": "a"
+      },
+      {
+        "id": "word-order-r2-q3-t4",
+        "text": "small"
+      },
+      {
+        "id": "word-order-r2-q3-t5",
+        "text": "house"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r2-q3-t0",
-        "word-order-r2-q3-t1"
+        "word-order-r2-q3-t1",
+        "word-order-r2-q3-t2",
+        "word-order-r2-q3-t3",
+        "word-order-r2-q3-t4",
+        "word-order-r2-q3-t5"
       ]
     ],
     "punctuation": "."
@@ -1306,8 +2286,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-1bbfc3f172fb7f69",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “small house”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “small house”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: They live in a house small.",
     "segments": [
@@ -1348,8 +2328,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-a58aa6e55762642c",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “hot”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “hot”.",
     "type": "multiple-choice",
     "prompt": "The soup is _____.",
     "options": [
@@ -1375,8 +2355,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-a58aa6e55762642c",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “hot”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “hot”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Súp nóng.",
     "options": [
@@ -1397,42 +2377,13 @@
     "completedSentence": "The soup is hot."
   },
   {
-    "id": "word-order-r2-q4-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r2",
-    "ruleId": "word-order-r2",
-    "variantGroupId": "context-a58aa6e55762642c",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “hot”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Súp nóng.",
-    "tokens": [
-      {
-        "id": "word-order-r2-q4-t0",
-        "text": "The soup is"
-      },
-      {
-        "id": "word-order-r2-q4-t1",
-        "text": "hot"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r2-q4-t0",
-        "word-order-r2-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r2-q4-error",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-a58aa6e55762642c",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “hot”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “hot”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The soup is hotly.",
     "segments": [
@@ -1474,7 +2425,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-ed921b3feb921775",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “quiet room”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “quiet room”.",
     "type": "multiple-choice",
     "prompt": "We need a _____.",
     "options": [
@@ -1501,7 +2452,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-ed921b3feb921775",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “quiet room”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “quiet room”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần phòng yên tĩnh.",
     "options": [
@@ -1528,24 +2479,39 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-ed921b3feb921775",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “quiet room”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “quiet room”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Chúng tôi cần phòng yên tĩnh.",
     "tokens": [
       {
         "id": "word-order-r2-q5-t0",
-        "text": "We need a"
+        "text": "We"
       },
       {
         "id": "word-order-r2-q5-t1",
-        "text": "quiet room"
+        "text": "need"
+      },
+      {
+        "id": "word-order-r2-q5-t2",
+        "text": "a"
+      },
+      {
+        "id": "word-order-r2-q5-t3",
+        "text": "quiet"
+      },
+      {
+        "id": "word-order-r2-q5-t4",
+        "text": "room"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r2-q5-t0",
-        "word-order-r2-q5-t1"
+        "word-order-r2-q5-t1",
+        "word-order-r2-q5-t2",
+        "word-order-r2-q5-t3",
+        "word-order-r2-q5-t4"
       ]
     ],
     "punctuation": "."
@@ -1557,7 +2523,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-ed921b3feb921775",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “quiet room”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “quiet room”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: We need a room quiet.",
     "segments": [
@@ -1598,8 +2564,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e8dcfa728ce3af40",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “tired”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “tired”.",
     "type": "multiple-choice",
     "prompt": "The children are _____.",
     "options": [
@@ -1625,8 +2591,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e8dcfa728ce3af40",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “tired”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “tired”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bọn trẻ mệt.",
     "options": [
@@ -1647,42 +2613,13 @@
     "completedSentence": "The children are tired."
   },
   {
-    "id": "word-order-r2-q6-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r2",
-    "ruleId": "word-order-r2",
-    "variantGroupId": "context-e8dcfa728ce3af40",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “tired”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bọn trẻ mệt.",
-    "tokens": [
-      {
-        "id": "word-order-r2-q6-t0",
-        "text": "The children are"
-      },
-      {
-        "id": "word-order-r2-q6-t1",
-        "text": "tired"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r2-q6-t0",
-        "word-order-r2-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r2-q6-error",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e8dcfa728ce3af40",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “tired”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “tired”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The children are tiredly.",
     "segments": [
@@ -1723,8 +2660,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-8a219586e9e1c387",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “large tent”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “large tent”.",
     "type": "multiple-choice",
     "prompt": "They bought a _____.",
     "options": [
@@ -1750,8 +2687,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-8a219586e9e1c387",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “large tent”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “large tent”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Họ mua lều lớn.",
     "options": [
@@ -1777,25 +2714,40 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-8a219586e9e1c387",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “large tent”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “large tent”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Họ mua lều lớn.",
     "tokens": [
       {
         "id": "word-order-r2-q7-t0",
-        "text": "They bought a"
+        "text": "They"
       },
       {
         "id": "word-order-r2-q7-t1",
-        "text": "large tent"
+        "text": "bought"
+      },
+      {
+        "id": "word-order-r2-q7-t2",
+        "text": "a"
+      },
+      {
+        "id": "word-order-r2-q7-t3",
+        "text": "large"
+      },
+      {
+        "id": "word-order-r2-q7-t4",
+        "text": "tent"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r2-q7-t0",
-        "word-order-r2-q7-t1"
+        "word-order-r2-q7-t1",
+        "word-order-r2-q7-t2",
+        "word-order-r2-q7-t3",
+        "word-order-r2-q7-t4"
       ]
     ],
     "punctuation": "."
@@ -1806,8 +2758,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-8a219586e9e1c387",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “large tent”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “large tent”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: They bought a tent large.",
     "segments": [
@@ -1849,7 +2801,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e3c6dad91af61e8d",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “pleasant”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “pleasant”.",
     "type": "multiple-choice",
     "prompt": "The weather is _____.",
     "options": [
@@ -1876,7 +2828,7 @@
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e3c6dad91af61e8d",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “pleasant”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “pleasant”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Thời tiết dễ chịu.",
     "options": [
@@ -1897,42 +2849,13 @@
     "completedSentence": "The weather is pleasant."
   },
   {
-    "id": "word-order-r2-q8-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r2",
-    "ruleId": "word-order-r2",
-    "variantGroupId": "context-e3c6dad91af61e8d",
-    "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “pleasant”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Thời tiết dễ chịu.",
-    "tokens": [
-      {
-        "id": "word-order-r2-q8-t0",
-        "text": "The weather is"
-      },
-      {
-        "id": "word-order-r2-q8-t1",
-        "text": "pleasant"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r2-q8-t0",
-        "word-order-r2-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r2-q8-error",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-e3c6dad91af61e8d",
     "difficulty": 2,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “pleasant”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “pleasant”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The weather is pleasantly.",
     "segments": [
@@ -1973,8 +2896,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-3b6c1bdfebd57d75",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “friendly dog”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “friendly dog”.",
     "type": "multiple-choice",
     "prompt": "She has a _____.",
     "options": [
@@ -2000,8 +2923,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-3b6c1bdfebd57d75",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “friendly dog”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “friendly dog”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cô ấy có chó thân thiện.",
     "options": [
@@ -2027,25 +2950,40 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-3b6c1bdfebd57d75",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “friendly dog”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “friendly dog”.",
     "type": "sentence-order",
     "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
     "translationVi": "Cô ấy có chó thân thiện.",
     "tokens": [
       {
         "id": "word-order-r2-q9-t0",
-        "text": "She has a"
+        "text": "She"
       },
       {
         "id": "word-order-r2-q9-t1",
-        "text": "friendly dog"
+        "text": "has"
+      },
+      {
+        "id": "word-order-r2-q9-t2",
+        "text": "a"
+      },
+      {
+        "id": "word-order-r2-q9-t3",
+        "text": "friendly"
+      },
+      {
+        "id": "word-order-r2-q9-t4",
+        "text": "dog"
       }
     ],
     "acceptedOrders": [
       [
         "word-order-r2-q9-t0",
-        "word-order-r2-q9-t1"
+        "word-order-r2-q9-t1",
+        "word-order-r2-q9-t2",
+        "word-order-r2-q9-t3",
+        "word-order-r2-q9-t4"
       ]
     ],
     "punctuation": "."
@@ -2056,8 +2994,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-3b6c1bdfebd57d75",
-    "difficulty": 3,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “friendly dog”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “friendly dog”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: She has a dog friendly.",
     "segments": [
@@ -2098,8 +3036,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-d6d9f5c62111bdb6",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “wet”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “wet”.",
     "type": "multiple-choice",
     "prompt": "The floor is _____.",
     "options": [
@@ -2125,8 +3063,8 @@
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-d6d9f5c62111bdb6",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “wet”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “wet”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Sàn ướt.",
     "options": [
@@ -2147,42 +3085,13 @@
     "completedSentence": "The floor is wet."
   },
   {
-    "id": "word-order-r2-q10-order",
-    "lessonId": "word-order",
-    "skillId": "word-order-r2",
-    "ruleId": "word-order-r2",
-    "variantGroupId": "context-d6d9f5c62111bdb6",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “wet”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Sàn ướt.",
-    "tokens": [
-      {
-        "id": "word-order-r2-q10-t0",
-        "text": "The floor is"
-      },
-      {
-        "id": "word-order-r2-q10-t1",
-        "text": "wet"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "word-order-r2-q10-t0",
-        "word-order-r2-q10-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "word-order-r2-q10-error",
     "lessonId": "word-order",
     "skillId": "word-order-r2",
     "ruleId": "word-order-r2",
     "variantGroupId": "context-d6d9f5c62111bdb6",
-    "difficulty": 1,
-    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Trong câu này dùng “wet”. Không đặt tính từ sau danh từ trong các cụm cơ bản này.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp. Cụm cần dùng là “wet”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: The floor is wetly.",
     "segments": [
@@ -2216,5 +3125,709 @@
     ],
     "correctOptionId": "word-order-r2-q10-o0",
     "completedSentence": "The floor is wet."
+  },
+  {
+    "id": "word-order-review-10-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-45912c22b2ea6c75",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The office has a _____.",
+    "options": [
+      {
+        "id": "word-order-review-10-o0",
+        "text": "secure entrance"
+      },
+      {
+        "id": "word-order-review-10-o1",
+        "text": "entrance secure"
+      },
+      {
+        "id": "word-order-review-10-o2",
+        "text": "securely entrance"
+      }
+    ],
+    "correctOptionId": "word-order-review-10-o0",
+    "completedSentence": "The office has a secure entrance."
+  },
+  {
+    "id": "word-order-review-10-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-45912c22b2ea6c75",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Văn phòng có lối vào an toàn.",
+    "options": [
+      {
+        "id": "word-order-review-10-s0",
+        "text": "The office has a secure entrance."
+      },
+      {
+        "id": "word-order-review-10-s1",
+        "text": "The office has a entrance secure."
+      },
+      {
+        "id": "word-order-review-10-s2",
+        "text": "The office has a securely entrance."
+      }
+    ],
+    "correctOptionId": "word-order-review-10-s0",
+    "completedSentence": "The office has a secure entrance."
+  },
+  {
+    "id": "word-order-review-10-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-45912c22b2ea6c75",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Văn phòng có lối vào an toàn.",
+    "tokens": [
+      {
+        "id": "word-order-review-10-t0",
+        "text": "The office"
+      },
+      {
+        "id": "word-order-review-10-t1",
+        "text": "has"
+      },
+      {
+        "id": "word-order-review-10-t2",
+        "text": "a secure"
+      },
+      {
+        "id": "word-order-review-10-t3",
+        "text": "entrance"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-10-t0",
+        "word-order-review-10-t1",
+        "word-order-review-10-t2",
+        "word-order-review-10-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-11-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-3fd299f75f6c0ae5",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "We need _____ for the report.",
+    "options": [
+      {
+        "id": "word-order-review-11-o0",
+        "text": "accurate figures"
+      },
+      {
+        "id": "word-order-review-11-o1",
+        "text": "figures accurate"
+      },
+      {
+        "id": "word-order-review-11-o2",
+        "text": "accurately figures"
+      }
+    ],
+    "correctOptionId": "word-order-review-11-o0",
+    "completedSentence": "We need accurate figures for the report."
+  },
+  {
+    "id": "word-order-review-11-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-3fd299f75f6c0ae5",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chúng tôi cần số liệu chính xác cho báo cáo.",
+    "options": [
+      {
+        "id": "word-order-review-11-s0",
+        "text": "We need accurate figures for the report."
+      },
+      {
+        "id": "word-order-review-11-s1",
+        "text": "We need figures accurate for the report."
+      },
+      {
+        "id": "word-order-review-11-s2",
+        "text": "We need accurately figures for the report."
+      }
+    ],
+    "correctOptionId": "word-order-review-11-s0",
+    "completedSentence": "We need accurate figures for the report."
+  },
+  {
+    "id": "word-order-review-11-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-3fd299f75f6c0ae5",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Chúng tôi cần số liệu chính xác cho báo cáo.",
+    "tokens": [
+      {
+        "id": "word-order-review-11-t0",
+        "text": "We"
+      },
+      {
+        "id": "word-order-review-11-t1",
+        "text": "need"
+      },
+      {
+        "id": "word-order-review-11-t2",
+        "text": "accurate figures"
+      },
+      {
+        "id": "word-order-review-11-t3",
+        "text": "for the report"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-11-t0",
+        "word-order-review-11-t1",
+        "word-order-review-11-t2",
+        "word-order-review-11-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-12-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-a9c5c095687bd269",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The delivery arrived in a _____.",
+    "options": [
+      {
+        "id": "word-order-review-12-o0",
+        "text": "large box"
+      },
+      {
+        "id": "word-order-review-12-o1",
+        "text": "box large"
+      },
+      {
+        "id": "word-order-review-12-o2",
+        "text": "largely box"
+      }
+    ],
+    "correctOptionId": "word-order-review-12-o0",
+    "completedSentence": "The delivery arrived in a large box."
+  },
+  {
+    "id": "word-order-review-12-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-a9c5c095687bd269",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hàng đến trong hộp lớn.",
+    "options": [
+      {
+        "id": "word-order-review-12-s0",
+        "text": "The delivery arrived in a large box."
+      },
+      {
+        "id": "word-order-review-12-s1",
+        "text": "The delivery arrived in a box large."
+      },
+      {
+        "id": "word-order-review-12-s2",
+        "text": "The delivery arrived in a largely box."
+      }
+    ],
+    "correctOptionId": "word-order-review-12-s0",
+    "completedSentence": "The delivery arrived in a large box."
+  },
+  {
+    "id": "word-order-review-12-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-a9c5c095687bd269",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hàng đến trong hộp lớn.",
+    "tokens": [
+      {
+        "id": "word-order-review-12-t0",
+        "text": "The delivery"
+      },
+      {
+        "id": "word-order-review-12-t1",
+        "text": "arrived"
+      },
+      {
+        "id": "word-order-review-12-t2",
+        "text": "in a"
+      },
+      {
+        "id": "word-order-review-12-t3",
+        "text": "large box"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-12-t0",
+        "word-order-review-12-t1",
+        "word-order-review-12-t2",
+        "word-order-review-12-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-13-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-80a171910f7ccbac",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The instructions seem _____.",
+    "options": [
+      {
+        "id": "word-order-review-13-o0",
+        "text": "clear"
+      },
+      {
+        "id": "word-order-review-13-o1",
+        "text": "clearly"
+      },
+      {
+        "id": "word-order-review-13-o2",
+        "text": "clarity"
+      }
+    ],
+    "correctOptionId": "word-order-review-13-o0",
+    "completedSentence": "The instructions seem clear."
+  },
+  {
+    "id": "word-order-review-13-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-80a171910f7ccbac",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Chỉ dẫn có vẻ rõ ràng.",
+    "options": [
+      {
+        "id": "word-order-review-13-s0",
+        "text": "The instructions seem clear."
+      },
+      {
+        "id": "word-order-review-13-s1",
+        "text": "The instructions seem clearly."
+      },
+      {
+        "id": "word-order-review-13-s2",
+        "text": "The instructions seem clarity."
+      }
+    ],
+    "correctOptionId": "word-order-review-13-s0",
+    "completedSentence": "The instructions seem clear."
+  },
+  {
+    "id": "word-order-review-14-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-306566a1384316b9",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The meeting room is _____.",
+    "options": [
+      {
+        "id": "word-order-review-14-o0",
+        "text": "available"
+      },
+      {
+        "id": "word-order-review-14-o1",
+        "text": "availability"
+      },
+      {
+        "id": "word-order-review-14-o2",
+        "text": "availably"
+      }
+    ],
+    "correctOptionId": "word-order-review-14-o0",
+    "completedSentence": "The meeting room is available."
+  },
+  {
+    "id": "word-order-review-14-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-306566a1384316b9",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Phòng họp còn trống.",
+    "options": [
+      {
+        "id": "word-order-review-14-s0",
+        "text": "The meeting room is available."
+      },
+      {
+        "id": "word-order-review-14-s1",
+        "text": "The meeting room is availability."
+      },
+      {
+        "id": "word-order-review-14-s2",
+        "text": "The meeting room is availably."
+      }
+    ],
+    "correctOptionId": "word-order-review-14-s0",
+    "completedSentence": "The meeting room is available."
+  },
+  {
+    "id": "word-order-review-15-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-2bc9ed3908cc7b4b",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "Please use the _____.",
+    "options": [
+      {
+        "id": "word-order-review-15-o0",
+        "text": "rear entrance"
+      },
+      {
+        "id": "word-order-review-15-o1",
+        "text": "entrance rear"
+      },
+      {
+        "id": "word-order-review-15-o2",
+        "text": "rearwardly entrance"
+      }
+    ],
+    "correctOptionId": "word-order-review-15-o0",
+    "completedSentence": "Please use the rear entrance."
+  },
+  {
+    "id": "word-order-review-15-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-2bc9ed3908cc7b4b",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Hãy dùng lối sau.",
+    "options": [
+      {
+        "id": "word-order-review-15-s0",
+        "text": "Please use the rear entrance."
+      },
+      {
+        "id": "word-order-review-15-s1",
+        "text": "Please use the entrance rear."
+      },
+      {
+        "id": "word-order-review-15-s2",
+        "text": "Please use the rearwardly entrance."
+      }
+    ],
+    "correctOptionId": "word-order-review-15-s0",
+    "completedSentence": "Please use the rear entrance."
+  },
+  {
+    "id": "word-order-review-15-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-2bc9ed3908cc7b4b",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Hãy dùng lối sau.",
+    "tokens": [
+      {
+        "id": "word-order-review-15-t0",
+        "text": "Please"
+      },
+      {
+        "id": "word-order-review-15-t1",
+        "text": "use"
+      },
+      {
+        "id": "word-order-review-15-t2",
+        "text": "the rear"
+      },
+      {
+        "id": "word-order-review-15-t3",
+        "text": "entrance"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-15-t0",
+        "word-order-review-15-t1",
+        "word-order-review-15-t2",
+        "word-order-review-15-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-16-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-19d48118d9db75eb",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The coffee tastes _____.",
+    "options": [
+      {
+        "id": "word-order-review-16-o0",
+        "text": "strong"
+      },
+      {
+        "id": "word-order-review-16-o1",
+        "text": "strongly"
+      },
+      {
+        "id": "word-order-review-16-o2",
+        "text": "strength"
+      }
+    ],
+    "correctOptionId": "word-order-review-16-o0",
+    "completedSentence": "The coffee tastes strong."
+  },
+  {
+    "id": "word-order-review-16-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-19d48118d9db75eb",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Cà phê có vị đậm.",
+    "options": [
+      {
+        "id": "word-order-review-16-s0",
+        "text": "The coffee tastes strong."
+      },
+      {
+        "id": "word-order-review-16-s1",
+        "text": "The coffee tastes strongly."
+      },
+      {
+        "id": "word-order-review-16-s2",
+        "text": "The coffee tastes strength."
+      }
+    ],
+    "correctOptionId": "word-order-review-16-s0",
+    "completedSentence": "The coffee tastes strong."
+  },
+  {
+    "id": "word-order-review-17-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-064a3e72127dd0af",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "They ordered a _____.",
+    "options": [
+      {
+        "id": "word-order-review-17-o0",
+        "text": "portable screen"
+      },
+      {
+        "id": "word-order-review-17-o1",
+        "text": "screen portable"
+      },
+      {
+        "id": "word-order-review-17-o2",
+        "text": "portably screen"
+      }
+    ],
+    "correctOptionId": "word-order-review-17-o0",
+    "completedSentence": "They ordered a portable screen."
+  },
+  {
+    "id": "word-order-review-17-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-064a3e72127dd0af",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Họ đặt màn chiếu di động.",
+    "options": [
+      {
+        "id": "word-order-review-17-s0",
+        "text": "They ordered a portable screen."
+      },
+      {
+        "id": "word-order-review-17-s1",
+        "text": "They ordered a screen portable."
+      },
+      {
+        "id": "word-order-review-17-s2",
+        "text": "They ordered a portably screen."
+      }
+    ],
+    "correctOptionId": "word-order-review-17-s0",
+    "completedSentence": "They ordered a portable screen."
+  },
+  {
+    "id": "word-order-review-17-order",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-064a3e72127dd0af",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-order",
+    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
+    "translationVi": "Họ đặt màn chiếu di động.",
+    "tokens": [
+      {
+        "id": "word-order-review-17-t0",
+        "text": "They"
+      },
+      {
+        "id": "word-order-review-17-t1",
+        "text": "ordered"
+      },
+      {
+        "id": "word-order-review-17-t2",
+        "text": "a portable"
+      },
+      {
+        "id": "word-order-review-17-t3",
+        "text": "screen"
+      }
+    ],
+    "acceptedOrders": [
+      [
+        "word-order-review-17-t0",
+        "word-order-review-17-t1",
+        "word-order-review-17-t2",
+        "word-order-review-17-t3"
+      ]
+    ],
+    "punctuation": "."
+  },
+  {
+    "id": "word-order-review-18-mc",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-f15a5b97db51ed6d",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "multiple-choice",
+    "prompt": "The new uniforms look _____.",
+    "options": [
+      {
+        "id": "word-order-review-18-o0",
+        "text": "smart"
+      },
+      {
+        "id": "word-order-review-18-o1",
+        "text": "smartly"
+      },
+      {
+        "id": "word-order-review-18-o2",
+        "text": "smartness"
+      }
+    ],
+    "correctOptionId": "word-order-review-18-o0",
+    "completedSentence": "The new uniforms look smart."
+  },
+  {
+    "id": "word-order-review-18-choice",
+    "lessonId": "word-order",
+    "skillId": "word-order-r2",
+    "ruleId": "word-order-r2",
+    "variantGroupId": "context-f15a5b97db51ed6d",
+    "contextVi": "Dùng trật tự thông thường của câu khẳng định, không đảo ngữ nhấn mạnh.",
+    "difficulty": 2,
+    "explanationVi": "Sau be có thể dùng tính từ, danh từ hoặc cụm chỉ nơi chốn. Tính từ thường đứng trước danh từ nếu bổ nghĩa trực tiếp.",
+    "type": "sentence-choice",
+    "prompt": "Chọn câu đúng để diễn đạt: Đồng phục mới trông lịch sự.",
+    "options": [
+      {
+        "id": "word-order-review-18-s0",
+        "text": "The new uniforms look smart."
+      },
+      {
+        "id": "word-order-review-18-s1",
+        "text": "The new uniforms look smartly."
+      },
+      {
+        "id": "word-order-review-18-s2",
+        "text": "The new uniforms look smartness."
+      }
+    ],
+    "correctOptionId": "word-order-review-18-s0",
+    "completedSentence": "The new uniforms look smart."
   }
 ]

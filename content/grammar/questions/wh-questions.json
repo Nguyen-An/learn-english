@@ -6,7 +6,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-d62f79dfa3dadb7f",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "multiple-choice",
     "prompt": "_____ do you live? In Hanoi.",
     "options": [
@@ -33,7 +33,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-d62f79dfa3dadb7f",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn sống ở đâu? Ở Hà Nội.",
     "options": [
@@ -54,42 +54,13 @@
     "completedSentence": "Where do you live? In Hanoi."
   },
   {
-    "id": "wh-questions-r1-q1-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-d62f79dfa3dadb7f",
-    "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn sống ở đâu? Ở Hà Nội.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q1-t0",
-        "text": "Where"
-      },
-      {
-        "id": "wh-questions-r1-q1-t1",
-        "text": "do you live? In Hanoi"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q1-t0",
-        "wh-questions-r1-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q1-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-d62f79dfa3dadb7f",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: When do you live? In Hanoi.",
     "segments": [
@@ -126,8 +97,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-039c2e7451b1eeec",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "multiple-choice",
     "prompt": "_____ is your teacher? Ms Lan.",
     "options": [
@@ -153,8 +124,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-039c2e7451b1eeec",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ai là giáo viên của bạn? Cô Lan.",
     "options": [
@@ -175,42 +146,13 @@
     "completedSentence": "Who is your teacher? Ms Lan."
   },
   {
-    "id": "wh-questions-r1-q2-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-039c2e7451b1eeec",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Ai là giáo viên của bạn? Cô Lan.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q2-t0",
-        "text": "Who"
-      },
-      {
-        "id": "wh-questions-r1-q2-t1",
-        "text": "is your teacher? Ms Lan"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q2-t0",
-        "wh-questions-r1-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q2-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-039c2e7451b1eeec",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where is your teacher? Ms Lan.",
     "segments": [
@@ -247,8 +189,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-148c9f5590270af5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "multiple-choice",
     "prompt": "_____ does the shop open? At nine.",
     "options": [
@@ -274,8 +216,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-148c9f5590270af5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Cửa hàng mở khi nào? Lúc chín giờ.",
     "options": [
@@ -296,42 +238,13 @@
     "completedSentence": "When does the shop open? At nine."
   },
   {
-    "id": "wh-questions-r1-q3-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-148c9f5590270af5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Cửa hàng mở khi nào? Lúc chín giờ.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q3-t0",
-        "text": "When"
-      },
-      {
-        "id": "wh-questions-r1-q3-t1",
-        "text": "does the shop open? At nine"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q3-t0",
-        "wh-questions-r1-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q3-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-148c9f5590270af5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who does the shop open? At nine.",
     "segments": [
@@ -369,7 +282,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-6b0c95548f0a55c1",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "multiple-choice",
     "prompt": "_____ are my glasses? On the desk.",
     "options": [
@@ -396,7 +309,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-6b0c95548f0a55c1",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Kính của tôi ở đâu? Trên bàn.",
     "options": [
@@ -417,42 +330,13 @@
     "completedSentence": "Where are my glasses? On the desk."
   },
   {
-    "id": "wh-questions-r1-q4-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-6b0c95548f0a55c1",
-    "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Kính của tôi ở đâu? Trên bàn.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q4-t0",
-        "text": "Where"
-      },
-      {
-        "id": "wh-questions-r1-q4-t1",
-        "text": "are my glasses? On the desk"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q4-t0",
-        "wh-questions-r1-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q4-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-6b0c95548f0a55c1",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who are my glasses? On the desk.",
     "segments": [
@@ -489,8 +373,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-96d65798d964b374",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "multiple-choice",
     "prompt": "_____ called you? My brother.",
     "options": [
@@ -516,8 +400,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-96d65798d964b374",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ai gọi bạn? Anh tôi.",
     "options": [
@@ -538,42 +422,13 @@
     "completedSentence": "Who called you? My brother."
   },
   {
-    "id": "wh-questions-r1-q5-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-96d65798d964b374",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Ai gọi bạn? Anh tôi.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q5-t0",
-        "text": "Who"
-      },
-      {
-        "id": "wh-questions-r1-q5-t1",
-        "text": "called you? My brother"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q5-t0",
-        "wh-questions-r1-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q5-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-96d65798d964b374",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where called you? My brother.",
     "segments": [
@@ -610,8 +465,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-136258697bebe0e5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "multiple-choice",
     "prompt": "_____ is your birthday? In June.",
     "options": [
@@ -637,8 +492,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-136258697bebe0e5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Sinh nhật bạn khi nào? Tháng Sáu.",
     "options": [
@@ -659,42 +514,13 @@
     "completedSentence": "When is your birthday? In June."
   },
   {
-    "id": "wh-questions-r1-q6-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-136258697bebe0e5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Sinh nhật bạn khi nào? Tháng Sáu.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q6-t0",
-        "text": "When"
-      },
-      {
-        "id": "wh-questions-r1-q6-t1",
-        "text": "is your birthday? In June"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q6-t0",
-        "wh-questions-r1-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q6-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-136258697bebe0e5",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where is your birthday? In June.",
     "segments": [
@@ -732,7 +558,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-72e21e72f87d85fd",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "multiple-choice",
     "prompt": "_____ did you buy this? At the market.",
     "options": [
@@ -759,7 +585,7 @@
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-72e21e72f87d85fd",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn mua ở đâu? Ở chợ.",
     "options": [
@@ -780,42 +606,13 @@
     "completedSentence": "Where did you buy this? At the market."
   },
   {
-    "id": "wh-questions-r1-q7-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-72e21e72f87d85fd",
-    "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn mua ở đâu? Ở chợ.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q7-t0",
-        "text": "Where"
-      },
-      {
-        "id": "wh-questions-r1-q7-t1",
-        "text": "did you buy this? At the market"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q7-t0",
-        "wh-questions-r1-q7-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q7-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-72e21e72f87d85fd",
     "difficulty": 1,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Where”. Xem câu trả lời để xác định loại thông tin.",
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Where”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who did you buy this? At the market.",
     "segments": [
@@ -852,8 +649,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-cd8451772c7e8730",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "multiple-choice",
     "prompt": "_____ does the film start? At eight.",
     "options": [
@@ -879,8 +676,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-cd8451772c7e8730",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Phim bắt đầu khi nào? Tám giờ.",
     "options": [
@@ -901,42 +698,13 @@
     "completedSentence": "When does the film start? At eight."
   },
   {
-    "id": "wh-questions-r1-q8-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-cd8451772c7e8730",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Phim bắt đầu khi nào? Tám giờ.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q8-t0",
-        "text": "When"
-      },
-      {
-        "id": "wh-questions-r1-q8-t1",
-        "text": "does the film start? At eight"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q8-t0",
-        "wh-questions-r1-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q8-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-cd8451772c7e8730",
-    "difficulty": 2,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “When”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “When”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where does the film start? At eight.",
     "segments": [
@@ -973,8 +741,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-ed45035278593f9e",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "multiple-choice",
     "prompt": "_____ lives upstairs? My uncle.",
     "options": [
@@ -1000,8 +768,8 @@
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-ed45035278593f9e",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Ai sống tầng trên? Chú tôi.",
     "options": [
@@ -1022,42 +790,13 @@
     "completedSentence": "Who lives upstairs? My uncle."
   },
   {
-    "id": "wh-questions-r1-q9-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
-    "variantGroupId": "context-ed45035278593f9e",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Ai sống tầng trên? Chú tôi.",
-    "tokens": [
-      {
-        "id": "wh-questions-r1-q9-t0",
-        "text": "Who"
-      },
-      {
-        "id": "wh-questions-r1-q9-t1",
-        "text": "lives upstairs? My uncle"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r1-q9-t0",
-        "wh-questions-r1-q9-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r1-q9-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r1",
     "ruleId": "wh-questions-r1",
     "variantGroupId": "context-ed45035278593f9e",
-    "difficulty": 3,
-    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Trong câu này dùng “Who”. Xem câu trả lời để xác định loại thông tin.",
+    "difficulty": 1,
+    "explanationVi": "Who hỏi người; where hỏi nơi; when hỏi thời gian. Cụm cần dùng là “Who”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where lives upstairs? My uncle.",
     "segments": [
@@ -1094,8 +833,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-66a6583881f8b9b4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "multiple-choice",
     "prompt": "_____ are you late? Because the bus broke down.",
     "options": [
@@ -1121,8 +860,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-66a6583881f8b9b4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Vì sao bạn muộn? Vì xe buýt hỏng.",
     "options": [
@@ -1143,42 +882,13 @@
     "completedSentence": "Why are you late? Because the bus broke down."
   },
   {
-    "id": "wh-questions-r2-q1-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-66a6583881f8b9b4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Vì sao bạn muộn? Vì xe buýt hỏng.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q1-t0",
-        "text": "Why"
-      },
-      {
-        "id": "wh-questions-r2-q1-t1",
-        "text": "are you late? Because the bus broke down"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q1-t0",
-        "wh-questions-r2-q1-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q1-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-66a6583881f8b9b4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where are you late? Because the bus broke down.",
     "segments": [
@@ -1216,7 +926,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-6e7987fa91ce2d12",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "multiple-choice",
     "prompt": "_____ are you cooking? Soup.",
     "options": [
@@ -1243,7 +953,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-6e7987fa91ce2d12",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn nấu gì? Súp.",
     "options": [
@@ -1264,42 +974,13 @@
     "completedSentence": "What are you cooking? Soup."
   },
   {
-    "id": "wh-questions-r2-q2-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-6e7987fa91ce2d12",
-    "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn nấu gì? Súp.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q2-t0",
-        "text": "What"
-      },
-      {
-        "id": "wh-questions-r2-q2-t1",
-        "text": "are you cooking? Soup"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q2-t0",
-        "wh-questions-r2-q2-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q2-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-6e7987fa91ce2d12",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: When are you cooking? Soup.",
     "segments": [
@@ -1336,8 +1017,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-160880c05b15b8c5",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "multiple-choice",
     "prompt": "_____ do you get to work? By bike.",
     "options": [
@@ -1363,8 +1044,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-160880c05b15b8c5",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn đi làm bằng gì? Xe đạp.",
     "options": [
@@ -1385,42 +1066,13 @@
     "completedSentence": "How do you get to work? By bike."
   },
   {
-    "id": "wh-questions-r2-q3-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-160880c05b15b8c5",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn đi làm bằng gì? Xe đạp.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q3-t0",
-        "text": "How"
-      },
-      {
-        "id": "wh-questions-r2-q3-t1",
-        "text": "do you get to work? By bike"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q3-t0",
-        "wh-questions-r2-q3-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q3-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-160880c05b15b8c5",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who do you get to work? By bike.",
     "segments": [
@@ -1457,8 +1109,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-2da53a04aa2834e4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "multiple-choice",
     "prompt": "_____ is your favourite colour? Blue.",
     "options": [
@@ -1484,8 +1136,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-2da53a04aa2834e4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Màu yêu thích của bạn là gì? Xanh.",
     "options": [
@@ -1506,42 +1158,13 @@
     "completedSentence": "What is your favourite colour? Blue."
   },
   {
-    "id": "wh-questions-r2-q4-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-2da53a04aa2834e4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Màu yêu thích của bạn là gì? Xanh.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q4-t0",
-        "text": "What"
-      },
-      {
-        "id": "wh-questions-r2-q4-t1",
-        "text": "is your favourite colour? Blue"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q4-t0",
-        "wh-questions-r2-q4-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q4-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-2da53a04aa2834e4",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who is your favourite colour? Blue.",
     "segments": [
@@ -1579,7 +1202,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-02d00efd1aca6d13",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "multiple-choice",
     "prompt": "_____ did she leave? Because she was tired.",
     "options": [
@@ -1606,7 +1229,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-02d00efd1aca6d13",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Vì sao cô ấy đi? Vì cô ấy mệt.",
     "options": [
@@ -1627,42 +1250,13 @@
     "completedSentence": "Why did she leave? Because she was tired."
   },
   {
-    "id": "wh-questions-r2-q5-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-02d00efd1aca6d13",
-    "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Vì sao cô ấy đi? Vì cô ấy mệt.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q5-t0",
-        "text": "Why"
-      },
-      {
-        "id": "wh-questions-r2-q5-t1",
-        "text": "did she leave? Because she was tired"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q5-t0",
-        "wh-questions-r2-q5-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q5-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-02d00efd1aca6d13",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Where did she leave? Because she was tired.",
     "segments": [
@@ -1699,8 +1293,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-4e5bf6b4fef00ae0",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "multiple-choice",
     "prompt": "_____ are you feeling? Much better.",
     "options": [
@@ -1726,8 +1320,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-4e5bf6b4fef00ae0",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Bạn thấy thế nào? Khá hơn nhiều.",
     "options": [
@@ -1748,42 +1342,13 @@
     "completedSentence": "How are you feeling? Much better."
   },
   {
-    "id": "wh-questions-r2-q6-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-4e5bf6b4fef00ae0",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Bạn thấy thế nào? Khá hơn nhiều.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q6-t0",
-        "text": "How"
-      },
-      {
-        "id": "wh-questions-r2-q6-t1",
-        "text": "are you feeling? Much better"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q6-t0",
-        "wh-questions-r2-q6-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q6-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-4e5bf6b4fef00ae0",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who are you feeling? Much better.",
     "segments": [
@@ -1820,8 +1385,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-b80afda2ab0be413",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "multiple-choice",
     "prompt": "_____ are you smiling? Because I passed.",
     "options": [
@@ -1847,8 +1412,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-b80afda2ab0be413",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Vì sao bạn cười? Vì tôi đỗ.",
     "options": [
@@ -1869,42 +1434,13 @@
     "completedSentence": "Why are you smiling? Because I passed."
   },
   {
-    "id": "wh-questions-r2-q7-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-b80afda2ab0be413",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Vì sao bạn cười? Vì tôi đỗ.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q7-t0",
-        "text": "Why"
-      },
-      {
-        "id": "wh-questions-r2-q7-t1",
-        "text": "are you smiling? Because I passed"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q7-t0",
-        "wh-questions-r2-q7-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q7-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-b80afda2ab0be413",
-    "difficulty": 1,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “Why”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “Why”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who are you smiling? Because I passed.",
     "segments": [
@@ -1942,7 +1478,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-8482c63c073e94fe",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "multiple-choice",
     "prompt": "_____ do you spell your name? L-I-N-H.",
     "options": [
@@ -1969,7 +1505,7 @@
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-8482c63c073e94fe",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Tên bạn đánh vần thế nào? L-I-N-H.",
     "options": [
@@ -1990,42 +1526,13 @@
     "completedSentence": "How do you spell your name? L-I-N-H."
   },
   {
-    "id": "wh-questions-r2-q8-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-8482c63c073e94fe",
-    "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Tên bạn đánh vần thế nào? L-I-N-H.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q8-t0",
-        "text": "How"
-      },
-      {
-        "id": "wh-questions-r2-q8-t1",
-        "text": "do you spell your name? L-I-N-H"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q8-t0",
-        "wh-questions-r2-q8-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q8-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-8482c63c073e94fe",
     "difficulty": 2,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “How”. Why thường được trả lời bằng because.",
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “How”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who do you spell your name? L-I-N-H.",
     "segments": [
@@ -2062,8 +1569,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-01a7e93cc2a98bbd",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "multiple-choice",
     "prompt": "_____ is in the box? Some old photos.",
     "options": [
@@ -2089,8 +1596,8 @@
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-01a7e93cc2a98bbd",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "sentence-choice",
     "prompt": "Chọn câu đúng để diễn đạt: Trong hộp có gì? Vài ảnh cũ.",
     "options": [
@@ -2111,42 +1618,13 @@
     "completedSentence": "What is in the box? Some old photos."
   },
   {
-    "id": "wh-questions-r2-q9-order",
-    "lessonId": "wh-questions",
-    "skillId": "wh-questions-r2",
-    "ruleId": "wh-questions-r2",
-    "variantGroupId": "context-01a7e93cc2a98bbd",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
-    "type": "sentence-order",
-    "prompt": "Sắp xếp các cụm để diễn đạt câu tiếng Việt.",
-    "translationVi": "Trong hộp có gì? Vài ảnh cũ.",
-    "tokens": [
-      {
-        "id": "wh-questions-r2-q9-t0",
-        "text": "What"
-      },
-      {
-        "id": "wh-questions-r2-q9-t1",
-        "text": "is in the box? Some old photos"
-      }
-    ],
-    "acceptedOrders": [
-      [
-        "wh-questions-r2-q9-t0",
-        "wh-questions-r2-q9-t1"
-      ]
-    ],
-    "punctuation": "."
-  },
-  {
     "id": "wh-questions-r2-q9-error",
     "lessonId": "wh-questions",
     "skillId": "wh-questions-r2",
     "ruleId": "wh-questions-r2",
     "variantGroupId": "context-01a7e93cc2a98bbd",
-    "difficulty": 3,
-    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Trong câu này dùng “What”. Why thường được trả lời bằng because.",
+    "difficulty": 2,
+    "explanationVi": "Why hỏi lý do; what hỏi vật/hoạt động; how hỏi cách thức hoặc tình trạng. Cụm cần dùng là “What”.",
     "type": "error-correction",
     "prompt": "Tìm và sửa một phần sai: Who is in the box? Some old photos.",
     "segments": [
@@ -2180,8 +1658,8 @@
   {
     "id": "wh-questions-extra1",
     "lessonId": "wh-questions",
-    "skillId": "wh-questions-r1",
-    "ruleId": "wh-questions-r1",
+    "skillId": "wh-questions-r2",
+    "ruleId": "wh-questions-r2",
     "variantGroupId": "wh-questions-extra1",
     "difficulty": 2,
     "explanationVi": "Why cần lý do; hai câu còn lại trả lời thời gian và nơi chốn.",

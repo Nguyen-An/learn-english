@@ -1,0 +1,1734 @@
+{
+  "unit": {
+    "id": "distractor-control",
+    "stageId": "precision",
+    "status": "ready",
+    "title": "Thông tin gây nhiễu và thay đổi",
+    "description": "Từ vựng, kiến thức liên quan và bài nghe/đọc: thông tin gây nhiễu và thay đổi.",
+    "order": 32,
+    "objectives": [
+      "Vận dụng nghe và đọc theo chủ đề: Thông tin gây nhiễu và thay đổi.",
+      "Tìm bằng chứng cho đáp án trong văn bản hoặc audio.",
+      "Nhận ra cách diễn đạt tương đương và phân tích lựa chọn sai."
+    ],
+    "grammarLessonIds": [
+      "perfect-past-contrast",
+      "although",
+      "quantity-review"
+    ],
+    "vocabulary": [
+      {
+        "term": "quotation",
+        "meaningVi": "báo giá",
+        "example": "The quotation is valid for thirty days."
+      },
+      {
+        "term": "invoice",
+        "meaningVi": "hóa đơn yêu cầu thanh toán",
+        "example": "Please check the invoice before paying."
+      },
+      {
+        "term": "dispatch",
+        "meaningVi": "gửi hàng đi",
+        "example": "We will dispatch the order tomorrow."
+      },
+      {
+        "term": "quantity",
+        "meaningVi": "số lượng",
+        "example": "The quantity on the invoice is incorrect."
+      },
+      {
+        "term": "amendment",
+        "meaningVi": "sửa đổi, phần điều chỉnh",
+        "example": "The amendment changes the delivery method."
+      },
+      {
+        "term": "refund",
+        "meaningVi": "khoản hoàn tiền",
+        "example": "The customer requested a refund."
+      },
+      {
+        "term": "deposit",
+        "meaningVi": "tiền đặt cọc",
+        "example": "A deposit is required to reserve the room."
+      },
+      {
+        "term": "outstanding",
+        "meaningVi": "chưa thanh toán",
+        "example": "The outstanding balance is due on Monday."
+      },
+      {
+        "term": "reimbursement",
+        "meaningVi": "hoàn trả chi phí",
+        "example": "Submit your receipts for reimbursement."
+      },
+      {
+        "term": "discrepancy",
+        "meaningVi": "sự sai lệch",
+        "example": "There is a discrepancy between the two totals."
+      },
+      {
+        "term": "quality",
+        "meaningVi": "chất lượng",
+        "example": "I want to check the quality of the fabric."
+      },
+      {
+        "term": "brand",
+        "meaningVi": "thương hiệu",
+        "example": "I want to choose a familiar brand."
+      },
+      {
+        "term": "label",
+        "meaningVi": "nhãn",
+        "example": "I want to read the care label."
+      },
+      {
+        "term": "fitting room",
+        "meaningVi": "phòng thử đồ",
+        "example": "I want to ask where the fitting room is."
+      },
+      {
+        "term": "tight",
+        "meaningVi": "chật",
+        "example": "I want to avoid shoes that feel tight."
+      },
+      {
+        "term": "loose",
+        "meaningVi": "rộng",
+        "example": "I want to choose a loose shirt."
+      },
+      {
+        "term": "faulty",
+        "meaningVi": "bị lỗi",
+        "example": "I want to return a faulty charger."
+      },
+      {
+        "term": "exchange",
+        "meaningVi": "đổi hàng",
+        "example": "I want to exchange a shirt for a larger size."
+      },
+      {
+        "term": "warranty",
+        "meaningVi": "bảo hành",
+        "example": "I want to check the manufacturer's warranty before buying."
+      },
+      {
+        "term": "in stock",
+        "meaningVi": "còn hàng",
+        "example": "I want to ask whether the shoes are in stock."
+      }
+    ],
+    "strategies": [
+      "Phân biệt thông tin ban đầu với thông tin đã cập nhật.",
+      "Suy luận phải dựa vào bằng chứng; không thêm giả định bên ngoài.",
+      "Khi nhiều tài liệu, kiểm tra mốc thời gian và mã tham chiếu trước khi kết luận."
+    ]
+  },
+  "groups": [
+    {
+      "id": "distractor-control-p5-1",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-0",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-1-text",
+          "title": "Workplace sentence",
+          "body": "The commitment made by Linden Facilities must be stated _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-1-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-1-o0",
+              "text": "unambiguously"
+            },
+            {
+              "id": "distractor-control-p5-1-o1",
+              "text": "unambiguous"
+            },
+            {
+              "id": "distractor-control-p5-1-o2",
+              "text": "ambiguity"
+            },
+            {
+              "id": "distractor-control-p5-1-o3",
+              "text": "ambiguousness"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-1-o0",
+          "skill": "word-class",
+          "explanationVi": "Cần trạng từ: nêu một cách không mơ hồ.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-1-text",
+              "quote": "The commitment made by Linden Facilities must be stated _____."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-2",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-1",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-2-text",
+          "title": "Workplace sentence",
+          "body": "The figures from Linden Facilities should be interpreted with _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-2-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-2-o0",
+              "text": "caution"
+            },
+            {
+              "id": "distractor-control-p5-2-o1",
+              "text": "cautious"
+            },
+            {
+              "id": "distractor-control-p5-2-o2",
+              "text": "cautiously"
+            },
+            {
+              "id": "distractor-control-p5-2-o3",
+              "text": "cautioned"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-2-o0",
+          "skill": "word-class",
+          "explanationVi": "With caution là cụm danh từ, nghĩa là thận trọng.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-2-text",
+              "quote": "The figures from Linden Facilities should be interpreted with _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-3",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-2",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-3-text",
+          "title": "Workplace sentence",
+          "body": "The agreement with Linden Facilities takes _____ over the earlier quotation.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-3-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-3-o0",
+              "text": "precedence"
+            },
+            {
+              "id": "distractor-control-p5-3-o1",
+              "text": "precede"
+            },
+            {
+              "id": "distractor-control-p5-3-o2",
+              "text": "preceding"
+            },
+            {
+              "id": "distractor-control-p5-3-o3",
+              "text": "precedently"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-3-o0",
+          "skill": "vocabulary",
+          "explanationVi": "Take precedence over nghĩa là được ưu tiên áp dụng hơn.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-3-text",
+              "quote": "The agreement with Linden Facilities takes _____ over the earlier quotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-4",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-3",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-4-text",
+          "title": "Workplace sentence",
+          "body": "Linden Facilities accepts the amendment _____ that the total cost remains unchanged.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-4-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-4-o0",
+              "text": "provided"
+            },
+            {
+              "id": "distractor-control-p5-4-o1",
+              "text": "despite"
+            },
+            {
+              "id": "distractor-control-p5-4-o2",
+              "text": "regardless"
+            },
+            {
+              "id": "distractor-control-p5-4-o3",
+              "text": "whereas of"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Provided that đặt điều kiện cho việc chấp nhận.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-4-text",
+              "quote": "Linden Facilities accepts the amendment _____ that the total cost remains unchanged."
+            }
+          ],
+          "grammarLessonId": "first-conditional"
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-5",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-4",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-5-text",
+          "title": "Workplace sentence",
+          "body": "The discrepancy identified by Linden Facilities warrants further _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-5-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-5-o0",
+              "text": "investigation"
+            },
+            {
+              "id": "distractor-control-p5-5-o1",
+              "text": "investigate"
+            },
+            {
+              "id": "distractor-control-p5-5-o2",
+              "text": "investigative"
+            },
+            {
+              "id": "distractor-control-p5-5-o3",
+              "text": "investigated"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-5-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau warrants further cần danh từ investigation.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-5-text",
+              "quote": "The discrepancy identified by Linden Facilities warrants further _____."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-6",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-5",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-6-text",
+          "title": "Workplace sentence",
+          "body": "The interpretation proposed by Linden Facilities is not _____ supported by the data.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-6-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-6-o0",
+              "text": "necessarily"
+            },
+            {
+              "id": "distractor-control-p5-6-o1",
+              "text": "necessary"
+            },
+            {
+              "id": "distractor-control-p5-6-o2",
+              "text": "necessity"
+            },
+            {
+              "id": "distractor-control-p5-6-o3",
+              "text": "necessitate"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-6-o0",
+          "skill": "word-class",
+          "explanationVi": "Not necessarily nghĩa là không nhất thiết; cần trạng từ.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-6-text",
+              "quote": "The interpretation proposed by Linden Facilities is not _____ supported by the data."
+            }
+          ],
+          "grammarLessonId": "manner-adverbs"
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-7",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-6",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-7-text",
+          "title": "Workplace sentence",
+          "body": "The two clauses in the contract from Linden Facilities are mutually _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-7-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-7-o0",
+              "text": "inconsistent"
+            },
+            {
+              "id": "distractor-control-p5-7-o1",
+              "text": "inconsistency"
+            },
+            {
+              "id": "distractor-control-p5-7-o2",
+              "text": "inconsistently"
+            },
+            {
+              "id": "distractor-control-p5-7-o3",
+              "text": "consist"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-7-o0",
+          "skill": "word-class",
+          "explanationVi": "Sau are cần tính từ; mutually inconsistent là mâu thuẫn nhau.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-7-text",
+              "quote": "The two clauses in the contract from Linden Facilities are mutually _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-8",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-7",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-8-text",
+          "title": "Workplace sentence",
+          "body": "Payment to Linden Facilities is _____ upon receipt of the certificate.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-8-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-8-o0",
+              "text": "conditional"
+            },
+            {
+              "id": "distractor-control-p5-8-o1",
+              "text": "condition"
+            },
+            {
+              "id": "distractor-control-p5-8-o2",
+              "text": "conditionally"
+            },
+            {
+              "id": "distractor-control-p5-8-o3",
+              "text": "conditioning"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-8-o0",
+          "skill": "word-class",
+          "explanationVi": "Conditional upon diễn tả phụ thuộc việc nhận chứng nhận.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-8-text",
+              "quote": "Payment to Linden Facilities is _____ upon receipt of the certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-9",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-8",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-9-text",
+          "title": "Workplace sentence",
+          "body": "The assessment by Linden Facilities distinguishes initial expenditure _____ recurring costs.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-9-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-9-o0",
+              "text": "from"
+            },
+            {
+              "id": "distractor-control-p5-9-o1",
+              "text": "with"
+            },
+            {
+              "id": "distractor-control-p5-9-o2",
+              "text": "to"
+            },
+            {
+              "id": "distractor-control-p5-9-o3",
+              "text": "of"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-9-o0",
+          "skill": "prepositions",
+          "explanationVi": "Distinguish A from B nghĩa là phân biệt hai khoản.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-9-text",
+              "quote": "The assessment by Linden Facilities distinguishes initial expenditure _____ recurring costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-10",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-9",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-10-text",
+          "title": "Workplace sentence",
+          "body": "The panel advised Linden Facilities to refrain _____ making a permanent commitment.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-10-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-10-o0",
+              "text": "from"
+            },
+            {
+              "id": "distractor-control-p5-10-o1",
+              "text": "to"
+            },
+            {
+              "id": "distractor-control-p5-10-o2",
+              "text": "at"
+            },
+            {
+              "id": "distractor-control-p5-10-o3",
+              "text": "with"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-10-o0",
+          "skill": "prepositions",
+          "explanationVi": "Refrain from + V-ing nghĩa là tránh thực hiện hành động.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-10-text",
+              "quote": "The panel advised Linden Facilities to refrain _____ making a permanent commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-11",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-10",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-11-text",
+          "title": "Workplace sentence",
+          "body": "The schedule issued by Linden Facilities remains unchanged, _____ the revised inspection order.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-11-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-11-o0",
+              "text": "notwithstanding"
+            },
+            {
+              "id": "distractor-control-p5-11-o1",
+              "text": "although"
+            },
+            {
+              "id": "distractor-control-p5-11-o2",
+              "text": "because"
+            },
+            {
+              "id": "distractor-control-p5-11-o3",
+              "text": "whereas"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-11-o0",
+          "skill": "cohesion",
+          "explanationVi": "Notwithstanding nhận cụm danh từ, nghĩa là mặc dù.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-11-text",
+              "quote": "The schedule issued by Linden Facilities remains unchanged, _____ the revised inspection order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p5-12",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 5,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p5-precision-11",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 5",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 30,
+      "documents": [
+        {
+          "id": "distractor-control-p5-12-text",
+          "title": "Workplace sentence",
+          "body": "The report from Linden Facilities describes the findings as promising rather than _____.",
+          "kind": "exercise"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p5-12-q",
+          "prompt": "Choose the best completion.",
+          "options": [
+            {
+              "id": "distractor-control-p5-12-o0",
+              "text": "definitive"
+            },
+            {
+              "id": "distractor-control-p5-12-o1",
+              "text": "definitively"
+            },
+            {
+              "id": "distractor-control-p5-12-o2",
+              "text": "definition"
+            },
+            {
+              "id": "distractor-control-p5-12-o3",
+              "text": "define"
+            }
+          ],
+          "correctOptionId": "distractor-control-p5-12-o0",
+          "skill": "word-class",
+          "explanationVi": "Promising và definitive là hai tính từ song song; kết quả tích cực chưa phải kết luận cuối.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p5-12-text",
+              "quote": "The report from Linden Facilities describes the findings as promising rather than _____."
+            }
+          ],
+          "grammarLessonId": "adjective-position"
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-p6",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 6,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "p6-evidence-limitations",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 6",
+      "instructionVi": "Đọc toàn bộ đoạn, chọn từ hoặc câu phù hợp cho từng chỗ trống.",
+      "seconds": 180,
+      "documents": [
+        {
+          "id": "distractor-control-p6-text",
+          "title": "Interpreting pilot results",
+          "body": "The report from Linden Facilities should not be interpreted as a recommendation for immediate adoption. Its findings are promising, but the sample was not sufficiently [[1]] of peak demand. A supplementary trial is therefore [[2]] before a permanent commitment can be justified. [[3]] the cost target was met, delivery reliability remained below the agreed threshold. [[4]] Both outcomes must be reflected in the final assessment.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-p6-q1",
+          "prompt": "Complete blank 1.",
+          "options": [
+            {
+              "id": "distractor-control-p6-q1-o0",
+              "text": "representative"
+            },
+            {
+              "id": "distractor-control-p6-q1-o1",
+              "text": "representation"
+            },
+            {
+              "id": "distractor-control-p6-q1-o2",
+              "text": "represent"
+            },
+            {
+              "id": "distractor-control-p6-q1-o3",
+              "text": "representatively"
+            }
+          ],
+          "correctOptionId": "distractor-control-p6-q1-o0",
+          "skill": "word-class",
+          "explanationVi": "Representative of chỉ tính đại diện của mẫu.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p6-text",
+              "quote": "[[1]] of peak demand"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-p6-q2",
+          "prompt": "Complete blank 2.",
+          "options": [
+            {
+              "id": "distractor-control-p6-q2-o0",
+              "text": "warranted"
+            },
+            {
+              "id": "distractor-control-p6-q2-o1",
+              "text": "warrant"
+            },
+            {
+              "id": "distractor-control-p6-q2-o2",
+              "text": "warranting"
+            },
+            {
+              "id": "distractor-control-p6-q2-o3",
+              "text": "warrants"
+            }
+          ],
+          "correctOptionId": "distractor-control-p6-q2-o0",
+          "skill": "word-class",
+          "explanationVi": "Is warranted nghĩa là có cơ sở để thực hiện, phù hợp ngữ cảnh cần thử thêm.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p6-text",
+              "quote": "trial is therefore [[2]]"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-p6-q3",
+          "prompt": "Complete blank 3.",
+          "options": [
+            {
+              "id": "distractor-control-p6-q3-o0",
+              "text": "Although"
+            },
+            {
+              "id": "distractor-control-p6-q3-o1",
+              "text": "Despite"
+            },
+            {
+              "id": "distractor-control-p6-q3-o2",
+              "text": "Because of"
+            },
+            {
+              "id": "distractor-control-p6-q3-o3",
+              "text": "Notwithstanding of"
+            }
+          ],
+          "correctOptionId": "distractor-control-p6-q3-o0",
+          "skill": "cohesion",
+          "explanationVi": "Although nhận mệnh đề đầy đủ và thể hiện tương phản.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p6-text",
+              "quote": "[[3]] the cost target was met"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-p6-q4",
+          "prompt": "Complete blank 4.",
+          "options": [
+            {
+              "id": "distractor-control-p6-q4-o0",
+              "text": "The results should therefore be described as mixed rather than wholly unsuccessful."
+            },
+            {
+              "id": "distractor-control-p6-q4-o1",
+              "text": "Every objective was achieved without exception."
+            },
+            {
+              "id": "distractor-control-p6-q4-o2",
+              "text": "No meaningful information can be taken from the trial."
+            },
+            {
+              "id": "distractor-control-p6-q4-o3",
+              "text": "The delivery threshold was removed before the trial began."
+            }
+          ],
+          "correctOptionId": "distractor-control-p6-q4-o0",
+          "skill": "cohesion",
+          "explanationVi": "Có mặt đạt và chưa đạt nên mixed phù hợp; cả hai cần được phản ánh.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-p6-text",
+              "quote": "Both outcomes must be reflected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-reading",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-reading",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 240,
+      "documents": [
+        {
+          "id": "distractor-control-reading-text",
+          "title": "Amended order record",
+          "body": "Amended order record\nThe initial request was for forty visitor chairs. After the floor plan was revised, we reduced the quantity to thirty-six and added four stackable stools. The confirmation received this morning reflects that amendment. Please do not compare the invoice solely with the initial request. The total seat count is unchanged, but the product mix and unit prices differ. The facilities manager approved the amendment yesterday.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-reading-q1",
+          "prompt": "How many visitor chairs are now ordered?",
+          "options": [
+            {
+              "id": "distractor-control-reading-q1-o0",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-reading-q1-o1",
+              "text": "The total number of seats"
+            },
+            {
+              "id": "distractor-control-reading-q1-o2",
+              "text": "The amended confirmation"
+            },
+            {
+              "id": "distractor-control-reading-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-reading-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Bốn mươi là số ghế trong yêu cầu cũ.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-reading-text",
+              "quote": "reduced the quantity to thirty-six"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-reading-q2",
+          "prompt": "What stayed the same?",
+          "options": [
+            {
+              "id": "distractor-control-reading-q2-o0",
+              "text": "The total number of seats"
+            },
+            {
+              "id": "distractor-control-reading-q2-o1",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-reading-q2-o2",
+              "text": "The amended confirmation"
+            },
+            {
+              "id": "distractor-control-reading-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-reading-q2-o0",
+          "skill": "detail",
+          "explanationVi": "36 ghế cộng 4 đôn vẫn là 40 chỗ.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-reading-text",
+              "quote": "total seat count is unchanged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-multi",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-reading",
+      "patternFamilies": [
+        "follow-up-confirmation"
+      ],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 300,
+      "documents": [
+        {
+          "id": "distractor-control-multi-a",
+          "title": "Amended order record",
+          "body": "Amended order record\nThe initial request was for forty visitor chairs. After the floor plan was revised, we reduced the quantity to thirty-six and added four stackable stools. The confirmation received this morning reflects that amendment. Please do not compare the invoice solely with the initial request. The total seat count is unchanged, but the product mix and unit prices differ. The facilities manager approved the amendment yesterday.",
+          "kind": "email"
+        },
+        {
+          "id": "distractor-control-multi-b",
+          "title": "Follow-up request",
+          "body": "Regarding the information above, please record our enquiry under REF-033. We need written confirmation of the current arrangements before we notify our colleagues. Please reply to coordination33@example.com; our old email address is no longer monitored. A telephone message alone will not be sufficient.",
+          "kind": "message"
+        },
+        {
+          "id": "distractor-control-multi-c",
+          "title": "Coordinator response",
+          "body": "Reference: REF-033\nThank you for your enquiry. We will send written confirmation to coordination33@example.com by 4 p.m. tomorrow. There is no charge for this confirmation. If it has not arrived by then, contact our coordination desk and quote REF-033. Please do not submit a new enquiry, as that would create a duplicate record.",
+          "kind": "email"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-multi-q1",
+          "prompt": "How many visitor chairs are now ordered?",
+          "options": [
+            {
+              "id": "distractor-control-multi-q1-o0",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-multi-q1-o1",
+              "text": "coordination33@example.com"
+            },
+            {
+              "id": "distractor-control-multi-q1-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "distractor-control-multi-q1-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "distractor-control-multi-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Bốn mươi là số ghế trong yêu cầu cũ.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-multi-a",
+              "quote": "reduced the quantity to thirty-six"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-multi-q2",
+          "prompt": "Which address should receive the confirmation?",
+          "options": [
+            {
+              "id": "distractor-control-multi-q2-o0",
+              "text": "coordination33@example.com"
+            },
+            {
+              "id": "distractor-control-multi-q2-o1",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-multi-q2-o2",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "distractor-control-multi-q2-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "distractor-control-multi-q2-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn cung cấp địa chỉ mới và email trả lời xác nhận sẽ dùng địa chỉ đó.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-multi-b",
+              "quote": "coordination33@example.com"
+            },
+            {
+              "sourceId": "distractor-control-multi-c",
+              "quote": "coordination33@example.com"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-multi-q3",
+          "prompt": "What should the recipient do if confirmation is late?",
+          "options": [
+            {
+              "id": "distractor-control-multi-q3-o0",
+              "text": "Contact the desk using the existing reference"
+            },
+            {
+              "id": "distractor-control-multi-q3-o1",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-multi-q3-o2",
+              "text": "coordination33@example.com"
+            },
+            {
+              "id": "distractor-control-multi-q3-o3",
+              "text": "A written response will be sent to the updated address"
+            }
+          ],
+          "correctOptionId": "distractor-control-multi-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Dùng mã đã có để hỏi lại, không gửi yêu cầu mới.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-multi-c",
+              "quote": "contact our coordination desk"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-multi-q4",
+          "prompt": "What can be concluded from the two follow-up documents?",
+          "options": [
+            {
+              "id": "distractor-control-multi-q4-o0",
+              "text": "A written response will be sent to the updated address"
+            },
+            {
+              "id": "distractor-control-multi-q4-o1",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-multi-q4-o2",
+              "text": "coordination33@example.com"
+            },
+            {
+              "id": "distractor-control-multi-q4-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "distractor-control-multi-q4-o0",
+          "skill": "cross-reference",
+          "explanationVi": "Tin nhắn yêu cầu trả lời bằng văn bản tới địa chỉ mới; email phản hồi chấp nhận cả hai yêu cầu.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-multi-b",
+              "quote": "written confirmation"
+            },
+            {
+              "sourceId": "distractor-control-multi-c",
+              "quote": "written confirmation"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-multi-q5",
+          "prompt": "Why should a new enquiry not be submitted?",
+          "options": [
+            {
+              "id": "distractor-control-multi-q5-o0",
+              "text": "It would create a duplicate record"
+            },
+            {
+              "id": "distractor-control-multi-q5-o1",
+              "text": "Thirty-six"
+            },
+            {
+              "id": "distractor-control-multi-q5-o2",
+              "text": "coordination33@example.com"
+            },
+            {
+              "id": "distractor-control-multi-q5-o3",
+              "text": "Contact the desk using the existing reference"
+            }
+          ],
+          "correctOptionId": "distractor-control-multi-q5-o0",
+          "skill": "purpose",
+          "explanationVi": "Email cuối yêu cầu giữ cùng hồ sơ và mã tham chiếu.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-multi-c",
+              "quote": "duplicate record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-dialogue",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 3,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 3",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/distractor-control-dialogue.mp3",
+        "transcript": "Speaker 1: The notice says the inspection starts at eight, but the contractor has just called.\nSpeaker 2: Has it been postponed again?\nSpeaker 1: No. The start is still eight, but they will inspect the north wing first instead of the south wing.\nSpeaker 2: Then the southern offices can stay open until ten. I will update the access notice without changing the start time.",
+        "translationVi": "Đổi thứ tự khu vực, không đổi giờ bắt đầu. Thông tin giờ 8 vẫn giữ nguyên. Thông báo ra vào cần phản ánh thứ tự kiểm tra mới.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ, hai người nói",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "The notice says the inspection starts at eight, but the contractor has just called."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Has it been postponed again?"
+          },
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "No. The start is still eight, but they will inspect the north wing first instead of the south wing."
+          },
+          {
+            "voice": "en-US-GuyNeural",
+            "text": "Then the southern offices can stay open until ten. I will update the access notice without changing the start time."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "distractor-control-dialogue-q1",
+          "prompt": "What has changed?",
+          "options": [
+            {
+              "id": "distractor-control-dialogue-q1-o0",
+              "text": "The order in which areas will be inspected"
+            },
+            {
+              "id": "distractor-control-dialogue-q1-o1",
+              "text": "At eight"
+            },
+            {
+              "id": "distractor-control-dialogue-q1-o2",
+              "text": "An access notice"
+            },
+            {
+              "id": "distractor-control-dialogue-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-dialogue-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đổi thứ tự khu vực, không đổi giờ bắt đầu.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "north wing first instead of the south wing"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-dialogue-q2",
+          "prompt": "When will the inspection start?",
+          "options": [
+            {
+              "id": "distractor-control-dialogue-q2-o0",
+              "text": "At eight"
+            },
+            {
+              "id": "distractor-control-dialogue-q2-o1",
+              "text": "The order in which areas will be inspected"
+            },
+            {
+              "id": "distractor-control-dialogue-q2-o2",
+              "text": "An access notice"
+            },
+            {
+              "id": "distractor-control-dialogue-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-dialogue-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Thông tin giờ 8 vẫn giữ nguyên.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "start is still eight"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-dialogue-q3",
+          "prompt": "What will the speaker update?",
+          "options": [
+            {
+              "id": "distractor-control-dialogue-q3-o0",
+              "text": "An access notice"
+            },
+            {
+              "id": "distractor-control-dialogue-q3-o1",
+              "text": "The order in which areas will be inspected"
+            },
+            {
+              "id": "distractor-control-dialogue-q3-o2",
+              "text": "At eight"
+            },
+            {
+              "id": "distractor-control-dialogue-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-dialogue-q3-o0",
+          "skill": "detail",
+          "explanationVi": "Thông báo ra vào cần phản ánh thứ tự kiểm tra mới.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "update the access notice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-response1",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/distractor-control-response1.mp3",
+        "transcript": "Has the inspection start time changed? A. I have worked here since May. B. Only the order of the wings has changed. C. The north wing has five offices.",
+        "translationVi": "Đổi thứ tự khu vực, không đổi giờ bắt đầu.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Has the inspection start time changed? A. I have worked here since May. B. Only the order of the wings has changed. C. The north wing has five offices."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "distractor-control-response1-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "distractor-control-response1-o2",
+              "text": "I have worked here since May."
+            },
+            {
+              "id": "distractor-control-response1-o0",
+              "text": "Only the order of the wings has changed."
+            },
+            {
+              "id": "distractor-control-response1-o1",
+              "text": "The north wing has five offices."
+            }
+          ],
+          "correctOptionId": "distractor-control-response1-o0",
+          "skill": "question-response",
+          "explanationVi": "Only cho biết giờ bắt đầu giữ nguyên, chỉ thứ tự khu vực thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Only the order of the wings has changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-response2",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 2,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-dialogue",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "lesson",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 2",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 60,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/distractor-control-response2.mp3",
+        "transcript": "Are we still ordering forty visitor chairs? A. Four of those seats will be stools instead. B. The visitor arrived at four. C. The chairperson spoke for forty minutes.",
+        "translationVi": "Thông tin giờ 8 vẫn giữ nguyên.",
+        "voiceLabel": "Giọng tổng hợp Anh–Mỹ",
+        "turns": [
+          {
+            "voice": "en-US-JennyNeural",
+            "text": "Are we still ordering forty visitor chairs? A. Four of those seats will be stools instead. B. The visitor arrived at four. C. The chairperson spoke for forty minutes."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "distractor-control-response2-q",
+          "prompt": "Choose the most relevant response to the recorded question.",
+          "options": [
+            {
+              "id": "distractor-control-response2-o0",
+              "text": "Four of those seats will be stools instead."
+            },
+            {
+              "id": "distractor-control-response2-o1",
+              "text": "The visitor arrived at four."
+            },
+            {
+              "id": "distractor-control-response2-o2",
+              "text": "The chairperson spoke for forty minutes."
+            }
+          ],
+          "correctOptionId": "distractor-control-response2-o0",
+          "skill": "question-response",
+          "explanationVi": "Số bốn là số ghế đổi sang đôn, không phải giờ hoặc thời lượng.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "Four of those seats will be stools instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-talk",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 4,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 4",
+      "instructionVi": "Nghe nội dung rồi chọn đáp án phù hợp.",
+      "seconds": 150,
+      "documents": [],
+      "audio": {
+        "src": "/toeic/audio/distractor-control-talk.mp3",
+        "transcript": "Attention office occupants at Linden Facilities. The inspection order has changed but the start time has not. The north wing will be inspected first. Please follow the revised access notice. You should do this when the inspection begins at 8 a.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+        "translationVi": "Thông báo mới: The north wing will be inspected first. Yêu cầu: follow the revised access notice. Thời điểm: when the inspection begins at 8 a.m..",
+        "voiceLabel": "Giọng tổng hợp Anh–Anh",
+        "turns": [
+          {
+            "voice": "en-GB-SoniaNeural",
+            "text": "Attention office occupants at Linden Facilities. The inspection order has changed but the start time has not. The north wing will be inspected first. Please follow the revised access notice. You should do this when the inspection begins at 8 a.m.. This message updates the previous arrangement; other instructions remain unchanged."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "distractor-control-talk-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "distractor-control-talk-q1-o0",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-talk-q1-o1",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-talk-q1-o2",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-talk-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-talk-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "office occupants"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-talk-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "distractor-control-talk-q2-o0",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-talk-q2-o1",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-talk-q2-o2",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-talk-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-talk-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "The north wing will be inspected first"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-talk-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "distractor-control-talk-q3-o0",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-talk-q3-o1",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-talk-q3-o2",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-talk-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-talk-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “follow the revised access notice”; mốc thực hiện: when the inspection begins at 8 a.m..",
+          "evidence": [
+            {
+              "sourceId": "audio",
+              "quote": "follow the revised access notice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-control-checkpoint-reading",
+      "unitId": "distractor-control",
+      "stageId": "precision",
+      "part": 7,
+      "status": "ready",
+      "version": 1,
+      "contextFamilyId": "distractor-control-talk",
+      "patternFamilies": [],
+      "difficulty": 3,
+      "role": "checkpoint",
+      "title": "Thông tin gây nhiễu và thay đổi · Part 7",
+      "instructionVi": "Đọc thông tin và chọn đáp án dựa trên bằng chứng.",
+      "seconds": 150,
+      "documents": [
+        {
+          "id": "distractor-control-checkpoint-text",
+          "title": "Updated arrangements",
+          "body": "Attention office occupants at Linden Facilities. The inspection order has changed but the start time has not. The north wing will be inspected first. Please follow the revised access notice. You should do this when the inspection begins at 8 a.m.. This message updates the previous arrangement; other instructions remain unchanged.",
+          "kind": "notice"
+        }
+      ],
+      "questions": [
+        {
+          "id": "distractor-control-checkpoint-q1",
+          "prompt": "Who is this announcement intended for?",
+          "options": [
+            {
+              "id": "distractor-control-checkpoint-q1-o0",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-checkpoint-q1-o1",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-checkpoint-q1-o2",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-checkpoint-q1-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-checkpoint-q1-o0",
+          "skill": "detail",
+          "explanationVi": "Đối tượng được nêu ở đầu thông báo.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-checkpoint-text",
+              "quote": "office occupants"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-checkpoint-q2",
+          "prompt": "What is the revised arrangement?",
+          "options": [
+            {
+              "id": "distractor-control-checkpoint-q2-o0",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-checkpoint-q2-o1",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-checkpoint-q2-o2",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-checkpoint-q2-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-checkpoint-q2-o0",
+          "skill": "detail",
+          "explanationVi": "Đây là phương án mới; cần phân biệt với vấn đề dẫn đến thay đổi.",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-checkpoint-text",
+              "quote": "The north wing will be inspected first"
+            }
+          ]
+        },
+        {
+          "id": "distractor-control-checkpoint-q3",
+          "prompt": "What should listeners do?",
+          "options": [
+            {
+              "id": "distractor-control-checkpoint-q3-o0",
+              "text": "follow the revised access notice"
+            },
+            {
+              "id": "distractor-control-checkpoint-q3-o1",
+              "text": "office occupants"
+            },
+            {
+              "id": "distractor-control-checkpoint-q3-o2",
+              "text": "The north wing will be inspected first"
+            },
+            {
+              "id": "distractor-control-checkpoint-q3-o3",
+              "text": "A different department"
+            }
+          ],
+          "correctOptionId": "distractor-control-checkpoint-q3-o0",
+          "skill": "next-action",
+          "explanationVi": "Hành động yêu cầu là “follow the revised access notice”; mốc thực hiện: when the inspection begins at 8 a.m..",
+          "evidence": [
+            {
+              "sourceId": "distractor-control-checkpoint-text",
+              "quote": "follow the revised access notice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
